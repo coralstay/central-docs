@@ -1,11 +1,11 @@
 # 🧭 저장소별 결정사항 & 프롬프트 통합 인덱스 (`DECISIONS_INDEX`)
 
-- **최종 갱신**: `2026-12-04 18:36:59`
+- **최종 갱신**: `2026-12-04 21:42:16`
 - **스캔 워크스페이스**: `~/githubs`
 - **프롬프트·컨텍스트 계층 가이드**: [`PROMPT_HIERARCHY.md`](file:///Users/coralstay/central-docs/PROMPT_HIERARCHY.md)
 - **누락 감사 리포트**: [`COVERAGE_AUDIT.md`](file:///Users/coralstay/central-docs/COVERAGE_AUDIT.md)
 - **저장소별 정리 디렉터리**: [`by-repo/`](file:///Users/coralstay/central-docs/by-repo) (**32개** 버킷)
-- **핵심 결정·메모리·플랜·마찰·규칙 총계**: **411개** | **총 프롬프트**: **4,817건** | **총 Git 커밋**: **779건**
+- **핵심 결정·메모리·플랜·마찰·규칙 총계**: **411개** | **총 프롬프트**: **4,817건** | **총 Git 커밋**: **896건**
 
 ## 📦 1. 저장소별 결정사항 · 프롬프트 · 커밋 요약표
 
@@ -42,7 +42,7 @@
 | **`github-gardenning`** | 1 | 0 | 0 | 171 | 1 | [요약](file:///Users/coralstay/central-docs/by-repo/github-gardenning/REPO_SUMMARY.md) · [폴더](file:///Users/coralstay/central-docs/by-repo/github-gardenning) · [프롬프트](file:///Users/coralstay/central-docs/by-repo/github-gardenning/03-L3-intent-prompts/PROMPTS.md) · [커밋](file:///Users/coralstay/central-docs/by-repo/github-gardenning/04-L4-execution-trace/GIT_LOG.md) |
 | **`toy-project/react-next-spring-postgresql-terraform-aws`** | 12 | 25 | 17 | 172 | 47 | [요약](file:///Users/coralstay/central-docs/by-repo/toy-project/react-next-spring-postgresql-terraform-aws/REPO_SUMMARY.md) · [폴더](file:///Users/coralstay/central-docs/by-repo/toy-project/react-next-spring-postgresql-terraform-aws) · [프롬프트](file:///Users/coralstay/central-docs/by-repo/toy-project/react-next-spring-postgresql-terraform-aws/03-L3-intent-prompts/PROMPTS.md) · [커밋](file:///Users/coralstay/central-docs/by-repo/toy-project/react-next-spring-postgresql-terraform-aws/04-L4-execution-trace/GIT_LOG.md) |
 | **`troubleshooting`** | 0 | 0 | 1 | 6 | 25 | [요약](file:///Users/coralstay/central-docs/by-repo/troubleshooting/REPO_SUMMARY.md) · [폴더](file:///Users/coralstay/central-docs/by-repo/troubleshooting) · [프롬프트](file:///Users/coralstay/central-docs/by-repo/troubleshooting/03-L3-intent-prompts/PROMPTS.md) · [커밋](file:///Users/coralstay/central-docs/by-repo/troubleshooting/04-L4-execution-trace/GIT_LOG.md) |
-| **`upkeep`** | 0 | 0 | 19 | 27 | 0 | [요약](file:///Users/coralstay/central-docs/by-repo/upkeep/REPO_SUMMARY.md) · [폴더](file:///Users/coralstay/central-docs/by-repo/upkeep) · [프롬프트](file:///Users/coralstay/central-docs/by-repo/upkeep/03-L3-intent-prompts/PROMPTS.md) |
+| **`upkeep`** | 0 | 0 | 19 | 27 | 117 | [요약](file:///Users/coralstay/central-docs/by-repo/upkeep/REPO_SUMMARY.md) · [폴더](file:///Users/coralstay/central-docs/by-repo/upkeep) · [프롬프트](file:///Users/coralstay/central-docs/by-repo/upkeep/03-L3-intent-prompts/PROMPTS.md) · [커밋](file:///Users/coralstay/central-docs/by-repo/upkeep/04-L4-execution-trace/GIT_LOG.md) |
 
 ---
 
@@ -94,7 +94,7 @@
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/test/memory/MEMORY.md`](file:///Users/coralstay/.claude/projects/test/memory/MEMORY.md) | [`agent__claude__projects__test__memory__MEMORY.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/agent__claude__projects__test__memory__MEMORY.md) | 2026-09-21 07:44 |
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/test/memory/feedback_explore_before_act.md`](file:///Users/coralstay/.claude/projects/test/memory/feedback_explore_before_act.md) | [`agent__claude__projects__test__memory__feedback_explore_before_act.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/agent__claude__projects__test__memory__feedback_explore_before_act.md) | 2026-09-20 19:19 |
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/test/memory/project_agent_rail_pipeline_rfc.md`](file:///Users/coralstay/.claude/projects/test/memory/project_agent_rail_pipeline_rfc.md) | [`agent__claude__projects__test__memory__project_agent_rail_pipeline_rfc.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/agent__claude__projects__test__memory__project_agent_rail_pipeline_rfc.md) | 2026-09-21 07:44 |
-| `L1-repo-context` | `codex-memory-goal` | [`~/.codex/{memories_1,goals_1}.sqlite`](file:///Users/coralstay/.codex) | [`decision__EXTRACTED__CODEX_MEMORIES_GOALS.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/decision__EXTRACTED__CODEX_MEMORIES_GOALS.md) | 2026-12-04 18:34 |
+| `L1-repo-context` | `codex-memory-goal` | [`~/.codex/{memories_1,goals_1}.sqlite`](file:///Users/coralstay/.codex) | [`decision__EXTRACTED__CODEX_MEMORIES_GOALS.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/decision__EXTRACTED__CODEX_MEMORIES_GOALS.md) | 2026-12-04 21:41 |
 | `L3-intent-prompts` | `claude-plan` | [`~/.claude/plans/agent-orchestrator-min-run.md`](file:///Users/coralstay/.claude/plans/agent-orchestrator-min-run.md) | [`agent__claude__plans__agent-orchestrator-min-run.md`](file:///Users/coralstay/central-docs/by-repo/_global/03-L3-intent-prompts/plans/agent__claude__plans__agent-orchestrator-min-run.md) | 2026-11-17 22:58 |
 | `L3-intent-prompts` | `claude-plan` | [`~/.claude/plans/agent-repo-split-record.md`](file:///Users/coralstay/.claude/plans/agent-repo-split-record.md) | [`agent__claude__plans__agent-repo-split-record.md`](file:///Users/coralstay/central-docs/by-repo/_global/03-L3-intent-prompts/plans/agent__claude__plans__agent-repo-split-record.md) | 2026-11-22 20:20 |
 | `L3-intent-prompts` | `claude-plan` | [`~/.claude/plans/agile-hooks-merge-commit-scope.md`](file:///Users/coralstay/.claude/plans/agile-hooks-merge-commit-scope.md) | [`agent__claude__plans__agile-hooks-merge-commit-scope.md`](file:///Users/coralstay/central-docs/by-repo/_global/03-L3-intent-prompts/plans/agent__claude__plans__agile-hooks-merge-commit-scope.md) | 2026-11-22 20:36 |

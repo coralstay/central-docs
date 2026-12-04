@@ -1,13 +1,13 @@
 # 📑 `04-L4-execution-trace` 전 저장소 통합 자산 인덱스
 
-- **갱신 일시**: `2026-12-04 18:37:50`
+- **갱신 일시**: `2026-12-04 21:42:38`
 - **규약 및 템플릿**: [`LAYER_SPEC.md`](./LAYER_SPEC.md)
 - **배치된 실물 파일**: **76개**
 
 ## 🔎 저장소별 Git 커밋 이력 (`commits/`) & 완전성 감사 (`logs/`)
 
 - 🛡️ **[완전성 · 누락 감사 리포트 (`logs/COVERAGE_AUDIT.md`)](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/logs/COVERAGE_AUDIT.md)**
-- **총 추출 커밋**: **779건** (**21개** Git 저장소)
+- **총 추출 커밋**: **896건** (**22개** Git 저장소)
 
 | 저장소 | 커밋 수 | 레이어 내 `GIT_LOG.md` |
 | :--- | ---: | :--- |
@@ -32,6 +32,7 @@
 | `github-gardenning` | 1 | [`github-gardenning__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/github-gardenning__GIT_LOG.md) |
 | `toy-project/react-next-spring-postgresql-terraform-aws` | 47 | [`toy-project__react-next-spring-postgresql-terraform-aws__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/toy-project__react-next-spring-postgresql-terraform-aws__GIT_LOG.md) |
 | `troubleshooting` | 25 | [`troubleshooting__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/troubleshooting__GIT_LOG.md) |
+| `upkeep` | 117 | [`upkeep__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/upkeep__GIT_LOG.md) |
 
 ## 📂 레이어 배치 실물 파일 상세 목록
 

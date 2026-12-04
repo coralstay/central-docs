@@ -1,6 +1,6 @@
 # 🔎 `toy-project/react-next-spring-postgresql-terraform-aws` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-04 18:36:59`
+- **추출 일시**: `2026-12-04 21:42:16`
 - **저장소 경로**: `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`
 - **총 커밋 수**: **47건**
 
