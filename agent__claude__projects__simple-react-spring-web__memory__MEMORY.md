@@ -1,0 +1,14 @@
+- [Review gate workflow](review_gate_workflow.md) — 3-tier gate: implementer<->reviewer loop, then this session (verify) does FINAL check before next milestone; recording is mandatory
+- [Plan v1 invariants](plan-v1-invariants.md) — checklist of hard invariants/design decisions from docs/plans/*.md to check reviews against
+- [M1 verify status](m1-verify-status.md) — current gate state: M1 FAILed, waiting on implementer rework + re-verify request
+- [Logger session role](logger_role.md) — separate session `claude-web-application-logger` preserves raw dialogue in logs/raw-session-log.md (outside git repo, not a backlog doc) — does not replace this session's own memory
+- [Record review as doc](record_review_as_doc.md) — always persist sent review/verify feedback as a backlog doc linked to the reviewed tasks, not just SendMessage
+- [Check two levels up](check_two_levels_up.md) — before reviewing a leaf task, always read its parent task + milestone via backlog CLI first
+- [Detect gate bypass](detect_out_of_band_gate_bypass.md) — user values this session catching out-of-band review-gate bypasses (e.g. premature GitHub merges); always cross-check PR/merge state and plan doc versions during review
+- [backlog --doc replaces](backlog_doc_flag_replaces.md) — `task edit --doc` sets (not appends) the documentation field; always view existing docs first, then pass the full id list in one call
+- [Shared working dir hazard](shared_working_dir_hazard.md) — 3 sessions share one checkout; never trust local git/backlog state for cross-session facts, pin to `origin/<ref>` instead
+- [Cite full commit hash](cite_full_commit_hash.md) — always record the full 40-char commit hash (not just branch name) when citing checked state; pushing to an already-merged PR branch does NOT update main
+- [M9 governance milestone](m9_governance_milestone.md) — 2026-09-12 decision: new top-priority milestone (PR-gated milestone transitions, token measurement redesign, recap doc-3 split into per-role docs, two-level task-graph doc), blocks M2 resumption
+- [PR merge override](feedback_pr_merge_override.md) — user can scope-authorize this session to merge PRs directly, overriding default user-merges-manually rule; not standing
+- [plan-v1 now mutable](project_plan_v1_mutable.md) — 2026-09-18: plan-v1.md "never modify" policy + its invariants section were removed by user decision
+- [Commit hooks slow+strict](feedback_commit_hooks_slow_and_strict.md) — pre-commit runs full frontend+backend test suite (slow); commit-msg needs task/TASK-<id> branch + <=50-char title; always commit in background

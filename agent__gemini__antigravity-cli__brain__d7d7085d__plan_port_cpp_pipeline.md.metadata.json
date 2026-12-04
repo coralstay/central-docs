@@ -1,0 +1,6 @@
+{
+  "summary": "Revised plan: keep handcrafted-cpp's doctree dependencies as-is in handcrafted-python (scaffold, pull, parse, practice backfill of PITFALLS/.skeleton + --check, snippet; reset.sh/snippets.sh doctree templates), and intentionally duplicate the rest of cpp's own pipeline into handcrafted-python with the same entry-script names and modular internals. Includes file-by-file mapping, end-to-end flow, changes to the existing draft, exclusions, risks, tests and work order.",
+  "updatedAt": "2026-10-30T14:26:36.377343Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

@@ -1,0 +1,6 @@
+{
+  "summary": "Plan for a new `doctree organize` command that moves PDFs placed directly under <project>/contents/ into contents/<filename>/ (same rule as doctree pull option b). Dry-run by default, --apply to move, conflict-safe rename, cache refresh, tests. Asks the user to decide command name, scaffold --check integration, and scope.",
+  "updatedAt": "2026-10-30T14:20:07.466978Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

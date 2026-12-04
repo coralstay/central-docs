@@ -1,0 +1,2 @@
+- [Explore before acting](feedback_explore_before_act.md) — "how do I" questions want concepts first, not filesystem surveys or action
+- [Agent Rail Pipeline RFC](project_agent_rail_pipeline_rfc.md) — multi-agent SDLC orchestrator design doc, artifact URL + local paths + status

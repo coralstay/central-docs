@@ -1,0 +1,8 @@
+- [No comments on fixes](feedback_no_comments_on_fixes.md) — user rejects edits that add explanatory comments; apply fixes bare
+- [doc-watch scope](project_doc_watch_scope.md) — doc-watch Actions fits personal workflow only, not team use; user confirmed 2026-08-19
+- [User runs commits](feedback_user_runs_commits.md) — stage files, hand over the git commit command, don't run it yourself
+- [PDF/md sync: md-first](project_retrospective_pdf_sync_undecided.md) — md is authoritative (2026-08-20), no code change made yet
+- [Commit message bracket format](feedback_commit_message_bracket_format.md) — use `[Category] ...` (Feature/Fix/Docs/Refactoring/Chore/Test), not `type(scope):`
+- [Use Plan Mode more rigorously](feedback_use_plan_mode_more_rigorously.md) — nail down design upfront for CI/tooling work; iterative building caused dup code/complexity, prompted a 2026-08-21 rebuild
+- [Always state bugs found](feedback_always_state_bugs_found.md) — user isn't reading code directly; name every bug found/fixed in the chat response, not just in the diff
+- [Backlog-first session workflow](feedback_backlog_first_session_workflow.md) — brief from backlog state (task/decision/milestone), not git log; commits are just a record

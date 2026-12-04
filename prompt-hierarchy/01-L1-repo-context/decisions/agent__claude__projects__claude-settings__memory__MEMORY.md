@@ -1,0 +1,1 @@
+- [학습 태스크는 사용자가 직접 실행](feedback_learning_tasks_hands_on.md) — 커리큘럼 태스크의 실습 명령은 사용자가 직접, backlog 관리는 Claude가

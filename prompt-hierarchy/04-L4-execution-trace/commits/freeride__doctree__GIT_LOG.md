@@ -1,0 +1,19 @@
+# 🔎 `freeride/doctree` Git 커밋 이력 (`L4 · Execution Trace`)
+
+- **추출 일시**: `2026-12-04 13:51:24`
+- **저장소 경로**: `~/githubs/freeride/doctree`
+- **총 커밋 수**: **11건**
+
+| 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `b867fc7` | `2026-11-29 19:06` | `ai-antigravity` (G) | coralstay | chore(doctree): pipeline 테스트 패키지 초기화 및 CLI 지연 노출 5종 보완 |  |
+| `74407e7` | `2026-11-26 16:29` | `ai-antigravity` (G) | coralstay | feat(pipeline): integrate Stage 0-3 unified pipeline, track manifest, and multi-lang IR CLI |  |
+| `2e6cc6b` | `2026-11-17 23:34` | `ai-antigravity` (G) | coralstay | refactor(pipeline): convert intermediate page artifacts to .txt and support .ocr.txt/.vlm.txt caches |  |
+| `02c3738` | `2026-11-12 21:24` | `-` (E) | coralstay | Merge pull request #2 from coralstay/task/SH-40 | docs: README 6.1 의 깨진 상대 링크 제거 (TASK-40) |
+| `dc28527` | `2026-11-12 21:21` | `ai-claude-code` (G) | coralstay | docs: README 6.1 의 깨진 상대 링크(비공개 저장소 파일) 제거 (TASK-40) | Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com> |
+| `c547650` | `2026-11-12 12:05` | `-` (E) | coralstay | Merge pull request #1 from coralstay/task/TASK-15 |  |
+| `3304c28` | `2026-11-06 22:42` | `ai-claude-code` (G) | coralstay | chore: ruff ERA001을 src·tests에서 파일 단위로 무시한다 (TASK-15) | Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com> |
+| `0049746` | `2026-11-06 21:24` | `ai-claude-code` (G) | coralstay | docs: 본문 노트 표식과 하단 노트 추가 (src, 셸 스크립트) | Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com> |
+| `ed2e252` | `2026-11-06 21:15` | `ai-claude-code` (G) | coralstay | docs: source-header 프론트매터 헤더 추가 | Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com> |
+| `3607a5a` | `2026-11-06 21:13` | `ai-claude-code` (G) | coralstay | chore: .mailmap과 source-header 설정 추가 | Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com> |
+| `ca49893` | `2026-11-06 03:27` | `human` (G) | coralstay | chore: initial commit |  |

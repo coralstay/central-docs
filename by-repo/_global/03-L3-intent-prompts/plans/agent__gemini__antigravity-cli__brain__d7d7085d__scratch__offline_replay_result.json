@@ -1,0 +1,1603 @@
+[
+  {
+    "sid": "F01-001",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_19:22"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-002",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_8:heightltop"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-003",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_0:kos9",
+      "anchor_23:26"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-004",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-005",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-006",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-007",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_9:71"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F01-008",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_2:MEDORA"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F01-009",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-010",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-011",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_44:파이썬다운"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-012",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_1:popcny"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-013",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-014",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_10:PCp596",
+      "anchor_13:7925",
+      "anchor_21:0503"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-015",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_3:KYOz",
+      "anchor_10:0911"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F01-016",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_0:260912",
+      "anchor_8:1009",
+      "anchor_13:a583731",
+      "anchor_32:080"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-017",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_38:e301"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-018",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-019",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_4:thresholdslthr_index",
+      "anchor_7:tprslthr_index"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F01-020",
+    "round": "flash_round1",
+    "g1": true,
+    "g1_failed": [
+      "anchor_13:sB372"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F02-001",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [
+      "anchor_30:31"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-002",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-003",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-004",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [
+      "anchor_13:245",
+      "anchor_15:41.75",
+      "anchor_19:Wpicg",
+      "anchor_20:210"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 2
+  },
+  {
+    "sid": "F02-005",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [
+      "anchor_16:8.15",
+      "anchor_17:8.27",
+      "anchor_37:8.3743"
+    ],
+    "lex_pass": false,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 0.7113,
+    "invented": [
+      "python",
+      "변환",
+      "코드",
+      "import",
+      "numpy",
+      "np"
+    ],
+    "missing": [],
+    "forbidden": true,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-006",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-007",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [
+      "anchor_2:62",
+      "anchor_4:01",
+      "anchor_18:shapel01"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-008",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-009",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [
+      "anchor_44:vikxWaiE"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F02-010",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [
+      "anchor_43:26"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 2
+  },
+  {
+    "sid": "F02-011",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-012",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-013",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-014",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [
+      "anchor_20:1800000",
+      "anchor_35:21059"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-015",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-016",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-017",
+    "round": "flash_round2",
+    "g1": false,
+    "g1_failed": [
+      "anchor_11:11",
+      "anchor_17:13",
+      "anchor_19:14",
+      "anchor_21:16"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-018",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F02-019",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F02-020",
+    "round": "flash_round2",
+    "g1": true,
+    "g1_failed": [
+      "anchor_6:꽃발징의",
+      "anchor_7:Wihi",
+      "anchor_24:02",
+      "anchor_26:26.091102"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-001",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F03-002",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_44:numslmid"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-003",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 2
+  },
+  {
+    "sid": "F03-004",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_5:cEag"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-005",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_44:예상문제"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-006",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_44:V6616"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-007",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_31:ylnp"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-008",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_8:csing"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-009",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_22:허깅페이스"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-010",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_24:끊어더었"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 2
+  },
+  {
+    "sid": "F03-011",
+    "round": "flash_round3",
+    "g1": false,
+    "g1_failed": [
+      "anchor_6:12",
+      "anchor_13:2100",
+      "reading_order_monotonic:score=0.859,tau_b=0.851,lis=0.769 (역전: 'Frames' <-> '공유하지만')"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F03-012",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_36:충구조에는"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-013",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_23:alindex"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-014",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_24:2030",
+      "anchor_40:데이터",
+      "anchor_41:전처리",
+      "anchor_42:CHAPTER"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-015",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_1:760"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F03-016",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_8:12",
+      "anchor_12:3731",
+      "anchor_23:10",
+      "anchor_38:26.0"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-017",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_2:125",
+      "anchor_3:180"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 2
+  },
+  {
+    "sid": "F03-018",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-019",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F03-020",
+    "round": "flash_round3",
+    "g1": true,
+    "g1_failed": [
+      "anchor_20:8755000",
+      "anchor_21:1439000"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F04-001",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F04-002",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [
+      "anchor_0:281",
+      "anchor_1:26.092"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F04-003",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F04-004",
+    "round": "flash_round4",
+    "g1": false,
+    "g1_failed": [
+      "anchor_0:Becl",
+      "anchor_16:x10958379",
+      "anchor_18:6091",
+      "anchor_25:PART"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 2
+  },
+  {
+    "sid": "F04-005",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F04-006",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F04-007",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [
+      "anchor_13:2026",
+      "anchor_14:15",
+      "anchor_22:방향입니다"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F04-008",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [
+      "anchor_31:nistoneal",
+      "anchor_34:cooiclents"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F04-009",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [
+      "anchor_14:26.091",
+      "anchor_20:LINCRENENT",
+      "anchor_24:6.097",
+      "anchor_25:PLBYeES"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F04-010",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F04-011",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [
+      "anchor_14:asai"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F04-012",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F04-013",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F04-014",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [
+      "anchor_33:52",
+      "anchor_36:19",
+      "anchor_41:18",
+      "anchor_43:00"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F04-015",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [
+      "anchor_0:K08037",
+      "anchor_2:2609",
+      "anchor_43:260"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F04-016",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [
+      "anchor_29:Lserstlinf",
+      "anchor_42:gBook",
+      "anchor_44:24"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F04-017",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [
+      "anchor_15:f3ln",
+      "anchor_33:0.019456351"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F04-018",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [
+      "anchor_32:50000100000150000200000250000"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F04-019",
+    "round": "flash_round4",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F04-020",
+    "round": "flash_round4",
+    "g1": false,
+    "g1_failed": [
+      "anchor_0:17001",
+      "anchor_1:kYoo",
+      "anchor_2:26.00",
+      "anchor_11:1000"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F05-001",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [
+      "anchor_3:ListlListlstr",
+      "anchor_9:graphla"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-002",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [
+      "anchor_25:Listlint",
+      "anchor_31:gasltl"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-003",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [
+      "anchor_3:16.091",
+      "anchor_6:18",
+      "anchor_35:20"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-004",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-005",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [
+      "anchor_20:8.33333333",
+      "anchor_24:4000",
+      "anchor_31:04"
+    ],
+    "lex_pass": false,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 0.7427,
+    "invented": [
+      "python",
+      "변환",
+      "코드",
+      "from",
+      "sklearn",
+      "datasets"
+    ],
+    "missing": [],
+    "forbidden": true,
+    "triggers": 1
+  },
+  {
+    "sid": "F05-006",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-007",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [
+      "anchor_22:80",
+      "anchor_23:11"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 3
+  },
+  {
+    "sid": "F05-008",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-009",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [
+      "anchor_31:KOBOE"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-010",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F05-011",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F05-012",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-013",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [
+      "anchor_15:서브클래스르나",
+      "anchor_23:DBMong0B"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-014",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [
+      "anchor_18:e2210583731",
+      "anchor_19:KYOsO"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-015",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-016",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [
+      "anchor_8:Irutall",
+      "anchor_20:cokl",
+      "anchor_27:610",
+      "anchor_33:teely"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 3
+  },
+  {
+    "sid": "F05-017",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  },
+  {
+    "sid": "F05-018",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F05-019",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [
+      "anchor_18:828",
+      "anchor_22:titanic_dfltitanic_dfl",
+      "anchor_44:locltitanic_df"
+    ],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 1
+  },
+  {
+    "sid": "F05-020",
+    "round": "flash_round5",
+    "g1": true,
+    "g1_failed": [],
+    "lex_pass": true,
+    "recall": 1.0,
+    "num": 1.0,
+    "prec": 1.0,
+    "invented": [],
+    "missing": [],
+    "forbidden": false,
+    "triggers": 0
+  }
+]

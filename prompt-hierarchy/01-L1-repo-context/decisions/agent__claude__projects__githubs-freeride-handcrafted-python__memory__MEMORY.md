@@ -1,0 +1,1 @@
+- [Practice pipeline redesign](practice-pipeline-redesign.md) — spec at prompts/llm-practice-pipeline.md; implemented by user in Antigravity

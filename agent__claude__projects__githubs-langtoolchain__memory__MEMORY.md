@@ -1,0 +1,12 @@
+- [Shellcheck after edit](feedback_shellcheck_after_edit.md) — always run shellcheck right after editing any .sh file
+- [langtoolchain POSIX conventions](project_langtoolchain_posix_conventions.md) — POSIX-sh-only codebase, verification loop, backlog CLI usage, test-safety hazard around real brew/asdf
+- [Repo rescope (resolved)](project_repo_rescope_2026-08.md) — 2026-08-28 private/rescope scare, but abandoned: same repo continued, now public again
+- [claude-rails hooks](project_claude_rails_hooks.md) — task-branch workflow enforced by hooks: active task -> task/TASK-ID branch -> commit -> Done -> push
+- [No Claude-Session line](feedback_no_claude_session_line.md) — omit Claude-Session URL trailer from commit messages in this repo
+- [Refactoring: before/after, user decides](feedback_refactoring_before_after.md) — use Fowler catalog terms, present before/after + my recommendation, user picks what to apply
+- [2026-09 backlog expansion session](project_2026-09_backlog_expansion_session.md) — m-11/m-12/m-13 backlogged (all To Do), priority order for resuming
+- [Subagent milestone gate](feedback_subagent_milestone_gate.md) — refactor+UAT prerequisite milestones before starting a dependent one, don't auto-chain on backlog dep alone
+- [Commit backlog before worktree agent](feedback_commit_backlog_before_worktree_agent.md) — backlog CLI writes aren't committed; commit scaffolding before spawning isolation:worktree agents
+- [Prefer independent verification](feedback_prefer_independent_verification_over_efficiency.md) — spend tokens on fresh-context subagent/review over cheap inline fixes; familiarity is a blind spot
+- [Always check SonarCloud](feedback_always_check_sonarcloud.md) — include SonarCloud quality gate/issues in every verification pass, not just shellspec/shellcheck
+- [Backlogging via draft, not skill](feedback_backlogging_via_draft_not_skill.md) — stop using /backlogging; plan mode approval -> backlog draft create -> re-approval -> draft promote

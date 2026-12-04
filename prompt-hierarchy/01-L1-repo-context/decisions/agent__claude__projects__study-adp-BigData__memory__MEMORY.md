@@ -1,0 +1,1 @@
+- [Directory reorg plan](directory_reorg_plan.md) — knowledge-tree (stats+ML) layout replacing exam-style folders, agreed but not yet executed

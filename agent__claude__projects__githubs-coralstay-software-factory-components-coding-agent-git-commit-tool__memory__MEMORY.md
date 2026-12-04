@@ -1,0 +1,16 @@
+- [Writing style](feedback_writing_style.md) — keep README/doc content concise & plain; chat replies stay natural full sentences.
+- [Active-task hook workaround](feedback_active_task_hook_workaround.md) — plan-mode/backlog writes blocked without In-Progress task: write plan via Bash, bookkeeping via backlog CLI.
+- [Usage-limit resume prompt](feedback_usage_limit_resume_prompt.md) — "이어서 해 + TDD/버그수정/리팩토링" means: resume in-flight task, fix bugs in-scope, TDD new logic.
+- [Exit-code scope](feedback_exit_code_scope.md) — human-readable-signal feedback applies to exposed values (trailers), not plain process exit codes; leave exit 1/2/3 as-is.
+- [No speculative stubs](feedback_no_speculative_stubs.md) — never write stub code for hypothetical future tool support; park the idea as a backlog draft instead.
+- [Shared worktree hooksPath hazard](project_shared_worktree_hookspath_hazard.md) — core.hooksPath keeps getting clobbered to a stale tmp dir, shared across all worktrees; re-run install.sh --no-global . before trusting trailers.
+- [Append-only 이력 정책](feedback_rebase_merge.md) — 병합은 머지 커밋, rebase는 push 전 로컬만, cherry-pick·amend 금지. 2026-09-26에 이전 rebase-merge 지시를 폐기.
+- [SSH signing hangs](project_ssh_signing_agent.md) — commits stall on ssh-keygen unless the signing key is in ssh-agent; %G?=N is a verification-config artifact, not an unsigned commit.
+- [No direct push to main](project_no_direct_main_push.md) — a local claude-rails hook blocks pushing main; use branch + PR + merge commit; GitHub ruleset blocks force push but not direct push.
+- [Land PRs without asking](feedback_land_prs_without_asking.md) — standing authorization from 2026-09-24: land after green CI without confirming; the Claude Code permission classifier is a separate layer, stop and ask when it fires.
+- [Local rebase fires post-commit](project_rebase_triggers_post_commit.md) — `git rebase` replays as cherry-picks → post-commit amend fails with git exit 128; use `-c core.hooksPath=/dev/null` (DRAFT-18).
+- [Hooks pre-check whole Bash command](project_hooks_precheck_compound_commands.md) — claude-rails gates read state before anything runs; never chain a state change with the action it unblocks.
+- [Draft→promote 커밋 리듬](feedback_draft_promote_commit_cadence.md) — 드래프트 생성/승격을 각각 별도 커밋으로 남기고 나서 작업 시작.
+- [최근 문서 우선](feedback_latest_doc_wins.md) — backlog 문서 충돌 시 날짜가 가장 최근인 문서(draft·doc 포함)를 따르고 대체 사실을 decision에 기록.
+- [이름 변천](project_renamed_git_trail.md) — 2026-10-03 git-format→git-logbook→git-trail→coding-agent-git-commit-tool; 예전 메모리의 옛 이름은 같은 프로젝트, 폴더 이동 시 hooksPath 재설치.
+- [GitHub 계정 coralstay](user_github_identity.md) — 옛 이름 coralstay와 같은 사람(id 231006716); 2026-10-03 전역 gitconfig 교체.

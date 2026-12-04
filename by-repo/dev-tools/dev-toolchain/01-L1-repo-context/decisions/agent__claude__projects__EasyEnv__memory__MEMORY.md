@@ -1,0 +1,3 @@
+- [langtoolchain project state](project_langtoolchain.md) — current status, where remaining work lives, critical path
+- [Shell testing caution](feedback_shell_testing_caution.md) — Homebrew isn't $HOME-scoped; shellcheck + real execution both needed; user's fix/backlog/docs-tone preferences
+- [langtoolchain backlog reference](reference_langtoolchain_backlog.md) — how to query the backlog.md board, CLI gotchas

@@ -1,0 +1,2 @@
+- [한국어로 응답](respond-in-korean.md) — 유저 응답은 항상 한국어
+- [GCP 설정 안내 방식](gcp-setup-guidance-style.md) — 영문 UI·메뉴 경로로 안내, OAuth 테스트 유저 방식, 프로그래밍 방식은 추후

@@ -1,0 +1,6 @@
+{
+  "summary": "Step-by-step unified architecture plan migrating handcrafted-python's 4-stage OCR -> 2-stage VLM -> Markdown -> Section .txt IR pipeline into doctree as a common cross-repo controller while keeping language-specific runners/synthesizers thin per sibling repository.",
+  "updatedAt": "2026-11-18T06:50:15.959688Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

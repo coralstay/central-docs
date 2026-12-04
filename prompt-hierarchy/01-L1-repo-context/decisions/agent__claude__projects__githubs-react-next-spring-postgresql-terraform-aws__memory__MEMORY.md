@@ -1,0 +1,6 @@
+- [선택지 먼저 묻기](ask-options-before-deciding.md) — 설계 기본값을 혼자 정하지 말고 선택지·장단점을 물어볼 것
+- [한국어로 응답](respond-in-korean.md) — 유저에게 보이는 응답은 한국어로
+- [PR 병합은 유저가](pr-merge-by-user.md) — gh pr merge는 훅이 차단, PR 생성·CI 확인까지만
+- [설명은 상세하게](explain-decisions-plainly.md) — "쉽게"는 동작을 단계별로 자세히·명확히 설명하라는 뜻
+- [플랫폼 전환 진행 상황](platform-transition-progress.md) — DRAFT-25~52 상태와 세션이 끊겼을 때 이어가는 법
+- [앱 실행·권한 요청 금지](no-app-launch-or-privilege-prompts.md) — open -a·osascript·sudo로 OS 권한 창을 띄우지 말 것, 서비스가 꺼져 있으면 보고

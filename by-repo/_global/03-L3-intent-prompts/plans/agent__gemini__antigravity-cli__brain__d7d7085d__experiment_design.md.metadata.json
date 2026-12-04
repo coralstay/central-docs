@@ -1,0 +1,6 @@
+{
+  "summary": "Updated experimental design document v1.1 incorporating all 10-subagent pre-experiment verification fixes, exact sequential p-value/CI, Cochran cluster-robust ratio CI, and Google gemini-2.5-pro configuration.",
+  "updatedAt": "2026-11-04T02:40:03.102579Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

@@ -1,0 +1,5 @@
+{
+  "summary": "Complete 4-Round Verification & Audit History of ebpf-wire-to-code-tracer (Round 1 at 05:02 through Round 4 at 09:25), documenting every architectural fabrication, eBPF verifier bug, C simulator time-travel bug, live JSON ingestion corruption, and fake test assertion with exact file/line references and reproducible one-liners.",
+  "updatedAt": "2026-11-06T00:37:13.259477Z",
+  "userFacing": true
+}

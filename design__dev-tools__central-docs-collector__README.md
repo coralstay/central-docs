@@ -1,0 +1,54 @@
+# central-docs-collector
+
+`~/githubs`(및 형제 `~/github-gardenning`) 워크스페이스의 설계·운영·보안·의사결정 문서·Git 커밋 이력과
+4대 글로벌 AI 경로(`~/.claude`, `~/.gemini`, `~/.codex`, `~/.cursor`)의 전역 규칙·메모리·플랜·스킬·훅·프롬프트 기록을
+[`~/central-docs`](file:///Users/coralstay/central-docs)에 **평탄 사본 + L0~L4 프롬프트 계층 기반 `by-repo/<저장소>/` 트리**로 통합 수집하는 단일 Python CLI입니다.
+
+## 주요 산출물 (`~/central-docs/`)
+
+- **`references/`** — Chip Huyen 공식 저서·GitHub(`aie-book`)·블로그·Ch.5 도구 링크 15종(`chip-huyen-ai-engineering.md`), 핵심 논문 9종(`prompt-hierarchy-papers.md`), 보유 도서·논문 234건 `ISBN-13`·`DOI`·`arXiv` 검증 대장(`verified-library-catalog.md`) 라이브러리 *(사용자 추가 파일 영구 보존)*
+- **`prompt-hierarchy/`** — 최상위 통합 5계층 디렉터리(`README.md` + `00-L0`~`04-L4`별 규약·충돌해소·작성 템플릿 `LAYER_SPEC.md` & 전 저장소 목록 `LAYER_INDEX.md`)
+- **`PROMPT_HIERARCHY.md`** — L0~L4 프롬프트·컨텍스트 5계층 구조 현황 요약 인덱스
+- **`DECISIONS_INDEX.md`** — 저장소별 ADR·Claude 메모리·플랜·마찰·전역규칙·프롬프트·Git 커밋 통합 인덱스
+- **`COVERAGE_AUDIT.md`** — 워크스페이스 누락 감사(미분류 문서 0건 확인), 단조 증가 불변식 및 **공개 대비 다계층 민감정보·법적위험 정화 집계** 검증 보고서
+- **`by-repo/<저장소>/`** — 저장소별 5계층 트리 (`00-L0-system-policy/` ~ `04-L4-execution-trace/`, `PROMPTS.md`, `GIT_LOG.md`, `REPO_SUMMARY.md`)
+- **`INDEX.md` / `MANIFEST.json`** — 전체 6대 관점 마스터 인덱스 및 SHA-256 매니페스트
+- **`prompt__EXTRACTED__*` (5종) + `decision__EXTRACTED__CODEX_MEMORIES_GOALS.md`** — 4대 AI 도구 Append-only 영구 보존 프롬프트 & Codex 메모리/목표 아카이브
+
+## 공개 대비 다계층 민감정보 · 법적위험 정화 필터 (기본 활성)
+
+원본 파일(`~/githubs`, `~/.claude`, `~/.gemini`, `~/.codex`, `~/.cursor`)은 단 1바이트도 수정하지 않고, `~/central-docs`에 수집 사본과 추출 프롬프트를 기록할 때 아래 필터를 자동 적용합니다 (`--no-sanitize`로 비활성화 가능):
+
+1. **보안 자격증명**: PEM 개인키, AWS/GCP/OpenAI/Anthropic/GitHub/Slack API 토큰, URL Basic Auth, Bearer JWT, 고엔트로피 키 대입(`key=...`) 마스킹
+2. **개인정보(PIPA)**: 주민등록번호(`PII_RRN`), 휴대전화번호(`PII_PHONE`), 자격증·증명서 발급번호(`PII_CERT_NO`), 개인 이메일(`PII_EMAIL`, 공개용 noreply/example 도메인 보존) 마스킹
+3. **저작권 보호**: 비공개 Google Drive 파일·폴더 링크(`GDRIVE_PRIVATE_URL`) 마스킹 및 원서 전수 목차 덤프 아티팩트(`PUBLIC_BLOCKED_FILENAMES`) 수집 차단
+4. **로컬 인프라 비식별화**: 로컬 OS 계정명(`/Users/<account>` ➔ `~` / `coralstay`, 파일명 내 `-Users-<account>-` 제거) 및 사설망 호스트 IP(`PRIVATE_IPV4`, CIDR 대역 표기는 보존) 치환
+5. **제3자 실명 · 관련 기관 비공개 사전**: 공개 코드에 민감 단어를 하드코딩하지 않도록 로컬 `~/.config/coralstay/central-docs-redaction.json`(`0600`, 수집 차단)에서 치환 규칙을 로드해 마스킹
+6. **표현 정화**: 디버깅 중 입력된 과격 표현·비속어(`PROFANITY`)를 문맥 손상 없이 `[감정표현_정제]`로 치환
+
+## 빠른 실행
+
+```bash
+# 전체 수집 실행 (사전 검증 테스트 26건 자동 통과 후 수집)
+central-docs
+
+# launchd / 주기 실행용: 로컬 Git 스냅샷 자동 커밋 + 경고 시 macOS 알림 (+ 선택적 원격 push)
+central-docs --git-snapshot --notify
+central-docs --git-snapshot --git-push --notify
+
+# macOS launchd 백그라운드 자동 수집 설치 / 상태 확인 / 해제 (기본 3시간 주기)
+central-docs --install-launchd
+central-docs --install-launchd --launchd-interval 3600 --git-push
+central-docs --launchd-status
+central-docs --uninstall-launchd
+
+# 단위·통합·AST 정합성 테스트만 단독 실행
+central-docs --test
+
+# 수집된 문서 경로 및 4대 AI 프롬프트 본문 통합 검색 (읽기 전용)
+central-docs -f "PostgreSQL"
+```
+
+## License
+
+GNU AGPL-3.0-only (see [LICENSE](LICENSE))

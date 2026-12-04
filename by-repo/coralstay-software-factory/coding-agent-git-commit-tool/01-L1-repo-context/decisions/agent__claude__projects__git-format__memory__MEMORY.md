@@ -1,0 +1,1 @@
+- [git-format status](project_git-format-status.md) — build ~85% done (GF-1~22,29~40), GF-23~28 paused pending scope decision

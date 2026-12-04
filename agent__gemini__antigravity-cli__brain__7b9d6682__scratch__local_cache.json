@@ -1,0 +1,464 @@
+{
+  "coding-style-refactoring-principles/contents/Code-Complete-2.pdf": {
+    "mtime_ns": 1792802264149974404,
+    "name": "Code-Complete-2.pdf",
+    "project": "coding-style-refactoring-principles",
+    "sha256": "93f014543c84bc0ce27b00702b0514dc0b4ec908209940c23fc1cbc86bfe0a09",
+    "size_bytes": 202509411
+  },
+  "coding-style-refactoring-principles/contents/Junit-In-Action-3th.pdf": {
+    "mtime_ns": 1792802264887455831,
+    "name": "Junit-In-Action-3th.pdf",
+    "project": "coding-style-refactoring-principles",
+    "sha256": "4a71662c23913a19a8743207575b08dd57bd4ecfa871eed14f28f6f261166d24",
+    "size_bytes": 251032922
+  },
+  "coding-style-refactoring-principles/contents/굳코드-배드코드.pdf": {
+    "mtime_ns": 1792802265760993258,
+    "name": "굳코드-배드코드.pdf",
+    "project": "coding-style-refactoring-principles",
+    "sha256": "3bc5ffe8dbda587518340c2e7e8299a40fd7f1a5e2fceb3cad626d6747a80aef",
+    "size_bytes": 356966927
+  },
+  "coding-style-refactoring-principles/contents/레거시코드활용전략.pdf": {
+    "mtime_ns": 1792802266675863725,
+    "name": "레거시코드활용전략.pdf",
+    "project": "coding-style-refactoring-principles",
+    "sha256": "dc532a3a60c974bd5730d7468497e415503f1f4257522500d73b7509d5ff1cc4",
+    "size_bytes": 320084834
+  },
+  "coding-style-refactoring-principles/contents/리팩터링-2판.pdf": {
+    "mtime_ns": 1792802267458148742,
+    "name": "리팩터링-2판.pdf",
+    "project": "coding-style-refactoring-principles",
+    "sha256": "79cf19072ccf866f34941ea26a33575f0f50282beafe06184fedcf1cc79b4ee1",
+    "size_bytes": 319837769
+  },
+  "coding-style-refactoring-principles/contents/유닛-테스팅-단위-테스트.pdf": {
+    "mtime_ns": 1792802268884823209,
+    "name": "유닛-테스팅-단위-테스트.pdf",
+    "project": "coding-style-refactoring-principles",
+    "sha256": "71cb0621e5cf3e5e534b92e0fb739d36cf366b4aa28cdd010638ef0119499ddd",
+    "size_bytes": 205601364
+  },
+  "coding-style-refactoring-principles/contents/자바와-Junit을-활용한-실용주의-단위-테스트.pdf": {
+    "mtime_ns": 1792802269843309499,
+    "name": "자바와-Junit을-활용한-실용주의-단위-테스트.pdf",
+    "project": "coding-style-refactoring-principles",
+    "sha256": "0c2729f406f7a94ccf8dc568efb968a59914f13510798997b478719cfffa5f3f",
+    "size_bytes": 200088844
+  },
+  "coding-style-refactoring-principles/contents/테스트-주도-개발.pdf": {
+    "mtime_ns": 1792802270483311012,
+    "name": "테스트-주도-개발.pdf",
+    "project": "coding-style-refactoring-principles",
+    "sha256": "a3a334e43f1a7fff78d86f2282521925046069017ebc8e61347565e15a01497d",
+    "size_bytes": 223744025
+  },
+  "coding-style-refactoring-principles/contents/패턴을-활용한-리팩토링.pdf": {
+    "mtime_ns": 1792802902055980302,
+    "name": "패턴을-활용한-리팩토링.pdf",
+    "project": "coding-style-refactoring-principles",
+    "sha256": "02190ba78edb63ef8837d19e8005fd4e1bd181433dc8c6dc9cf0b0e7234e7840",
+    "size_bytes": 289471040
+  },
+  "databases/contents/SQL-개발자-기출문제-핵심-500제.pdf": {
+    "mtime_ns": 1791196848000000000,
+    "name": "SQL-개발자-기출문제-핵심-500제.pdf",
+    "project": "databases",
+    "sha256": "6b8c647f8a5cb8ce381b5c3e95a9c29589021dcfb4c8ce50e8b201741ba963a8",
+    "size_bytes": 51534744
+  },
+  "databases/contents/SQL-안티패턴.pdf": {
+    "mtime_ns": 1790790406000000000,
+    "name": "SQL-안티패턴.pdf",
+    "project": "databases",
+    "sha256": "48dd3ad1f8efa873b1d402a752c0164a92b4048c7c32aed1bfe35953e6964f92",
+    "size_bytes": 241851044
+  },
+  "databases/contents/SQL-전문가-가이드.pdf": {
+    "mtime_ns": 1791614976000000000,
+    "name": "SQL-전문가-가이드.pdf",
+    "project": "databases",
+    "sha256": "00e69f0bc076a40e9e6652f76660255252364e6ee02ea60dd477630f06b7fea1",
+    "size_bytes": 902186593
+  },
+  "databases/contents/mysql8.0-1.pdf": {
+    "mtime_ns": 1791505506000000000,
+    "name": "mysql8.0-1.pdf",
+    "project": "databases",
+    "sha256": "797b9378ad49d93ff5acceeeb949fd183278b481ace70d56259e76a23440331f",
+    "size_bytes": 358668372
+  },
+  "databases/contents/mysql8.0-2.pdf": {
+    "mtime_ns": 1791499474000000000,
+    "name": "mysql8.0-2.pdf",
+    "project": "databases",
+    "sha256": "d1b3b313ed90d41ec0d61158d9fb5ee1ffce116df4697fdbefdf53f585301a75",
+    "size_bytes": 508176572
+  },
+  "databases/contents/real-mongoDB.pdf": {
+    "mtime_ns": 1792744466637427234,
+    "name": "real-mongoDB.pdf",
+    "project": "databases",
+    "sha256": "4b54d09299a238f902a730fe3b4a402123000da0bad062ab2f8ba26e98622bfc",
+    "size_bytes": 729702272
+  },
+  "databases/contents/sql-cookbook.pdf": {
+    "mtime_ns": 1790728286000000000,
+    "name": "sql-cookbook.pdf",
+    "project": "databases",
+    "sha256": "1cb9aa728f7aa9b756718cf46d6058528f1d1402f83509be4ae3dff7cf74f4bd",
+    "size_bytes": 702434962
+  },
+  "databases/contents/sqlp1.pdf": {
+    "mtime_ns": 1791500104000000000,
+    "name": "sqlp1.pdf",
+    "project": "databases",
+    "sha256": "a144ce504784cd374de19b969e6888eedb1d831576fbf7f4f45f0c6d55c85674",
+    "size_bytes": 195116409
+  },
+  "databases/contents/sqlp2.pdf": {
+    "mtime_ns": 1791500234000000000,
+    "name": "sqlp2.pdf",
+    "project": "databases",
+    "sha256": "bf4f8eb8cdf1de0a7ce68d6e40b7b72758da742f8396be5b6f8dfcd79a3da8c2",
+    "size_bytes": 165236594
+  },
+  "databases/contents/데이터-분석을-위한-SQL-레시피.pdf": {
+    "mtime_ns": 1791198414000000000,
+    "name": "데이터-분석을-위한-SQL-레시피.pdf",
+    "project": "databases",
+    "sha256": "0eec1473991ea8e9fe6ca1d341ff1617ebc459587c263a71150663a1928ebf3b",
+    "size_bytes": 95868647
+  },
+  "databases/contents/러닝-SQL.pdf": {
+    "mtime_ns": 1790790000000000000,
+    "name": "러닝-SQL.pdf",
+    "project": "databases",
+    "sha256": "15d91fe08eb615552a7da3d0f765fd32b460a6c9467e1792cc53ad77e9e556bf",
+    "size_bytes": 489547941
+  },
+  "databases/contents/실용-SQL.pdf": {
+    "mtime_ns": 1791205220000000000,
+    "name": "실용-SQL.pdf",
+    "project": "databases",
+    "sha256": "0f36419b3580d5e0cd62a1029be38e3678e160fb945d0b337e79368ad4f4d44c",
+    "size_bytes": 105017865
+  },
+  "databases/contents/오라클-성능-고도화-데이터베이스-3대-튜닝요소.pdf": {
+    "mtime_ns": 1790788592000000000,
+    "name": "오라클-성능-고도화-데이터베이스-3대-튜닝요소.pdf",
+    "project": "databases",
+    "sha256": "75daeb376d7ce84a50cecbb1a29af445e0d0f9bd216f0e3454acac4470d27158",
+    "size_bytes": 236578585
+  },
+  "databases/contents/오라클-성능-고도화-원리와-해법-소트튜닝과-파티션-병렬처리.pdf": {
+    "mtime_ns": 1790730610000000000,
+    "name": "오라클-성능-고도화-원리와-해법-소트튜닝과-파티션-병렬처리.pdf",
+    "project": "databases",
+    "sha256": "d6ced5eefe9002d2160e5b46b9d262864e8aeb6eb5e21014fedd9385337f578d",
+    "size_bytes": 157274658
+  },
+  "databases/contents/오라클-성능-고도화-원리와-해법-아키텍처-및-트랜잭션-동시성제어.pdf": {
+    "mtime_ns": 1791506826000000000,
+    "name": "오라클-성능-고도화-원리와-해법-아키텍처-및-트랜잭션-동시성제어.pdf",
+    "project": "databases",
+    "sha256": "4fd22ae5bf9d07aae2a5eacfc66d175a8b180a95732b3f0a100a4d1713d709d8",
+    "size_bytes": 187578105
+  },
+  "databases/contents/오라클-성능-고도화-원리와-해법-옵티마이저와-쿼리변환.pdf": {
+    "mtime_ns": 1791506896000000000,
+    "name": "오라클-성능-고도화-원리와-해법-옵티마이저와-쿼리변환.pdf",
+    "project": "databases",
+    "sha256": "e38eceb6ec268652c98034a0fa42c36e1e4d9063b9447101deab1216ba0fe2aa",
+    "size_bytes": 191495928
+  },
+  "databases/contents/오라클-성능-고도화-해법-인덱스와-조인.pdf": {
+    "mtime_ns": 1790730352000000000,
+    "name": "오라클-성능-고도화-해법-인덱스와-조인.pdf",
+    "project": "databases",
+    "sha256": "5f0415630d1b7a0968dbbd50fa68fd5993ce0f8df631a5cfaf6ea27ca8b6c91f",
+    "size_bytes": 311911216
+  },
+  "databases/contents/친절한-SQL-튜닝.pdf": {
+    "mtime_ns": 1791756352000000000,
+    "name": "친절한-SQL-튜닝.pdf",
+    "project": "databases",
+    "sha256": "e5fb07ba134f77d68fe69eef31d78d5fa1dec7f19b3c9e89135af31637d412fe",
+    "size_bytes": 499744244
+  },
+  "devOps-LifeCycle/contents/A_B-테스트.pdf": {
+    "mtime_ns": 1792972965523832655,
+    "name": "A_B-테스트.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "ff6a8742147b5a2a93b5c638c9a822afae4f486e616ad03f7874206dd7ed138c",
+    "size_bytes": 204250797
+  },
+  "devOps-LifeCycle/contents/Cloud-Native.pdf": {
+    "mtime_ns": 1792972965976265780,
+    "name": "Cloud-Native.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "0f16b8f15d90c9428ea1ec47f42beeab11c19196e4e1dc484b483936746d3f98",
+    "size_bytes": 47708575
+  },
+  "devOps-LifeCycle/contents/Design-Patterns-for-Cloud-Native-Application.pdf": {
+    "mtime_ns": 1792972966057730427,
+    "name": "Design-Patterns-for-Cloud-Native-Application.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "892cb1a03f6f2e0003064132e978eec4711471fdc35b311ac84e3c25b7e47c3c",
+    "size_bytes": 73443861
+  },
+  "devOps-LifeCycle/contents/Docker-Deep-Dive.pdf": {
+    "mtime_ns": 1792973438854555478,
+    "name": "Docker-Deep-Dive.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "f8bf7569751d157570afbe6dde333406c24aa8b71411576b696f55bc489d1f0a",
+    "size_bytes": 52322119
+  },
+  "devOps-LifeCycle/contents/Fundermentals-of-Software-Architecture.pdf": {
+    "mtime_ns": 1792973096243721380,
+    "name": "Fundermentals-of-Software-Architecture.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "e7114a75ebc37bdf84f48360510e5821e57f74484118a1191570819d2446c904",
+    "size_bytes": 85008116
+  },
+  "devOps-LifeCycle/contents/HTTP-완벽-가이드.pdf": {
+    "mtime_ns": 1792973439394732354,
+    "name": "HTTP-완벽-가이드.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "c6bac47f191dfc2875527c0cb546b91c3e77222593b1241c73d64f42db35d58f",
+    "size_bytes": 473375361
+  },
+  "devOps-LifeCycle/contents/System-Design-Interview.pdf": {
+    "mtime_ns": 1792973096318416153,
+    "name": "System-Design-Interview.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "43337c6ad812aec6e87ebb532010d15ad2555c1dd3ce189863cdbd1620d4c4b7",
+    "size_bytes": 55320113
+  },
+  "devOps-LifeCycle/contents/The-Art-Of-Scalability.pdf": {
+    "mtime_ns": 1792973440405977257,
+    "name": "The-Art-Of-Scalability.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "5d8bec0fe68a55107b4d4626ebecae612ee341a9129b6ce150a851b8a2ea7ca5",
+    "size_bytes": 584597443
+  },
+  "devOps-LifeCycle/contents/The-Kubernetes-book-2023-Edition.pdf": {
+    "mtime_ns": 1792973015076286013,
+    "name": "The-Kubernetes-book-2023-Edition.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "d5ade3d11a523211e9320cf1dc11fdf3eb26bfe12507d7ed6ec47275dbcab84c",
+    "size_bytes": 62928608
+  },
+  "devOps-LifeCycle/contents/aws-비용-최적화.pdf": {
+    "mtime_ns": 1792972965911490967,
+    "name": "aws-비용-최적화.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "8d4d4e959af603889eff1d6e3be52d9bf5370dc524da42625d0bed2d58b75df7",
+    "size_bytes": 237036570
+  },
+  "devOps-LifeCycle/contents/docs-podman-io-en-stable.pdf": {
+    "mtime_ns": 1792974826147843214,
+    "name": "docs-podman-io-en-stable.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "dcd7b3eb79a42d0dafb36f91f7ce8db030b0a19ebe6baa7ac9fd21cc3417d5b1",
+    "size_bytes": 184425
+  },
+  "devOps-LifeCycle/contents/restful-api.pdf": {
+    "mtime_ns": 1792973439717437523,
+    "name": "restful-api.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "d3b6874174d93e7605f6a049db3ec8bd4232b3d609bd169e0bfe8aaa45221ee8",
+    "size_bytes": 288147871
+  },
+  "devOps-LifeCycle/contents/데브옵스-엔지니어를-위한-실전-관찰-가능성-엔지니어링.pdf": {
+    "mtime_ns": 1792973050887260846,
+    "name": "데브옵스-엔지니어를-위한-실전-관찰-가능성-엔지니어링.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "3ab0e3ae986b99002031d0cd3648114b1006559725b14a23cb821ffcab290404",
+    "size_bytes": 80233098
+  },
+  "devOps-LifeCycle/contents/데이터-중심-어플리케이션-설계.pdf": {
+    "mtime_ns": 1792973096834296651,
+    "name": "데이터-중심-어플리케이션-설계.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "637a0a646fdd618145656dee74c3f3e6c10310f1ec9e4dff69320adf5bb2eda0",
+    "size_bytes": 450592725
+  },
+  "devOps-LifeCycle/contents/데이터통신과-네트워킹.pdf": {
+    "mtime_ns": 1792973442077577637,
+    "name": "데이터통신과-네트워킹.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "a5a8e99574933568acbe8c661e0a0b5560709f18d5fbbd73d75e3e3dfcedb7c7",
+    "size_bytes": 1249692354
+  },
+  "devOps-LifeCycle/contents/모던-API-아키텍처-설계-전략.pdf": {
+    "mtime_ns": 1792973442254656455,
+    "name": "모던-API-아키텍처-설계-전략.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "795391a401f70cedb722965a080c7435bcefd06d5f7b5a62ae6535f18b40d574",
+    "size_bytes": 149273382
+  },
+  "devOps-LifeCycle/contents/배워서-바로-쓰는-aws-14가지-패턴.pdf": {
+    "mtime_ns": 1792973051102154655,
+    "name": "배워서-바로-쓰는-aws-14가지-패턴.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "985d0e92ad72c4dadf2158450b79909b3e6eaa3635db2384993bd2fbd17c44af",
+    "size_bytes": 162559200
+  },
+  "devOps-LifeCycle/contents/소프트웨어-아키텍처-The-Hard-Parts.pdf": {
+    "mtime_ns": 1792973096972833874,
+    "name": "소프트웨어-아키텍처-The-Hard-Parts.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "729238b9f829b82db8bb493ae5345bba62cb06b7d4c61b0e898f23612a6cb46e",
+    "size_bytes": 112799322
+  },
+  "devOps-LifeCycle/contents/이펙티브-데브옵스-2nd.pdf": {
+    "mtime_ns": 1792973051491325489,
+    "name": "이펙티브-데브옵스-2nd.pdf",
+    "project": "devOps-LifeCycle",
+    "sha256": "bafc8bb6265a32492271c8360cf3df40eed90f0d1c2097583e3a7f8a97695767",
+    "size_bytes": 300390722
+  },
+  "handcrafted-cpp/contents/BPF-tooling/BPF-성능-분석-도구.pdf": {
+    "mtime_ns": 1792816864579200293,
+    "name": "BPF-성능-분석-도구.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "4015580dcee71c818e505a899aad8f0620b9eb324f4b6755f3fb838dcd63c707",
+    "size_bytes": 246755039
+  },
+  "handcrafted-cpp/contents/arm-with-code/코드로-알아보는-ARM-리눅스-커널.pdf": {
+    "mtime_ns": 1792892872160920000,
+    "name": "코드로-알아보는-ARM-리눅스-커널.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "606e73fd637b5ad0903f9cf6dcd92affdf012f452b56835a90cf35faace60115",
+    "size_bytes": 178083471
+  },
+  "handcrafted-cpp/contents/c-and-cpp/01_c_300/초보자를-위한-C언어-300제.pdf": {
+    "mtime_ns": 1791207844000000000,
+    "name": "초보자를-위한-C언어-300제.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "6b6d0a3b991282f58151c64e90b20f45ee0374ba629a69a6c719cfe8f899e62b",
+    "size_bytes": 113100911
+  },
+  "handcrafted-cpp/contents/c-and-cpp/02_c_100/실무자를-위한-C언어-100제.pdf": {
+    "mtime_ns": 1791204754000000000,
+    "name": "실무자를-위한-C언어-100제.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "325cf9ab05df9123c41f085535e715a9d984cf63b0830aea37af869162e5c0a8",
+    "size_bytes": 64105687
+  },
+  "handcrafted-cpp/contents/c-and-cpp/03_tour_of_cpp/A-Tour-of-C++.pdf": {
+    "mtime_ns": 1791761728000000000,
+    "name": "A-Tour-of-C++.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "ce52e4869a2a07b11cd6a8c374195a5bb32adc102d7c6f217ccf02eb70fa369d",
+    "size_bytes": 190159857
+  },
+  "handcrafted-cpp/contents/c-and-cpp/04_cpp_stl/C++-STL-프로그래밍.pdf": {
+    "mtime_ns": 1791761756000000000,
+    "name": "C++-STL-프로그래밍.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "170aa03d2795f02c1241f206d8c67a1c2c848d7007a2defc0c06a7cca3f035ac",
+    "size_bytes": 339325156
+  },
+  "handcrafted-cpp/contents/c-and-cpp/05_high_perf_cpp/고성능을위한씨피피.pdf": {
+    "mtime_ns": 1791467962000000000,
+    "name": "고성능을위한씨피피.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "e51e651bf5c19ff36f1702724ebb020ed70b0bf68c82d9ea32ebe01cd6ca05c5",
+    "size_bytes": 240189184
+  },
+  "handcrafted-cpp/contents/c-and-cpp/06_algo_generic/알고리즘-산책-수학에서-제네릭-프로그래밍까지.pdf": {
+    "mtime_ns": 1791205514000000000,
+    "name": "알고리즘-산책-수학에서-제네릭-프로그래밍까지.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "7149391c123960e77bb1ebbe844e68a3b763056976877cac40e952a31a3f2f32",
+    "size_bytes": 85628424
+  },
+  "handcrafted-cpp/contents/c-and-cpp/07_extreme_c/전문가를-위한-C.pdf": {
+    "mtime_ns": 1791756462000000000,
+    "name": "전문가를-위한-C.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "a01c4d7d6ff394e84b04ff5f68bfe74098665c5a5b8b0073c630345f638ccd76",
+    "size_bytes": 679110465
+  },
+  "handcrafted-cpp/contents/c-and-cpp/08_prof_cpp/전문가를-위한-C++.pdf": {
+    "mtime_ns": 1791756452000000000,
+    "name": "전문가를-위한-C++.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "c2e406fa2e6593ed1364c4720039fb32403c0252bcbc40d8bd513ce9c419db48",
+    "size_bytes": 1150418712
+  },
+  "handcrafted-cpp/contents/jongmanbook/종만북-1권.pdf": {
+    "mtime_ns": 1791483016000000000,
+    "name": "종만북-1권.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "e42414ece45989febf282883712e49c343fbea1a7cc2c90e1bd976c684021d1b",
+    "size_bytes": 461442719
+  },
+  "handcrafted-cpp/contents/jongmanbook/종만북-2권.pdf": {
+    "mtime_ns": 1791483192000000000,
+    "name": "종만북-2권.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "3061a088b5062aaa66bed22834ac1de5f52ddc7c2ec9d48b71f92063ed2bee96",
+    "size_bytes": 375446343
+  },
+  "handcrafted-cpp/contents/knuth/the-art-of-programming-4a.pdf": {
+    "mtime_ns": 1792732059535371000,
+    "name": "the-art-of-programming-4a.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "2ba8aaf1c02fc46d46c1b03cb354ed512159614f288bb977f3d9cd085c71f6ca",
+    "size_bytes": 962959692
+  },
+  "handcrafted-cpp/contents/linux/01_tlpi_system_programming/TLPI-1.pdf": {
+    "mtime_ns": 1792506852000000000,
+    "name": "TLPI-1.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "d8b671b643456deea0ae42bdcdb678555621b5f9ccd0f068ce3f55a4b2b8a397",
+    "size_bytes": 781975987
+  },
+  "handcrafted-cpp/contents/linux/01_tlpi_system_programming/TLPI-2.pdf": {
+    "mtime_ns": 1792506842000000000,
+    "name": "TLPI-2.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "8212f084ad3dedc610a8b5db3bf0afeb48ba935645fcfc76bc840c747c3b833f",
+    "size_bytes": 580737478
+  },
+  "handcrafted-cpp/contents/linux/02_cli_and_shell_automation/Adventures-with-the-Linux-Command-Line.pdf": {
+    "mtime_ns": 1791729168000000000,
+    "name": "Adventures-with-the-Linux-Command-Line.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "6410daf38a416866b97a40851fe8bcdecd38e797e207ff86a4f35ad63dfb8669",
+    "size_bytes": 4442868
+  },
+  "handcrafted-cpp/contents/linux/02_cli_and_shell_automation/Efficient-Linux-at-the-Command-Line.pdf": {
+    "mtime_ns": 1791743506000000000,
+    "name": "Efficient-Linux-at-the-Command-Line.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "579db9134059e411071328184aa4f78ea34594f7c9af215584205903ae955c11",
+    "size_bytes": 48422171
+  },
+  "handcrafted-cpp/contents/stone-lecture/01_문법_STL/01_알고리즘교안.pdf": {
+    "mtime_ns": 1783001857365782522,
+    "name": "01_알고리즘교안.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "086fec73ff1d6156b5fbf4ecc1d45d25301e9f0323e091a92a0ac018f0e0021d",
+    "size_bytes": 11308320
+  },
+  "handcrafted-cpp/contents/stone-lecture/02_알고리즘_개념/02_알고리즘 개념교안.pdf": {
+    "mtime_ns": 1783001864420749057,
+    "name": "02_알고리즘 개념교안.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "60299039331c95050a5824ef96964374340fdfc8c1ca3bcb0c9de7b05994b303",
+    "size_bytes": 49617272
+  },
+  "handcrafted-cpp/contents/stone-lecture/03_실전_문제풀이/03_알고리즘 문제해설.pdf": {
+    "mtime_ns": 1783001860094727216,
+    "name": "03_알고리즘 문제해설.pdf",
+    "project": "handcrafted-cpp",
+    "sha256": "75b16e20767d9e20288b7f3ac07d6cd47e74f250cb896dfc3d62516a667e35ed",
+    "size_bytes": 3393594
+  }
+}

@@ -1,0 +1,28 @@
+# 📂 `freeride/doctree` 프롬프트 · 컨텍스트 계층 요약 (`L0`~`L4`)
+
+- **갱신 일시**: `2026-12-04 13:51:24`
+- **핵심 결정·메모리·규칙·플랜·마찰**: **9개** | **프롬프트(L3)**: **187건** | **Git 커밋(L4)**: **11건**
+
+## 🏛️ 계층별 자산 분포
+
+| 계층 | 폴더 | 파일 수 | 비고 |
+| :--- | :--- | ---: | :--- |
+| 🛡️ L0 · System / Constitution (최상위 불변 정책 · 전역 규칙) | `00-L0-system-policy/` | 2 |  |
+| 🏛️ L1 · Developer Spec & Long-Term Memory (저장소 규범 · ADR · 장기 메모리) | `01-L1-repo-context/` | 16 |  |
+| 🧩 L2 · Skills · Commands · Hooks (재사용 프롬프트 카탈로그 & 도구 스키마) | `02-L2-skills-tools/` | 2 |  |
+| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 7 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (187건) |
+| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (11커밋) |
+
+## 🧭 핵심 결정 · 메모리 · 규칙 · 플랜 · 마찰
+
+| 계층 | 분류 | 원본 경로 | `by-repo` 사본 | 수정일 |
+| :--- | :--- | :--- | :--- | :--- |
+| `L1-repo-context` | `backlog-decision` | [`freeride/doctree/backlog/decisions/decision-1 - PDF→Markdown-파이프라인-폐기-드라이브-도서-목록-대장으로-전환.md`](file:///Users/coralstay/githubs/freeride/doctree/backlog/decisions/decision-1%20-%20PDF→Markdown-파이프라인-폐기-드라이브-도서-목록-대장으로-전환.md) | [`decision__freeride__doctree__backlog__decisions__decision-1_-_PDF→Markdown-파이프라인-폐기-드라이브-도서-목록-대장으로-전환.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/decision__freeride__doctree__backlog__decisions__decision-1_-_PDF→Markdown-파이프라인-폐기-드라이브-도서-목록-대장으로-전환.md) | 2026-10-21 18:51 |
+| `L1-repo-context` | `backlog-decision` | [`freeride/doctree/backlog/decisions/decision-2 - Drive-인증은-OAuth-테스트-모드-수동-실행.md`](file:///Users/coralstay/githubs/freeride/doctree/backlog/decisions/decision-2%20-%20Drive-인증은-OAuth-테스트-모드-수동-실행.md) | [`decision__freeride__doctree__backlog__decisions__decision-2_-_Drive-인증은-OAuth-테스트-모드-수동-실행.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/decision__freeride__doctree__backlog__decisions__decision-2_-_Drive-인증은-OAuth-테스트-모드-수동-실행.md) | 2026-10-21 18:51 |
+| `L1-repo-context` | `backlog-decision` | [`freeride/doctree/backlog/decisions/decision-3 - 고정-분류-트리와-파일-ID별-배정.md`](file:///Users/coralstay/githubs/freeride/doctree/backlog/decisions/decision-3%20-%20고정-분류-트리와-파일-ID별-배정.md) | [`decision__freeride__doctree__backlog__decisions__decision-3_-_고정-분류-트리와-파일-ID별-배정.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/decision__freeride__doctree__backlog__decisions__decision-3_-_고정-분류-트리와-파일-ID별-배정.md) | 2026-10-22 16:22 |
+| `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-doctree/memory/MEMORY.md`](file:///Users/coralstay/.claude/projects/githubs-doctree/memory/MEMORY.md) | [`agent__claude__projects__githubs-doctree__memory__MEMORY.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/agent__claude__projects__githubs-doctree__memory__MEMORY.md) | 2026-10-22 14:39 |
+| `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-doctree/memory/gcp-setup-guidance-style.md`](file:///Users/coralstay/.claude/projects/githubs-doctree/memory/gcp-setup-guidance-style.md) | [`agent__claude__projects__githubs-doctree__memory__gcp-setup-guidance-style.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/agent__claude__projects__githubs-doctree__memory__gcp-setup-guidance-style.md) | 2026-10-22 14:39 |
+| `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-doctree/memory/respond-in-korean.md`](file:///Users/coralstay/.claude/projects/githubs-doctree/memory/respond-in-korean.md) | [`agent__claude__projects__githubs-doctree__memory__respond-in-korean.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/agent__claude__projects__githubs-doctree__memory__respond-in-korean.md) | 2026-10-22 14:39 |
+| `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/MEMORY.md`](file:///Users/coralstay/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/MEMORY.md) | [`agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__MEMORY.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__MEMORY.md) | 2026-10-21 14:41 |
+| `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/gcp-setup-guidance-style.md`](file:///Users/coralstay/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/gcp-setup-guidance-style.md) | [`agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__gcp-setup-guidance-style.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__gcp-setup-guidance-style.md) | 2026-10-21 14:41 |
+| `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/respond-in-korean.md`](file:///Users/coralstay/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/respond-in-korean.md) | [`agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__respond-in-korean.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__respond-in-korean.md) | 2026-10-12 19:28 |

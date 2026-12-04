@@ -1,0 +1,16 @@
+# 🔎 `freeride` Git 커밋 이력 (`L4 · Execution Trace`)
+
+- **추출 일시**: `2026-12-04 13:51:24`
+- **저장소 경로**: `~/githubs/freeride`
+- **총 커밋 수**: **8건**
+
+| 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `605a781` | `2026-11-29 19:04` | `ai-antigravity` (G) | coralstay | docs(readme): layout.yaml 15개 컴포넌트 및 doctree 6대 도메인 구조 반영 |  |
+| `0f0c3d0` | `2026-11-29 18:56` | `ai-antigravity` (G) | coralstay | feat(layout): add law and it-certifications tracks and align flat contents layout |  |
+| `d6c82fc` | `2026-11-29 08:53` | `ai-antigravity` (G) | coralstay | docs(layout): handcrafted-python 저장소 주소 및 도서 수 실측 반영 |  |
+| `ceeee08` | `2026-11-26 16:29` | `ai-antigravity` (G) | coralstay | docs(layout): update doctree role as unified pipeline SSOT controller |  |
+| `a050b9f` | `2026-11-12 19:54` | `-` (E) | coralstay | Merge pull request #1 from coralstay/task/SH-29 |  |
+| `34ec225` | `2026-11-12 19:41` | `ai-claude-code` (G) | coralstay | docs: layout.yaml에 source-header 헤더 추가 (source-header TASK-29) | Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com> |
+| `8d151d6` | `2026-11-12 19:41` | `ai-claude-code` (G) | coralstay | chore: .mailmap과 .source-header.json 추가 (source-header TASK-29) | Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com> |
+| `01ed502` | `2026-11-06 03:18` | `human` (G) | coralstay | chore: initial commit |  |

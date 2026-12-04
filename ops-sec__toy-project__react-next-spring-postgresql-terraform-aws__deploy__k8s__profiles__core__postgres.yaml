@@ -1,0 +1,103 @@
+# ---
+# title: postgres
+# description: k8s core 프로필의 PostgreSQL StatefulSet·Service — 메모리 256Mi 에 맞춘 설정
+# authors: [coralstay]
+# license: AGPL-3.0-only
+# status: draft
+# created_date: '2026-11-06'
+# updated_date: '2026-11-06'
+# ---
+# [설계 메모] PostgreSQL (docker-compose 와 같은 postgres:18-alpine). 메모리 한도 256Mi: shared_buffers 64MB, 연결 40.
+apiVersion: v1
+kind: Service
+metadata:
+  name: board-postgres
+spec:
+  selector:
+    app.kubernetes.io/name: board-postgres
+  ports:
+    - name: postgres
+      port: 5432
+      targetPort: 5432
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: board-postgres
+spec:
+  serviceName: board-postgres
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: board-postgres
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: board-postgres
+    spec:
+      containers:
+        - name: postgres
+          image: postgres:18-alpine
+          args:
+            - -c
+            - shared_buffers=64MB
+            - -c
+            - max_connections=40
+            - -c
+            - work_mem=4MB
+            - -c
+            - maintenance_work_mem=32MB
+            - -c
+            - log_error_verbosity=terse  # ---- 1
+            - -c
+            - log_min_error_statement=panic
+          env:
+            - name: POSTGRES_DB
+              valueFrom:
+                secretKeyRef:
+                  name: board-env
+                  key: POSTGRES_DB
+            - name: POSTGRES_USER
+              valueFrom:
+                secretKeyRef:
+                  name: board-env
+                  key: POSTGRES_USER
+            - name: POSTGRES_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: board-env
+                  key: POSTGRES_PASSWORD
+          ports:
+            - name: postgres
+              containerPort: 5432
+          readinessProbe:
+            exec:
+              command: ["sh", "-c", "pg_isready -U \"$POSTGRES_USER\" -d \"$POSTGRES_DB\""]
+            periodSeconds: 5
+            timeoutSeconds: 3
+          resources:
+            requests:
+              cpu: 50m
+              memory: 256Mi
+            limits:
+              cpu: "1"
+              memory: 256Mi
+          volumeMounts:
+            - name: data
+              mountPath: /var/lib/postgresql  # ---- 2
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        accessModes: ["ReadWriteOnce"]
+        resources:
+          requests:
+            storage: 1Gi
+
+# ======== 노트 ========
+# 1 오류 로그에 개인정보를 남기지 않음
+#   설명: 운영 compose 와 같이 오류 DETAIL·실패 문장을 로그에 남기지 않는다(개인정보). terse 는 DETAIL·HINT 를 빼고,
+#   다음 줄 log_min_error_statement=panic 은 오류를 낸 SQL 문장을 사실상 기록하지 않게 한다.
+#   관련: TASK-21, deploy/docker-compose.prod.yml
+# 2 데이터 위치
+#   설명: postgres 18 이미지는 데이터를 /var/lib/postgresql 아래 버전별 디렉터리에 두므로 그 상위를 마운트한다(docker-compose 와 같다).

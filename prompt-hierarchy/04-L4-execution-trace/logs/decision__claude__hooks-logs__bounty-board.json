@@ -1,0 +1,1966 @@
+{
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// description: JLS 15장 Expressions 절별 실습 데모로 절마다 TODO 스텁을 두고 main이 목차 순서로 호출하는 단독 실행 진입점": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.26 Assignment Operators - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.5 Expressions and Run-Time Checks 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.6 Normal and Abrupt Completion of Evaluation - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.17 Multiplicative Operators - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.16 Cast Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.18 Additive Operators 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.19 Shift Operators - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.10 Array Creation and Access Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.21 Equality Operators 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.16 Cast Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.28 switch Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.25 Conditional Operator ?: 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.3 Type of an Expression - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.8 Primary Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.15 Unary Operators - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.24 Conditional-Or Operator || 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.11 Field Access Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.17 Multiplicative Operators 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.13 Method Reference Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.24 Conditional-Or Operator || - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.27 Lambda Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.1 Evaluation, Denotation, and Result - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.12 Method Invocation Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.23 Conditional-And Operator && - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.7 Evaluation Order - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.21 Equality Operators - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.2 Forms of Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.9 Class Instance Creation Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.7 Evaluation Order 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.28 switch Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.18 Additive Operators - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.1 Evaluation, Denotation, and Result 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.23 Conditional-And Operator && 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.9 Class Instance Creation Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.19 Shift Operators 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.14 Postfix Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.27 Lambda Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.8 Primary Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.29 Constant Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.4 Floating-point Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.10 Array Creation and Access Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.3 Type of an Expression 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.14 Postfix Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.20 Relational Operators - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.26 Assignment Operators 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.5 Expressions and Run-Time Checks - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.11 Field Access Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.4 Floating-point Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.13 Method Reference Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.25 Conditional Operator ?: - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.6 Normal and Abrupt Completion of Evaluation 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java:://   개념: 실습 스텁(TODO 메서드)": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.22 Bitwise and Logical Operators - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.20 Relational Operators 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.15 Unary Operators 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.29 Constant Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::// TODO: 15.22 Bitwise and Logical Operators 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.12 Method Invocation Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java::System.out.println(\"  §15.2 Forms of Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:38.375105+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemo.java"
+  },
+  "~/githubs-work/handcrafted-cpp/scripts/generate_linux_tlpi_full.py::TEST({ex_suite_name}, TODO) {{": {
+    "first_seen": "2026-11-12T10:45:38.388551+00:00",
+    "file": "~/githubs-work/handcrafted-cpp/scripts/generate_linux_tlpi_full.py"
+  },
+  "~/githubs-work/handcrafted-cpp/scripts/generate_linux_tlpi_full.py::TEST({suite_name}, TODO) {{": {
+    "first_seen": "2026-11-12T10:45:38.388551+00:00",
+    "file": "~/githubs-work/handcrafted-cpp/scripts/generate_linux_tlpi_full.py"
+  },
+  "~/githubs-work/handcrafted-cpp/scripts/generate_linux_tlpi_full.py::// TODO: 여기에 직접 GoogleTest 케이스를 타이핑하세요.": {
+    "first_seen": "2026-11-12T10:45:38.388551+00:00",
+    "file": "~/githubs-work/handcrafted-cpp/scripts/generate_linux_tlpi_full.py"
+  },
+  "~/githubs-work/handcrafted-cpp/scripts/generate_linux_tlpi_full.py::// TODO: 시스템 콜 반환값 및 에러 처리를 검증하는 테스트를 직접 타이핑하세요.": {
+    "first_seen": "2026-11-12T10:45:38.388551+00:00",
+    "file": "~/githubs-work/handcrafted-cpp/scripts/generate_linux_tlpi_full.py"
+  },
+  "~/githubs-work/handcrafted-cpp/scripts/generate_linux_tlpi_full.py::// TODO: 연습문제 요구조건 및 반환값을 검증하는 테스트를 직접 타이핑하세요.": {
+    "first_seen": "2026-11-12T10:45:38.388551+00:00",
+    "file": "~/githubs-work/handcrafted-cpp/scripts/generate_linux_tlpi_full.py"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::// TODO: 16.5 Definite Assignment and Enum Constants 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::System.out.println(\"  §16.5 Definite Assignment and Enum Constants - TODO\");": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::// TODO: 16.4 Definite Assignment and Array Initializers 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::// TODO: 16.1 Definite Assignment and Expressions 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java:://   개념: 실습 스텁(TODO 메서드)": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::System.out.println(\"  §16.1 Definite Assignment and Expressions - TODO\");": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::// TODO: 16.7 Definite Assignment and Member Classes and Interfaces 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::// TODO: 16.9 Definite Assignment, Constructors, and Instance Initializers 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::System.out.println(\"  §16.7 Definite Assignment and Member Classes and Interfaces - TODO\");": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::// TODO: 16.3 Definite Assignment and Parameters 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::// description: JLS 16장 Definite Assignment 절별 실습 데모로 절마다 TODO 스텁을 두고 main이 목차 순서로 호출하는 단독 실행 진입점": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::System.out.println(\"  §16.3 Definite Assignment and Parameters - TODO\");": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::System.out.println(\"  §16.2 Definite Assignment and Statements - TODO\");": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::// TODO: 16.8 Definite Assignment and Static Initializers 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::System.out.println(\"  §16.8 Definite Assignment and Static Initializers - TODO\");": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::System.out.println(\"  §16.9 Definite Assignment, Constructors, and Instance Initializers - TODO\");": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::System.out.println(\"  §16.6 Definite Assignment and Anonymous Classes - TODO\");": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::// TODO: 16.2 Definite Assignment and Statements 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::System.out.println(\"  §16.4 Definite Assignment and Array Initializers - TODO\");": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java::// TODO: 16.6 Definite Assignment and Anonymous Classes 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:39.833610+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::// TODO: 17.7 Non-Atomic Treatment of double and long 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::System.out.println(\"  §17.4 Memory Model - TODO\");": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::System.out.println(\"  §17.2 Wait Sets and Notification - TODO\");": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java:://   개념: 실습 스텁(TODO 메서드)": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::// TODO: 17.5 final Field Semantics 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::System.out.println(\"  §17.5 final Field Semantics - TODO\");": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::System.out.println(\"  §17.6 Word Tearing - TODO\");": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::// TODO: 17.2 Wait Sets and Notification 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::// TODO: 17.1 Synchronization 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::// TODO: 17.4 Memory Model 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::// TODO: 17.6 Word Tearing 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::// TODO: 17.3 Sleep and Yield 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::System.out.println(\"  §17.7 Non-Atomic Treatment of double and long - TODO\");": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::// description: JLS 17장 Threads and Locks 절별 실습 데모로 절마다 TODO 스텁을 두고 main이 목차 순서로 호출하는 단독 실행 진입점": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::System.out.println(\"  §17.3 Sleep and Yield - TODO\");": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java::System.out.println(\"  §17.1 Synchronization - TODO\");": {
+    "first_seen": "2026-11-12T10:45:41.650327+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java::// TODO: 18.4 Resolution 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java::System.out.println(\"  §18.4 Resolution - TODO\");": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java::System.out.println(\"  §18.2 Reduction - TODO\");": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java::// description: JLS 18장 Type Inference 절별 실습 데모로 절마다 TODO 스텁을 두고 main이 목차 순서로 호출하는 단독 실행 진입점": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java::// TODO: 18.3 Incorporation 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java::System.out.println(\"  §18.1 Concepts and Notation - TODO\");": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java::System.out.println(\"  §18.5 Uses of Inference - TODO\");": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java::// TODO: 18.1 Concepts and Notation 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java::// TODO: 18.2 Reduction 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java::// TODO: 18.5 Uses of Inference 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java::System.out.println(\"  §18.3 Incorporation - TODO\");": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java:://   개념: 실습 스텁(TODO 메서드)": {
+    "first_seen": "2026-11-12T10:45:42.972162+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter19/syntax/SyntaxDemo.java:://   개념: 실습 스텁(TODO 메서드)": {
+    "first_seen": "2026-11-12T10:45:44.258351+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter19/syntax/SyntaxDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter19/syntax/SyntaxDemo.java::// description: JLS 19장 Syntax 실습 데모로 Grammar Reference 절의 TODO 스텁 하나를 main이 호출하는 단독 실행 진입점": {
+    "first_seen": "2026-11-12T10:45:44.258351+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter19/syntax/SyntaxDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter19/syntax/SyntaxDemo.java::System.out.println(\"  §19 Grammar Reference - TODO\");": {
+    "first_seen": "2026-11-12T10:45:44.258351+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter19/syntax/SyntaxDemo.java"
+  },
+  "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter19/syntax/SyntaxDemo.java::// TODO: 19 Grammar Reference 내용 실습 코드 작성": {
+    "first_seen": "2026-11-12T10:45:44.258351+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/main/java/com/coralstay/jls/chapter19/syntax/SyntaxDemo.java"
+  },
+  "~/githubs-work/handcrafted-cpp/PRACTICE_GUIDE.md::[ RUN      ] define.TODO": {
+    "first_seen": "2026-11-12T10:46:28.509466+00:00",
+    "file": "~/githubs-work/handcrafted-cpp/PRACTICE_GUIDE.md"
+  },
+  "~/githubs-work/handcrafted-cpp/PRACTICE_GUIDE.md::[       OK ] define.TODO (0 ms)": {
+    "first_seen": "2026-11-12T10:46:28.509466+00:00",
+    "file": "~/githubs-work/handcrafted-cpp/PRACTICE_GUIDE.md"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::// TODO: JLS §1.5 Preview Features의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::@Disabled(\"TODO: JLS §1.4 Relationship to Predefined Classes and Interfaces (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::// TODO: JLS §1.4 Relationship to Predefined Classes and Interfaces의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::@Disabled(\"TODO: JLS §1.2 Example Programs (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::@Disabled(\"TODO: JLS §1.6 Feedback (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::@Disabled(\"TODO: JLS §1.7 References (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::@Disabled(\"TODO: JLS §1.3 Notation (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::// TODO: JLS §1.7 References의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::// TODO: JLS §1.6 Feedback의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::@Disabled(\"TODO: JLS §1.5 Preview Features (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::// TODO: JLS §1.2 Example Programs의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::// TODO: JLS §1.1 Organization of the Specification의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::@Disabled(\"TODO: JLS §1.1 Organization of the Specification (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java::// TODO: JLS §1.3 Notation의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:17.620800+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter01/introduction/IntroductionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java::// TODO: JLS §2.1 Context-Free Grammars의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:18.320750+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java::@Disabled(\"TODO: JLS §2.2 The Lexical Grammar (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:18.320750+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java::// TODO: JLS §2.3 The Syntactic Grammar의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:18.320750+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java::// TODO: JLS §2.2 The Lexical Grammar의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:18.320750+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java::@Disabled(\"TODO: JLS §2.3 The Syntactic Grammar (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:18.320750+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java::@Disabled(\"TODO: JLS §2.1 Context-Free Grammars (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:18.320750+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java::// TODO: JLS §2.4 Grammar Notation의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:18.320750+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java::@Disabled(\"TODO: JLS §2.4 Grammar Notation (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:18.320750+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter02/grammars/GrammarsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.5 Input Elements and Tokens의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.9 Keywords의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.12 Operators의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.10.3 Boolean Literals - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.4 Line Terminators의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.10.8 The Null Literal - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.10.3 Boolean Literals의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.10.4 Character Literals의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.11 Separators의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.8 Identifiers의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.1 Unicode의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.10.8 The Null Literal의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.2 Lexical Translations - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.3 Unicode Escapes - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.1 Unicode - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.6 White Space의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.11 Separators - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.10.4 Character Literals - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.4 Line Terminators - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.9 Keywords - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.7 Comments의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.10.5 String Literals, Example 3.10.5-1의 모든 요점(경계값, 예외 포함)을 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.3 Unicode Escapes의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.2 Lexical Translations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.10.7 Escape Sequences의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.8 Identifiers - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.10.2 Floating-Point Literals - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.10.1 Integer Literals의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.7 Comments - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.10.6 Text Blocks (JLS Example 3.10.6-1, 3.10.6-2, 3.10.6-3, 3.10.6-4) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.10.2 Floating-Point Literals의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.12 Operators - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.5 Input Elements and Tokens - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.10.5 String Literals (JLS Example 3.10.5-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.6 White Space - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::// TODO: JLS §3.10.6 Text Blocks, Example 3.10.6-1~4의 모든 요점(경계값, 예외 포함)을 검증": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.10.1 Integer Literals - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java::@Disabled(\"TODO: JLS §3.10.7 Escape Sequences - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.001814+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter03/lexicalstructure/LexicalStructureDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.9 Intersection Types (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.3 Reference Types and Values의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.6 Type Erasure (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.3 Reference Types and Values (JLS Example 4.3.1-1, 4.3.1-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.5 Parameterized Types의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.10 Subtyping의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.2 Primitive Types and Values의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.8 Raw Types의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.9 Intersection Types의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.8 Raw Types (JLS Example 4.8-1, 4.8-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.12 Variables (JLS Example 4.12.3-1, 4.12.4-1, 4.12.5-1, 4.12.6-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.6 Type Erasure의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.7 Reifiable Types (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.11 Where Types Are Used의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.11 Where Types Are Used (JLS Example 4.11-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.4 Type Variables (JLS Example 4.4-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.1 The Kinds of Types and Values의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.12 Variables의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.2 Primitive Types and Values (JLS Example 4.2.2-1, 4.2.4-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.4 Type Variables의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.5 Parameterized Types (JLS Example 4.5.1-1, 4.5.1-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::// TODO: JLS §4.7 Reifiable Types의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.10 Subtyping (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java::@Disabled(\"TODO: JLS §4.1 The Kinds of Types and Values (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:19.634275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter04/typesvaluesandvariables/TypesValuesAndVariablesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::@Disabled(\"TODO: JLS §5.4 String Contexts (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::// TODO: JLS §5.4 String Contexts의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::@Disabled(\"TODO: JLS §5.7 Testing Contexts (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::@Disabled(\"TODO: JLS §5.6 Numeric Contexts (JLS Example 5.6-1, 5.6-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::@Disabled(\"TODO: JLS §5.5 Casting Contexts (JLS Example 5.5-1, 5.5-2, 5.5-3) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::@Disabled(\"TODO: JLS §5.2 Assignment Contexts (JLS Example 5.2-1, 5.2-2, 5.2-3) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::// TODO: JLS §5.5 Casting Contexts의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::// TODO: JLS §5.3 Invocation Contexts의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::// TODO: JLS §5.6 Numeric Contexts의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::// TODO: JLS §5.7 Testing Contexts의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::// TODO: JLS §5.1 Kinds of Conversion의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::@Disabled(\"TODO: JLS §5.3 Invocation Contexts (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::// TODO: JLS §5.2 Assignment Contexts의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java::@Disabled(\"TODO: JLS §5.1 Kinds of Conversion (JLS Example 5.1.2-1, 5.1.3-1, 5.1.3-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.316574+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter05/conversionsandcontexts/ConversionsAndContextsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::// TODO: JLS §6.4 Shadowing and Obscuring의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::@Disabled(\"TODO: JLS §6.2 Names and Identifiers (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::@Disabled(\"TODO: JLS §6.1 Declarations (JLS Example 6.1-1, 6.1-2, 6.1-3, 6.1-4) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::@Disabled(\"TODO: JLS §6.4 Shadowing and Obscuring (JLS Example 6.4-1, 6.4.1-1, 6.4.1-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::// TODO: JLS §6.2 Names and Identifiers의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::// TODO: JLS §6.3 Scope of a Declaration의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::@Disabled(\"TODO: JLS §6.3 Scope of a Declaration (JLS Example 6.3-1, 6.3-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::// TODO: JLS §6.1 Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::@Disabled(\"TODO: JLS §6.6 Access Control (JLS Example 6.6-1, 6.6-2, 6.6-3, 6.6-4, 6.6-5, 6.6.2-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::// TODO: JLS §6.7 Fully Qualified Names and Canonical Names의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::@Disabled(\"TODO: JLS §6.5 Determining the Meaning of a Name (JLS Example 6.5.2-1, 6.5.5.1-1, 6.5.5.2-1, 6.5.6.1-1, 6.5.6.1-2, 6.5.6.1-3, 6.5.6.2-1, 6.5.6.2-2, 6.5.7.1-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::// TODO: JLS §6.6 Access Control의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::@Disabled(\"TODO: JLS §6.7 Fully Qualified Names and Canonical Names (JLS Example 6.7-1, 6.7-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java::// TODO: JLS §6.5 Determining the Meaning of a Name의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:20.916275+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter06/names/NamesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::@Disabled(\"TODO: JLS §7.1 Package Members (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::// TODO: JLS §7.7 Module Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::@Disabled(\"TODO: JLS §7.5 Import Declarations (JLS Example 7.5.1-1, 7.5.1-2, 7.5.1-3, 7.5.1-4, 7.5.2-1, 7.5.5-1, 7.5.5-2, 7.5.5-3) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::@Disabled(\"TODO: JLS §7.7 Module Declarations (JLS Example 7.7.1-1 (본문 오탈자로 7.1.1-1로 표기됨)) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::@Disabled(\"TODO: JLS §7.3 Compilation Units (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::// TODO: JLS §7.3 Compilation Units의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::// TODO: JLS §7.5 Import Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::// TODO: JLS §7.6 Top Level Class and Interface Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::@Disabled(\"TODO: JLS §7.4 Package Declarations (JLS Example 7.4.2-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::// TODO: JLS §7.1 Package Members의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::// TODO: JLS §7.4 Package Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::@Disabled(\"TODO: JLS §7.6 Top Level Class and Interface Declarations (JLS Example 7.6-1, 7.6-2, 7.6-3) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::// TODO: JLS §7.2 Host Support for Modules and Packages의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java::@Disabled(\"TODO: JLS §7.2 Host Support for Modules and Packages (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:21.600072+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter07/packagesandmodules/PackagesAndModulesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::@Disabled(\"TODO: JLS §8.6 Instance Initializers (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::// TODO: JLS §8.6 Instance Initializers의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::@Disabled(\"TODO: JLS §8.2 Class Members (JLS Example 8.2-1, 8.2-2, 8.2-3, 8.2-4, 8.2-5) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::// TODO: JLS §8.8 Constructor Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::// TODO: JLS §8.10 Record Classes의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::// TODO: JLS §8.7 Static Initializers의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::// TODO: JLS §8.1 Class Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::// TODO: JLS §8.3 Field Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::// TODO: JLS §8.4 Method Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::// TODO: JLS §8.2 Class Members의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::@Disabled(\"TODO: JLS §8.9 Enum Classes (JLS Example 8.9.2-1, 8.9.2-2, 8.9.3-1, 8.9.3-2, 8.9.3-3, 8.9.3-4) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::@Disabled(\"TODO: JLS §8.10 Record Classes (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::@Disabled(\"TODO: JLS §8.1 Class Declarations (JLS Example 8.1.1.1-1, 8.1.1.1-2, 8.1.2-1, 8.1.2-2, 8.1.3-1, 8.1.3-2, 8.1.4-1, 8.1.4-2, 8.1.4-3, 8.1.5-1, 8.1.5-2, 8.1.5-3, 8.1.5-4) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::// TODO: JLS §8.5 Member Class and Interface Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::@Disabled(\"TODO: JLS §8.3 Field Declarations (JLS Example 8.3-1, 8.3-2, 8.3.1.1-1, 8.3.1.1-2, 8.3.1.1-3, 8.3.1.3-1, 8.3.1.4-1, 8.3.2-1, 8.3.2-2, 8.3.3-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::@Disabled(\"TODO: JLS §8.5 Member Class and Interface Declarations (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::@Disabled(\"TODO: JLS §8.7 Static Initializers (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::@Disabled(\"TODO: JLS §8.4 Method Declarations (JLS Example 8.4.2-1, 8.4.3.1-1, 8.4.3.1-2, 8.4.3.6-1, 8.4.3.6-2, 8.4.6-1, 8.4.8-1, 8.4.8.1-1, 8.4.8.1-2, 8.4.8.2-1, 8.4.8.3-1, 8.4.8.3-2, 8.4.8.3-3, 8.4.8.3-4, 8.4.8.4-1, 8.4.9-1, 8.4.9-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::// TODO: JLS §8.9 Enum Classes의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java::@Disabled(\"TODO: JLS §8.8 Constructor Declarations (JLS Example 8.8-1, 8.8.7-1, 8.8.7.1-1, 8.8.7.1-2, 8.8.9-1, 8.8.9-2, 8.8.10-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:22.301786+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter08/classes/ClassesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::// TODO: JLS §9.8 Functional Interfaces의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::@Disabled(\"TODO: JLS §9.4 Method Declarations (JLS Example 9.4.2-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::// TODO: JLS §9.6 Annotation Interfaces의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::@Disabled(\"TODO: JLS §9.1 Interface Declarations (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::@Disabled(\"TODO: JLS §9.7 Annotations (JLS Example 9.7.1-1, 9.7.2-1, 9.7.3-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::@Disabled(\"TODO: JLS §9.9 Function Types (JLS Example 9.9-1, 9.9-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::@Disabled(\"TODO: JLS §9.2 Interface Members (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::@Disabled(\"TODO: JLS §9.6 Annotation Interfaces (JLS Example 9.6.1-1, 9.6.1-2, 9.6.1-3, 9.6.2-1, 9.6.3-1, 9.6.3-2, 9.6.3-3) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::@Disabled(\"TODO: JLS §9.8 Functional Interfaces (JLS Example 9.8-1, 9.8-2, 9.8-3) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::// TODO: JLS §9.9 Function Types의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::// TODO: JLS §9.3 Field (Constant) Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::@Disabled(\"TODO: JLS §9.5 Member Class and Interface Declarations (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::// TODO: JLS §9.5 Member Class and Interface Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::// TODO: JLS §9.2 Interface Members의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::// TODO: JLS §9.4 Method Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::// TODO: JLS §9.1 Interface Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::@Disabled(\"TODO: JLS §9.3 Field (Constant) Declarations (JLS Example 9.3-1, 9.3-2, 9.3.1-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java::// TODO: JLS §9.7 Annotations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.003484+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter09/interfaces/InterfacesDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::@Disabled(\"TODO: JLS §10.6 Array Initializers (JLS Example 10.6-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::@Disabled(\"TODO: JLS §10.4 Array Access (JLS Example 10.4-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::// TODO: JLS §10.8 Class Objects for Arrays의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::@Disabled(\"TODO: JLS §10.5 Array Store Exception (JLS Example 10.5-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::// TODO: JLS §10.6 Array Initializers의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::// TODO: JLS §10.9 An Array of Characters Is Not a String의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::@Disabled(\"TODO: JLS §10.3 Array Creation (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::@Disabled(\"TODO: JLS §10.1 Array Types (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::// TODO: JLS §10.2 Array Variables의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::@Disabled(\"TODO: JLS §10.8 Class Objects for Arrays (JLS Example 10.8-1, 10.8-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::// TODO: JLS §10.5 Array Store Exception의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::@Disabled(\"TODO: JLS §10.2 Array Variables (JLS Example 10.2-1, 10.2-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::// TODO: JLS §10.3 Array Creation의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::@Disabled(\"TODO: JLS §10.7 Array Members (JLS Example 10.7-1, 10.7-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::@Disabled(\"TODO: JLS §10.9 An Array of Characters Is Not a String (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::// TODO: JLS §10.4 Array Access의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::// TODO: JLS §10.1 Array Types의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java::// TODO: JLS §10.7 Array Members의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:23.613906+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter10/arrays/ArraysDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java::@Disabled(\"TODO: JLS §11.2 Compile-Time Checking of Exceptions (JLS Example 11.2.3-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:24.331634+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java::// TODO: JLS §11.1 The Kinds and Causes of Exceptions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:24.331634+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java::@Disabled(\"TODO: JLS §11.3 Run-Time Handling of an Exception (JLS Example 11.3-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:24.331634+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java::// TODO: JLS §11.2 Compile-Time Checking of Exceptions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:24.331634+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java::@Disabled(\"TODO: JLS §11.1 The Kinds and Causes of Exceptions (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:24.331634+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java::// TODO: JLS §11.3 Run-Time Handling of an Exception의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:24.331634+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter11/exceptions/ExceptionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::// TODO: JLS §12.8 Program Exit의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::// TODO: JLS §12.1 Java Virtual Machine Startup의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::@Disabled(\"TODO: JLS §12.3 Linking of Classes and Interfaces (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::// TODO: JLS §12.6 Finalization of Class Instances의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::// TODO: JLS §12.7 Unloading of Classes and Interfaces의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::@Disabled(\"TODO: JLS §12.4 Initialization of Classes and Interfaces (JLS Example 12.4.1-1, 12.4.1-2, 12.4.1-3) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::@Disabled(\"TODO: JLS §12.2 Loading of Classes and Interfaces (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::// TODO: JLS §12.2 Loading of Classes and Interfaces의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::// TODO: JLS §12.4 Initialization of Classes and Interfaces의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::@Disabled(\"TODO: JLS §12.1 Java Virtual Machine Startup (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::@Disabled(\"TODO: JLS §12.8 Program Exit (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::@Disabled(\"TODO: JLS §12.6 Finalization of Class Instances (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::@Disabled(\"TODO: JLS §12.7 Unloading of Classes and Interfaces (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::// TODO: JLS §12.3 Linking of Classes and Interfaces의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::// TODO: JLS §12.5 Creation of New Class Instances의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java::@Disabled(\"TODO: JLS §12.5 Creation of New Class Instances (JLS Example 12.5-1, 12.5-2, 12.5-3) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:24.977516+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter12/execution/ExecutionDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java::// TODO: JLS §13.2 What Binary Compatibility Is and Is Not의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:25.650135+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java::@Disabled(\"TODO: JLS §13.4 Evolution of Classes (JLS Example 13.4.4-1, 13.4.4-2, 13.4.6-1, 13.4.6-2, 13.4.8-1, 13.4.9-1, 13.4.16-1, 13.4.17-1, 13.4.23-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:25.650135+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java::// TODO: JLS §13.1 The Form of a Binary의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:25.650135+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java::@Disabled(\"TODO: JLS §13.2 What Binary Compatibility Is and Is Not (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:25.650135+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java::// TODO: JLS §13.4 Evolution of Classes의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:25.650135+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java::@Disabled(\"TODO: JLS §13.3 Evolution of Packages and Modules (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:25.650135+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java::// TODO: JLS §13.5 Evolution of Interfaces의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:25.650135+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java::// TODO: JLS §13.3 Evolution of Packages and Modules의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:25.650135+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java::@Disabled(\"TODO: JLS §13.1 The Form of a Binary (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:25.650135+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java::@Disabled(\"TODO: JLS §13.5 Evolution of Interfaces (JLS Example 13.5.4-1, 13.5.7-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:25.650135+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter13/binarycompatibility/BinaryCompatibilityDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.20 The try statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.6 The Empty Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.30 Patterns의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.7 Labeled Statements (JLS Example 14.7-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.18 The throw Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.5 Statements의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.19 The synchronized Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.5 Statements (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.8 Expression Statements의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.21 The yield Statement (JLS Example 14.21-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.15 The break Statement (JLS Example 14.15-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.9 The if Statement (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.14 The for Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.20 The try statement (JLS Example 14.20.1-1, 14.20.2-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.16 The continue Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.19 The synchronized Statement (JLS Example 14.19-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.18 The throw Statement (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.22 Unreachable Statements (JLS Example 14.22-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.3 Local Class and Interface Declarations (JLS Example 14.3-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.11 The switch Statement (JLS Example 14.11.3-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.4 Local Variable Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.6 The Empty Statement (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.8 Expression Statements (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.7 Labeled Statements의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.2 Blocks의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.3 Local Class and Interface Declarations의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.30 Patterns (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.1 Normal and Abrupt Completion of Statements의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.10 The assert Statement (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.13 The do Statement (JLS Example 14.13-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.14 The for Statement (JLS Example 14.14-1, 14.14-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.12 The while Statement (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.12 The while Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.4 Local Variable Declarations (JLS Example 14.4-1, 14.4.1-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.13 The do Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.1 Normal and Abrupt Completion of Statements (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.2 Blocks (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.15 The break Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.16 The continue Statement (JLS Example 14.16-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.21 The yield Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.10 The assert Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.22 Unreachable Statements의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.11 The switch Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::@Disabled(\"TODO: JLS §14.17 The return Statement (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.17 The return Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java::// TODO: JLS §14.9 The if Statement의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.337010+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter14/blocksstatementsandpatterns/BlocksStatementsAndPatternsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.3 Type of an Expression (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.9 Class Instance Creation Expressions (JLS Example 15.9.4-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.21 Equality Operators의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.3 Type of an Expression의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.13 Method Reference Expressions (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.19 Shift Operators (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.11 Field Access Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.13 Method Reference Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.19 Shift Operators의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.7 Evaluation Order (JLS Example 15.7.1-1, 15.7.1-2, 15.7.1-3, 15.7.2-1, 15.7.4-1, 15.7.4-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.21 Equality Operators (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.23 Conditional-And Operator && (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.10 Array Creation and Access Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.25 Conditional Operator ?: (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.28 switch Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.7 Evaluation Order의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.16 Cast Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.5 Expressions and Run-Time Checks의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.24 Conditional-Or Operator ||의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.20 Relational Operators (JLS Example 15.20.2-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.6 Normal and Abrupt Completion of Evaluation의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.10 Array Creation and Access Expressions (JLS Example 15.10.2-1, 15.10.2-2, 15.10.2-3, 15.10.4-1, 15.10.4-2, 15.10.4-3) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.12 Method Invocation Expressions (JLS Example 15.12.2-1, 15.12.2-2, 15.12.2-3, 15.12.4.1-1, 15.12.4.1-2, 15.12.4.4-1, 15.12.4.4-2, 15.12.4.5-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.4 Floating-point Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.5 Expressions and Run-Time Checks (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.15 Unary Operators의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.22 Bitwise and Logical Operators (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.18 Additive Operators의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.1 Evaluation, Denotation, and Result의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.23 Conditional-And Operator &&의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.26 Assignment Operators의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.4 Floating-point Expressions (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.26 Assignment Operators (JLS Example 15.26.1-1, 15.26.2-1, 15.26.2-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.15 Unary Operators (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.6 Normal and Abrupt Completion of Evaluation (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.18 Additive Operators (JLS Example 15.18.1-1, 15.18.1-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.9 Class Instance Creation Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.11 Field Access Expressions (JLS Example 15.11.1-1, 15.11.1-2, 15.11.2-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.29 Constant Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.8 Primary Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.16 Cast Expressions (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.14 Postfix Expressions (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.2 Forms of Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.27 Lambda Expressions (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.8 Primary Expressions (JLS Example 15.8.3-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.12 Method Invocation Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.20 Relational Operators의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.28 switch Expressions (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.1 Evaluation, Denotation, and Result (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.25 Conditional Operator ?:의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.17 Multiplicative Operators (JLS Example 15.17.3-1, 15.17.3-2) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.22 Bitwise and Logical Operators의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.24 Conditional-Or Operator || (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.27 Lambda Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.29 Constant Expressions (JLS Example 15.29-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::@Disabled(\"TODO: JLS §15.2 Forms of Expressions (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.14 Postfix Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java::// TODO: JLS §15.17 Multiplicative Operators의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:26.973463+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter15/expressions/ExpressionsDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::// TODO: JLS §16.5 Definite Assignment and Enum Constants의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::@Disabled(\"TODO: JLS §16.7 Definite Assignment and Member Classes and Interfaces (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::// TODO: JLS §16.7 Definite Assignment and Member Classes and Interfaces의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::@Disabled(\"TODO: JLS §16.4 Definite Assignment and Array Initializers (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::// TODO: JLS §16.2 Definite Assignment and Statements의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::// TODO: JLS §16.1 Definite Assignment and Expressions의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::// TODO: JLS §16.3 Definite Assignment and Parameters의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::@Disabled(\"TODO: JLS §16.5 Definite Assignment and Enum Constants (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::@Disabled(\"TODO: JLS §16.3 Definite Assignment and Parameters (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::// TODO: JLS §16.8 Definite Assignment and Static Initializers의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::@Disabled(\"TODO: JLS §16.9 Definite Assignment, Constructors, and Instance Initializers (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::// TODO: JLS §16.6 Definite Assignment and Anonymous Classes의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::@Disabled(\"TODO: JLS §16.6 Definite Assignment and Anonymous Classes (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::@Disabled(\"TODO: JLS §16.8 Definite Assignment and Static Initializers (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::@Disabled(\"TODO: JLS §16.2 Definite Assignment and Statements (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::// TODO: JLS §16.9 Definite Assignment, Constructors, and Instance Initializers의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::// TODO: JLS §16.4 Definite Assignment and Array Initializers의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java::@Disabled(\"TODO: JLS §16.1 Definite Assignment and Expressions (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:27.660282+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter16/definiteassignment/DefiniteAssignmentDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::@Disabled(\"TODO: JLS §17.2 Wait Sets and Notification (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::@Disabled(\"TODO: JLS §17.3 Sleep and Yield (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::// TODO: JLS §17.6 Word Tearing의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::// TODO: JLS §17.3 Sleep and Yield의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::// TODO: JLS §17.1 Synchronization의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::// TODO: JLS §17.4 Memory Model의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::// TODO: JLS §17.2 Wait Sets and Notification의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::@Disabled(\"TODO: JLS §17.5 final Field Semantics (JLS Example 17.5-1, 17.5-2, 17.5.3-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::// TODO: JLS §17.7 Non-Atomic Treatment of double and long의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::@Disabled(\"TODO: JLS §17.6 Word Tearing (JLS Example 17.6-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::@Disabled(\"TODO: JLS §17.4 Memory Model (JLS Example 17.4-1, 17.4.5-1, 17.4.8-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::@Disabled(\"TODO: JLS §17.7 Non-Atomic Treatment of double and long (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::// TODO: JLS §17.5 final Field Semantics의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java::@Disabled(\"TODO: JLS §17.1 Synchronization (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:28.485836+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter17/threadsandlocks/ThreadsAndLocksDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java::@Disabled(\"TODO: JLS §18.1 Concepts and Notation (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:29.456911+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java::@Disabled(\"TODO: JLS §18.3 Incorporation (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:29.456911+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java::// TODO: JLS §18.2 Reduction의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:29.456911+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java::@Disabled(\"TODO: JLS §18.4 Resolution (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:29.456911+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java::// TODO: JLS §18.5 Uses of Inference의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:29.456911+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java::// TODO: JLS §18.1 Concepts and Notation의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:29.456911+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java::// TODO: JLS §18.4 Resolution의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:29.456911+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java::@Disabled(\"TODO: JLS §18.2 Reduction (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:29.456911+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java::// TODO: JLS §18.3 Incorporation의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:29.456911+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java::@Disabled(\"TODO: JLS §18.5 Uses of Inference (JLS Example 18.5.5-1) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:29.456911+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter18/typeinference/TypeInferenceDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter19/syntax/SyntaxDemoTest.java::// TODO: JLS §19 Grammar Reference의 모든 케이스(경계값, 예외, 컴파일 에러 포함)를 검증": {
+    "first_seen": "2026-11-12T10:48:30.785131+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter19/syntax/SyntaxDemoTest.java"
+  },
+  "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter19/syntax/SyntaxDemoTest.java::@Disabled(\"TODO: JLS §19 Grammar Reference (공식 Example 번호 없음) - 모든 케이스 검증 필요\")": {
+    "first_seen": "2026-11-12T10:48:30.785131+00:00",
+    "file": "~/githubs-work/handcrafted-java/src/test/java/com/coralstay/jls/chapter19/syntax/SyntaxDemoTest.java"
+  },
+  "~/githubs-work/omnivim/PRACTICAL_VIM_MAP.md::- **Tip 99**: Collect TODO Items to a Register (:g/TODO/y A 일치 라인 레지스터 수집)": {
+    "first_seen": "2026-11-12T12:22:37.704377+00:00",
+    "file": "~/githubs-work/omnivim/PRACTICAL_VIM_MAP.md"
+  },
+  "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/README.md::| PostToolUse: Edit\\|Write            | [`bounty_board.py`](hooks/bounty_board.py)                         | 범용       | TODO/FIXME XP 지급                |": {
+    "first_seen": "2026-11-18T00:56:43.185287+00:00",
+    "file": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/README.md"
+  },
+  "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/README.md::| SessionStart                        | [`bounty_board.py`](hooks/bounty_board.py)                         | 범용       | TODO/FIXME 부채 현황 표시         |": {
+    "first_seen": "2026-11-18T00:56:43.185287+00:00",
+    "file": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/README.md"
+  },
+  "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/hooks/test_backlog_commit_scope.py::git(repo, \"commit\", \"-q\", \"-m\", \"todo\")": {
+    "first_seen": "2026-11-18T00:58:20.380577+00:00",
+    "file": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/hooks/test_backlog_commit_scope.py"
+  },
+  "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/design/3-아키텍처-설계서/01-시스템-구성.md::| 기술 부채 | TODO/FIXME/HACK의 나이에 따른 부채 가격 | `bounty_board.py` |": {
+    "first_seen": "2026-11-21T04:57:26.283113+00:00",
+    "file": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/design/3-아키텍처-설계서/01-시스템-구성.md"
+  },
+  "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/design/3-아키텍처-설계서/01-시스템-구성.md::| 30 | `bounty_board.py` | SessionStart · PostToolUse(Edit\\|Write) | ③ | TODO/FIXME/HACK 부채를 나이에 따라 오르는 XP 현상금으로 매긴다 |": {
+    "first_seen": "2026-11-21T04:57:26.283113+00:00",
+    "file": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/design/3-아키텍처-설계서/01-시스템-구성.md"
+  },
+  "/private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/backend-sub-brief.md::- Keep untouched: TODO, NOSONAR, `@SuppressWarnings`-style things (they are code), comments inside string literals / text blocks (`\"\"\"`), and any comment containing an AC marker like `TASK-12#3`.": {
+    "first_seen": "2026-11-21T05:10:48.870002+00:00",
+    "file": "/private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/backend-sub-brief.md"
+  },
+  "/private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/conv_sh.py::KEEP_RE = re.compile(r\"shellcheck |TASK-\\d+#|TODO|FIXME|NOSONAR\")": {
+    "first_seen": "2026-11-21T05:12:04.399339+00:00",
+    "file": "/private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/conv_sh.py"
+  },
+  "/private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/conv_sh.py::- kept in place: shebang, shellcheck directives, any comment containing TASK-\\\\d+#, TODO/FIXME,": {
+    "first_seen": "2026-11-21T05:12:04.399339+00:00",
+    "file": "/private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/conv_sh.py"
+  },
+  "/private/tmp/claude-501/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5/scratchpad/b1.json::\"TODO/FIXME/HACK 부채가 쌓여도 눈에 띄지 않았다. karanb192/claude-code-hooks 의 bounty-board(MIT)를 옮겨 왔다.\",": {
+    "first_seen": "2026-12-03T23:37:22.972353+00:00",
+    "file": "/private/tmp/claude-501/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5/scratchpad/b1.json"
+  }
+}

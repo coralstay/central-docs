@@ -1,0 +1,2 @@
+- [No unconfirmed push](feedback_no_unconfirmed_push.md) — never push/take risky actions before the user actually answers; never act on a predicted answer
+- [Project purpose: runbook](project_purpose_runbook.md) — aws-launcher's real goal is a hands-on runbook (settings/examples for the user to type/practice), not pre-completed automation

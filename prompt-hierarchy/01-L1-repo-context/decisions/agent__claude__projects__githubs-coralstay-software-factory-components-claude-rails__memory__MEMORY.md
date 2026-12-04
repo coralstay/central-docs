@@ -1,0 +1,4 @@
+- [Resume interrupted agents + TDD](feedback_resume_interrupted_agents_tdd.md) — on subagent failure, resume same agent + refactor/test alongside fixes
+- [Korean or English only](feedback_language_korean_or_english.md) — never slip into a third language, even in tool-call commentary
+- [Merge rule: local rebase, remote merge commit](feedback_always_rebase_merge.md) — local rebase+ff-only, GitHub PR `--merge` (decision-11)
+- [claude-rails is self-contained](feedback_claude_rails_self_contained.md) — never cite/follow other projects' conventions (e.g. git-logbook)

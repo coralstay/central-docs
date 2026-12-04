@@ -1,0 +1,10 @@
+- [next-session-design-questions](next-session-design-questions.md) — 다음 세션(2026-09-26 이후 첫 세션)의 예정 작업 — RFC에 남은 미해결 설계 질문 4개 정리
+- [design-doc-iterative-drafting](design-doc-iterative-drafting.md) — Sigkill Foundry 블루프린트(SDD)는 반복 초안, 진척 서술 금지; 세부 확정을 매번 묻지 말 것
+- [full-component-names](full-component-names.md) — coding-agent-git-commit-tool 등 컴포넌트 저장소는 항상 풀네임으로, 줄임말 금지
+- [test-first-ac-tdd](test-first-ac-tdd.md) — 테스트 먼저 = AC 하나씩 TDD + 비즈니스 규칙 테스트, 규칙은 카드 구성 요소, 훅으로 강제
+- [workflow-decisions-2026-10-12](workflow-decisions-2026-10-12.md) — 단계별 커밋(push 없음) · 승격마다 작업 순서 · SOAP+AC+DoD · Plan-Review-Go · RGR · PRG(=Post/Redirect/Get)
+- [conflict-decisions-2026-10-22](conflict-decisions-2026-10-22.md) — 충돌 A1~A6 · C2 전부 확정(10-29), draft 작성됨(최상위 DRAFT-1 · AO DRAFT-9·10), 검토 대기
+- [ask-ambiguous-acronyms](ask-ambiguous-acronyms.md) — 약어 · 형식 이름 뜻이 애매하면 추측해서 반영하지 말고 먼저 물을 것(SOAP 사례)
+- [file-mode-644](file-mode-644.md) — 저장소 파일 권한은 항상 644, 스크립트는 python3로 실행
+- [reply-in-korean](reply-in-korean.md) — 답변은 항상 한글로, 서브에이전트 영어 보고도 한글로 옮겨 전달
+- [commit-provenance-2026-10-31](commit-provenance-2026-10-31.md) — 도구별 서명 키 + 모델 목록 + 로컬 출처 로그 결정, 10-30 Antigravity 일괄 commit/push 사건

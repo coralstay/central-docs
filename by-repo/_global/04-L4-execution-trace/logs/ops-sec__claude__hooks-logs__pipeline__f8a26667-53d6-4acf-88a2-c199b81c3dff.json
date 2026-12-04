@@ -1,0 +1,14 @@
+{
+  "plan_mode_seen": true,
+  "plan_mode_seen_at": "2026-10-30T18:31:13.989033+00:00",
+  "session_id": "f8a26667-53d6-4acf-88a2-c199b81c3dff",
+  "updated_at": "2026-11-06T05:42:31.602528+00:00",
+  "plan_approved_count": 3,
+  "plan_approved_at": "2026-11-05T18:54:24.729505+00:00",
+  "last_plan_title": null,
+  "draft_create_count": 30,
+  "commit_count": 233,
+  "draft_promote_count": 24,
+  "project_edit_count": 83,
+  "first_project_edit_at": "2026-10-30T19:08:40.105446+00:00"
+}

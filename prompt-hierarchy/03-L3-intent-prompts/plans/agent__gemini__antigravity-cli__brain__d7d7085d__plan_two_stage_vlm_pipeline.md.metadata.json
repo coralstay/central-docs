@@ -1,0 +1,6 @@
+{
+  "summary": "Phase 1~4 전 과정(100쪽 대응표본 재실험, 신규 리포트, 구형 코드 비활성화, 7,344쪽 .ocr.txt/.vlm.txt 전환, 18,179개 content_data/*.txt IR 마이그레이션, doctree/freeride 통합) 완료 반영",
+  "updatedAt": "2026-11-17T14:00:42.538301Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

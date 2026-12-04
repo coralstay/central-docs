@@ -1,0 +1,6 @@
+{
+  "summary": "Unified Master Specification & Prompt (PROMPT_SPEC.md) for eBPF-WireToCode-Tracer anchored on the Rocky Linux 9.8 (aarch64, Kernel 5.14.0-687.10.1.el9_8.0.1.aarch64) target machine and its downloaded kernel source tree & BTF headers in references/rocky9.8-kernel-5.14.0-687.10.1.el9_8.0.1/, covering 7-layer Wire-to-PreCompute-to-ALU visibility, Map-Driven 0ms hot-reload runtime, BPF CO-RE guards, Web Dashboard, Terminal TUI, 6 MCP Tools, REST API, and 12-point automated verification matrix (TEST-01..TEST-12).",
+  "updatedAt": "2026-10-29T06:12:18.663612Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

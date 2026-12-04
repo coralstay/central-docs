@@ -1,0 +1,2 @@
+- [세션 인계(2026-11-21)](session-handoff.md) — "다음 할 일·이어서" 시 먼저 읽기: VM board-rocky9.8·키 거절 원인·커밋 훅 VM 의존·다음 순서
+- [남은 To Do 전부 진행, AWS apply 제외](run-all-todos-local-first.md) — 2026-10-29 유저 지시, 순서·예외·병합은 유저 몫

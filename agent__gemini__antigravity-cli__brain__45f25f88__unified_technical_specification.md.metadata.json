@@ -1,0 +1,5 @@
+{
+  "summary": "Unified Master Technical Specification & Architecture Manual for eBPF Wire-to-Code Tracer on Rocky Linux 9.8 aarch64. Consolidates all documentation into a single authoritative reference covering 7-layer OSI tracing architecture, 22 protocol data frame specifications, Michael Kerrisk TLPI CLI standards & argument vector parsing, real-world production postmortems (Cilium, Cloudflare, Datadog/Pixie, Meta, Netflix), ARM64 hardware limits and CVEs, concrete defensive hardening implementations, 8 systematic failure modes with 20-iteration continuous reliability telemetry, and the complete operator runbook. Zero markdown tables, complete clickable file links.",
+  "updatedAt": "2026-11-04T03:16:17.307746Z",
+  "userFacing": true
+}

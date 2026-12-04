@@ -1,0 +1,6 @@
+- [팩토리 문서 반영 구조](docs-flow-to-factory.md) — 이 저장소 산출물은 coralstay-software-factory 문서/아티팩트로 반영
+- [토큰은 트레일러 사후 합산](token-measurement-git-logbook.md) — 도구 중립(현재 git-trail), M1 사후 합산, 실시간 감시는 M2 draft
+- [응답은 한국어로](respond-in-korean.md) — 유저 응답·질문은 한국어로 작성
+- [바뀐 설계는 이력으로 남기지 않음](no-superseded-history.md) — Amendment·"구 ~" 병기 대신 현재 설계로 본문 수정
+- [오케스트레이터 범위](orchestrator-scope.md) — 카드는 사용자 LLM 도구가 만듦, Claude 전용 배정 + 실행부 인터페이스, Token Budget 본문 섹션
+- [main 반영은 PR로](main-via-pr.md) — 브랜치 푸시 + PR, 병합은 유저

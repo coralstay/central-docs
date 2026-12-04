@@ -1,0 +1,16 @@
+- [githubs backlog sandbox](githubs_backlog_sandbox.md) — `githubs/backlog` is Backlog.md CLI practice data, not a real project
+- [claude-rails hook false positive](claude_rails_hook_false_positive.md) — require_active_task.py wrongly blocked Edit/Write in `~/githubs`; fixed 2026-09-10
+- [GitHub account: coralstay](github_account_coralstay.md) — account renamed coralstay→coralstay→coralstay 2026-09-10, use coralstay as owner
+- [source-header SSOT](source-header-ssot.md) — source file header comments are the SSOT for all user code; hooks/bins via ~/githubs/bin symlinks
+- [License: AGPL-3.0](license-agpl.md) — code under ~/githubs is AGPL-3.0-only (only there); external OSS keeps its own; some repos still MIT/no LICENSE
+- [Fresh start 2026-11](fresh-start-2026-11.md) — archive + re-init done; status/next steps as of 2026-11-06 (TASK-75 awaiting Plan-Approved, unpushed branches listed)
+- [Root-cause naming](feedback_root_cause_naming.md) — name the defect (e.g. short read), not the trigger (concurrency); read the code before proposing fixes
+- [Secretive short read](reference_secretive_short_read.md) — agent framing defect behind "communication with agent failed"; write-up in ~/githubs/troubleshooting (troubleshooting-1), upstream post deferred (post later)
+- [Source note format](source-note-format.md) — frontmatter + line-end `# ---- N` markers + bottom notes block; spec lives in source-header README (TASK-23)
+- [Public release 2026-11-12](public-release-2026-11-12.md) — 11 originals PUBLIC on personal account; 2026-11-17 all 18 coralstay-archive old-history repos also PUBLIC (user accepted gmail exposure); security settings off on purpose
+- [Delete merged branches](feedback-delete-merged-branches.md) — after PR merge, delete remote branch without asking (verify ahead_by=0)
+- [agent-orchestrator](project-agent-orchestrator.md) — user will keep developing it; started 2026-11-17 with a minimal single-agent run
+- [Plain terms](feedback-plain-terms.md) — explain file names/jargon in plain words first (user didn't know "스니펫"); CLAUDE.md.snippet = "안내문"
+- [Agent repo split](project-agent-repo-split.md) — 2026-11-22 per-repo owners: Claude vs Antigravity vs other Claude sessions; never edit the other agent's repos
+- [One card per repo](feedback-one-card-per-repo.md) — every backlog-repo change gets its own card in that repo, even chmod/one line; no bundling or hook exemptions
+- [Merge request format](feedback-merge-request-format.md) — when a PR needs merging, give the ready `! gh pr merge` command plus context (repo, card, what changed, checks) up front

@@ -1,0 +1,2 @@
+- [JLS project scaffold](jls_project_scaffold.md) — chapter package layout, naming, and build settings for studying JLS 25 in this repo
+- [Scaffold only, don't write real code](jls_scaffold_only_feedback.md) — user hand-types all JLS demo/test code; Claude only makes stubs + Example-number mapping

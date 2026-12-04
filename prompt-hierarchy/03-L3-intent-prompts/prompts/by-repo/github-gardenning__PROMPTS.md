@@ -1,0 +1,1454 @@
+# 💬 `github-gardenning` 프롬프트 아카이브 (`L3 · User Intent`)
+
+- **추출 일시**: `2026-12-04 13:51:24`
+- **총 프롬프트 수**: **166건** (Append-only 영구 보존)
+
+---
+
+### [1] `2026-10-31 03:25:17` · **Claude Code** (`project-transcript` · 세션: `e03064c2-126`)
+- **원본**: [`e03064c2-1269-4b59-9c36-bf9b6cd25b0e.jsonl`](file:///Users/coralstay/.claude/projects/github-gardenning/e03064c2-1269-4b59-9c36-bf9b6cd25b0e.jsonl) (`~/github-gardenning`)
+
+```text
+github 아래에 마크다운들 모아두는 파이썬파일 하나있어. 그거찾아와줘
+```
+
+### [2] `2026-10-31 03:25:39` · **Claude Code** (`project-transcript` · 세션: `e03064c2-126`)
+- **원본**: [`e03064c2-1269-4b59-9c36-bf9b6cd25b0e.jsonl`](file:///Users/coralstay/.claude/projects/github-gardenning/e03064c2-1269-4b59-9c36-bf9b6cd25b0e.jsonl) (`~/github-gardenning`)
+
+```text
+cd ..
+```
+
+### [3] `2026-11-05 23:14:07` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+~/githubs 디렉토리를 읽어와.
+```
+
+### [4] `2026-11-05 23:14:50` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+해당 디렉토리 아래의 모든 코드와 내용도 읽어와. 아주 상세히. 빠짐없이.
+```
+
+### [5] `2026-11-05 23:31:51` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+전체 내용을 정라해서 보고한 후에 , 동작하지않는 코드들이고 실무에 쓸모없는 코드들 아닌가? 도대체 이런거 만드는 사람은 어느정도의 실무능력이야? 전부 AI로 만들었다는데? 잘한점과 못한점 찾아봐 모두. 그리고 이걸 포트폴리오로 제출했을때, 어떤점을 물어볼까? 면접관의입장과 면접자의 입장 모두 상세히 나열해봐. 이를 기반으로 프로젝트 해석 및 검증 그리고 실제 코드도 읽을꺼야. // 어떤건 동작하고있지만 프로젝트 전체는 동작하지않을 수있고 명령어 형태이다.
+```
+
+### [6] `2026-11-05 23:43:32` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+아니요. 구현해야지.. 이제.. 하나하나 전부다...
+```
+
+### [7] `2026-11-05 23:45:26` · **Antigravity CLI** (`history.jsonl` · 세션: `acb4a18e-923`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+이게 클로드 cli로 구현한게잇고, 안티그래비티로 구현한게있어. 어떤프로젝트에 어떤걸썻는지 까먹음 찾아와봐
+```
+
+### [8] `2026-11-06 00:06:59` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이게 클로드 cli로 구현한게잇고, 안티그래비티로 구현한게있어. 어떤프로젝트에 어떤걸썻는지 까먹음 찾아와봐
+```
+
+### [9] `2026-11-06 00:17:58` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+3번 빼고 1,2번은 문서로 남겨놔. md 파일로
+```
+
+### [10] `2026-11-06 00:26:34` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+ebpf 다시한번 송곳 검증 해봐. 코드로. 실제 검증도 했는데? 실제사용해서? 다시한번 면접관의 입장에서 검증해봐
+```
+
+### [11] `2026-11-06 00:41:32` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+맞다! ai는 코딩 설계도 잘하지!
+```
+
+### [12] `2026-11-06 00:42:51` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+아니 일단 다른쪽에맞겨둠.
+```
+
+### [13] `2026-11-06 00:48:32` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이 지원자는 어떤 회사에가야할까? 건축 2년 실내건축 5년 숙박업 운영 이렇데. 건축 2실내건축5는 그냥 썡노가다했고 단국대 졸업했다는데? 나이가 40이야
+```
+
+### [14] `2026-11-06 00:50:55` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+인테리어 erp? 가격 스크래퍼? 그런거도잇어? 없는데?
+```
+
+### [15] `2026-11-06 00:54:31` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+단국대 공과대학 소프트웨어 전공 07학번이래. 14년도에 수료했고 졸업은 25년도래. 수강한과목들 자료구조알고리즘 A+ 뭐 시스템분석및설계 A+ , DB기초 A+, 웹프로그래밍 A+ 또 공업수학? 뭐이런거도 A+ 이런데?
+```
+
+### [16] `2026-11-06 00:59:10` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+아니, 건축 2 실내건축 5 숙박업 3을 활용한 회사들 들어가도 되자나? 어디가 1순위야? 큐픽스는 별로야?
+```
+
+### [17] `2026-11-06 01:01:21` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+안할건데?
+```
+
+### [18] `2026-11-06 01:01:50` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+정말그럴까?
+```
+
+### [19] `2026-11-06 01:02:59` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다시 종합해봐. 커리어.
+```
+
+### [20] `2026-11-06 01:04:31` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+글쎄. 왜 구현안할까? 자 레드플래그 질문해봐.
+```
+
+### [21] `2026-11-06 01:05:20` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+하나씩 해봐 하나씩.
+```
+
+### [22] `2026-11-06 01:06:52` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+소프트웨어 엔지니어 직군으로 지원했고, 이미 건설사 실무현장에선 "예쁜 쓰래기 취급" 받습니다. 물론 잘 쓰는프로그램들도 많지만 만들 필요를 느끼지 않습니다. (더 레드플래그?)
+```
+
+### [23] `2026-11-06 01:07:54` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그보단 소프트웨어 분야에 더 집중하러했습니다.
+```
+
+### [24] `2026-11-06 01:10:01` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그냥 그떄 당시 llm이 유행했고 대학교때 하던프로젝트가 nlp 관련 그래프 RAG 이였다. (참고자료 제출) 이것이 동작한다는걸 알았고, 지금 agent가 유행한다고 생각했다. 한계도 있을거라생각했지만 단순 프로그래밍은 크게 중요하지않다 생각했고 관심있는 산업을 먼저 정했다.
+```
+
+### [25] `2026-11-06 01:10:57` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+GNN 있었다
+```
+
+### [26] `2026-11-06 01:11:45` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+에이전트가 참고할 코드를 생성하는프로젝트다. 메타프로젝트가아니라.
+```
+
+### [27] `2026-11-06 01:14:00` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+손코딩안하는데? 꽤 오래됬고 읽기에만집중했는데? 음. 그러면 폐쇄망? 이거 다 출력해서 가져가고 디버거 찍지뭐. 용량얼마안됨 ㅅㄱ
+```
+
+### [28] `2026-11-06 01:14:43` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+핵심은 잘 정리되어있다는데에 있다.
+```
+
+### [29] `2026-11-06 01:15:22` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+코드 잘짜면 상관없다.
+```
+
+### [30] `2026-11-06 01:16:06` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+핵심은 "코드 잘 짜고 설계 잘 놓으면 상관없다. 그나이에 그 직급이면 그 직급 실력있겠지?"
+```
+
+### [31] `2026-11-06 01:16:48` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그게 개발자놈들은 코드 잘짜면상관없다 라고 표현한다
+```
+
+### [32] `2026-11-06 01:17:32` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+근데 정말 그래?
+```
+
+### [33] `2026-11-06 01:18:24` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+정말 그 나이에 그직급에 정말 이거 ai 로돌려서 내가 짠 그래프랙보다 뛰어나?
+```
+
+### [34] `2026-11-06 01:19:37` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+아니. 할 껄?
+```
+
+### [35] `2026-11-06 01:20:20` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+모르겠는데 알 수 없다.
+```
+
+### [36] `2026-11-06 01:22:57` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+어디가야함?
+```
+
+### [37] `2026-11-06 01:24:22` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+채용공고확인해봐
+```
+
+### [38] `2026-11-06 01:27:07` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다른플랫폼은 ? [관련_기관]이나 뭐 그런곳들도 토스는?
+```
+
+### [39] `2026-11-06 01:27:07` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다른플랫폼은 ? [관련_기관]이나 뭐 그런곳들도 토스는?
+```
+
+### [40] `2026-11-06 01:29:21` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다 코딩테스트 보지?
+```
+
+### [41] `2026-11-06 01:32:24` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+걍 쳐야겠누..
+```
+
+### [42] `2026-11-06 01:34:37` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+내가 가진책들중에 파이썬 웹은 없어. 참고할만한거있나
+```
+
+### [43] `2026-11-06 01:36:11` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+저 웹은 자바로하는데요가 내 답변인데?
+```
+
+### [44] `2026-11-06 02:24:50` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+잡다한 이야기는 그만하고, githubs 디렉토리 아래의 프로젝트들에서 프롬프트나 md 등 사용자 기록들은 빠짐없이 기록되고있니? 파이썬파일하나만들었는데 한번확인해봐 혹시 내가 기록안하는게있는지 다시 확인해보고
+```
+
+### [45] `2026-11-06 02:33:50` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+모두 싺다 수정. 모두 모아야해.
+```
+
+### [46] `2026-11-06 02:34:26` · **Antigravity CLI** (`history.jsonl` · 세션: `acb4a18e-923`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+그리고 테스트코드 작성하고! 코드 수정하고!
+```
+
+### [47] `2026-11-06 02:43:30` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그리고 테스트코드 작성하고! 코드 수정하고!
+```
+
+### [48] `2026-11-06 02:55:28` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+테스트 커버리지 100
+```
+
+### [49] `2026-11-06 03:05:07` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+ebpf 다시 피드백해보자. 이거 제대로 된 프로젝트 맞아? 모든 코드들 그리고 모든 케이스들 이건 틀렸다! 라고 짚어내봐
+```
+
+### [50] `2026-11-06 04:57:41` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이어서 진행.
+```
+
+### [51] `2026-11-06 06:40:20` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+아니 피드백 줬어 다른세션에
+```
+
+### [52] `2026-11-06 06:44:11` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+네가 틀렸다는데?
+```
+
+### [53] `2026-11-06 07:25:36` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+한번 더 해봐
+```
+
+### [54] `2026-11-06 09:23:06` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다시 또 검증해. 그리고 지금까지의 검증내용 모두 기록에남겨.
+```
+
+### [55] `2026-11-06 09:54:09` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+셀프테스트했다는데? 다시 검증해. 이번엔 에이전트 40마리불러 모델바꾼다
+```
+
+### [56] `2026-11-06 09:54:27` · **Antigravity CLI** (`history.jsonl` · 세션: `acb4a18e-923`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+플래시 하이 모델이니까 40마리불러서 검증해
+```
+
+### [57] `2026-11-06 10:00:07` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+플래시 하이 모델이니까 40마리불러서 검증해
+```
+
+### [58] `2026-11-11 20:02:20` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+플래시 하이 모델이니까 40마리불러서 검증해
+```
+
+### [59] `2026-11-11 20:10:34` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+네 생각엔 언제 끝날거 같아?
+```
+
+### [60] `2026-11-11 20:11:31` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+처음 시작할때 문맥을 주었는데도 안된단말이지..
+```
+
+### [61] `2026-11-11 20:28:35` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+네 이야기가 틀린거같은데?
+```
+
+### [62] `2026-11-11 20:31:26` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+프로젝트 구조가 어떻게 되있니.
+```
+
+### [63] `2026-11-11 20:35:07` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+에러 나는 이유가 정말 숫자만 조작해서야? 원래 그런거 아닐까?
+```
+
+### [64] `2026-11-11 20:45:31` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이거 나올 수 있을껄?
+```
+
+### [65] `2026-11-11 20:47:27` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+뭐래는거야. 그게 소프트웨어 공학적 버그가아니라 그냥 네트워크동작 제대로 이해하지않은거같은데?  어떻게 동작하니? 찾아와봐. 어떻게 동작해야하고
+```
+
+### [66] `2026-11-11 20:51:35` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+자. 그러면 책한권만 주고 ebpf 사용법을 주고 코드를 작성하여 프로젝트를 진행하는 것은 불가능한가?
+```
+
+### [67] `2026-11-11 20:52:11` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+자. IANA 명세들이랑 또 뭐가필요할까
+```
+
+### [68] `2026-11-11 20:58:45` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그리고 필요한 문서들 모두 모아서 프로젝트에 넣자. 어디쯤에넣을까?
+```
+
+### [69] `2026-11-11 22:05:07` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다른터미널의 이름은 ebpf야 세션ID 알 수 있니? 지금까지의 실험내용. 처음 책한군을 읽게 한것과 프로그래밍과정들 그리고 테스트코드의 에러상황이나 이 세션과 내가 프롬프트를 넣으면서 주고받은내용을 하나도 빠짐없이 기록해서 저장해두고싶어. 어떻게할까? 그리고 그내용을 모두 가져와서 어느파일에 무엇을 가져왔는지 그리고 파일을 적어
+```
+
+### [70] `2026-11-11 22:24:52` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그러면 결론은 어떻게 나온거니?
+```
+
+### [71] `2026-11-11 22:26:32` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+자 그러면 다시 검증해봐. 여러 문맥이나 레퍼런스들이 주어져있고 해당ebpf 세션이 이를 읽고 진행하니?
+```
+
+### [72] `2026-11-11 22:30:05` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+좋아. 그러면 다시 코드짜라고 시켜볼까? 프롬프트
+```
+
+### [73] `2026-11-12 01:14:17` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+재검증해봐 뭐했다는데?
+```
+
+### [74] `2026-11-12 10:54:17` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다시 오류는없는지 다시 검증해봐 네가ㅓ
+```
+
+### [75] `2026-11-12 11:22:32` · **Antigravity CLI** (`history.jsonl` · 세션: `acb4a18e-923`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+/model 아니야 그렇지 않을꺼야. 다시 한번 검증해봐
+```
+
+### [76] `2026-11-12 11:22:43` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+아니야 그렇지 않을꺼야 다시한번 검증해봐
+```
+
+### [77] `2026-11-12 11:36:24` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+잘못누름 다시
+```
+
+### [78] `2026-11-12 12:57:12` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+둘의 차이는 뭔데?
+```
+
+### [79] `2026-11-12 12:59:16` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그렇게 해.
+```
+
+### [80] `2026-11-17 20:53:07` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+ebpf 쪽 검증해봐. 저게 맞는지.
+```
+
+### [81] `2026-11-17 22:38:47` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+프롬프트 줄거야. 이거 끝나긴하니?
+```
+
+### [82] `2026-11-17 22:40:12` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+아니 그래도 계속 검증해볼꺼야.
+```
+
+### [83] `2026-11-18 00:01:32` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+자체 레드팀 검증 중이래. 코드만보고 뭐 더 찔러봐야할지 더 만들어 보자 프롬프트.
+```
+
+### [84] `2026-11-18 09:13:41` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다시 재검증 해봐
+```
+
+### [85] `2026-11-22 19:38:02` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다시 재검증 하고, 혹시 만드는쪽 ebpf 세션이 더 필요한 정보들이있을까? 검색해서 레퍼런스에 넣어줘
+```
+
+### [86] `2026-11-22 20:10:10` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+네가 만든 1. 클린 빌드 & 기본 스위트 통과
+      • macOS 클린 빌드(-Wall -Werror 0-경고), test_verification_suite.py 단독
+      실행 24/24 PASSED (참고: 고부하 병렬 실행 시 TEST-11의 < 500ms 제한이 1.
+      6s로 한 번 튀었음), test_failure_conditions.py 8/8 PASSED, krayctl
+      verify all-100 --live 100/100 PASSED(이전에 깨졌던 #030 -L 7 events=2,
+      rc=0 복구 확인).
+  2. C++ try/catch 예외 언와인드 타겟 즉사(SIGABRT) 해결 (P1)
+      • collect_elf_func_ret_offsets의 AArch64 RET/RETAA/RETAB·B tail-call
+      인스트럭션 단위 Uprobe 전환 및 handle_uprobe_return_common 복구 로직
+      덕분에, -O0·-O2(자동 심볼 탐색) 및 strip --strip-all 바이너리 모두
+      SIGABRT 없이 서버 생존(SRV_ALIVE=True) + handle_request 정확 포착을
+      확인했습니다.
+  3. 분할 send() (Header 62B + Body 524,400B) 전량 합산 (P2)
+      • 이전 62 B 유실과 달리 copy_from_user_bytes: 524462(62 + 524400 정확히
+      일치), tx_pkt_bytes: 525650, hops: ['work_fn'] 정상 집계 확인.
+  4. 20-스레드 동시 버스트 100% 포착 (P3)
+      • 이전 5/20(25%) 유실에서 **http_200: 20, l7_entry: 20, l7_exit: 20,
+      distinct_req_exit: 20 (20/20 100%)**으로 해결되었습니다.
+  5. 실제 Netfilter DROP (kfree_skb) 4종 전량 포착 (P4)
+      • iptables/ip6tables INPUT DROP 실측 결과 v4_tcp: 1, v4_udp: 1, v6_tcp:
+      1, v6_udp: 1 네 조합 모두 드랍 포착 확인(검증 후 방화벽 규칙 0 0 원복
+      완료).
+  6. 단독 UDP --mode live + --net-layer l4 필터 + 드랍 분리 (P5)
+      • 외부 클라이언트 없이도 UDP 라이브 추적 RC=0 성공, hop_osi_layers:
+      ['L4_TRANSPORT_UDP', 'L4_TRANSPORT_UDP']로 실제 필터링 동작, --simulate-
+      drops 33 시 ringbuf_drops: 33 / l4_skb_drops: 0 완전 분리 확인.
+  7. macOS → ebpf-vm 원격 라이브 추적 복구 (P8)
+      • VM에 mock_server가 떠 있을 때 RC=0으로 성공(req_id: 0x6805ef95e88,
+      tx_pkt_bytes: 181, duration_ms: 56.532)하고, 서버가 없는 닫힌 포트에서는
+      가짜 폴백 없이 RC=1로 실패합니다.
+
+  ──────
+  #### 새로 포착된 잔여 마감 이슈 4건 (경미~중간급)
+
+  1. 비루트 --serve rest --mode live에서 POST /api/v1/traces 호출 시 HTTP 500
+  Permission denied (P6)
+      • 원인: MCPGatewayServer가 --out 인자 대신 저장소 루트(ROOT_DIR)에
+      mcp_ai_live.json을 쓰는데, 앞서 sudo 실행이 남긴 root 소유의
+      mcp_ai_live.json 때문에 일반 유저(rocky) REST 서버가 [Errno 13]
+      Permission denied: '.../mcp_ai_live.json'으로 500을 반환합니다.
+  2. macOS 원격 --mode live 실행 시 원격 ELF 심볼명 대신 오프셋(mock_server+
+  0x3200) 표기 (P8b)
+      • macOS 호스트가 로컬 Mach-O 바이너리 기준으로 심볼을 읽다 보니 원격
+      Linux ELF 주소가 execute_storage_query 대신 mock_server+0x3200으로
+      남습니다.
+  3. -p 0(전체 포트) 환경에서 L7 내부 아웃바운드 DB/백엔드 RPC 호출 시 소켓
+  정보 덮어쓰기 (P7)
+      • sock_req_map 덕분에 최종 클라이언트 응답까지 req_id는 유지되지만, L7
+      내부에서 백엔드(19214)로 connect/send("SELECT 1")를 호출할 때
+      kprobe__tcp_sendmsg가 tctx의 포트 쌍을 백엔드 소켓(53218 -> 19214)으로
+      덮어써 L7:USER_EXIT 포트가 클라이언트 포트 대신 백엔드 포트로 기록되고
+      8B DB 요청이 서버 송신 이벤트에 섞입니다.
+  4. strip --strip-all C++ 바이너리에서 -o 0x... 수동 오프셋 지정 시 .eh_frame
+  함수 경계 미활용
+      • 현재 collect_elf_func_ret_offsets는 .symtab/.dynsym에서 st_size > 0을
+      찾지 못하면 RET 스캔을 포기합니다(P1d에서는 inner_thrower가 예외로
+      복귀해 uretprobe 트램펄린을 타지 않았으나, 정상 복귀와 예외가 섞인
+      stripped C++ 함수에서는 .eh_frame FDE pc_range 기반 스캔이 안전함). 이것과 함께 다시 재검증해.
+```
+
+### [87] `2026-11-22 20:56:41` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+ebpf 코딩에 네온모델ㅇ ㅣ적절할까? 구글 각 모델들 알려줘
+```
+
+### [88] `2026-11-22 21:06:52` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+언제 에러없이 정확히 측정이 가능할까? futex 란?
+```
+
+### [89] `2026-11-22 21:11:06` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+일단 프로그래밍하는쪽이 있으니. 그쪽 결과 기다렸다가 결과나오면 프롬프트 만들어보자
+```
+
+### [90] `2026-11-22 21:18:03` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이 디렉토리는 뭐하는 디렉토리야?
+```
+
+### [91] `2026-11-22 21:18:58` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다시한번 리드미부터 작성해볼까?
+```
+
+### [92] `2026-11-22 21:22:27` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+센트롤 독 뿐만아니라, 모든 디렉토리들 구조와 레포 구조와 파일들의 각 역할을 정리해두고싶어.
+```
+
+### [93] `2026-11-22 21:22:45` · **Antigravity CLI** (`history.jsonl` · 세션: `2d1fbb2f-009`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+tree 명령어처럼
+```
+
+### [94] `2026-11-22 21:24:15` · **Antigravity CLI** (`history.jsonl` · 세션: `2d1fbb2f-009`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+원하는 작업은 네가 github 디렉토리에 가서 tree (뎁스 최하단까지) 한다음 각 디렉토리, 말단 파일까지 모두 가져와서 각각의 역할과 동작, 입출력 등을 명시하는 하나의 지도를 그려달라는것.
+```
+
+### [95] `2026-11-22 21:25:59` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+tree 명령어처럼
+원하는 작업은 네가 github 디렉토리에 가서 tree (뎁스 최하단까지) 한다음 각 디렉토리, 말단 파일까지 모두 가져와서 각각의 역할과 동작, 입출력 등을 명시하는 하나의 지도를 그려달라는것.
+```
+
+### [96] `2026-11-22 21:27:23` · **Antigravity CLI** (`history.jsonl` · 세션: `2d1fbb2f-009`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+특히 bin 아래와 각 프로젝트의 cli 도구 사용법을 모두 명시하고 사용방법을 정리해줬으면해.
+```
+
+### [97] `2026-11-22 21:27:46` · **Antigravity CLI** (`history.jsonl` · 세션: `2d1fbb2f-009`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+bin 아래의 cli 도구 뿐만아니라, 다른 프로젝트나 저장소의 cli 도구가있다면 모두.
+```
+
+### [98] `2026-11-22 21:28:30` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+특히 bin 아래와 각 프로젝트의 cli 도구 사용법을 모두 명시하고 사용방법을 정리해줬으면해.
+bin 아래의 cli 도구 뿐만아니라, 다른 프로젝트나 저장소의 cli 도구가있다면 모두.
+```
+
+### [99] `2026-11-26 16:28:25` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이어서해.
+```
+
+### [100] `2026-11-26 16:48:30` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+실행권한 누락된 2건 주고, 드리프트 된거 55종 반영해. 오픈소스 내부 경미한거는 페치 풀 좀 떙겨. 프리라이드도 정리해주고
+```
+
+### [101] `2026-11-26 17:25:22` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+모두 커밋.
+```
+
+### [102] `2026-11-29 08:50:57` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+모두 커밋.
+```
+
+### [103] `2026-11-29 18:54:51` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+더 할게 있을까?
+```
+
+### [104] `2026-11-29 18:56:09` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+모두 진행해. 그리고클로드쪽에서해야할일은 어떻게 진행할까? 어디에 기록해둘까?
+```
+
+### [105] `2026-11-29 19:09:43` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+upkeep은 역할이 뭐야?
+```
+
+### [106] `2026-11-29 19:10:39` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+좋아. 그리고 센트럴 독스말고도 내가 프롬프트하거나 결정한 사항들 모아두는 디렉토리가 있니? 찾아봐
+```
+
+### [107] `2026-11-29 19:14:01` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이거 하나의 디렉토리와 수집하는 py로 만들 수 없을까?
+```
+
+### [108] `2026-11-29 19:35:35` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+정기적으로 실행할건데, 스케쥴말고 맥북 크론 쓸거야 어때?
+```
+
+### [109] `2026-11-29 19:37:37` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+런치d를쓰자. 그리고 모든문서. 그러니까 내가 크로드든 안티그래비티든, 내가 수동으로 하던지간에 남기는 모든 흔적들 githubs 아래에 모든 기록을 남길꺼야 정말 빠집없이 검증하려면 어떻게 해야할까? 부족한건 없는지 확인해봐. 그리고 이걸 뭐라고해? 이런 기록들을? 프롬프트성 작업들인데?
+```
+
+### [110] `2026-11-29 20:07:52` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+칩 휴엔 링크들 모두 레퍼런스에 넣어 센트럴독 레퍼런스 디렉토리만들고. 그리고 프롬프트 계층 만들어서 저장까지하자.
+```
+
+### [111] `2026-11-29 20:15:14` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+Chip Huyen (O'Reilly,  │ AI Engineering          │ System/User 분리,
+   2025)                  │ (Ch.5–6)[1]             │ Instruction Hierarchy,
+                          │                         │ 위치 편향, 프롬프트
+                          │                         │ 카탈로그·버전 관리,
+                          │                         │ 에이전트 메모리 (L0~L2)
+   Wallace et al.         │ The Instruction         │ System(L0) > User(L3) >
+   (OpenAI, 2024)         │ Hierarchy               │ Tool Output(L4) 권한
+                          │ (arXiv:2404.13208)[2]   │ 계층 정립
+   Liu et al.             │ Lost in the Middle      │ U자형 주의 곡선(중간
+   (Stanford/UC Berkeley, │ (arXiv:2307.03172)[3]   │ 정보 유실) 실증 — 평탄
+   2023)                  │                         │ 덤프 대신 계층 분리
+                          │                         │ 근거
+   Packer et al. (UC      │ MemGPT: Towards LLMs as │ OS 가상 메모리 비유
+   Berkeley, 2023)        │ Operating Systems       │ 기반 Core(L1) /
+                          │ (arXiv:2310.08560)[4]   │ Working(L3) /
+                          │                         │ Recall·Archival(L4)
+                          │                         │ 계층 모델
+   Schulhoff et al.       │ The Prompt Report       │ 1,565편 문헌 조사 기반
+   (2024)                 │ (arXiv:2406.06608)[5]   │ 33개 표준 용어·58종
+                          │                         │ 프롬프팅 기법 Taxonomy
+                          │                         │ (L3)
+   Chen et al. (2025, ACM │ Promptware Engineering  │ 프롬프트를 일급
+   TOSEM)                 │ (arXiv:2503.02400)[6]   │ 소프트웨어
+                          │                         │ 산출물(Promptware)로
+                          │                         │ 보고 테스트·버전
+                          │                         │ 수명주기 적용 (L2)
+   Bouzenia & Pradel      │ Understanding SWE       │ SWE 에이전트 실행 궤적
+   (2025, ASE)            │ Agents: Thought-Action- │ 통합 로그 및 성공/실패
+                          │ Result Trajectories     │ 패턴 분석 (L4)
+                          │ (arXiv:2506.18824)[7]   │
+   Mei et al. (2025)      │ A Survey of Context     │ 단일 프롬프트에서 전체
+                          │ Engineering for LLMs    │ 컨텍스트
+                          │ (arXiv:2507.13334)[8]   │ 페이로드(규칙·도구·메모
+                          │                         │ 리·궤적) 공학으로의
+                          │                         │ 전환 정식화
+   Anthropic Applied AI   │ Effective Context       │ Context Rot 대응,
+   (2025)                 │ Engineering for AI      │ 시스템 프롬프트
+                          │ Agents[9]               │ 구획화(L0), 도구
+                          │                         │ 큐레이션(L2), 구조화
+                          │                         │ 노트(L3) 연급된거도 모두 가져와서 정리해.
+```
+
+### [112] `2026-11-29 20:28:23` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+저작권 문제 확인해보고, 그리고 지금껏 만든 모든 프롬프트? 기록들에 대해서 해당 레이어에 맞게 옮겨줘.
+```
+
+### [113] `2026-11-30 01:22:05` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+쿼타가 다차서 못했어. 앞에 내용 모두 찾아서 이어서 해.
+```
+
+### [114] `2026-11-30 01:25:02` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다른거 할일 있을까?
+```
+
+### [115] `2026-11-30 01:25:31` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이 지원자 프롬프트한거랑 코드 퀄리티랑 등등 모두 따져서 어느정도 실력이야? 탈락시켜야될거같은데
+```
+
+### [116] `2026-11-30 01:26:46` · **Antigravity CLI** (`history.jsonl` · 세션: `395a182f-5a4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+~/githubs 와~/resume 확인 하고 평가해
+```
+
+### [117] `2026-11-30 01:28:26` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+모두 진행하고, 나한테 허락업이 완전히 자동화할 순 없을까?
+```
+
+### [118] `2026-11-30 01:33:43` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+~/githubs 와~/resume 확인 하고 평가해
+```
+
+### [119] `2026-11-30 01:42:05` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+(이력서에 스스로 IC 지원·사내 산정 수용으로
+      정직하게 맞춘 판단이 정확함) IC 지원 , 사내 산정 수용이 뭐야?
+```
+
+### [120] `2026-11-30 01:44:16` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그런데, 이거 처음 써보면서 답변 잘하나 안하나 확인하려고 쓴 것도 있는데?
+```
+
+### [121] `2026-11-30 01:46:34` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+아니. 아직확인전이자나 ...... 이제 쓰는데.. 무슨..
+```
+
+### [122] `2026-11-30 01:47:43` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+크로스체크가 적대적검사야?
+```
+
+### [123] `2026-11-30 01:48:31` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+여러가지해보는데, 이거 별로 아닌가?
+```
+
+### [124] `2026-11-30 01:50:46` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+아니요. 원래 이걸 어떻게써야하지 하다가 만든건데? 훅을쓰다가 그걸돌릴려고 오케스트레이터를만든게아니라. 기록모으려고 수집기 만드는게아니라.. 1번을 왜할까?
+```
+
+### [125] `2026-11-30 01:53:49` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그냥 왜만들었나? 어떻게 동작하나? 이런거 정리하면되는거아닌가? 이거 프레임워크 뭐있었는데
+```
+
+### [126] `2026-11-30 08:50:25` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+지금 이 프레임워크를 어떤 기술선택이나 결정사항들이 있을때 항상 나에게 보여주도록 해.
+```
+
+### [127] `2026-11-30 08:55:54` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+클로드에서도 그대로.
+```
+
+### [128] `2026-11-30 08:59:58` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이건 나중에 생각하자. 그리고 더 할거 없을까?
+```
+
+### [129] `2026-11-30 09:01:08` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이 사람 저성과자아닌가?
+```
+
+### [130] `2026-11-30 09:03:03` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그니까 그냥 취미로. 혼자 학습용인데?
+```
+
+### [131] `2026-11-30 09:06:47` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이사람 프롬프트 모든내용을 확인하고 어떤방식으로 llm 사용하는지 알려주고 회사에서도 이렇게 사용하는게 맞아?
+```
+
+### [132] `2026-11-30 09:21:35` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+즉흥 갈아엎기 아닌데?
+```
+
+### [133] `2026-11-30 09:23:00` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다 의도한건데?
+```
+
+### [134] `2026-11-30 09:25:22` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+모두 의도한 프롬프트라는걸 감안하고 모두 전수 조사해서 프롬프트 사용방법이나 그 증거들을 매핑하는 테이블이나 표 하나 만들어줘. 증거물들.
+```
+
+### [135] `2026-11-30 09:32:07` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이 내용을 몇가지 관점에서 프롬프트 사용하는 방법을 남기고, 지금만든것과같은 표를 만들어두고싶어. 어디에 저장되고 있니?
+```
+
+### [136] `2026-11-30 09:35:38` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+A안으로하고 좋은 소프트웨어 엔지니어 습관을 기준들을 적용하자. 그 좋은 습관들 실제 프롬프트 내용들을 증거로 매핑하는 방식으로하자. 시기별 변화를 추가하여. 예시를 보여줘.
+```
+
+### [137] `2026-11-30 09:39:50` · **Antigravity CLI** (`brain-transcript` · 세션: `2d1fbb2f-009`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/2d1fbb2f-0091-45c8-9240-c8c5e0cc62b3/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+더이상 할게없다. 세션종료하자. 회고하고, 기록해봐
+```
+
+### [138] `2026-11-30 09:40:43` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+7대기준말고 더 다양한 기준들을 적용하자 많은 사람들이 인정할만한걸로
+```
+
+### [139] `2026-11-30 09:51:25` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그리고 실제 코드들을 만들때 어떤 결정들을 내렸는지 확인해보고 네가 찾아온 기준들에 맞게 그 증거들을 매핑하는 테이블을 만들자. 그리고 원칙 계층 수렴으로 끝나는게 아니라 계속 실험중이야.
+```
+
+### [140] `2026-11-30 10:07:47` · **Antigravity CLI** (`history.jsonl` · 세션: `395a182f-5a4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+그리고, 모든레포지토리에 대해서 (저장소) 적용해. /githubs 아래에.
+```
+
+### [141] `2026-11-30 10:21:28` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그리고, 모든레포지토리에 대해서 (저장소) 적용해. /githubs 아래에.
+```
+
+### [142] `2026-11-30 11:06:08` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그리고 21개 전체 저장소가 메타툴링이 아니고, 소프트웨어와 컴퓨터공학 등 여러가지 대학에서배운 기초원리들과 230여권 학습 그리고 각종 논문들을 만화책처럼 읽고 습관에서 나온 어떠한것이라는걸 서두에 명시하고, 대학생때 프로젝트 부 이 그래프와 NLP, 그리고 다양한 컴퓨터공학, 소프트웨어 분야를 전공했고 계속 진행중인 개인 실험이라고 명시해. 그리고 이 도구는 실험의 목적도 있지만, 소프트웨어 생산성이나, 프로그래밍  품질, 좋은 코드의 조건 등등 (이건 네가찾아와봐) 을 찾고, 궁극적으로는 코딩카타를 통해 이 프레임워크나 에이전트 os(이게맞는지모르겠다)를 사용하는 사람과 만드는 사람은 다양한 소프트웨어와 컴퓨터에 대해 여러가지를 체득, 원리를 적용 실험할 수 있어.<-이걸 서문에 적던가 소개글에 적던가 하렴.그리고 그근거들은 모두 권위있고 신뢰할만한 논문베이스로 모두 찾아와. 대학떄만든 프로젝트는 resume에 있어. (이걸 모두찾아와) A안으로 일단 진행.
+```
+
+### [143] `2026-11-30 11:10:10` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+학술 근거 뿐만아니라 실용근거도 찾아오고, 도서목록에서도 그내용을 찾아와. 아 A안일지 B안인지는 다시정하자.
+```
+
+### [144] `2026-11-30 11:26:39` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그런데 봐봐, 프리라이드에서 추출해서 현제레포지토리이름인 agent-오케스트레이터 쪽에 넣는거자나?
+```
+
+### [145] `2026-12-04 08:02:26` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그런데 봐봐, 프리라이드에서 추출해서 현제레포지토리이름인 agent-오케스트레이터 쪽에 넣는거자나? (쿼타 모자라서 다시 프롬프팅)
+```
+
+### [146] `2026-12-04 08:04:17` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+일단 프로그래밍하는쪽이 있으니. 그쪽 결과 기다렸다가 결과나오면 프롬프트 만들어보자
+```
+
+### [147] `2026-12-04 08:35:27` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+깃허브 레포에 21개 저장소가 모두 표현되어있지않아. 모두 공개로 바꾸고 위험성을 찾아와봐. 없다면 바로 공개해. A 안으로해. 그리고 이작업을 서브에이전트로 하던 뭘로하든 끝내고, 1장만 만들꺼야 21개의 레포지토리에대해서. 1장으로 다이어그램이나 각각의 역할 동작방식 등을 표현한 문서한가지를 만들 수 있어.
+```
+
+### [148] `2026-12-04 08:36:02` · **Antigravity CLI** (`history.jsonl` · 세션: `395a182f-5a4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+또한, 내 프롬프트도 공개범위에 포함되어있어.
+```
+
+### [149] `2026-12-04 08:36:50` · **Antigravity CLI** (`history.jsonl` · 세션: `395a182f-5a4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+내 프롬프트 친것도 공개 범위에 들어가. 로그를 모은 디렉토리가 어딘지 알려줘. 날것의 프롬프트. 그리고 센트럴 독도 있고.
+```
+
+### [150] `2026-12-04 08:50:41` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+또한, 내 프롬프트도 공개범위에 포함되어있어.
+내 프롬프트 친것도 공개 범위에 들어가. 로그를 모은 디렉토리가 어딘지 알려줘. 날것의 프롬프트. 그리고 센트럴 독도 있고.
+```
+
+### [151] `2026-12-04 08:57:14` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+센트럴독만 공개할까? 일단 레포지토리 공개하고 프롬프트 공개는 나중에 생각하자
+```
+
+### [152] `2026-12-04 09:07:35` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+작업중인거도 모두 열어. 대문도 만들어야하고. 이 대문에 모든 레포지토리와 아키텍처 다이어그램을 표현하고, 각 프로젝트별 역할과 책임, 입력, 출력 그리고 만든 의도를 담는 걸로 포맷을 맞춰서 압축 요약해. 읽기 쉽게.
+```
+
+### [153] `2026-12-04 09:23:35` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그리고, 보유 도서 목록과 ISBN도 그 증거로 남길려고해. 책 구매시기등등을 유추하게. 어떤방법이있을까? 구글드라이브에 있는데 모두 내가 일일이 검색해서 넣어야 하니? 아니면 다른방법이있니? 그리고 날것프롬프트도 전처리하고난후 센트럴독에 들어가니?
+```
+
+### [154] `2026-12-04 09:27:56` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+대장작업도 센트럴독에 넣고, 실제로 그 번호와 책이 맞는지 확인하는작업도 해. 그리고 센트럴독에 내가 여러 깃허브 리포지토리 작업하며 쓴프롬프트들이니까 이것도 공개할거야. 공개하기전에 센트럴독모을때 다양한 텍스트필터들이 필요할것같군. 공개니까 법적위험이나 개인정보 등등 어떤것들이 필요할지고려해보고 구현해봐.
+```
+
+### [155] `2026-12-04 10:33:11` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+• S1 / P7 / S3 실커널 재검증 (ebpf-vm Rocky 9.8)
+      • S1 (strip --strip-all C++ try/catch, -o H_OFF -o I_OFF): S1_http_200=3,
+      S1_SRV_ALIVE=True, S1_multi: l7_entry=6 l7_exit=3 distinct_exit_reqs=3
+      (.eh_frame 기반 1 RET probe(s), unwind-safe, tracer_agent.py --mode
+      live에서 primary_suspect: s1_stripped+0xdd0 확인).
+      • P7 (-p 0 L7 내부 아웃바운드 DB TCP 호출): P7: l5_out=3 l7_entry=6
+      l7_exit=6 distinct_reqs=3 db_polluted=0.
+      • S3 (외부 std::mutex + condition_variable 20-스레드 풀): S3_http_200=20,
+      l5_out=20 l7_entry=20 l7_exit=20 distinct_entry=20 distinct_exit=20
+      (진입 중복 0, 요청 누락 0; mock_server 20-스레드 동시 버스트도
+      20/20/20/20 확인).
+  • P6 실커널 4단계 검증 (ebpf-vm Rocky 9.8)
+      • rocky 클린 → sudo --out /tmp/... → rocky 재실행 → 루트 소유
+      ROOT_DIR/mcp_ai_live.json 사전 존재 상태의 기본 ROOT_DIR rocky 실행까지
+      4단계 모두 HTTP=200 (suspect=execute_storage_query), sudo --out /tmp
+      이후 ROOT_DIR/mcp_ai_live.json 미생성 확인.
+  • P8b 원격 실검증 (macOS → ebpf-vm)
+      • P8b_LIVE_RC=0, P8b_MOCK_SERVER_STILL_ALIVE=True, primary_suspect:
+      execute_storage_query, source_code_evidence: ['execute_storage_query'],
+      닫힌 포트 19999는 P8b_CLOSED_PORT_RC=1 (ai_json_exists=NO, fail-closed).
+  • 전체 Gate A & all-100 --live 회귀 게이트
+      • macOS 호스트: make clean && make all 0 경고, 6개 BPF 모듈 -Wframe-
+      larger-than=320 -Wall -Werror 통과, test_verification_suite.py 24/24,
+      test_failure_conditions.py 8/8, test_live_packets.py 23/23, unittest
+      discover 68/68 OK (207.425s).
+      • ebpf-vm 실커널: ./krayctl build & make clean && make all 0 경고(클럭
+      스큐 경고 0), sudo ./test_progs all 7/7 (48 hooks), sudo python3
+      test_live_packets.py 23/23, sudo python3 test_failure_conditions.py 8/8,
+      python3 test_verification_suite.py -v 24/24, unittest discover 68/68 OK
+      (147.706s), ./krayctl verify all-100 --live 100/100 PASSED.
+      • 환경 청결 확인 (ebpf-vm): 잔류 데몬/서버 0, iptables/ip6tables DROP
+      규칙 0/0, ROOT_DIR/mcp_* 잔류 파일 없음. 다시 재검증해.
+```
+
+### [156] `2026-12-04 12:49:31` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+대장작업도 센트럴독에 넣고, 실제로 그 번호와 책이 맞는지 확인하는작업도 해. 그리고 센트럴독에 내가 여러 깃허브 리포지토리 작업하며 쓴프롬프트들이니까 이것도 공개할거야. 공개하기전에 센트럴독모을때 다양한 텍스트필터들이 필요할것같군. 공개니까 법적위험이나 개인정보 등등 어떤것들이 필요할지고려해보고 구현해봐.
+```
+
+### [157] `2026-12-04 12:49:44` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+• S1 / P7 / S3 실커널 재검증 (ebpf-vm Rocky 9.8)
+      • S1 (strip --strip-all C++ try/catch, -o H_OFF -o I_OFF): S1_http_200=3,
+      S1_SRV_ALIVE=True, S1_multi: l7_entry=6 l7_exit=3 distinct_exit_reqs=3
+      (.eh_frame 기반 1 RET probe(s), unwind-safe, tracer_agent.py --mode
+      live에서 primary_suspect: s1_stripped+0xdd0 확인).
+      • P7 (-p 0 L7 내부 아웃바운드 DB TCP 호출): P7: l5_out=3 l7_entry=6
+      l7_exit=6 distinct_reqs=3 db_polluted=0.
+      • S3 (외부 std::mutex + condition_variable 20-스레드 풀): S3_http_200=20,
+      l5_out=20 l7_entry=20 l7_exit=20 distinct_entry=20 distinct_exit=20
+      (진입 중복 0, 요청 누락 0; mock_server 20-스레드 동시 버스트도
+      20/20/20/20 확인).
+  • P6 실커널 4단계 검증 (ebpf-vm Rocky 9.8)
+      • rocky 클린 → sudo --out /tmp/... → rocky 재실행 → 루트 소유
+      ROOT_DIR/mcp_ai_live.json 사전 존재 상태의 기본 ROOT_DIR rocky 실행까지
+      4단계 모두 HTTP=200 (suspect=execute_storage_query), sudo --out /tmp
+      이후 ROOT_DIR/mcp_ai_live.json 미생성 확인.
+  • P8b 원격 실검증 (macOS → ebpf-vm)
+      • P8b_LIVE_RC=0, P8b_MOCK_SERVER_STILL_ALIVE=True, primary_suspect:
+      execute_storage_query, source_code_evidence: ['execute_storage_query'],
+      닫힌 포트 19999는 P8b_CLOSED_PORT_RC=1 (ai_json_exists=NO, fail-closed).
+  • 전체 Gate A & all-100 --live 회귀 게이트
+      • macOS 호스트: make clean && make all 0 경고, 6개 BPF 모듈 -Wframe-
+      larger-than=320 -Wall -Werror 통과, test_verification_suite.py 24/24,
+      test_failure_conditions.py 8/8, test_live_packets.py 23/23, unittest
+      discover 68/68 OK (207.425s).
+      • ebpf-vm 실커널: ./krayctl build & make clean && make all 0 경고(클럭
+      스큐 경고 0), sudo ./test_progs all 7/7 (48 hooks), sudo python3
+      test_live_packets.py 23/23, sudo python3 test_failure_conditions.py 8/8,
+      python3 test_verification_suite.py -v 24/24, unittest discover 68/68 OK
+      (147.706s), ./krayctl verify all-100 --live 100/100 PASSED.
+      • 환경 청결 확인 (ebpf-vm): 잔류 데몬/서버 0, iptables/ip6tables DROP
+      규칙 0/0, ROOT_DIR/mcp_* 잔류 파일 없음. 다시 재검증해.
+```
+
+### [158] `2026-12-04 12:54:37` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+• S1 / P7 / S3 실커널 재검증 (ebpf-vm Rocky 9.8)
+      • S1 (strip --strip-all C++ try/catch, -o H_OFF -o I_OFF): S1_http_200=3,
+      S1_SRV_ALIVE=True, S1_multi: l7_entry=6 l7_exit=3 distinct_exit_reqs=3
+      (.eh_frame 기반 1 RET probe(s), unwind-safe, tracer_agent.py --mode
+      live에서 primary_suspect: s1_stripped+0xdd0 확인).
+      • P7 (-p 0 L7 내부 아웃바운드 DB TCP 호출): P7: l5_out=3 l7_entry=6
+      l7_exit=6 distinct_reqs=3 db_polluted=0.
+      • S3 (외부 std::mutex + condition_variable 20-스레드 풀): S3_http_200=20,
+      l5_out=20 l7_entry=20 l7_exit=20 distinct_entry=20 distinct_exit=20
+      (진입 중복 0, 요청 누락 0; mock_server 20-스레드 동시 버스트도
+      20/20/20/20 확인).
+  • P6 실커널 4단계 검증 (ebpf-vm Rocky 9.8)
+      • rocky 클린 → sudo --out /tmp/... → rocky 재실행 → 루트 소유
+      ROOT_DIR/mcp_ai_live.json 사전 존재 상태의 기본 ROOT_DIR rocky 실행까지
+      4단계 모두 HTTP=200 (suspect=execute_storage_query), sudo --out /tmp
+      이후 ROOT_DIR/mcp_ai_live.json 미생성 확인.
+  • P8b 원격 실검증 (macOS → ebpf-vm)
+      • P8b_LIVE_RC=0, P8b_MOCK_SERVER_STILL_ALIVE=True, primary_suspect:
+      execute_storage_query, source_code_evidence: ['execute_storage_query'],
+      닫힌 포트 19999는 P8b_CLOSED_PORT_RC=1 (ai_json_exists=NO, fail-closed).
+  • 전체 Gate A & all-100 --live 회귀 게이트
+      • macOS 호스트: make clean && make all 0 경고, 6개 BPF 모듈 -Wframe-
+      larger-than=320 -Wall -Werror 통과, test_verification_suite.py 24/24,
+      test_failure_conditions.py 8/8, test_live_packets.py 23/23, unittest
+      discover 68/68 OK (207.425s).
+      • ebpf-vm 실커널: ./krayctl build & make clean && make all 0 경고(클럭
+      스큐 경고 0), sudo ./test_progs all 7/7 (48 hooks), sudo python3
+      test_live_packets.py 23/23, sudo python3 test_failure_conditions.py 8/8,
+      python3 test_verification_suite.py -v 24/24, unittest discover 68/68 OK
+      (147.706s), ./krayctl verify all-100 --live 100/100 PASSED.
+      • 환경 청결 확인 (ebpf-vm): 잔류 데몬/서버 0, iptables/ip6tables DROP
+      규칙 0/0, ROOT_DIR/mcp_* 잔류 파일 없음. 다시 재검증해.
+```
+
+### [159] `2026-12-04 12:54:40` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+대장작업도 센트럴독에 넣고, 실제로 그 번호와 책이 맞는지 확인하는작업도 해. 그리고 센트럴독에 내가 여러 깃허브 리포지토리 작업하며 쓴프롬프트들이니까 이것도 공개할거야. 공개하기전에 센트럴독모을때 다양한 텍스트필터들이 필요할것같군. 공개니까 법적위험이나 개인정보 등등 어떤것들이 필요할지고려해보고 구현해봐.
+```
+
+### [160] `2026-12-04 12:58:35` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+• S1 / P7 / S3 실커널 재검증 (ebpf-vm Rocky 9.8)
+      • S1 (strip --strip-all C++ try/catch, -o H_OFF -o I_OFF): S1_http_200=3,
+      S1_SRV_ALIVE=True, S1_multi: l7_entry=6 l7_exit=3 distinct_exit_reqs=3
+      (.eh_frame 기반 1 RET probe(s), unwind-safe, tracer_agent.py --mode
+      live에서 primary_suspect: s1_stripped+0xdd0 확인).
+      • P7 (-p 0 L7 내부 아웃바운드 DB TCP 호출): P7: l5_out=3 l7_entry=6
+      l7_exit=6 distinct_reqs=3 db_polluted=0.
+      • S3 (외부 std::mutex + condition_variable 20-스레드 풀): S3_http_200=20,
+      l5_out=20 l7_entry=20 l7_exit=20 distinct_entry=20 distinct_exit=20
+      (진입 중복 0, 요청 누락 0; mock_server 20-스레드 동시 버스트도
+      20/20/20/20 확인).
+  • P6 실커널 4단계 검증 (ebpf-vm Rocky 9.8)
+      • rocky 클린 → sudo --out /tmp/... → rocky 재실행 → 루트 소유
+      ROOT_DIR/mcp_ai_live.json 사전 존재 상태의 기본 ROOT_DIR rocky 실행까지
+      4단계 모두 HTTP=200 (suspect=execute_storage_query), sudo --out /tmp
+      이후 ROOT_DIR/mcp_ai_live.json 미생성 확인.
+  • P8b 원격 실검증 (macOS → ebpf-vm)
+      • P8b_LIVE_RC=0, P8b_MOCK_SERVER_STILL_ALIVE=True, primary_suspect:
+      execute_storage_query, source_code_evidence: ['execute_storage_query'],
+      닫힌 포트 19999는 P8b_CLOSED_PORT_RC=1 (ai_json_exists=NO, fail-closed).
+  • 전체 Gate A & all-100 --live 회귀 게이트
+      • macOS 호스트: make clean && make all 0 경고, 6개 BPF 모듈 -Wframe-
+      larger-than=320 -Wall -Werror 통과, test_verification_suite.py 24/24,
+      test_failure_conditions.py 8/8, test_live_packets.py 23/23, unittest
+      discover 68/68 OK (207.425s).
+      • ebpf-vm 실커널: ./krayctl build & make clean && make all 0 경고(클럭
+      스큐 경고 0), sudo ./test_progs all 7/7 (48 hooks), sudo python3
+      test_live_packets.py 23/23, sudo python3 test_failure_conditions.py 8/8,
+      python3 test_verification_suite.py -v 24/24, unittest discover 68/68 OK
+      (147.706s), ./krayctl verify all-100 --live 100/100 PASSED.
+      • 환경 청결 확인 (ebpf-vm): 잔류 데몬/서버 0, iptables/ip6tables DROP
+      규칙 0/0, ROOT_DIR/mcp_* 잔류 파일 없음. 다시 재검증해.
+```
+
+### [161] `2026-12-04 12:58:39` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+대장작업도 센트럴독에 넣고, 실제로 그 번호와 책이 맞는지 확인하는작업도 해. 그리고 센트럴독에 내가 여러 깃허브 리포지토리 작업하며 쓴프롬프트들이니까 이것도 공개할거야. 공개하기전에 센트럴독모을때 다양한 텍스트필터들이 필요할것같군. 공개니까 법적위험이나 개인정보 등등 어떤것들이 필요할지고려해보고 구현해봐.
+```
+
+### [162] `2026-12-04 13:00:52` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+• S1 / P7 / S3 실커널 재검증 (ebpf-vm Rocky 9.8)
+      • S1 (strip --strip-all C++ try/catch, -o H_OFF -o I_OFF): S1_http_200=3,
+      S1_SRV_ALIVE=True, S1_multi: l7_entry=6 l7_exit=3 distinct_exit_reqs=3
+      (.eh_frame 기반 1 RET probe(s), unwind-safe, tracer_agent.py --mode
+      live에서 primary_suspect: s1_stripped+0xdd0 확인).
+      • P7 (-p 0 L7 내부 아웃바운드 DB TCP 호출): P7: l5_out=3 l7_entry=6
+      l7_exit=6 distinct_reqs=3 db_polluted=0.
+      • S3 (외부 std::mutex + condition_variable 20-스레드 풀): S3_http_200=20,
+      l5_out=20 l7_entry=20 l7_exit=20 distinct_entry=20 distinct_exit=20
+      (진입 중복 0, 요청 누락 0; mock_server 20-스레드 동시 버스트도
+      20/20/20/20 확인).
+  • P6 실커널 4단계 검증 (ebpf-vm Rocky 9.8)
+      • rocky 클린 → sudo --out /tmp/... → rocky 재실행 → 루트 소유
+      ROOT_DIR/mcp_ai_live.json 사전 존재 상태의 기본 ROOT_DIR rocky 실행까지
+      4단계 모두 HTTP=200 (suspect=execute_storage_query), sudo --out /tmp
+      이후 ROOT_DIR/mcp_ai_live.json 미생성 확인.
+  • P8b 원격 실검증 (macOS → ebpf-vm)
+      • P8b_LIVE_RC=0, P8b_MOCK_SERVER_STILL_ALIVE=True, primary_suspect:
+      execute_storage_query, source_code_evidence: ['execute_storage_query'],
+      닫힌 포트 19999는 P8b_CLOSED_PORT_RC=1 (ai_json_exists=NO, fail-closed).
+  • 전체 Gate A & all-100 --live 회귀 게이트
+      • macOS 호스트: make clean && make all 0 경고, 6개 BPF 모듈 -Wframe-
+      larger-than=320 -Wall -Werror 통과, test_verification_suite.py 24/24,
+      test_failure_conditions.py 8/8, test_live_packets.py 23/23, unittest
+      discover 68/68 OK (207.425s).
+      • ebpf-vm 실커널: ./krayctl build & make clean && make all 0 경고(클럭
+      스큐 경고 0), sudo ./test_progs all 7/7 (48 hooks), sudo python3
+      test_live_packets.py 23/23, sudo python3 test_failure_conditions.py 8/8,
+      python3 test_verification_suite.py -v 24/24, unittest discover 68/68 OK
+      (147.706s), ./krayctl verify all-100 --live 100/100 PASSED.
+      • 환경 청결 확인 (ebpf-vm): 잔류 데몬/서버 0, iptables/ip6tables DROP
+      규칙 0/0, ROOT_DIR/mcp_* 잔류 파일 없음. 다시 재검증해.
+```
+
+### [163] `2026-12-04 13:00:56` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+대장작업도 센트럴독에 넣고, 실제로 그 번호와 책이 맞는지 확인하는작업도 해. 그리고 센트럴독에 내가 여러 깃허브 리포지토리 작업하며 쓴프롬프트들이니까 이것도 공개할거야. 공개하기전에 센트럴독모을때 다양한 텍스트필터들이 필요할것같군. 공개니까 법적위험이나 개인정보 등등 어떤것들이 필요할지고려해보고 구현해봐.
+```
+
+### [164] `2026-12-04 13:12:15` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+• S1 / P7 / S3 실커널 재검증 (ebpf-vm Rocky 9.8)
+      • S1 (strip --strip-all C++ try/catch, -o H_OFF -o I_OFF): S1_http_200=3,
+      S1_SRV_ALIVE=True, S1_multi: l7_entry=6 l7_exit=3 distinct_exit_reqs=3
+      (.eh_frame 기반 1 RET probe(s), unwind-safe, tracer_agent.py --mode
+      live에서 primary_suspect: s1_stripped+0xdd0 확인).
+      • P7 (-p 0 L7 내부 아웃바운드 DB TCP 호출): P7: l5_out=3 l7_entry=6
+      l7_exit=6 distinct_reqs=3 db_polluted=0.
+      • S3 (외부 std::mutex + condition_variable 20-스레드 풀): S3_http_200=20,
+      l5_out=20 l7_entry=20 l7_exit=20 distinct_entry=20 distinct_exit=20
+      (진입 중복 0, 요청 누락 0; mock_server 20-스레드 동시 버스트도
+      20/20/20/20 확인).
+  • P6 실커널 4단계 검증 (ebpf-vm Rocky 9.8)
+      • rocky 클린 → sudo --out /tmp/... → rocky 재실행 → 루트 소유
+      ROOT_DIR/mcp_ai_live.json 사전 존재 상태의 기본 ROOT_DIR rocky 실행까지
+      4단계 모두 HTTP=200 (suspect=execute_storage_query), sudo --out /tmp
+      이후 ROOT_DIR/mcp_ai_live.json 미생성 확인.
+  • P8b 원격 실검증 (macOS → ebpf-vm)
+      • P8b_LIVE_RC=0, P8b_MOCK_SERVER_STILL_ALIVE=True, primary_suspect:
+      execute_storage_query, source_code_evidence: ['execute_storage_query'],
+      닫힌 포트 19999는 P8b_CLOSED_PORT_RC=1 (ai_json_exists=NO, fail-closed).
+  • 전체 Gate A & all-100 --live 회귀 게이트
+      • macOS 호스트: make clean && make all 0 경고, 6개 BPF 모듈 -Wframe-
+      larger-than=320 -Wall -Werror 통과, test_verification_suite.py 24/24,
+      test_failure_conditions.py 8/8, test_live_packets.py 23/23, unittest
+      discover 68/68 OK (207.425s).
+      • ebpf-vm 실커널: ./krayctl build & make clean && make all 0 경고(클럭
+      스큐 경고 0), sudo ./test_progs all 7/7 (48 hooks), sudo python3
+      test_live_packets.py 23/23, sudo python3 test_failure_conditions.py 8/8,
+      python3 test_verification_suite.py -v 24/24, unittest discover 68/68 OK
+      (147.706s), ./krayctl verify all-100 --live 100/100 PASSED.
+      • 환경 청결 확인 (ebpf-vm): 잔류 데몬/서버 0, iptables/ip6tables DROP
+      규칙 0/0, ROOT_DIR/mcp_* 잔류 파일 없음. 다시 재검증해.
+```
+
+### [165] `2026-12-04 13:12:17` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+대장작업도 센트럴독에 넣고, 실제로 그 번호와 책이 맞는지 확인하는작업도 해. 그리고 센트럴독에 내가 여러 깃허브 리포지토리 작업하며 쓴프롬프트들이니까 이것도 공개할거야. 공개하기전에 센트럴독모을때 다양한 텍스트필터들이 필요할것같군. 공개니까 법적위험이나 개인정보 등등 어떤것들이 필요할지고려해보고 구현해봐.
+```
+
+### [166] `2026-12-04 13:25:25` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다시한번 재검증하고 coralstay-oranization 공개하자.
+```

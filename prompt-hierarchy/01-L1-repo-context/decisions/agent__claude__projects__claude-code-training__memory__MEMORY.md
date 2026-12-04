@@ -1,0 +1,5 @@
+- [Claude Code curriculum project](project_claude_code_curriculum.md) — multi-session Java/Spring/Gradle curriculum in ~/claude-code-training, resume via PROGRESS.md
+- [Gradle over Maven](feedback_build_tool_gradle.md) — user wants Gradle, not Maven, for Spring projects here
+- [Local Spring docs](reference_spring_docs_local.md) — sparse-checked-out Spring Boot/Framework docs in references/, prefer over web search
+- [User drives CC features](feedback_user_drives_features.md) — user types/invokes Claude Code feature moments themselves; Claude coaches, doesn't do it for them
+- [Spring doc citations in code](feedback_spring_doc_citations.md) — comment every Spring decision with the exact doc file/section it came from

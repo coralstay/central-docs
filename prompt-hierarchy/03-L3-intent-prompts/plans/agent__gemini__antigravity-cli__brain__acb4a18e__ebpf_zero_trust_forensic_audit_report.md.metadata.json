@@ -1,0 +1,5 @@
+{
+  "summary": "eBPF-WireToCode-Tracer 제로트러스트(Zero-Trust) 소스코드 및 Rocky Linux 9.8 (ebpf-vm) 실커널 전수 포렌식 감사 보고서. 자체 테스트 스위트가 가리고 있던 라이브 크래시(ZeroDivisionError), 심볼 오진(libcrypto_mock.so+0x538), 100개 라이브 시나리오 중 11개 실패, 5대 커널 eBPF 텔레메트리 오염 버그, 3중 빌드 Split-Brain 및 죽은 CLI/MCP 경로를 실증 로그와 정확한 코드 라인 링크로 규명함.",
+  "updatedAt": "2026-11-12T03:31:13.543098Z",
+  "userFacing": true
+}
