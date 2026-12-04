@@ -1,11 +1,19 @@
 # 🔎 `coralstay-software-factory/coding-agent-git-commit-tool` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-04 13:51:24`
+- **추출 일시**: `2026-12-04 15:30:02`
 - **저장소 경로**: `~/githubs/coralstay-software-factory/components/coding-agent-git-commit-tool`
-- **총 커밋 수**: **28건**
+- **총 커밋 수**: **36건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `a7996d4` | `2026-12-04 15:28` | `-` (E) | coralstay | Merge pull request #3 from coralstay/task/GF-152 | GF-152: 주석 4절 적용 + .claude/** lint 제외, GF-150 To Do |
+| `7e0c434` | `2026-12-04 15:27` | `ai-claude-code` (G) | coralstay | chore(backlog): GF-152 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `a725491` | `2026-12-04 15:27` | `ai-claude-code` (G) | coralstay | chore(backlog): GF-150 AC #3 해결 기록(GF-152) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `515fb50` | `2026-12-04 15:27` | `ai-claude-code` (G) | coralstay | chore(backlog): GF-152 AC · DoD 체크, 검증 기록 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `bfbb969` | `2026-12-04 15:27` | `ai-claude-code` (G) | coralstay | docs(GF-152): 소스 2 · 테스트 23 에 [왜] [동작] [확인] [한계] 4절, .claude/** 를 lint 제외 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `3cc6b7d` | `2026-12-04 15:23` | `ai-claude-code` (G) | coralstay | chore(backlog): GF-152 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `2a17322` | `2026-12-04 15:23` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신(GF-152) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `6f8b404` | `2026-12-04 15:22` | `human` (G) | coralstay | Plan-Approved: GF-152 |  |
 | `e388eac` | `2026-12-04 13:45` | `human` (G) | coralstay | Plan-Approved: GF-152 |  |
 | `8c795a6` | `2026-12-04 13:44` | `ai-claude-code` (G) | coralstay | chore(backlog): GF-152 에 source-header README · decision-1 연결 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `45a27bf` | `2026-12-04 13:44` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-22 → GF-152 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

@@ -1,7 +1,7 @@
 # 💬 `toy-project/react-next-spring-postgresql-terraform-aws` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-04 13:51:24`
-- **총 프롬프트 수**: **169건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-04 15:30:02`
+- **총 프롬프트 수**: **172건** (Append-only 영구 보존)
 
 ---
 
@@ -1187,4 +1187,25 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+### [170] `2026-12-04 14:04:48` · **Claude Code** (`project-transcript` · 세션: `3e85207d-c87`)
+- **원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl) (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+
+```text
+왜 직접해야해?
+```
+
+### [171] `2026-12-04 14:05:49` · **Claude Code** (`project-transcript` · 세션: `3e85207d-c87`)
+- **원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl) (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+
+```text
+드래프트 모두 확인시켜줘. 그리고 한번에 커밋으로할거야. 드래프트 모두 보여주고 확인되었다고 입력하면 한번에 커밋
+```
+
+### [172] `2026-12-04 14:06:48` · **Claude Code** (`project-transcript` · 세션: `3e85207d-c87`)
+- **원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl) (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+
+```text
+확인.
 ```

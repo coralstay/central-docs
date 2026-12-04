@@ -1,7 +1,7 @@
 # 💬 `freeride/handcrafted-python` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-04 13:51:24`
-- **총 프롬프트 수**: **259건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-04 15:30:02`
+- **총 프롬프트 수**: **265건** (Append-only 영구 보존)
 
 ---
 
@@ -1912,4 +1912,47 @@ B안이 좋을거고. 디렉토리구조는 명령어 만든걸로 잡아져서 
 
 ```text
 인증 완료.
+```
+
+### [260] `2026-12-04 15:09:23` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+그리고 경영 경제 용어들, 그리고 건축법 관련 있는지도 확인해. 세법 , 회계, 행정, 흔히들말하는 문과 8대 전문직 시험에 관련된 모든 법령들 가져와. 단, 변호사는 제외. 또한, 호텔 관광법관련하여 그에 수반하는 법령들 예를들어 시설관리, 경영, F&B, 부대시설, 등 과 관련한 참고할만한 타인도 수긍할만한 데펙토들을 네가 찾아서 가져오고 실내건축기사와 건축기사 제반 내용들도 모두 가져와. 중복된거도있을거야. 또한. 이작업은 doctree 의 도서 매핑관련해서 트리가 새로 생성될거야. 그 파일 또한 수정하고 일치하는지 여부를 확인해야해. 또한, 도서와 관련된 오픈소스들을 모두 다운로드하고, 배포된 버전으로 관리할거야. 이건 데이터 인제스쳔단계니까 기술 도서와 관련한 모든 오픈소스들과 공식문서들을 도서와 함께 구성할꺼야. 위 두 작업은 나누어서 작업하되, 나에게 질의가 필요한 것은 지금세션에 이어주고 아닌 것들은 서브에이전트로 돌려도 좋아.
+```
+
+### [261] `2026-12-04 15:09:27` · **Antigravity CLI** (`history.jsonl` · 세션: `d7d7085d-236`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+6대 도서트리가 뭔지모르겠어. 도서를 나누는기준은 doctree 내에 나누어둔 그래프야.
+```
+
+### [262] `2026-12-04 15:10:35` · **Antigravity CLI** (`history.jsonl` · 세션: `d7d7085d-236`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+보험계리도 넣어.
+```
+
+### [263] `2026-12-04 15:18:08` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+6대 도서트리가 뭔지모르겠어. 도서를 나누는기준은 doctree 내에 나누어둔 그래프야.
+보험계리도 넣어.
+```
+
+### [264] `2026-12-04 15:19:45` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+카테고리 트리 야믈과 일치여부를 항상 사용하게 강제하는방법은 없을까? 이걸 툴 콜링이라고하지?
+```
+
+### [265] `2026-12-04 15:21:53` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+일단 지금은 멈춰. 이걸 지금 프롬프트 세션에서 적용하거나 툴콜링이되었다 라고 출력했으면좋겠어 항상.
 ```

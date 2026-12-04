@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 3e85207d-c87c-4c4d-9eab-60db48cfb6f9
-  modified: 2026-12-04T01:29:04.681Z
+  modified: 2026-12-04T05:02:59.536Z
 ---
 
 **재개 트리거:** "다음 할 일", "어디까지 했니", "이어서 해" → 이 메모를 읽고 `backlog task list --plain`·`git log --oneline -10`·`git status`로 사실 재확인 후 재개. 방침은 [[run-all-todos-local-first]] (2026-11-17 유저 재확인: "모두 이어가고, 배포는 제일 마지막").
@@ -24,7 +24,7 @@ metadata:
 
 **진행:** TASK-69 Done(11-21), TASK-68 Done(11-26), TASK-70 Done(11-30, task/TASK-70 3da8a8d — task/TASK-36 에서 갈라져 TASK-36 1단계 5f19701 포함). TASK-36 In Progress: 1단계 커밋됨, 2단계(AC#9·#10)는 stash 에 보관. 모두 로컬 브랜치, push·병합은 유저 몫. 2026-11-29 TASK-68 code-unchanged 검사를 0257997→d922b28 고정 구간으로 고침(99d5192).
 
-**2026-12-04 갱신:** TASK-36 Done(80d4a45). DRAFT-24·25 커밋됨. stash@{0}=DRAFT-26~31 — 맥 잠금으로 서명 거절돼 멈춤, draft 마다 단독 커밋 이어서. 그다음은 유저가 draft 검토·승인 + Plan-Approved 서명해야 진행(TASK-37 포함). 맥 잠금이 반복되면 커밋 서명(git commit.gpgsign, Secretive)도 실패한다.
+**2026-12-04 갱신:** TASK-36 Done(80d4a45). DRAFT-24~31 모두 단독 커밋(ee8a973, 브랜치 task/TASK-36, 작업 트리 깨끗, stash 없음). 그다음은 유저가 draft 검토·승인 + Plan-Approved 서명해야 진행(TASK-37 포함). 맥 잠금이 반복되면 커밋 서명(git commit.gpgsign, Secretive)도 실패한다.
 
 **2026-11-30 끝 상태(이전 기록):** 맥 잠금 화면이면 Secretive 가 서명을 거절(agent refused operation) → VM·커밋 불가. 브랜치 task/TASK-36(49272e3). stash@{0}=TASK-36 독립 리뷰 반영 6건(맥 테스트 녹색, VM 안 k8s_test 미실행) → pop → `./scripts/vm.sh run 'bash scripts/test/k8s_test.sh'` → 커밋 → AC#10 의 "/ 는 프론트" 를 TASK-37 AC 로 옮기고(노트에 사유) Done. stash@{1}=DRAFT-24~31(테스트 피라미드 7장 + Q001 4절) — 스크립트로 한꺼번에 만들어 draft 단독 커밋 훅을 거치지 않았으니 draft 마다 단독 커밋. 개요 문서: https://claude.ai/artifact/6cMtAkat9GAXqceWsrW9EG (4절 [왜][동작][확인][한계] 틀 — 유저가 말한 "왜·어떻게 프레임워크" 는 source-header 4절, Golden Circle 아님). 도구·저장소 선택은 4절로 기록(유저 지시). 새 카드 착수는 유저 Plan-Approved 서명 필요(AFK 중 불가).
 

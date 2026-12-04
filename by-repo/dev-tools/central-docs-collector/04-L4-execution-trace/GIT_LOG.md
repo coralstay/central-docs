@@ -1,11 +1,13 @@
 # 🔎 `dev-tools/central-docs-collector` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-04 13:51:24`
+- **추출 일시**: `2026-12-04 15:30:02`
 - **저장소 경로**: `~/githubs/dev-tools/central-docs-collector`
-- **총 커밋 수**: **12건**
+- **총 커밋 수**: **14건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `667c97f` | `2026-12-04 14:21` | `ai-antigravity` (G) | coralstay | docs: remove residual local file:// host URI in README |  |
+| `96892ae` | `2026-12-04 13:51` | `ai-antigravity` (G) | coralstay | feat: add MAC/VM-UUID redaction, root README/LICENSE generation, and scanner-safe test fixtures |  |
 | `017c90c` | `2026-12-04 13:21` | `ai-antigravity` (G) | coralstay | feat: 공개 대비 다계층 민감정보·법적위험 정화 필터 및 234권 도서 대장 연동 |  |
 | `27a91ca` | `2026-11-30 01:56` | `ai-antigravity` (G) | coralstay | feat: launchd 자가 설치·상태관리, --git-push 추가 및 ruff 린트 0건 해소 |  |
 | `10bb395` | `2026-11-29 20:37` | `ai-antigravity` (G) | coralstay | feat: prompt-hierarchy/ L0~L4 전 기록 실물 배치 및 references/ 저작권 준수 원칙 적용 |  |

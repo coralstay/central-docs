@@ -1,11 +1,13 @@
 # 🔎 `toy-project/react-next-spring-postgresql-terraform-aws` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-04 13:51:24`
+- **추출 일시**: `2026-12-04 15:30:02`
 - **저장소 경로**: `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`
-- **총 커밋 수**: **45건**
+- **총 커밋 수**: **47건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `ee8a973` | `2026-12-04 14:02` | `ai-claude-code` (G) | coralstay | chore: DRAFT-31 [품질] source-header Q001 4절 적용 draft | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `e7157cd` | `2026-12-04 13:52` | `ai-claude-code` (G) | coralstay | chore: DRAFT-30 [테스트] 비기능 — 부하(k6)·DAST(ZAP)·배포 후 자동 확인 draft | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `457986d` | `2026-12-04 13:41` | `ai-claude-code` (G) | coralstay | chore: DRAFT-29 [테스트] 빌드·이미지·플랫폼 실측 테스트 draft | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `69d8959` | `2026-12-04 13:00` | `ai-claude-code` (G) | coralstay | chore: DRAFT-28 [테스트] E2E 확대 — 사용자 여정·여러 브라우저·k3s 대상 draft | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `0aed785` | `2026-12-04 10:53` | `ai-claude-code` (G) | coralstay | chore: DRAFT-27 [테스트] 프론트 단위·자동 접근성(axe)·변이 테스트 draft | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

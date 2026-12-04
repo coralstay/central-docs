@@ -1,11 +1,16 @@
 # 🔎 `upkeep` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-04 13:51:24`
+- **추출 일시**: `2026-12-04 15:30:02`
 - **저장소 경로**: `~/githubs/upkeep`
-- **총 커밋 수**: **104건**
+- **총 커밋 수**: **109건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `766b389` | `2026-12-04 15:29` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-10 에 source-header README · decision-1 연결 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `dff9453` | `2026-12-04 15:29` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-20 → TASK-10 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `fbd9e08` | `2026-12-04 15:29` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `6a0d377` | `2026-12-04 15:29` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-20 계획 · AC · DoD 채움 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `e2c030c` | `2026-12-04 15:29` | `ai-claude-code` (G) | coralstay | chore(backlog): 주석 4절 적용 초안(DRAFT-20) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `1394dd0` | `2026-11-29 20:25` | `-` (E) | coralstay | Merge pull request #5 from coralstay/chore/draft-19 |  |
 | `7404821` | `2026-11-29 18:47` | `ai-claude-code` (G) | coralstay | chore(backlog): Antigravity 규칙에 sh/py 경계 초안(DRAFT-19) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `1d2e780` | `2026-11-29 09:10` | `-` (E) | coralstay | Merge pull request #4 from coralstay/task/TASK-9 | TASK-9: Antigravity 전역 규칙 — 저장소별 담당 |
