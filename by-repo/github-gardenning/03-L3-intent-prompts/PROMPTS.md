@@ -1,7 +1,7 @@
 # 💬 `github-gardenning` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-04 15:30:02`
-- **총 프롬프트 수**: **169건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-04 18:36:59`
+- **총 프롬프트 수**: **171건** (Append-only 영구 보존)
 
 ---
 
@@ -1472,4 +1472,18 @@ A안으로하고 좋은 소프트웨어 엔지니어 습관을 기준들을 적�
 
 ```text
 그리고 코드 소유권 개념에 대해 다시 정하자. 코드 소유권은 다른 에이전트라고하더라도 수정을 할 수 있음을 의미하지. 타인의 코드를 수정 할 수 있어. 여기에 대해서 데펙토 찾아봐. 글로벌 스탠다드 기준으로.
+```
+
+### [170] `2026-12-04 15:33:02` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+그리고 코드 소유권 개념에 대해 다시 정하자. 코드 소유권은 다른 에이전트라고하더라도 수정을 할 수 있음을 의미하지. 타인의 코드를 수정 할 수 있어. 여기에 대해서 데펙토 찾아봐. 글로벌 스탠다드 기준으로.
+```
+
+### [171] `2026-12-04 15:37:46` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+내 A 안으로 바꾸세요.
 ```

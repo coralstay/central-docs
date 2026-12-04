@@ -1,11 +1,16 @@
 # 🔎 `troubleshooting` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-04 15:30:02`
+- **추출 일시**: `2026-12-04 18:36:59`
 - **저장소 경로**: `~/githubs/troubleshooting`
-- **총 커밋 수**: **20건**
+- **총 커밋 수**: **25건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `cd344f4` | `2026-12-04 15:39` | `human` (G) | coralstay | Plan-Approved: TASK-2 |  |
+| `33b4bd4` | `2026-12-04 15:39` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-2 → TASK-2 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `8dcd0b1` | `2026-12-04 15:38` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `f5336ee` | `2026-12-04 15:38` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-2 계획 · AC · DoD 채움 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `4e2ffaa` | `2026-12-04 15:38` | `ai-claude-code` (G) | coralstay | chore(backlog): 주석 4절 적용 초안(DRAFT-2) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `394c427` | `2026-11-29 20:24` | `-` (E) | coralstay | Merge pull request #2 from coralstay/chore/draft-1 |  |
 | `f2a7874` | `2026-11-29 17:59` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-1 계획 · AC · DoD 채움 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `dbca077` | `2026-11-29 17:58` | `ai-claude-code` (G) | coralstay | chore(backlog): troubleshooting-1 미게시 표기 초안(DRAFT-1) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

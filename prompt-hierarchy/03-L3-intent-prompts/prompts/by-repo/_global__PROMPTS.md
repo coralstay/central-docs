@@ -1,7 +1,7 @@
 # 💬 `_global` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-04 15:30:02`
-- **총 프롬프트 수**: **2,098건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-04 18:36:59`
+- **총 프롬프트 수**: **2,108건** (Append-only 영구 보존)
 
 ---
 
@@ -21187,7 +21187,14 @@ career 디렉토리, cp 방식으로 바탕화면에 하나 만들어줘. 그리
 [관련_기관] 공식 홈페이지가서 O2O 직무 JD 확인하고 1:1로 매핑해.
 ```
 
-### [2089] `2026-12-04 14:08:44` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2089] `2026-12-04 14:02:03` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
+
+```text
+[관련_기관] 공식 홈페이지가서 O2O 직무 JD 확인하고 1:1로 매핑해.
+```
+
+### [2090] `2026-12-04 14:08:44` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
@@ -21195,35 +21202,50 @@ career 디렉토리, cp 방식으로 바탕화면에 하나 만들어줘. 그리
 [관련_기관] 공식 홈페이지가서 O2O 직무 JD 확인하고 1:1로 매핑해.
 ```
 
-### [2090] `2026-12-04 14:10:51` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2091] `2026-12-04 14:08:44` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+이력서 아젠다는 실내건축이나 O2O 정보비대칭 문제 문구 적어놓은거 이거 무관심이지 않을까? 질문으로 하고. 그러고 지원동기는 이전의 경험과 배경으로 엮어서 만들고. 이거 1 장으로 만들어. 2장 까지 봐준다. 최대한 압축해서 오해없이 전달할 수 있도록 해.
+[관련_기관] 공식 홈페이지가서 O2O 직무 JD 확인하고 1:1로 매핑해.
+```
+
+### [2092] `2026-12-04 14:10:51` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 학부 성적표와 수업들은걸 토대로, 공군 장애 상황과 수업을 듣는 방식의 변화, 그리고 우수 성적받은 과목들내용도 넣어. 그리고 컴퓨테이셔널 싱킹이란단어도 넣고. 역순이지만 이 궤적을 그리는 문체를 사용하라는것 부분부분 보지말고. 1장에.
 ```
 
-### [2091] `2026-12-04 14:25:23` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2093] `2026-12-04 14:25:23` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 학부 성적표와 수업들은걸 토대로, 공군 장애 상황과 수업을 듣는 방식의 변화, 그리고 우수 성적받은 과목들내용도 넣어. 그리고 컴퓨테이셔널 싱킹이란단어도 넣고. 역순이지만 이 궤적을 그리는 문체를 사용하라는것 부분부분 보지말고. 1장에.
 ```
 
-### [2092] `2026-12-04 14:27:35` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2094] `2026-12-04 14:27:35` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 프로덕트 + 현장 작동 정책·운영 프로세스 설계, 와 그 o2o 리드 쓰는 프레임워크 문제정의, 뭐 무슨단계 만들어놓은거 찾아와봐. 그리고 이 프레임워크로 이력서를 만들어. [관련_기관] o2o pm jd 다시 확인하고. 실제로 매핑되는지도 확인해서 1장으로만들어. 필요하면 도식이나 그림들도 표현하는것도 좋아. 타임라인 한 줄 만들어도 되고.
 ```
 
-### [2093] `2026-12-04 14:56:07` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2095] `2026-12-04 14:27:35` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
+
+```text
+프로덕트 + 현장 작동 정책·운영 프로세스 설계, 와 그 o2o 리드 쓰는 프레임워크 문제정의, 뭐 무슨단계 만들어놓은거 찾아와봐. 그리고 이 프레임워크로 이력서를 만들어. [관련_기관] o2o pm jd 다시 확인하고. 실제로 매핑되는지도 확인해서 1장으로만들어. 필요하면 도식이나 그림들도 표현하는것도 좋아. 타임라인 한 줄 만들어도 되고.
+```
+
+### [2096] `2026-12-04 14:56:07` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 문단 구성에 프레임워크를 적용하라는 것. 읽기불편하게느껴진다면 2장도 좋아.
 ```
 
-### [2094] `2026-12-04 14:56:11` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2097] `2026-12-04 14:56:11` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
@@ -21231,30 +21253,80 @@ career 디렉토리, cp 방식으로 바탕화면에 하나 만들어줘. 그리
 문단 구성에 프레임워크를 적용하라는 것. 읽기불편하게느껴진다면 2장도 좋아.
 ```
 
-### [2095] `2026-12-04 15:03:03` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2098] `2026-12-04 14:56:11` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+프로덕트 + 현장 작동 정책·운영 프로세스 설계, 와 그 o2o 리드 쓰는 프레임워크 문제정의, 뭐 무슨단계 만들어놓은거 찾아와봐. 그리고 이 프레임워크로 이력서를 만들어. [관련_기관] o2o pm jd 다시 확인하고. 실제로 매핑되는지도 확인해서 1장으로만들어. 필요하면 도식이나 그림들도 표현하는것도 좋아. 타임라인 한 줄 만들어도 되고.
+문단 구성에 프레임워크를 적용하라는 것. 읽기불편하게느껴진다면 2장도 좋아.
+```
+
+### [2099] `2026-12-04 15:03:03` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 네가 찾은 문구들 찾아와서 레쥬메 종류 중에 [관련_기관]으로 만들어놓고 작업해. 지금만든 레쥬메도 [관련_기관] 카테고리에 묶어
 ```
 
-### [2096] `2026-12-04 15:12:49` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2100] `2026-12-04 15:03:03` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
+
+```text
+네가 찾은 문구들 찾아와서 레쥬메 종류 중에 [관련_기관]으로 만들어놓고 작업해. 지금만든 레쥬메도 [관련_기관] 카테고리에 묶어
+```
+
+### [2101] `2026-12-04 15:12:49` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 네가 찾은 문구들 찾아와서 레쥬메 종류 중에 [관련_기관]으로 만들어놓고 작업해. 지금만든 레쥬메도 [관련_기관] 카테고리에 묶어
 ```
 
-### [2097] `2026-12-04 15:13:45` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2102] `2026-12-04 15:12:49` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+네가 찾은 문구들 찾아와서 레쥬메 종류 중에 [관련_기관]으로 만들어놓고 작업해. 지금만든 레쥬메도 [관련_기관] 카테고리에 묶어
+```
+
+### [2103] `2026-12-04 15:13:45` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 컴퓨테이셔널 싱킹 이라고해서 그 수업을 들어야 생기는게 아니야. 넌 지금 오해하고있어. 발단은 공군사관학교 서버개발과 운영당시 맞았던 장애를 통해 수업을 들으며 수업듣는 목적이 컴퓨테이셔널 씽킹 사고를 기르기 위한 훈련이였다는게 더 중요해.
 ```
 
-### [2098] `2026-12-04 15:28:03` · **Claude Code** (`history.jsonl` · 세션: `69deb7c6-da2`)
+### [2104] `2026-12-04 15:28:03` · **Claude Code** (`history.jsonl` · 세션: `69deb7c6-da2`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl) (`~/githubs`)
 
 ```text
 ! gh pr merge 3 -R coralstay/coding-agent-git-commit-tool --merge
+```
+
+### [2105] `2026-12-04 15:30:25` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+컴퓨테이셔널 싱킹 이라고해서 그 수업을 들어야 생기는게 아니야. 넌 지금 오해하고있어. 발단은 공군사관학교 서버개발과 운영당시 맞았던 장애를 통해 수업을 들으며 수업듣는 목적이 컴퓨테이셔널 씽킹 사고를 기르기 위한 훈련이였다는게 더 중요해.
+```
+
+### [2106] `2026-12-04 15:32:09` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
+
+```text
+그리고, A 이상학점 가져오고 이걸 엮어서 설명하는 한문단.정도? 한문장이여도 좋아.
+```
+
+### [2107] `2026-12-04 15:36:40` · **Claude Code** (`history.jsonl` · 세션: `69deb7c6-da2`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl) (`~/githubs`)
+
+```text
+! gh pr merge 6 -R coralstay/upkeep --merge
+```
+
+### [2108] `2026-12-04 15:37:24` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+그리고, A 이상학점 가져오고 이걸 엮어서 설명하는 한문단.정도? 한문장이여도 좋아.
 ```

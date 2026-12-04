@@ -7,7 +7,7 @@
 - **컨텍스트 배치 원칙**: 컨텍스트 최상단(System Prompt)에 배치해 초두 편향(Primacy)을 활용하고, 변경 시 반드시 사람 승인 후 버전 관리한다 (Chip Huyen Ch.5; Liu et al. 2023).
 - **표준 저장 경로**: `~/.gemini/config/rules/`, `~/.claude/CLAUDE.md`, `~/.claude/settings.json`, `<repo>/policy/*.rego`, `.github/workflows/`
 - **문헌 근거**: Wallace et al. (2024, arXiv:2404.13208) Privileged System Tier; Chip Huyen (2025, Ch.5) System Prompt & Instruction Hierarchy
-- **배치된 실물 파일 목록**: [`LAYER_INDEX.md`](./LAYER_INDEX.md) (49개)
+- **배치된 실물 파일 목록**: [`LAYER_INDEX.md`](./LAYER_INDEX.md) (51개)
 
 ---
 

@@ -4,8 +4,9 @@
 
 **Reference-Driven Engineering Kata Workbench · Deterministic ACI Harness · Systems Observability**
 
-[![Repositories](https://img.shields.io/badge/repositories-21%20Public-181717?logo=github&logoColor=white)](https://github.com/coralstay?tab=repositories)
-[![Library](https://img.shields.io/badge/references-234%20Books%20%26%20Papers%20%2B%2048%20OSS%20Bundles-0969DA)](https://github.com/coralstay/doctree)
+[![Repositories](https://img.shields.io/badge/repositories-23%20Public%20%2B%2018%20Archive-181717?logo=github&logoColor=white)](https://github.com/coralstay?tab=repositories)
+[![CentralDocs](https://img.shields.io/badge/central--docs-4%2C770%20Prompts%20%C2%B7%20234%20ISBN%20Ledger-6E56CF)](https://github.com/coralstay/central-docs)
+[![Library](https://img.shields.io/badge/references-234%20Books%20%26%20Papers%20%2B%2048%20OSS%20Bundles-0969DA)](https://github.com/coralstay/central-docs/blob/main/references/verified-library-catalog.md)
 [![Platform](https://img.shields.io/badge/platform-macOS%20arm64%20%C2%B7%20Linux%20eBPF-000000?logo=apple&logoColor=white)](https://github.com/coralstay/dev-toolchain)
 [![Stack](https://img.shields.io/badge/stack-C%2FC%2B%2B17%20%C2%B7%20Java%2025%20%C2%B7%20Python%203.12%20%C2%B7%20SQL%20%C2%B7%20TLA%2B%20%C2%B7%20POSIX%20sh-2EA44F)](https://github.com/coralstay/dev-toolchain)
 
@@ -13,9 +14,9 @@
 
 ---
 
-## 소개: 왜 이 21개 저장소를 만들고 실험하는가
+## 소개: 왜 이 23개 저장소를 만들고 실험하는가
 
-이 워크스페이스의 21개 저장소는 유행하는 AI 메타툴링(도구를 위한 도구)이 아닙니다.  
+이 워크스페이스의 23개 공개 저장소(실행 워크스페이스 `21개` + 중앙 지식·프롬프트·서재 대장 아카이브 **[central-docs](https://github.com/coralstay/central-docs)** + 아키텍처·프롬프트 역공학 분석 **[github-gardenning](https://github.com/coralstay/github-gardenning)**, 및 구 이력 보존 조직 **[coralstay-archive](https://github.com/coralstay-archive)** `18개`)는 유행하는 AI 메타툴링(도구를 위한 도구)이 아닙니다.  
 **대학에서 전공한 컴퓨터공학·소프트웨어학 기초 원리**(학부 시절 수행한 그래프 신경망 `GCN` 텍스트 분류와 자연어 처리 `STT 발화 의도 분석`·형태소 분석 프로젝트를 비롯해 시스템분석및설계, 운영체제, 시스템프로그래밍, 자료구조·알고리즘, 데이터베이스, 객체지향, 이산·공학수학)와 **230여 권(`234건`: 16개 분야 단행본 `222권` + 상시 참조 논문 `12편` + 설계 인용 논문 `69편+`)의 원서·학술 논문 및 `48종` 오픈소스 코드를 만화책처럼 읽는 습관**에서 출발한 **현재진행형 개인 공학 실험실**입니다.
 
 - **탐구 질문**: *무엇이 실질적인 소프트웨어 생산성을 만들고, 프로그래밍 품질과 ‘좋은 코드의 조건’(경계 은닉, 낮은 결합·높은 응집, 검증 가능한 불변식, 거짓 통과 없는 테스트)을 결정하는가?*
@@ -24,7 +25,7 @@
 
 ---
 
-## 전체 아키텍처 다이어그램 (21개 저장소 직렬·순환 구조)
+## 전체 아키텍처 다이어그램 (23개 저장소 직렬·순환 구조)
 
 ```mermaid
 flowchart TD
@@ -57,23 +58,27 @@ flowchart TD
         R13 --> R14 & R15 & R16
     end
 
-    subgraph L3["[계층 3] 실환경 타겟 검증 · 커널/소켓 원천 실측 · 전수 아카이브 환류 (4개 저장소)"]
+    subgraph L3["[계층 3] 실환경 타겟 검증 · 커널/소켓 원천 실측 · 전수 아카이브 환류 (6개 저장소)"]
         R18["18. react-next-spring-postgresql-terraform-aws<br/>풀스택 · Rocky VM · Spot $30 IaC 타겟"]
         R19["19. ebpf-wire-to-code-tracer<br/>L2~L7 eBPF 프로토타입 · 실커널 교차검증"]
         R20["20. troubleshooting<br/>SOCK_STREAM short read 재현 · C 재조립"]
-        R21["21. central-docs-collector<br/>4대 AI 프롬프트·결정·커밋 L0~L4 영구 수집"]
+        R21["21. central-docs-collector<br/>4대 AI 프롬프트·결정·커밋 다계층 정화 수집기"]
+        R22["22. central-docs<br/>4,770 프롬프트 · 234권 서지 검증 공개 원장"]
+        R23["23. github-gardenning<br/>아키텍처 지도 · 의도적 프롬프트 역공학 분석"]
+        R21 --> R22
+        R22 --> R23
     end
 
     L0 -->|"고정 런타임 · @oss 번들 · 서명키 공급"| L1 & L2 & L3
     L1 -->|"검증된 스니펫 · PITFALLS · Q-1 판정기준 주입"| L2
     L2 -->|"격리 실행 · 39종 훅 · 헤더/커밋 규율 적용"| L3
     R18 & R19 & R20 -->|"실행 로그 · 실패 패턴 · ADR 생성"| R21
-    R21 -->|"오류 군집화 분석 및 규칙·카타 환류"| L1 & L2
+    R22 & R23 -->|"오류 군집화 분석 및 규칙·카타 환류"| L1 & L2
 ```
 
 ---
 
-## 21개 프로젝트 요약 명세 (의도 · 역할과 책임 · 입력 · 출력)
+## 23개 프로젝트 요약 명세 (의도 · 역할과 책임 · 입력 · 출력)
 
 ### [계층 0] 기반 런타임 · 신원 보안 · 대문 (`3개`)
 
@@ -113,16 +118,20 @@ flowchart TD
 
 ---
 
-### [계층 3] 실환경 타겟 검증 · 커널/소켓 원천 실측 · 전수 아카이브 환류 (`4개`)
+### [계층 3] 실환경 타겟 검증 · 커널/소켓 원천 실측 · 전수 아카이브 환류 (`6개`)
 
 | 저장소 | 만든 의도 | 역할과 책임 | 입력 (`In`) | 출력 (`Out`) |
 | :--- | :--- | :--- | :--- | :--- |
 | **18**<br>[react-next-spring-postgresql-terraform-aws](https://github.com/coralstay/react-next-spring-postgresql-terraform-aws) | 상·하류에서 만든 경계 방어·테스트·비용 가드 규칙이 실제 풀스택 웹·인프라 코드에서 작동하는지 실증하기 위해 제작 | Next.js 16 · Spring Boot 4(Java 25) · PostgreSQL 18(`SQLState` 분리·비풀링 마이그레이션) · Rocky VM `k3s` · 월 `$30` Spot 비용 하드 게이트 통합 검증 *(실배포 전 검증 단계)* | HTTP/OAuth 요청, DB 트랜잭션, Terraform·VM 설정 | E2E/경계면 검증된 풀스택 베이스라인 및 하니스 실전 마찰 데이터 |
 | **19**<br>[ebpf-wire-to-code-tracer](https://github.com/coralstay/ebpf-wire-to-code-tracer) | NIC 패킷부터 소켓·스케줄러·유저 코드까지의 지연을 추적하고, 에이전트의 ‘시뮬레이터 가짜 통과’를 실커널로 검증하기 위해 제작 | L2~L7 6계층 eBPF 프로토타입(`krayctl`) 구현 및 Rocky Linux 실커널 대조 감사 *(본체 수동 검수 초기 단계 — 시뮬레이터 무음 폴백·오프셋 오보고 적발 실험장)* | 커널·RFC 명세, `progs/*.bpf.c` 이벤트, 실커널 네트워크 트래픽 | 계층별 지연 추적 데이터 및 시뮬레이터 vs 실커널 괴리 감사 리포트 |
 | **20**<br>[troubleshooting](https://github.com/coralstay/troubleshooting) | ‘동시성 문제일 것’이라는 피상적 추측을 배격하고 업스트림 원전 코드 독해와 재현 실험으로 근본 원인을 규명하기 위해 제작 | 장애별 원인 분석서와 결정론적 재현·수정 POC 보관 (사례 #1: OpenSSH·Secretive 원전 대조로 `SOCK_STREAM` 4B `short read` 결함 `0/5 -> 5/5` 완벽 재현 및 C 프레임 재조립 실증) | 장애 현상, 업스트림 C/Swift 원문, 분할 바이트 스트림(`secretive_repro.py`) | 100% 재현 스크립트, C 재조립 릴레이(`framing_demo.c`), 근본 원인 보고서 |
-| **21**<br>[central-docs-collector](https://github.com/coralstay/central-docs-collector) | 30일 뒤 휘발되는 AI 세션 로그와 흩어진 설계 결정을 유실 없이 모아 상·하류 규칙 개선의 원천 데이터로 환류시키기 위해 제작 | 4대 AI 도구(`Claude`·`Antigravity`·`Codex`·`Cursor`) 프롬프트 Append-only 병합, 시크릿 차단, 단조 증가 감사, `L0~L4` 5계층 분류 및 `launchd` 주기 스냅샷 (`central-docs`) | 워크스페이스 문서·ADR 및 로컬 AI 세션 로그(읽기 전용) | 로컬 중앙 지식 베이스(`~/central-docs`, 비공개 운영) 및 의사결정 계보 인덱스 |
+| **21**<br>[central-docs-collector](https://github.com/coralstay/central-docs-collector) | 30일 뒤 휘발되는 AI 세션 로그와 흩어진 설계 결정을 유실·민감정보 노출 없이 모아 상·하류 규칙 개선의 원천 데이터로 환류시키기 위해 제작 | 4대 AI 도구(`Claude`·`Antigravity`·`Codex`·`Cursor`) 프롬프트 Append-only 병합, 다계층 개인정보·시크릿·저작권 정화 필터, `L0~L4` 5계층 분류 및 `launchd` 스냅샷 (`central-docs`) | 워크스페이스 문서·ADR, 로컬 AI 세션 로그(읽기 전용), 비공개 정화 사전 | 정화 완료된 공개 중앙 지식 베이스([`central-docs`](https://github.com/coralstay/central-docs)) 및 감사 리포트 |
+| **22**<br>[central-docs](https://github.com/coralstay/central-docs) | 전 저장소를 만들며 작성한 실제 프롬프트 코퍼스와 아키텍처 의사결정, 보유 도서·논문 234건의 실물 서지 근거를 투명하게 검증·보존하기 위해 제작 | `1,838`개 설계·결정·규칙 자산(`L0~L4`), `4,770`건 정화 프롬프트 원장, `234`건 보유 서재 `ISBN-13`(체크섬 100%·판권 OCR 25권)·`DOI`·`arXiv` 시계열 대장 통합 공개 | `central-docs-collector` 정화 파이프라인 산출물 및 서지 검증 대장 | 저장소별 `by-repo/`, 계층별 `prompt-hierarchy/`, [`verified-library-catalog.md`](https://github.com/coralstay/central-docs/blob/main/references/verified-library-catalog.md) |
+| **23**<br>[github-gardenning](https://github.com/coralstay/github-gardenning) | 4,700+ 프롬프트와 21개 코드베이스를 역추적해 어떤 공학적 의도와 피드백 루프가 실제 설계 결정으로 이어졌는지 정리하기 위해 제작 | 전체 워크스페이스 트리 맵(`maps/00~06`), 도메인별 의도적 프롬프트 기법 및 코드 결정 매핑(`prompt-methods/01~09`), 프로필 대문 설계 원본 보관 | 전 저장소 코드베이스·커밋·프롬프트 코퍼스 및 서지 메타데이터 | 9편의 프롬프트 공학·코드 결정 검증 보고서 및 워크스페이스 종합 지도 |
 
-> **보조 확장 트랙**: [`freeride/layout.yaml`](https://github.com/coralstay/freeride/blob/main/layout.yaml)에는 위 21개 독립 Git 저장소 외에 도메인 확장용 로컬 스캐폴딩 폴더 7종(`handcrafted-ts`, `math`, `real-estate`, `architecture`, `business`, `learning`, `research`)이 함께 정의되어 있습니다.
+> **보조 확장 트랙 및 과거 이력 보관 조직**:
+> - [`freeride/layout.yaml`](https://github.com/coralstay/freeride/blob/main/layout.yaml)에는 독립 Git 저장소 외에 도메인 확장용 로컬 스캐폴딩 폴더 7종(`handcrafted-ts`, `math`, `real-estate`, `architecture`, `business`, `learning`, `research`)이 정의되어 있습니다.
+> - 재초기화 이전의 초기 실험 커밋·PR·이슈 원형(18개 저장소)은 읽기 전용 보관 조직 **[coralstay-archive](https://github.com/coralstay-archive)** 에 전부 공개(`Public · Archived`)되어 있습니다.
 
 ---
 

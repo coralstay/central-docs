@@ -1,7 +1,7 @@
 # 💬 `freeride/handcrafted-python` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-04 15:30:02`
-- **총 프롬프트 수**: **265건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-04 18:36:59`
+- **총 프롬프트 수**: **267건** (Append-only 영구 보존)
 
 ---
 
@@ -1955,4 +1955,18 @@ B안이 좋을거고. 디렉토리구조는 명령어 만든걸로 잡아져서 
 
 ```text
 일단 지금은 멈춰. 이걸 지금 프롬프트 세션에서 적용하거나 툴콜링이되었다 라고 출력했으면좋겠어 항상.
+```
+
+### [266] `2026-12-04 15:36:08` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+왜 MCP 툴콜링이야? 다른방법은없어?
+```
+
+### [267] `2026-12-04 15:38:37` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+아뇨 가장단순한걸로 런커맨드로하자.
 ```

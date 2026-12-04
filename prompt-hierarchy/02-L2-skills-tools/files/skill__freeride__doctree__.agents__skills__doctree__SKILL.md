@@ -34,15 +34,18 @@ doctree scaffold handcrafted <트랙_경로> --reset
 doctree scaffold handcrafted <트랙_경로> --reset --apply [--lang python]
 ```
 
-### B. 트랙 무결성 · 6대 도서 트리 검증 · 자가진단 (`audit`)
+### B. 트랙 무결성 · `category_tree.yaml` 분류 그래프 정합성 검증 · 자가진단 (`audit`)
 ```bash
+# 해시 캐시 기반 고속(0.2초) category_tree.yaml 분류 그래프 일치 검증 및 툴콜링 배너 출력
+doctree audit --tree --fast --strict
+
 # 특정 트랙(들)의 .doctree-track.yaml · 스캐폴드 · IR 구문 · 로컬 PDF 위험 태그(/JavaScript 등) 통합 검증
 doctree audit <트랙_경로...> --track --strict
 
-# 워크스페이스 전체 234권 스냅샷 ⟷ 15개 트랙의 6대 도서 트리·1단계 평탄(NFC) 구조 전수 검증
+# 워크스페이스 전체 스냅샷 ⟷ 15개 트랙의 category_tree.yaml 분류 그래프·1단계 평탄(NFC)·원시 바이트 전수 검증
 doctree audit --tree --track --strict
 
-# 도서 트리 검증기 자체가 6대 결함을 모두 포착하는지 샌드박스 결함 주입 자가진단(7/7 시나리오)
+# 분류 그래프 검증기 자체가 고의 결함을 모두 포착하는지 샌드박스 결함 주입 자가진단(7/7 시나리오)
 doctree audit --self-check
 ```
 

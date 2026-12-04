@@ -233,7 +233,7 @@ digraph BTreeIndex {
   │   ├── content_taxonomy/{category_classifier,duplicate_and_naming_linter,practice_kata_builder,snippet_registry}.py
   │   ├── pdf_threat_audit/{pdf_byte_inspector,pdf_page_ingestor,threat_intel_client}.py
   │   ├── pipeline/{book_structurer,ocr_pdf.swift,section_ir,two_stage_vlm,verify_rules,vision_ocr,vlm_prompts}.py
-  │   └── doctree_cli/{command_dispatcher,terminal_tree_renderer}.py   (18개 CLI 서브커맨드: pull --missing/organize --flatten/audit --tree --self-check/scaffold --reset 포함)
+  │   └── doctree_cli/{command_dispatcher,mcp_stdio_server,terminal_tree_renderer}.py   (18개 CLI 서브커맨드 + Stdio MCP 서버·라이프사이클 훅)
   │
   ├── tests/                         : src/doctree/ 와 1:1 동일한 6개 도메인 디렉토리·파일 구조의 오프라인 단위·통합·E2E 테스트
   │   ├── runtime_env/{test_workspace_settings,test_layout_profile_store,test_project_scaffolder,test_project_resetter,test_track_manifest,test_boundary_errors}.py
@@ -241,7 +241,7 @@ digraph BTreeIndex {
   │   ├── content_taxonomy/{test_category_classifier,test_duplicate_and_naming_linter,test_practice_kata_builder,test_snippet_registry}.py
   │   ├── pdf_threat_audit/{test_pdf_byte_inspector,test_pdf_page_ingestor,test_threat_intel_client}.py
   │   ├── pipeline/{test_book_structurer,test_section_ir,test_two_stage_vlm,test_verify_rules,test_vision_ocr,test_vlm_prompts}.py
-  │   └── doctree_cli/{test_command_dispatcher,test_terminal_tree_renderer}.py
+  │   └── doctree_cli/{test_command_dispatcher,test_mcp_stdio_server,test_terminal_tree_renderer}.py
   │
   └── snapshots/
       ├── YYYY-MM-DD.json            : 구글 드라이브 전체 PDF 목록 스냅샷 (ID, 이름, SHA-256, 용량, 경로)

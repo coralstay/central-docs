@@ -1,8 +1,8 @@
 # 📑 `00-L0-system-policy` 전 저장소 통합 자산 인덱스
 
-- **갱신 일시**: `2026-12-04 15:30:19`
+- **갱신 일시**: `2026-12-04 18:37:50`
 - **규약 및 템플릿**: [`LAYER_SPEC.md`](./LAYER_SPEC.md)
-- **배치된 실물 파일**: **49개**
+- **배치된 실물 파일**: **51개**
 
 ## 📂 레이어 배치 실물 파일 상세 목록
 
@@ -29,8 +29,10 @@
 | `freeride/doctree` | `ops-config` | [`freeride/doctree/.env.example`](file:///Users/coralstay/githubs/freeride/doctree/.env.example) | [`files/ops-sec__freeride__doctree__.env.example`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/ops-sec__freeride__doctree__.env.example) | 2026-10-28 00:31 |
 | `freeride/doctree` | `ops-config` | [`freeride/doctree/.tool-versions`](file:///Users/coralstay/githubs/freeride/doctree/.tool-versions) | [`files/ops-sec__freeride__doctree__.tool-versions`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/ops-sec__freeride__doctree__.tool-versions) | 2026-10-29 21:20 |
 | `global-antigravity` | `antigravity-config` | [`~/.gemini/config/config.json`](file:///Users/coralstay/.gemini/config/config.json) | [`files/agent__gemini__config__config.json`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__config.json) | 2026-10-22 19:35 |
+| `global-antigravity` | `antigravity-config` | [`~/.gemini/config/hooks.json`](file:///Users/coralstay/.gemini/config/hooks.json) | [`files/agent__gemini__config__hooks.json`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__hooks.json) | 2026-12-04 15:31 |
+| `global-antigravity` | `antigravity-config` | [`~/.gemini/config/mcp_config.json`](file:///Users/coralstay/.gemini/config/mcp_config.json) | [`files/agent__gemini__config__mcp_config.json`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__mcp_config.json) | 2026-12-04 15:31 |
 | `global-antigravity` | `antigravity-global-rule` | [`~/.gemini/config/rules/coralstay-repo-ownership.md`](file:///Users/coralstay/.gemini/config/rules/coralstay-repo-ownership.md) | [`files/agent__gemini__config__rules__coralstay-repo-ownership.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__rules__coralstay-repo-ownership.md) | 2026-11-26 18:24 |
-| `global-antigravity` | `antigravity-global-rule` | [`~/.gemini/config/rules/freeride-doctree.md`](file:///Users/coralstay/.gemini/config/rules/freeride-doctree.md) | [`files/agent__gemini__config__rules__freeride-doctree.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__rules__freeride-doctree.md) | 2026-12-04 09:30 |
+| `global-antigravity` | `antigravity-global-rule` | [`~/.gemini/config/rules/freeride-doctree.md`](file:///Users/coralstay/.gemini/config/rules/freeride-doctree.md) | [`files/agent__gemini__config__rules__freeride-doctree.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__rules__freeride-doctree.md) | 2026-12-04 15:31 |
 | `global-antigravity` | `antigravity-global-rule` | [`~/.gemini/config/rules/technical-decision-framework.md`](file:///Users/coralstay/.gemini/config/rules/technical-decision-framework.md) | [`files/agent__gemini__config__rules__technical-decision-framework.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__rules__technical-decision-framework.md) | 2026-11-30 08:52 |
 | `global-antigravity-cli` | `antigravity-settings` | [`~/.gemini/antigravity-cli/settings.json`](file:///Users/coralstay/.gemini/antigravity-cli/settings.json) | [`files/agent__gemini__antigravity-cli__settings.json`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__antigravity-cli__settings.json) | 2026-11-26 17:18 |
 | `global-claude` | `global-claude-config` | [`~/.claude/settings.json`](file:///Users/coralstay/.claude/settings.json) | [`files/agent__claude__settings.json`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__claude__settings.json) | 2026-11-21 13:19 |

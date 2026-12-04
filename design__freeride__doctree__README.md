@@ -176,7 +176,7 @@ doctree/
 │   │   ├── drive_pdf_fetcher.py                         # Google Drive API v3(about.get, files.list) 연동 및 DrivePdfRecord 생성
 │   │   ├── snapshot_diff_tracker.py                     # KST 자정 기준 스냅샷 원자적 저장 및 5종 변경(Changes) 비교기
 │   │   ├── workspace_sync_engine.py                     # 로컬 contents/ 고속 해시 스캔, 3-Way 정합성 대조(sync) 및 청크 스트리밍 가져오기(pull) (Step 1)
-│   │   └── workspace_tree_auditor.py                    # 55개 세부분야-15개 트랙 매핑 기반 미배치 일괄 배치(pull --missing), 6대 도서 트리 검증(audit --tree) 및 결함 주입 자가진단(--self-check)
+│   │   └── workspace_tree_auditor.py                    # category_tree.yaml 분류 그래프 기반 미배치 일괄 배치(pull --missing), 정합성 검증(audit --tree) 및 결함 주입 자가진단(--self-check)
 │   ├── content_taxonomy/                                # [도메인 3] 고정 카테고리 분류 체계 검증, 중복·파일명 린터, 실습 빌더 및 스니펫 레지스트리
 │   │   ├── category_classifier.py                       # 중복 키 방지 YAML 파서(_UniqueKeySafeLoader) 및 파일 ID 분류기
 │   │   ├── duplicate_and_naming_linter.py               # SHA-256 완전 중복·동명 이종 파일·확장자/접두어/공백 점검 순수 함수
@@ -194,8 +194,9 @@ doctree/
 │   │   ├── verify_rules.py                              # 전사 품질 게이트(코드 구문, 수식 LaTeX, 표 구조, 앵커 읽기 순서, 반복 루프) 검증기
 │   │   ├── section_ir.py                                # 통합 섹션형 .txt IR 파서·검증기 및 레거시 .py 데이터 모듈 마이그레이터
 │   │   └── book_structurer.py                           # 정제된 페이지 마크다운을 장·절 단위 섹션 IR로 병합·구조화하는 빌더
-│   └── doctree_cli/                                     # [도메인 6] CLI 명령 디스패처(18개 서브커맨드) 및 Rich 터미널 렌더러
+│   └── doctree_cli/                                     # [도메인 6] CLI 명령 디스패처(18개 서브커맨드), Stdio MCP 서버/훅 및 Rich 터미널 렌더러
 │       ├── command_dispatcher.py                        # argparse 서브커맨드(help/auth/status/classify/update/audit/layout/sync/pull/organize/ocr/vlm/validate/migrate/scaffold/parse/practice/snippet)
+│       ├── mcp_stdio_server.py                          # category_tree.yaml 분류 그래프 상시 검증용 Stdio MCP 서버 및 Antigravity 라이프사이클 훅(PreInvocation/Stop)
 │       └── terminal_tree_renderer.py                    # 고정 분류 트리 포매터 및 드라이브 스토리지 대시보드 렌더러
 │
 └── tests/                                               # src/doctree/ 와 1:1 대칭되는 테스트 모듈 + 선언형 명세(.feature/.yaml)
@@ -212,7 +213,7 @@ doctree/
     │   ├── test_drive_pdf_fetcher.py                    # OAuth/서비스 계정 인증, 폴더 트리 해석, 슬래시 파일명, 카세트 통합 검증
     │   ├── test_snapshot_diff_tracker.py                # 스냅샷 원자적 저장, 동일 일자 덮어쓰기, 5종 Diff 및 변경 여부 검증
     │   ├── test_workspace_sync_engine.py                # 고속 로컬 해시 캐시, 3-Way 비교(sync) 및 청크 스트리밍 다운로드(pull) 검증 (Step 1)
-    │   └── test_workspace_tree_auditor.py               # 55개 세부분야-15개 트랙 매핑·pull --missing·6대 도서 트리 감사·자가진단 검증
+    │   └── test_workspace_tree_auditor.py               # category_tree.yaml 분류 그래프 매핑·pull --missing·정합성 감사·자가진단 검증
     ├── content_taxonomy/
     │   ├── test_category_classifier.py                  # 스키마 경계값, 중복 키/ID 차단, 엄격/비엄격 분류 검증
     │   ├── test_duplicate_and_naming_linter.py          # 5종 WarningKind 정렬, 정규화, 입력 변경 여부 검증
@@ -234,6 +235,7 @@ doctree/
         ├── doctree_workflows.feature                    # [선언형 명세] pytest-bdd 한글 Gherkin 실행 가능한 워크플로 시나리오 5종
         ├── cli_golden_transcripts.yaml                  # [선언형 명세] 실제 .venv/bin/doctree 바이너리 E2E 골든 트랜스크립트 14종
         ├── test_command_dispatcher.py                   # 전 CLI 서브커맨드 단위·통합·BDD·서브프로세스 E2E 검증
+        ├── test_mcp_stdio_server.py                     # Stdio MCP 서버(doctree_verify_category_tree) 및 Antigravity 훅(PreInvocation/Stop) 검증
         └── test_terminal_tree_renderer.py               # 터미널 분류 트리 및 계정 대시보드 렌더링 검증
 ```
 
@@ -556,8 +558,8 @@ doctree update --snapshots-dir DIR                         # 지정한 디렉터
 doctree classify                                           # 최신 로컬 스냅샷으로 오프라인 분류 트리·미분류 검토 출력 (Drive 미호출)
 doctree classify --snapshot snapshots/2026-10-27.json --strict
 doctree audit                                              # 드라이브 스냅샷(SHA-256) + 로컬 전체 contents/*.pdf 보안·무결성 점검
-doctree audit --strict [--track] [--tree] [PATHS...]       # 해시·위험 태그·손상·트랙 매니페스트/IR 및 6대 도서 트리 구조 위반 발견 시 실패
-doctree audit --self-check                                 # 격리 샌드박스에 6대 고의 결함을 주입해 도서 트리 검증기 자가진단 실행
+doctree audit --strict [--track] [--tree [--fast]] [PATHS...] # 해시·위험 태그·손상·트랙 매니페스트/IR 및 category_tree.yaml 분류 그래프 위반 발견 시 실패
+doctree audit --self-check                                 # 격리 샌드박스에 고의 결함을 주입해 분류 그래프 검증기 자가진단 실행
 doctree layout get [PROFILE] [FIELD] [--format yaml|json|lines] # 프로젝트 레이아웃 프로필 전체 또는 특정 프로필·필드 조회
 doctree layout set <PROFILE> <FIELD> <VALUES...>           # 레이아웃 프로필의 스칼라/목록 필드를 새 값으로 원자적 갱신
 doctree layout add <PROFILE> <FIELD> <ITEMS...>            # 레이아웃 프로필 목록 필드(directories, required_files 등)에 항목 추가

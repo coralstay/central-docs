@@ -1,7 +1,7 @@
 # 💬 `upkeep` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-04 15:30:02`
-- **총 프롬프트 수**: **25건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-04 18:36:59`
+- **총 프롬프트 수**: **27건** (Append-only 영구 보존)
 
 ---
 
@@ -696,4 +696,18 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+### [26] `2026-12-04 15:30:47` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/upkeep`)
+
+```text
+커밋함.
+```
+
+### [27] `2026-12-04 15:36:40` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/upkeep`)
+
+```text
+<bash-input> gh pr merge 6 -R coralstay/upkeep --merge</bash-input>
 ```

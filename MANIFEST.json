@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T15:30:40.466095+09:00",
+  "generated_at": "2026-12-04T18:38:46.686747+09:00",
   "workspace_root": "~/githubs",
   "target_dir": "~/central-docs",
-  "total_count": 1838,
+  "total_count": 1843,
   "decision_digest_count": 411,
-  "extracted_prompt_count": 4801,
-  "preserved_prompt_count": 100,
-  "git_commit_count": 883,
+  "extracted_prompt_count": 4817,
+  "preserved_prompt_count": 106,
+  "git_commit_count": 779,
   "redaction_stats": {
-    "LOCAL_HOST_USER": 15493,
+    "LOCAL_HOST_USER": 15508,
     "PII_EMAIL": 101,
     "PII_CERT_NO": 15,
     "PRIVATE_IPV4": 24,
@@ -24,23 +24,21 @@
     "TARGET_OR_PAST_ORG": 77
   },
   "counts_by_category": {
-    "decision": 972,
+    "decision": 975,
     "prompt": 58,
-    "agent": 266,
+    "agent": 268,
     "skill": 169,
     "design": 302,
     "ops-sec": 71
   },
   "counts_by_hierarchy": {
-    "L0-system-policy": 49,
+    "L0-system-policy": 51,
     "L1-repo-context": 620,
     "L2-skills-tools": 169,
-    "L3-intent-prompts": 924,
+    "L3-intent-prompts": 927,
     "L4-execution-trace": 76
   },
-  "audit_warnings": [
-    "미분류 문서 파일 1건 발견 (확인 필요)"
-  ],
+  "audit_warnings": [],
   "items": [
     {
       "category": "decision",
@@ -327,6 +325,20 @@
       "subcategory": "backlog-task",
       "project": "coralstay-software-factory",
       "origin_scope": "workspace",
+      "source_path": "~/githubs/coralstay-software-factory/backlog/tasks/task-25 - 주석-4절-적용-design-build-diagrams.py-에-왜-동작-확인-한계-실행-권한755-반영.md",
+      "display_rel_path": "coralstay-software-factory/backlog/tasks/task-25 - 주석-4절-적용-design-build-diagrams.py-에-왜-동작-확인-한계-실행-권한755-반영.md",
+      "flat_filename": "decision__coralstay-software-factory__backlog__tasks__task-25_-_주석-4절-적용-design-build-diagrams.py-에-왜-동작-확인-한계-실행-권한755-반영.md",
+      "extension": ".md",
+      "size_bytes": 2527,
+      "modified_at": "2026-12-04 15:39",
+      "sha256": "2ddb826a0fc4ac4a",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
+      "subcategory": "backlog-task",
+      "project": "coralstay-software-factory",
+      "origin_scope": "workspace",
       "source_path": "~/githubs/coralstay-software-factory/backlog/tasks/task-5 - 설계서를-제안서·요구사항-명세서·아키텍처-설계서·구현-계획서·구현-결과-보고서-5문서-체계로-재편.md",
       "display_rel_path": "coralstay-software-factory/backlog/tasks/task-5 - 설계서를-제안서·요구사항-명세서·아키텍처-설계서·구현-계획서·구현-결과-보고서-5문서-체계로-재편.md",
       "flat_filename": "decision__coralstay-software-factory__backlog__tasks__task-5_-_설계서를-제안서·요구사항-명세서·아키텍처-설계서·구현-계획서·구현-결과-보고서-5문서-체계로-재편.md",
@@ -401,9 +413,9 @@
       "display_rel_path": "coralstay-software-factory/backlog/work-order.md",
       "flat_filename": "decision__coralstay-software-factory__backlog__work-order.md",
       "extension": ".md",
-      "size_bytes": 944,
-      "modified_at": "2026-11-18 10:17",
-      "sha256": "78cba97fa4ba3bb5",
+      "size_bytes": 755,
+      "modified_at": "2026-12-04 15:38",
+      "sha256": "495a887fa86a9361",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -4658,7 +4670,7 @@
       "flat_filename": "decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__tasks__gf-150_-_source-header-적용-coralstay-software-factory-components-coding-agent-git-commit-tool.md",
       "extension": ".md",
       "size_bytes": 5575,
-      "modified_at": "2026-12-04 15:27",
+      "modified_at": "2026-12-04 15:28",
       "sha256": "9737e795ddfbfa72",
       "hierarchy_layer": "L3-intent-prompts"
     },
@@ -4686,7 +4698,7 @@
       "flat_filename": "decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__tasks__gf-152_-_주석-4절-적용-소스-·-테스트-25개-파일에-왜-동작-확인-한계-.claude-를-lint-대상에서-제외.md",
       "extension": ".md",
       "size_bytes": 5253,
-      "modified_at": "2026-12-04 15:27",
+      "modified_at": "2026-12-04 15:28",
       "sha256": "df7e83a0f33216cc",
       "hierarchy_layer": "L3-intent-prompts"
     },
@@ -5960,7 +5972,7 @@
       "flat_filename": "decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__work-order.md",
       "extension": ".md",
       "size_bytes": 1249,
-      "modified_at": "2026-12-04 15:23",
+      "modified_at": "2026-12-04 15:28",
       "sha256": "21da7003e7857b83",
       "hierarchy_layer": "L3-intent-prompts"
     },
@@ -11658,7 +11670,7 @@
       "flat_filename": "decision__claude__hooks-logs__bounty-board.json",
       "extension": ".json",
       "size_bytes": 206177,
-      "modified_at": "2026-12-04 15:24",
+      "modified_at": "2026-12-04 15:33",
       "sha256": "2872a270e55de7fc",
       "hierarchy_layer": "L4-execution-trace"
     },
@@ -11685,9 +11697,9 @@
       "display_rel_path": "~/.claude/hooks-logs/dead-rules-audit.jsonl",
       "flat_filename": "decision__claude__hooks-logs__dead-rules-audit.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 656320,
-      "modified_at": "2026-12-04 15:24",
-      "sha256": "370798cfeae41aa8",
+      "size_bytes": 656727,
+      "modified_at": "2026-12-04 15:33",
+      "sha256": "91420b8e5fcacb3b",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -11699,9 +11711,9 @@
       "display_rel_path": "~/.claude/hooks-logs/nerf-receipts.jsonl",
       "flat_filename": "decision__claude__hooks-logs__nerf-receipts.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 9664696,
-      "modified_at": "2026-12-04 15:27",
-      "sha256": "1111ad767a494ee6",
+      "size_bytes": 9680446,
+      "modified_at": "2026-12-04 15:39",
+      "sha256": "853a2afa4ed1e42c",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -11756,8 +11768,8 @@
       "flat_filename": "decision__EXTRACTED__CODEX_MEMORIES_GOALS.md",
       "extension": ".md",
       "size_bytes": 389,
-      "modified_at": "2026-12-04 15:28",
-      "sha256": "ede71405edcc9813",
+      "modified_at": "2026-12-04 18:34",
+      "sha256": "d499e7bda1b8326c",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -13218,6 +13230,20 @@
     },
     {
       "category": "decision",
+      "subcategory": "backlog-task",
+      "project": "troubleshooting",
+      "origin_scope": "workspace",
+      "source_path": "~/githubs/troubleshooting/backlog/tasks/task-2 - 주석-4절-적용-troubleshooting-1-재현-코드-2개에-왜-동작-확인-한계-source-header-decision-1.md",
+      "display_rel_path": "troubleshooting/backlog/tasks/task-2 - 주석-4절-적용-troubleshooting-1-재현-코드-2개에-왜-동작-확인-한계-source-header-decision-1.md",
+      "flat_filename": "decision__troubleshooting__backlog__tasks__task-2_-_주석-4절-적용-troubleshooting-1-재현-코드-2개에-왜-동작-확인-한계-source-header-decision-1.md",
+      "extension": ".md",
+      "size_bytes": 2197,
+      "modified_at": "2026-12-04 15:38",
+      "sha256": "90115b3f4dee201e",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
       "subcategory": "backlog-index",
       "project": "troubleshooting",
       "origin_scope": "workspace",
@@ -13225,9 +13251,9 @@
       "display_rel_path": "troubleshooting/backlog/work-order.md",
       "flat_filename": "decision__troubleshooting__backlog__work-order.md",
       "extension": ".md",
-      "size_bytes": 547,
-      "modified_at": "2026-11-06 21:01",
-      "sha256": "a397bfe60b27ee4d",
+      "size_bytes": 458,
+      "modified_at": "2026-12-04 15:38",
+      "sha256": "83a6420349adeeb3",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13529,6 +13555,20 @@
       "subcategory": "backlog-task",
       "project": "upkeep",
       "origin_scope": "workspace",
+      "source_path": "~/githubs/upkeep/backlog/tasks/task-10 - 주석-4절-적용-scripts-7-·-runbook-소스-2-·-테스트-3-에-헤더-·-왜-동작-확인-한계-tests-를-lint-대상에-포함.md",
+      "display_rel_path": "upkeep/backlog/tasks/task-10 - 주석-4절-적용-scripts-7-·-runbook-소스-2-·-테스트-3-에-헤더-·-왜-동작-확인-한계-tests-를-lint-대상에-포함.md",
+      "flat_filename": "decision__upkeep__backlog__tasks__task-10_-_주석-4절-적용-scripts-7-·-runbook-소스-2-·-테스트-3-에-헤더-·-왜-동작-확인-한계-tests-를-lint-대상에-포함.md",
+      "extension": ".md",
+      "size_bytes": 5917,
+      "modified_at": "2026-12-04 15:37",
+      "sha256": "5d2da8dba786a1a4",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
+      "subcategory": "backlog-task",
+      "project": "upkeep",
+      "origin_scope": "workspace",
       "source_path": "~/githubs/upkeep/backlog/tasks/task-2 - 공개-전-민감정보-정리-Drive-ID·책-데이터·로컬-VM-정보·실명·옛-이메일.md",
       "display_rel_path": "upkeep/backlog/tasks/task-2 - 공개-전-민감정보-정리-Drive-ID·책-데이터·로컬-VM-정보·실명·옛-이메일.md",
       "flat_filename": "decision__upkeep__backlog__tasks__task-2_-_공개-전-민감정보-정리-Drive-ID·책-데이터·로컬-VM-정보·실명·옛-이메일.md",
@@ -13645,9 +13685,9 @@
       "display_rel_path": "upkeep/backlog/work-order.md",
       "flat_filename": "decision__upkeep__backlog__work-order.md",
       "extension": ".md",
-      "size_bytes": 1283,
-      "modified_at": "2026-11-29 09:12",
-      "sha256": "ef942a387b7d8c14",
+      "size_bytes": 1324,
+      "modified_at": "2026-12-04 15:37",
+      "sha256": "d3de4a36bbc1a098",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13659,9 +13699,9 @@
       "display_rel_path": "~/.claude + ~/.gemini (전수 추출 시계열 통합본)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md",
       "extension": ".md",
-      "size_bytes": 2984660,
-      "modified_at": "2026-12-04 15:29",
-      "sha256": "5a7c8925f331d057",
+      "size_bytes": 2992970,
+      "modified_at": "2026-12-04 18:35",
+      "sha256": "b2203d4ac19ae58c",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13673,9 +13713,9 @@
       "display_rel_path": "~/.claude + ~/.gemini + ~/.codex + ~/.cursor (JSONL 통합 데이터셋)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 2947827,
-      "modified_at": "2026-12-04 15:29",
-      "sha256": "4484775ec91e0366",
+      "size_bytes": 2956039,
+      "modified_at": "2026-12-04 18:35",
+      "sha256": "91b54d191c538422",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13687,9 +13727,9 @@
       "display_rel_path": "~/.claude/history.jsonl + projects/**/*.jsonl",
       "flat_filename": "prompt__EXTRACTED__CLAUDE_PROMPTS_BY_PROJECT.md",
       "extension": ".md",
-      "size_bytes": 1329460,
-      "modified_at": "2026-12-04 15:29",
-      "sha256": "7eadb193ed6e294d",
+      "size_bytes": 1330066,
+      "modified_at": "2026-12-04 18:35",
+      "sha256": "d77e381aae4dc50b",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13702,8 +13742,8 @@
       "flat_filename": "prompt__EXTRACTED__CODEX_CURSOR_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 92703,
-      "modified_at": "2026-12-04 15:29",
-      "sha256": "14a314970591214a",
+      "modified_at": "2026-12-04 18:35",
+      "sha256": "405e74a71ade865e",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13715,9 +13755,9 @@
       "display_rel_path": "~/.gemini/antigravity*/history.jsonl + brain/**/transcript.jsonl",
       "flat_filename": "prompt__EXTRACTED__ANTIGRAVITY_GEMINI_PROMPTS.md",
       "extension": ".md",
-      "size_bytes": 862123,
-      "modified_at": "2026-12-04 15:29",
-      "sha256": "965232143d2c1ce9",
+      "size_bytes": 867843,
+      "modified_at": "2026-12-04 18:35",
+      "sha256": "e1a41a84132b09a9",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13799,9 +13839,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/history.jsonl",
       "flat_filename": "prompt__gemini__antigravity-cli__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 526490,
-      "modified_at": "2026-12-04 15:27",
-      "sha256": "a6b744a2b984bfa4",
+      "size_bytes": 527308,
+      "modified_at": "2026-12-04 15:38",
+      "sha256": "c079932711ca8e72",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13813,9 +13853,9 @@
       "display_rel_path": "~/.claude/history.jsonl",
       "flat_filename": "prompt__claude__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 853817,
-      "modified_at": "2026-12-04 15:23",
-      "sha256": "47f8d81999a07fb6",
+      "size_bytes": 854364,
+      "modified_at": "2026-12-04 15:36",
+      "sha256": "43c19e4e6272c5e2",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -14443,9 +14483,9 @@
       "display_rel_path": "~/.claude/hooks-logs/standup/2026-12-04.md",
       "flat_filename": "prompt__claude__hooks-logs__standup__2026-12-04.md",
       "extension": ".md",
-      "size_bytes": 12848,
-      "modified_at": "2026-12-04 15:27",
-      "sha256": "076c1edbb89dd7cc",
+      "size_bytes": 14783,
+      "modified_at": "2026-12-04 15:39",
+      "sha256": "81ec8300a6a38b28",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -14674,6 +14714,34 @@
     },
     {
       "category": "agent",
+      "subcategory": "antigravity-config",
+      "project": "global-antigravity",
+      "origin_scope": "global-antigravity",
+      "source_path": "~/.gemini/config/hooks.json",
+      "display_rel_path": "~/.gemini/config/hooks.json",
+      "flat_filename": "agent__gemini__config__hooks.json",
+      "extension": ".json",
+      "size_bytes": 448,
+      "modified_at": "2026-12-04 15:31",
+      "sha256": "7a8fc53d3f55af67",
+      "hierarchy_layer": "L0-system-policy"
+    },
+    {
+      "category": "agent",
+      "subcategory": "antigravity-config",
+      "project": "global-antigravity",
+      "origin_scope": "global-antigravity",
+      "source_path": "~/.gemini/config/mcp_config.json",
+      "display_rel_path": "~/.gemini/config/mcp_config.json",
+      "flat_filename": "agent__gemini__config__mcp_config.json",
+      "extension": ".json",
+      "size_bytes": 198,
+      "modified_at": "2026-12-04 15:31",
+      "sha256": "6884e5d327984073",
+      "hierarchy_layer": "L0-system-policy"
+    },
+    {
+      "category": "agent",
       "subcategory": "antigravity-global-rule",
       "project": "global-antigravity",
       "origin_scope": "global-antigravity",
@@ -14695,9 +14763,9 @@
       "display_rel_path": "~/.gemini/config/rules/freeride-doctree.md",
       "flat_filename": "agent__gemini__config__rules__freeride-doctree.md",
       "extension": ".md",
-      "size_bytes": 988,
-      "modified_at": "2026-12-04 09:30",
-      "sha256": "8d76574ac4fb64b4",
+      "size_bytes": 1452,
+      "modified_at": "2026-12-04 15:31",
+      "sha256": "d23fe53a294668ba",
       "hierarchy_layer": "L0-system-policy"
     },
     {
@@ -18825,9 +18893,9 @@
       "display_rel_path": "freeride/doctree/.agents/skills/doctree/SKILL.md",
       "flat_filename": "skill__freeride__doctree__.agents__skills__doctree__SKILL.md",
       "extension": ".md",
-      "size_bytes": 5892,
-      "modified_at": "2026-12-04 13:22",
-      "sha256": "6a7facea675a61e6",
+      "size_bytes": 6101,
+      "modified_at": "2026-12-04 15:30",
+      "sha256": "83fcba8dacc45579",
       "hierarchy_layer": "L2-skills-tools"
     },
     {
@@ -19694,7 +19762,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__manifest.json",
       "extension": ".json",
       "size_bytes": 11420,
-      "modified_at": "2026-12-04 15:20",
+      "modified_at": "2026-12-04 18:31",
       "sha256": "d2e5e9cbd718529a",
       "hierarchy_layer": "L2-skills-tools"
     },
@@ -20561,9 +20629,9 @@
       "display_rel_path": ".github-profile/README.md",
       "flat_filename": "design__.github-profile__README.md",
       "extension": ".md",
-      "size_bytes": 9631,
-      "modified_at": "2026-11-29 18:40",
-      "sha256": "bb7acc24d362dd9f",
+      "size_bytes": 23899,
+      "modified_at": "2026-12-04 15:30",
+      "sha256": "1dd502478394c2b5",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -22899,9 +22967,9 @@
       "display_rel_path": "freeride/README.md",
       "flat_filename": "design__freeride__README.md",
       "extension": ".md",
-      "size_bytes": 24118,
-      "modified_at": "2026-12-04 13:22",
-      "sha256": "69a7270b5aa0b344",
+      "size_bytes": 24115,
+      "modified_at": "2026-12-04 15:30",
+      "sha256": "dcfc475979f275a4",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -23123,9 +23191,9 @@
       "display_rel_path": "freeride/doctree/README.md",
       "flat_filename": "design__freeride__doctree__README.md",
       "extension": ".md",
-      "size_bytes": 59710,
-      "modified_at": "2026-12-04 13:22",
-      "sha256": "b14dd02ad39aa7ed",
+      "size_bytes": 60081,
+      "modified_at": "2026-12-04 15:30",
+      "sha256": "52ae628da779d8c2",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -24103,9 +24171,9 @@
       "display_rel_path": "github-gardenning/GITHUB_PROFILE_README.md",
       "flat_filename": "design__github-gardenning__GITHUB_PROFILE_README.md",
       "extension": ".md",
-      "size_bytes": 21308,
-      "modified_at": "2026-12-04 09:15",
-      "sha256": "fba9ca8c5c6ba347",
+      "size_bytes": 23899,
+      "modified_at": "2026-12-04 15:30",
+      "sha256": "1dd502478394c2b5",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -25280,8 +25348,8 @@
       "flat_filename": "ops-sec__claude__hooks-logs__pipeline__69deb7c6-da2d-47a4-869b-e47cca0c76b5.json",
       "extension": ".json",
       "size_bytes": 482,
-      "modified_at": "2026-12-04 15:27",
-      "sha256": "3306573c35d41edc",
+      "modified_at": "2026-12-04 15:39",
+      "sha256": "ed8d8ae2ee893ddf",
       "hierarchy_layer": "L4-execution-trace"
     },
     {

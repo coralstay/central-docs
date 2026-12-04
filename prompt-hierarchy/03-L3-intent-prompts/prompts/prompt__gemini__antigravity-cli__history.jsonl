@@ -1532,3 +1532,7 @@
 {"display": "일단 지금은 멈춰. 이걸 지금 프롬프트 세션에서 적용하거나 툴콜링이되었다 라고 출력했으면좋겠어 항상.", "timestamp": 1796365313577, "workspace": "~/githubs/freeride/handcrafted-python", "conversationId": "d7d7085d-2361-43d5-be03-2844675c99ac"}
 {"display": "다른 클로드소유라도, 열어.", "timestamp": 1796365455883, "workspace": "~/github-gardenning", "conversationId": "395a182f-5a4e-495b-86d0-afdcefd4a5c6"}
 {"display": "그리고 코드 소유권 개념에 대해 다시 정하자. 코드 소유권은 다른 에이전트라고하더라도 수정을 할 수 있음을 의미하지. 타인의 코드를 수정 할 수 있어. 여기에 대해서 데펙토 찾아봐. 글로벌 스탠다드 기준으로.", "timestamp": 1796365659008, "workspace": "~/github-gardenning", "conversationId": "395a182f-5a4e-495b-86d0-afdcefd4a5c6"}
+{"display": "그리고, A 이상학점 가져오고 이걸 엮어서 설명하는 한문단.정도? 한문장이여도 좋아.", "timestamp": 1796365929994, "workspace": "~/githubs", "conversationId": "771eb024-7e40-44d7-8794-57a7079eda4e"}
+{"display": "왜 MCP 툴콜링이야? 다른방법은없어?", "timestamp": 1796366168033, "workspace": "~/githubs/freeride/handcrafted-python", "conversationId": "d7d7085d-2361-43d5-be03-2844675c99ac"}
+{"display": "내 A 안으로 바꾸세요.", "timestamp": 1796366266394, "workspace": "~/github-gardenning", "conversationId": "395a182f-5a4e-495b-86d0-afdcefd4a5c6"}
+{"display": "아뇨 가장단순한걸로 런커맨드로하자.", "timestamp": 1796366317739, "workspace": "~/githubs/freeride/handcrafted-python", "conversationId": "d7d7085d-2361-43d5-be03-2844675c99ac"}

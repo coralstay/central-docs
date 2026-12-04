@@ -1,7 +1,7 @@
 # 🤖 Claude Code 프로젝트별 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-04 15:29:15`
-- **총 프롬프트 수**: **3,253건**
+- **추출 일시**: `2026-12-04 18:35:35`
+- **총 프롬프트 수**: **3,256건**
 
 ## 📦 프로젝트별 요약
 
@@ -27,7 +27,7 @@
 | `~/claude-settings/backlog` | **116건** |
 | `~/git-format` | **41건** |
 | `~/github-gardenning` | **2건** |
-| `~/githubs` | **292건** |
+| `~/githubs` | **293건** |
 | `~/githubs-work/ao-sandbox-wt/SB-1` | **2건** |
 | `~/githubs/.github-profile` | **3건** |
 | `~/githubs/agent-orchestartor` | **28건** |
@@ -68,7 +68,7 @@
 | `~/githubs/stoneCpp` | **1건** |
 | `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **117건** |
 | `~/githubs/troubleshooting` | **6건** |
-| `~/githubs/upkeep` | **25건** |
+| `~/githubs/upkeep` | **27건** |
 | `~/githubs/usage` | **21건** |
 | `~/simple_react_spring_web` | **140건** |
 | `~/simple_react_spring_web/.claude/worktrees/implementer-workspace` | **15건** |
@@ -7575,7 +7575,7 @@ github 아래에 마크다운들 모아두는 파이썬파일 하나있어. 그�
 cd ..
 ```
 
-## 📂 `~/githubs` (292건)
+## 📂 `~/githubs` (293건)
 
 #### [1] `2026-08-30 13:02:36` (세션: `5922701e-02d` · [원본](file:///Users/coralstay/.claude/history.jsonl))
 
@@ -9486,6 +9486,12 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 ! gh pr merge 3 -R coralstay/coding-agent-git-commit-tool --merge
+```
+
+#### [293] `2026-12-04 15:36:40` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/history.jsonl))
+
+```text
+! gh pr merge 6 -R coralstay/upkeep --merge
 ```
 
 ## 📂 `~/githubs-work/ao-sandbox-wt/SB-1` (2건)
@@ -21673,7 +21679,7 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 CI 카드 먼저 정의하고 같이 진행해. 아그리고 저번에 작업하기로한 퍼블릭에 올리고, 라이센스 거는 작업은 왜 안되니
 ```
 
-## 📂 `~/githubs/upkeep` (25건)
+## 📂 `~/githubs/upkeep` (27건)
 
 #### [1] `2026-11-06 04:59:10` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
 
@@ -22341,6 +22347,18 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+#### [26] `2026-12-04 15:30:47` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+커밋함.
+```
+
+#### [27] `2026-12-04 15:36:40` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+<bash-input> gh pr merge 6 -R coralstay/upkeep --merge</bash-input>
 ```
 
 ## 📂 `~/githubs/usage` (21건)

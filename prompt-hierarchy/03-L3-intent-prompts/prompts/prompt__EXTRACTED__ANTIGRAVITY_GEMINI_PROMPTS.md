@@ -1,7 +1,7 @@
 # 🚀 Antigravity & Gemini 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-04 15:29:15`
-- **총 프롬프트 수**: **1,515건**
+- **추출 일시**: `2026-12-04 18:35:35`
+- **총 프롬프트 수**: **1,528건**
 
 ## 📦 프로젝트별 요약
 
@@ -11,14 +11,14 @@
 | `~/.gemini/antigravity-cli/brain/b22846a6` | **1건** |
 | `~/Coding-style-refactoring-principles` | **28건** |
 | `~/DataGripProjects/databases` | **11건** |
-| `~/github-gardenning` | **167건** |
-| `~/githubs` | **470건** |
+| `~/github-gardenning` | **169건** |
+| `~/githubs` | **479건** |
 | `~/githubs/Free-Ride` | **49건** |
 | `~/githubs/databases` | **36건** |
 | `~/githubs/ebpf-wire-to-code-tracer` | **153건** |
 | `~/githubs/freeride` | **113건** |
 | `~/githubs/freeride/doctree` | **87건** |
-| `~/githubs/freeride/handcrafted-python` | **238건** |
+| `~/githubs/freeride/handcrafted-python` | **240건** |
 | `~/githubs/handcrafted-cpp` | **28건** |
 | `~/githubs/stoneCpp` | **79건** |
 
@@ -4793,7 +4793,7 @@ pwd
 kuporbe가 중요하냐안하냐 이야기는 상황마다달라. 의도만남는다고? ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 지랄하고 좌뽜졌네!
 ```
 
-## 🧠 대화 세션 `d7d7085d-2361-43d5-be03-2844675c99ac` · `~/githubs/freeride/handcrafted-python` (238건 · `2026-10-30 22:41:52` ~ `2026-12-04 15:21:53`)
+## 🧠 대화 세션 `d7d7085d-2361-43d5-be03-2844675c99ac` · `~/githubs/freeride/handcrafted-python` (240건 · `2026-10-30 22:41:52` ~ `2026-12-04 15:38:37`)
 
 #### [1] `2026-10-30 22:41:52` · `Antigravity CLI` (`~/githubs/freeride/handcrafted-python`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
 
@@ -6318,6 +6318,18 @@ B안이 좋을거고. 디렉토리구조는 명령어 만든걸로 잡아져서 
 
 ```text
 일단 지금은 멈춰. 이걸 지금 프롬프트 세션에서 적용하거나 툴콜링이되었다 라고 출력했으면좋겠어 항상.
+```
+
+#### [239] `2026-12-04 15:36:08` · `Antigravity CLI` (`~/githubs/freeride/handcrafted-python`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+왜 MCP 툴콜링이야? 다른방법은없어?
+```
+
+#### [240] `2026-12-04 15:38:37` · `Antigravity CLI` (`~/githubs/freeride/handcrafted-python`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+아뇨 가장단순한걸로 런커맨드로하자.
 ```
 
 ## 🧠 대화 세션 `146f4985-d8df-4e02-97ec-0ce0d74ab165` · `~/githubs/ebpf-wire-to-code-tracer` (67건 · `2026-11-04 12:42:13` ~ `2026-12-04 08:04:06`)
@@ -10941,7 +10953,7 @@ IEEE 뿐만아니라 여러학회지 모르는 거잇으면뒤져. ICLR CVPR ACM
 그니까 너는 이상한게 자꾸 개발자를 지라티켓던지면구현하는사람으로 정의해. 그것말고 다른이야기하면 안된다는식으로. 그런데 다른이야기하면 안된다는식으로하자나?
 ```
 
-## 🧠 대화 세션 `771eb024-7e40-44d7-8794-57a7079eda4e` · `~/githubs` (173건 · `2026-11-12 10:25:56` ~ `2026-12-04 15:13:45`)
+## 🧠 대화 세션 `771eb024-7e40-44d7-8794-57a7079eda4e` · `~/githubs` (182건 · `2026-11-12 10:25:56` ~ `2026-12-04 15:37:24`)
 
 #### [1] `2026-11-12 10:25:56` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
@@ -12523,60 +12535,116 @@ career 디렉토리, cp 방식으로 바탕화면에 하나 만들어줘. 그리
 [관련_기관] 공식 홈페이지가서 O2O 직무 JD 확인하고 1:1로 매핑해.
 ```
 
-#### [165] `2026-12-04 14:08:44` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+#### [165] `2026-12-04 14:02:03` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+
+```text
+[관련_기관] 공식 홈페이지가서 O2O 직무 JD 확인하고 1:1로 매핑해.
+```
+
+#### [166] `2026-12-04 14:08:44` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 이력서 아젠다는 실내건축이나 O2O 정보비대칭 문제 문구 적어놓은거 이거 무관심이지 않을까? 질문으로 하고. 그러고 지원동기는 이전의 경험과 배경으로 엮어서 만들고. 이거 1 장으로 만들어. 2장 까지 봐준다. 최대한 압축해서 오해없이 전달할 수 있도록 해.
 [관련_기관] 공식 홈페이지가서 O2O 직무 JD 확인하고 1:1로 매핑해.
 ```
 
-#### [166] `2026-12-04 14:10:51` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+#### [167] `2026-12-04 14:08:44` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+이력서 아젠다는 실내건축이나 O2O 정보비대칭 문제 문구 적어놓은거 이거 무관심이지 않을까? 질문으로 하고. 그러고 지원동기는 이전의 경험과 배경으로 엮어서 만들고. 이거 1 장으로 만들어. 2장 까지 봐준다. 최대한 압축해서 오해없이 전달할 수 있도록 해.
+[관련_기관] 공식 홈페이지가서 O2O 직무 JD 확인하고 1:1로 매핑해.
+```
+
+#### [168] `2026-12-04 14:10:51` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
 
 ```text
 학부 성적표와 수업들은걸 토대로, 공군 장애 상황과 수업을 듣는 방식의 변화, 그리고 우수 성적받은 과목들내용도 넣어. 그리고 컴퓨테이셔널 싱킹이란단어도 넣고. 역순이지만 이 궤적을 그리는 문체를 사용하라는것 부분부분 보지말고. 1장에.
 ```
 
-#### [167] `2026-12-04 14:25:23` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+#### [169] `2026-12-04 14:25:23` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 학부 성적표와 수업들은걸 토대로, 공군 장애 상황과 수업을 듣는 방식의 변화, 그리고 우수 성적받은 과목들내용도 넣어. 그리고 컴퓨테이셔널 싱킹이란단어도 넣고. 역순이지만 이 궤적을 그리는 문체를 사용하라는것 부분부분 보지말고. 1장에.
 ```
 
-#### [168] `2026-12-04 14:27:35` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+#### [170] `2026-12-04 14:27:35` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
 
 ```text
 프로덕트 + 현장 작동 정책·운영 프로세스 설계, 와 그 o2o 리드 쓰는 프레임워크 문제정의, 뭐 무슨단계 만들어놓은거 찾아와봐. 그리고 이 프레임워크로 이력서를 만들어. [관련_기관] o2o pm jd 다시 확인하고. 실제로 매핑되는지도 확인해서 1장으로만들어. 필요하면 도식이나 그림들도 표현하는것도 좋아. 타임라인 한 줄 만들어도 되고.
 ```
 
-#### [169] `2026-12-04 14:56:07` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+#### [171] `2026-12-04 14:27:35` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+
+```text
+프로덕트 + 현장 작동 정책·운영 프로세스 설계, 와 그 o2o 리드 쓰는 프레임워크 문제정의, 뭐 무슨단계 만들어놓은거 찾아와봐. 그리고 이 프레임워크로 이력서를 만들어. [관련_기관] o2o pm jd 다시 확인하고. 실제로 매핑되는지도 확인해서 1장으로만들어. 필요하면 도식이나 그림들도 표현하는것도 좋아. 타임라인 한 줄 만들어도 되고.
+```
+
+#### [172] `2026-12-04 14:56:07` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
 
 ```text
 문단 구성에 프레임워크를 적용하라는 것. 읽기불편하게느껴진다면 2장도 좋아.
 ```
 
-#### [170] `2026-12-04 14:56:11` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+#### [173] `2026-12-04 14:56:11` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 프로덕트 + 현장 작동 정책·운영 프로세스 설계, 와 그 o2o 리드 쓰는 프레임워크 문제정의, 뭐 무슨단계 만들어놓은거 찾아와봐. 그리고 이 프레임워크로 이력서를 만들어. [관련_기관] o2o pm jd 다시 확인하고. 실제로 매핑되는지도 확인해서 1장으로만들어. 필요하면 도식이나 그림들도 표현하는것도 좋아. 타임라인 한 줄 만들어도 되고.
 문단 구성에 프레임워크를 적용하라는 것. 읽기불편하게느껴진다면 2장도 좋아.
 ```
 
-#### [171] `2026-12-04 15:03:03` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+#### [174] `2026-12-04 14:56:11` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+프로덕트 + 현장 작동 정책·운영 프로세스 설계, 와 그 o2o 리드 쓰는 프레임워크 문제정의, 뭐 무슨단계 만들어놓은거 찾아와봐. 그리고 이 프레임워크로 이력서를 만들어. [관련_기관] o2o pm jd 다시 확인하고. 실제로 매핑되는지도 확인해서 1장으로만들어. 필요하면 도식이나 그림들도 표현하는것도 좋아. 타임라인 한 줄 만들어도 되고.
+문단 구성에 프레임워크를 적용하라는 것. 읽기불편하게느껴진다면 2장도 좋아.
+```
+
+#### [175] `2026-12-04 15:03:03` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
 
 ```text
 네가 찾은 문구들 찾아와서 레쥬메 종류 중에 [관련_기관]으로 만들어놓고 작업해. 지금만든 레쥬메도 [관련_기관] 카테고리에 묶어
 ```
 
-#### [172] `2026-12-04 15:12:49` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+#### [176] `2026-12-04 15:03:03` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
 
 ```text
 네가 찾은 문구들 찾아와서 레쥬메 종류 중에 [관련_기관]으로 만들어놓고 작업해. 지금만든 레쥬메도 [관련_기관] 카테고리에 묶어
 ```
 
-#### [173] `2026-12-04 15:13:45` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+#### [177] `2026-12-04 15:12:49` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+네가 찾은 문구들 찾아와서 레쥬메 종류 중에 [관련_기관]으로 만들어놓고 작업해. 지금만든 레쥬메도 [관련_기관] 카테고리에 묶어
+```
+
+#### [178] `2026-12-04 15:12:49` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+네가 찾은 문구들 찾아와서 레쥬메 종류 중에 [관련_기관]으로 만들어놓고 작업해. 지금만든 레쥬메도 [관련_기관] 카테고리에 묶어
+```
+
+#### [179] `2026-12-04 15:13:45` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
 
 ```text
 컴퓨테이셔널 싱킹 이라고해서 그 수업을 들어야 생기는게 아니야. 넌 지금 오해하고있어. 발단은 공군사관학교 서버개발과 운영당시 맞았던 장애를 통해 수업을 들으며 수업듣는 목적이 컴퓨테이셔널 씽킹 사고를 기르기 위한 훈련이였다는게 더 중요해.
+```
+
+#### [180] `2026-12-04 15:30:25` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+컴퓨테이셔널 싱킹 이라고해서 그 수업을 들어야 생기는게 아니야. 넌 지금 오해하고있어. 발단은 공군사관학교 서버개발과 운영당시 맞았던 장애를 통해 수업을 들으며 수업듣는 목적이 컴퓨테이셔널 씽킹 사고를 기르기 위한 훈련이였다는게 더 중요해.
+```
+
+#### [181] `2026-12-04 15:32:09` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+
+```text
+그리고, A 이상학점 가져오고 이걸 엮어서 설명하는 한문단.정도? 한문장이여도 좋아.
+```
+
+#### [182] `2026-12-04 15:37:24` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+그리고, A 이상학점 가져오고 이걸 엮어서 설명하는 한문단.정도? 한문장이여도 좋아.
 ```
 
 ## 🧠 대화 세션 `31d90217-15ee-479a-96e9-2a7162bdc02e` · `~/githubs` (2건 · `2026-11-12 13:39:30` ~ `2026-11-12 13:45:12`)
@@ -12818,7 +12886,7 @@ Chip Huyen (O'Reilly,  │ AI Engineering          │ System/User 분리,
 더이상 할게없다. 세션종료하자. 회고하고, 기록해봐
 ```
 
-## 🧠 대화 세션 `395a182f-5a4e-495b-86d0-afdcefd4a5c6` · `~/github-gardenning` (45건 · `2026-11-30 01:25:31` ~ `2026-12-04 15:27:39`)
+## 🧠 대화 세션 `395a182f-5a4e-495b-86d0-afdcefd4a5c6` · `~/github-gardenning` (47건 · `2026-11-30 01:25:31` ~ `2026-12-04 15:37:46`)
 
 #### [1] `2026-11-30 01:25:31` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
@@ -13090,4 +13158,16 @@ A안으로하고 좋은 소프트웨어 엔지니어 습관을 기준들을 적�
 
 ```text
 그리고 코드 소유권 개념에 대해 다시 정하자. 코드 소유권은 다른 에이전트라고하더라도 수정을 할 수 있음을 의미하지. 타인의 코드를 수정 할 수 있어. 여기에 대해서 데펙토 찾아봐. 글로벌 스탠다드 기준으로.
+```
+
+#### [46] `2026-12-04 15:33:02` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+그리고 코드 소유권 개념에 대해 다시 정하자. 코드 소유권은 다른 에이전트라고하더라도 수정을 할 수 있음을 의미하지. 타인의 코드를 수정 할 수 있어. 여기에 대해서 데펙토 찾아봐. 글로벌 스탠다드 기준으로.
+```
+
+#### [47] `2026-12-04 15:37:46` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+내 A 안으로 바꾸세요.
 ```

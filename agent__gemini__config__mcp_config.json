@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "doctree": {
+      "command": "~/githubs/freeride/doctree/.venv/bin/python",
+      "args": [
+        "-m",
+        "doctree.doctree_cli.mcp_stdio_server"
+      ]
+    }
+  }
+}
