@@ -1,6 +1,6 @@
 # 🔎 `dev-tools/dev-toolchain` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-05 16:04:48`
+- **추출 일시**: `2026-12-05 19:08:26`
 - **저장소 경로**: `~/githubs/dev-tools/dev-toolchain`
 - **총 커밋 수**: **92건**
 
