@@ -1,6 +1,6 @@
 # 📂 `_global` 프롬프트 · 컨텍스트 계층 요약 (`L0`~`L4`)
 
-- **갱신 일시**: `2026-12-05 22:12:14`
+- **갱신 일시**: `2026-12-06 01:16:19`
 - **핵심 결정·메모리·규칙·플랜·마찰**: **63개** | **프롬프트(L3)**: **2,108건** | **Git 커밋(L4)**: **0건**
 
 ## 🏛️ 계층별 자산 분포
@@ -59,7 +59,7 @@
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/test/memory/MEMORY.md`](file:///Users/coralstay/.claude/projects/test/memory/MEMORY.md) | [`agent__claude__projects__test__memory__MEMORY.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/agent__claude__projects__test__memory__MEMORY.md) | 2026-09-21 07:44 |
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/test/memory/feedback_explore_before_act.md`](file:///Users/coralstay/.claude/projects/test/memory/feedback_explore_before_act.md) | [`agent__claude__projects__test__memory__feedback_explore_before_act.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/agent__claude__projects__test__memory__feedback_explore_before_act.md) | 2026-09-20 19:19 |
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/test/memory/project_agent_rail_pipeline_rfc.md`](file:///Users/coralstay/.claude/projects/test/memory/project_agent_rail_pipeline_rfc.md) | [`agent__claude__projects__test__memory__project_agent_rail_pipeline_rfc.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/agent__claude__projects__test__memory__project_agent_rail_pipeline_rfc.md) | 2026-09-21 07:44 |
-| `L1-repo-context` | `codex-memory-goal` | [`~/.codex/{memories_1,goals_1}.sqlite`](file:///Users/coralstay/.codex) | [`decision__EXTRACTED__CODEX_MEMORIES_GOALS.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/decision__EXTRACTED__CODEX_MEMORIES_GOALS.md) | 2026-12-05 22:11 |
+| `L1-repo-context` | `codex-memory-goal` | [`~/.codex/{memories_1,goals_1}.sqlite`](file:///Users/coralstay/.codex) | [`decision__EXTRACTED__CODEX_MEMORIES_GOALS.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/decision__EXTRACTED__CODEX_MEMORIES_GOALS.md) | 2026-12-06 01:15 |
 | `L3-intent-prompts` | `claude-plan` | [`~/.claude/plans/agent-orchestrator-min-run.md`](file:///Users/coralstay/.claude/plans/agent-orchestrator-min-run.md) | [`agent__claude__plans__agent-orchestrator-min-run.md`](file:///Users/coralstay/central-docs/by-repo/_global/03-L3-intent-prompts/plans/agent__claude__plans__agent-orchestrator-min-run.md) | 2026-11-17 22:58 |
 | `L3-intent-prompts` | `claude-plan` | [`~/.claude/plans/agent-repo-split-record.md`](file:///Users/coralstay/.claude/plans/agent-repo-split-record.md) | [`agent__claude__plans__agent-repo-split-record.md`](file:///Users/coralstay/central-docs/by-repo/_global/03-L3-intent-prompts/plans/agent__claude__plans__agent-repo-split-record.md) | 2026-11-22 20:20 |
 | `L3-intent-prompts` | `claude-plan` | [`~/.claude/plans/agile-hooks-merge-commit-scope.md`](file:///Users/coralstay/.claude/plans/agile-hooks-merge-commit-scope.md) | [`agent__claude__plans__agile-hooks-merge-commit-scope.md`](file:///Users/coralstay/central-docs/by-repo/_global/03-L3-intent-prompts/plans/agent__claude__plans__agile-hooks-merge-commit-scope.md) | 2026-11-22 20:36 |

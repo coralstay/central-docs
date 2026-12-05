@@ -1,6 +1,6 @@
 # 🔎 `dev-tools/ebpf-wire-to-code-tracer` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-05 22:12:14`
+- **추출 일시**: `2026-12-06 01:16:19`
 - **저장소 경로**: `~/githubs/dev-tools/ebpf-wire-to-code-tracer`
 - **총 커밋 수**: **8건**
 
