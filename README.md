@@ -4,7 +4,7 @@
 
 `coralstay` 워크스페이스의 전 저장소 아키텍처·의사결정(ADR/Task/Dead-end)·에이전트 규칙·스킬과 멀티 에이전트(Claude Code · Antigravity · Codex · Cursor) 실행 중 축적된 프롬프트 코퍼스, 그리고 보유 도서·논문 234건의 공인 서지(`ISBN-13` · `DOI` · `arXiv`) 검증 대장을 단일 계층 구조(`L0`~`L4`)로 통합 보존하는 공개 아카이브입니다. ([`central-docs-collector`](https://github.com/coralstay/central-docs-collector)가 자동 생성·정화)
 
-- **최종 스냅샷**: `2026-12-05 06:53:55`
+- **최종 스냅샷**: `2026-12-05 09:57:46`
 - **수집 자산 수**: **1,848개** (마크다운 `1,585개` / 설정·스크립트·데이터셋 `263개`)
 - **영구 보존 프롬프트**: **4,817건** (원본 30일 TTL 만료분 Append-only 승계 포함)
 

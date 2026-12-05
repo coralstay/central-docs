@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T06:53:56.413331+09:00",
+  "generated_at": "2026-12-05T09:57:47.016928+09:00",
   "workspace_root": "~/githubs",
   "target_dir": "~/central-docs",
   "total_count": 1848,
@@ -8,7 +8,7 @@
   "preserved_prompt_count": 106,
   "git_commit_count": 896,
   "redaction_stats": {
-    "LOCAL_HOST_USER": 15518,
+    "LOCAL_HOST_USER": 15528,
     "PII_EMAIL": 101,
     "PII_CERT_NO": 15,
     "PRIVATE_IPV4": 24,
@@ -11768,8 +11768,8 @@
       "flat_filename": "decision__EXTRACTED__CODEX_MEMORIES_GOALS.md",
       "extension": ".md",
       "size_bytes": 389,
-      "modified_at": "2026-12-05 06:52",
-      "sha256": "36335c357fc1f6ff",
+      "modified_at": "2026-12-05 09:56",
+      "sha256": "2ec02664bbaa5c38",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -13700,8 +13700,8 @@
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md",
       "extension": ".md",
       "size_bytes": 2992970,
-      "modified_at": "2026-12-05 06:52",
-      "sha256": "acb40b8d996aa2cb",
+      "modified_at": "2026-12-05 09:56",
+      "sha256": "f4c5c758aafe925e",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13714,7 +13714,7 @@
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl",
       "extension": ".jsonl",
       "size_bytes": 2956039,
-      "modified_at": "2026-12-05 06:52",
+      "modified_at": "2026-12-05 09:56",
       "sha256": "91b54d191c538422",
       "hierarchy_layer": "L3-intent-prompts"
     },
@@ -13728,8 +13728,8 @@
       "flat_filename": "prompt__EXTRACTED__CLAUDE_PROMPTS_BY_PROJECT.md",
       "extension": ".md",
       "size_bytes": 1330066,
-      "modified_at": "2026-12-05 06:52",
-      "sha256": "8e68e4cbfe4ee614",
+      "modified_at": "2026-12-05 09:56",
+      "sha256": "9fc869bf0f2ad51d",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13742,8 +13742,8 @@
       "flat_filename": "prompt__EXTRACTED__CODEX_CURSOR_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 92703,
-      "modified_at": "2026-12-05 06:52",
-      "sha256": "b574b6b7d06be4a4",
+      "modified_at": "2026-12-05 09:56",
+      "sha256": "415a8a4df313ef61",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13756,8 +13756,8 @@
       "flat_filename": "prompt__EXTRACTED__ANTIGRAVITY_GEMINI_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 867843,
-      "modified_at": "2026-12-05 06:52",
-      "sha256": "6a8aee12bd85ef4d",
+      "modified_at": "2026-12-05 09:56",
+      "sha256": "70ea8bbbfb4f57a1",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -19734,7 +19734,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__docx__SKILL.md",
       "extension": ".md",
       "size_bytes": 9347,
-      "modified_at": "2026-12-03 14:18",
+      "modified_at": "2026-12-05 09:22",
       "sha256": "00d4c61b57602f42",
       "hierarchy_layer": "L2-skills-tools"
     },
@@ -19832,8 +19832,8 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__manifest.json",
       "extension": ".json",
       "size_bytes": 10490,
-      "modified_at": "2026-12-05 06:42",
-      "sha256": "718eb1c1a30ea82c",
+      "modified_at": "2026-12-05 09:52",
+      "sha256": "8eee0b01499ea567",
       "hierarchy_layer": "L2-skills-tools"
     },
     {
@@ -19888,7 +19888,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__pptx__SKILL.md",
       "extension": ".md",
       "size_bytes": 29195,
-      "modified_at": "2026-12-03 14:18",
+      "modified_at": "2026-12-05 09:22",
       "sha256": "df42e413911724d9",
       "hierarchy_layer": "L2-skills-tools"
     },
@@ -19902,7 +19902,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__xlsx__SKILL.md",
       "extension": ".md",
       "size_bytes": 10637,
-      "modified_at": "2026-12-03 14:18",
+      "modified_at": "2026-12-05 09:22",
       "sha256": "1c04a305a44bc8ef",
       "hierarchy_layer": "L2-skills-tools"
     },
@@ -25249,9 +25249,9 @@
       "display_rel_path": "~/.claude/hooks-logs/config-watch.jsonl",
       "flat_filename": "ops-sec__claude__hooks-logs__config-watch.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 64833,
-      "modified_at": "2026-12-05 02:02",
-      "sha256": "5589351689669d8e",
+      "size_bytes": 66455,
+      "modified_at": "2026-12-05 09:22",
+      "sha256": "13b4e1ef195ded88",
       "hierarchy_layer": "L0-system-policy"
     },
     {
