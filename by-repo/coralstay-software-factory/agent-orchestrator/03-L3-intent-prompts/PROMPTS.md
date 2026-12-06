@@ -1,6 +1,6 @@
 # 💬 `coralstay-software-factory/agent-orchestrator` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-07 01:46:44`
+- **추출 일시**: `2026-12-07 04:50:33`
 - **총 프롬프트 수**: **58건** (Append-only 영구 보존)
 
 ---
