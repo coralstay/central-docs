@@ -1,6 +1,6 @@
 # 🔎 `dev-tools/source-header` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-06 13:31:29`
+- **추출 일시**: `2026-12-06 16:35:20`
 - **저장소 경로**: `~/githubs/dev-tools/source-header`
 - **총 커밋 수**: **240건**
 
