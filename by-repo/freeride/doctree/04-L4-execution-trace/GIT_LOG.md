@@ -1,6 +1,6 @@
 # 🔎 `freeride/doctree` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-06 19:39:02`
+- **추출 일시**: `2026-12-06 22:42:48`
 - **저장소 경로**: `~/githubs/freeride/doctree`
 - **총 커밋 수**: **11건**
 
