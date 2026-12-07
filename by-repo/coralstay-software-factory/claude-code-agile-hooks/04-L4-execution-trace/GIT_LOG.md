@@ -1,6 +1,6 @@
 # 🔎 `coralstay-software-factory/claude-code-agile-hooks` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 05:20:48`
+- **추출 일시**: `2026-12-08 08:24:27`
 - **저장소 경로**: `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks`
 - **총 커밋 수**: **130건**
 

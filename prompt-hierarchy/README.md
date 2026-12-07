@@ -1,6 +1,6 @@
 # 🏛️ 프롬프트 · 컨텍스트 5계층 헌장 및 통합 디렉터리 (`prompt-hierarchy/`)
 
-- **최종 갱신**: `2026-12-08 05:21:11`
+- **최종 갱신**: `2026-12-08 08:24:50`
 - **문헌 · Chip Huyen 근거**: [`references/chip-huyen-ai-engineering.md`](file:///Users/coralstay/central-docs/references/chip-huyen-ai-engineering.md) · [`references/prompt-hierarchy-papers.md`](file:///Users/coralstay/central-docs/references/prompt-hierarchy-papers.md)
 - **저장소별 계층 트리**: [`by-repo/`](file:///Users/coralstay/central-docs/by-repo)
 
