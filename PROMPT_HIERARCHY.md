@@ -1,6 +1,6 @@
 # 🏛️ 프롬프트 · 컨텍스트 5계층 아카이브 (`PROMPT_HIERARCHY`)
 
-- **최종 갱신**: `2026-12-07 07:55:11`
+- **최종 갱신**: `2026-12-07 10:58:50`
 - **총 수집 자산**: **1,848개** | **영구 보존 프롬프트(L3)**: **4,817건** | **Git 커밋(L4)**: **896건**
 - **프롬프트 계층 통합 디렉터리 (규약·템플릿·전수목록)**: [`prompt-hierarchy/`](file:///Users/coralstay/central-docs/prompt-hierarchy)
 - **Chip Huyen & 논문 레퍼런스 디렉터리**: [`references/`](file:///Users/coralstay/central-docs/references) ([Chip Huyen 링크 모음](file:///Users/coralstay/central-docs/references/chip-huyen-ai-engineering.md) · [핵심 논문](file:///Users/coralstay/central-docs/references/prompt-hierarchy-papers.md))
