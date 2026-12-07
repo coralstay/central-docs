@@ -1,6 +1,6 @@
 # 💬 전체 AI 프롬프트 통합 시계열 아카이브 (Claude · Antigravity · Codex · Cursor)
 
-- **추출 일시**: `2026-12-07 20:08:41`
+- **추출 일시**: `2026-12-07 23:12:30`
 - **총 고유 프롬프트 수**: **4,817건** (Claude Code: 3,256건 / Antigravity: 1,528건 / Codex: 29건 / Cursor: 4건)
 - **추출 출처**: `~/.claude/**`, `~/.gemini/antigravity*/**`, `~/.codex/{thread_history_1.sqlite,sessions/**}`, `~/.cursor/projects/*/agent-transcripts/**`
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:10:07.256865+09:00",
+  "generated_at": "2026-12-07T23:13:58.281681+09:00",
   "workspace_root": "~/githubs",
   "target_dir": "~/central-docs",
   "total_count": 1848,
@@ -11768,8 +11768,8 @@
       "flat_filename": "decision__EXTRACTED__CODEX_MEMORIES_GOALS.md",
       "extension": ".md",
       "size_bytes": 389,
-      "modified_at": "2026-12-07 20:08",
-      "sha256": "aa20df3512d8b9bf",
+      "modified_at": "2026-12-07 23:12",
+      "sha256": "fb36348d1e1bec75",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -13700,8 +13700,8 @@
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md",
       "extension": ".md",
       "size_bytes": 2992970,
-      "modified_at": "2026-12-07 20:08",
-      "sha256": "ea70ba27de5b3d51",
+      "modified_at": "2026-12-07 23:12",
+      "sha256": "3b66f4c66a432e51",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13714,7 +13714,7 @@
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl",
       "extension": ".jsonl",
       "size_bytes": 2956039,
-      "modified_at": "2026-12-07 20:08",
+      "modified_at": "2026-12-07 23:12",
       "sha256": "91b54d191c538422",
       "hierarchy_layer": "L3-intent-prompts"
     },
@@ -13728,8 +13728,8 @@
       "flat_filename": "prompt__EXTRACTED__CLAUDE_PROMPTS_BY_PROJECT.md",
       "extension": ".md",
       "size_bytes": 1330066,
-      "modified_at": "2026-12-07 20:08",
-      "sha256": "037cccad43fd8959",
+      "modified_at": "2026-12-07 23:12",
+      "sha256": "1cbc4d01a7baefdf",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13742,8 +13742,8 @@
       "flat_filename": "prompt__EXTRACTED__CODEX_CURSOR_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 92703,
-      "modified_at": "2026-12-07 20:08",
-      "sha256": "82841fd188482f17",
+      "modified_at": "2026-12-07 23:12",
+      "sha256": "ac1ddb99930090d2",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13756,8 +13756,8 @@
       "flat_filename": "prompt__EXTRACTED__ANTIGRAVITY_GEMINI_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 867843,
-      "modified_at": "2026-12-07 20:08",
-      "sha256": "379ae5afa677c13e",
+      "modified_at": "2026-12-07 23:12",
+      "sha256": "0e0803edf09f341d",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -19832,7 +19832,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__manifest.json",
       "extension": ".json",
       "size_bytes": 10490,
-      "modified_at": "2026-12-07 20:06",
+      "modified_at": "2026-12-07 23:06",
       "sha256": "8eee0b01499ea567",
       "hierarchy_layer": "L2-skills-tools"
     },
