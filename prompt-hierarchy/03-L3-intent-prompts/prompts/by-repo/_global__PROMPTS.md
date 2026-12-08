@@ -1,7 +1,7 @@
 # 💬 `_global` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 20:55:43`
-- **총 프롬프트 수**: **2,135건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-09 00:06:13`
+- **총 프롬프트 수**: **2,137건** (Append-only 영구 보존)
 
 ---
 
@@ -21541,70 +21541,84 @@ SK 인가봄. 지산센터 성수동
 [관련_기관]에서 나를 뽑아? 안뽑아?
 ```
 
-### [2126] `2026-12-08 18:59:06` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2126] `2026-12-08 18:56:02` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+[관련_기관]에서 나를 뽑아? 안뽑아?
+```
+
+### [2127] `2026-12-08 18:59:06` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 그냥 [관련_기관]안쓰고 개별 인테리어업체들이 ai 돌리지않을까?
 ```
 
-### [2127] `2026-12-08 19:00:45` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2128] `2026-12-08 18:59:06` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+그냥 [관련_기관]안쓰고 개별 인테리어업체들이 ai 돌리지않을까?
+```
+
+### [2129] `2026-12-08 19:00:45` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 어 그래서 아마 안될꺼야.
 ```
 
-### [2128] `2026-12-08 19:03:10` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2130] `2026-12-08 19:03:10` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 대규모 퍼널 어떻게 할거냐고? 리빙데이터인지 검증하고 데이터분석돌리거나 뭐가있을가?
 ```
 
-### [2129] `2026-12-08 19:04:06` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2131] `2026-12-08 19:04:06` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 ~/githubs 아래 에있는 프로젝트들의 목적이뭐야? 이걸로 퍼널분석도 가능함.
 ```
 
-### [2130] `2026-12-08 19:08:29` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2132] `2026-12-08 19:08:29` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 아니. 깃허브에도 이걸 남겨둘까? 대문에? 어떻게할까?
 ```
 
-### [2131] `2026-12-08 19:12:14` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2133] `2026-12-08 19:12:14` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 이 도구의 활용법 이라고해서 지금 정리하거 좀더 세분화 시켜서 표로 하나만들어두자.
 ```
 
-### [2132] `2026-12-08 19:12:45` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2134] `2026-12-08 19:12:45` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 아니. 내가 까먹어서 그래. 어디 적어둘곳없나?
 ```
 
-### [2133] `2026-12-08 19:14:56` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2135] `2026-12-08 19:14:56` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 아니다 필요없다.
 ```
 
-### [2134] `2026-12-08 19:15:14` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2136] `2026-12-08 19:15:14` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 이 이야기말고 다른거 뭐있었찌? 레쥬메 보여줘봐
 ```
 
-### [2135] `2026-12-08 19:18:06` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2137] `2026-12-08 19:18:06` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text

@@ -1,7 +1,7 @@
 # 💬 전체 AI 프롬프트 통합 시계열 아카이브 (Claude · Antigravity · Codex · Cursor)
 
-- **추출 일시**: `2026-12-08 20:54:54`
-- **총 고유 프롬프트 수**: **4,916건** (Claude Code: 3,278건 / Antigravity: 1,605건 / Codex: 29건 / Cursor: 4건)
+- **추출 일시**: `2026-12-09 00:05:14`
+- **총 고유 프롬프트 수**: **4,920건** (Claude Code: 3,280건 / Antigravity: 1,607건 / Codex: 29건 / Cursor: 4건)
 - **추출 출처**: `~/.claude/**`, `~/.gemini/antigravity*/**`, `~/.codex/{thread_history_1.sqlite,sessions/**}`, `~/.cursor/projects/*/agent-transcripts/**`
 
 ---
@@ -43421,79 +43421,107 @@ md.bak 으로 바꾸고 남겨둬. 그리고 이거 어떠한 파일이나 문�
 [관련_기관]에서 나를 뽑아? 안뽑아?
 ```
 
-### #4906 · `2026-12-08 18:59:06` · **Antigravity CLI** (`~/githubs`)
+### #4906 · `2026-12-08 18:56:02` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+[관련_기관]에서 나를 뽑아? 안뽑아?
+```
+
+### #4907 · `2026-12-08 18:59:06` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 그냥 [관련_기관]안쓰고 개별 인테리어업체들이 ai 돌리지않을까?
 ```
 
-### #4907 · `2026-12-08 19:00:45` · **Antigravity CLI** (`~/githubs`)
+### #4908 · `2026-12-08 18:59:06` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+그냥 [관련_기관]안쓰고 개별 인테리어업체들이 ai 돌리지않을까?
+```
+
+### #4909 · `2026-12-08 19:00:45` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 어 그래서 아마 안될꺼야.
 ```
 
-### #4908 · `2026-12-08 19:03:10` · **Antigravity CLI** (`~/githubs`)
+### #4910 · `2026-12-08 19:03:10` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 대규모 퍼널 어떻게 할거냐고? 리빙데이터인지 검증하고 데이터분석돌리거나 뭐가있을가?
 ```
 
-### #4909 · `2026-12-08 19:04:06` · **Antigravity CLI** (`~/githubs`)
+### #4911 · `2026-12-08 19:04:06` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 ~/githubs 아래 에있는 프로젝트들의 목적이뭐야? 이걸로 퍼널분석도 가능함.
 ```
 
-### #4910 · `2026-12-08 19:07:13` · **Antigravity CLI** (`~/githubs/freeride/handcrafted-python`)
+### #4912 · `2026-12-08 19:07:13` · **Antigravity CLI** (`~/githubs/freeride/handcrafted-python`)
 - **세션 ID**: `d7d7085d-2361-43d5-be03-2844675c99ac` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 토큰너무많이먹는다 껏다가 킬까?
 ```
 
-### #4911 · `2026-12-08 19:08:29` · **Antigravity CLI** (`~/githubs`)
+### #4913 · `2026-12-08 19:08:29` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 아니. 깃허브에도 이걸 남겨둘까? 대문에? 어떻게할까?
 ```
 
-### #4912 · `2026-12-08 19:12:14` · **Antigravity CLI** (`~/githubs`)
+### #4914 · `2026-12-08 19:12:14` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 이 도구의 활용법 이라고해서 지금 정리하거 좀더 세분화 시켜서 표로 하나만들어두자.
 ```
 
-### #4913 · `2026-12-08 19:12:45` · **Antigravity CLI** (`~/githubs`)
+### #4915 · `2026-12-08 19:12:45` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 아니. 내가 까먹어서 그래. 어디 적어둘곳없나?
 ```
 
-### #4914 · `2026-12-08 19:14:56` · **Antigravity CLI** (`~/githubs`)
+### #4916 · `2026-12-08 19:14:56` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 아니다 필요없다.
 ```
 
-### #4915 · `2026-12-08 19:15:14` · **Antigravity CLI** (`~/githubs`)
+### #4917 · `2026-12-08 19:15:14` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 이 이야기말고 다른거 뭐있었찌? 레쥬메 보여줘봐
 ```
 
-### #4916 · `2026-12-08 19:18:06` · **Antigravity CLI** (`~/githubs`)
+### #4918 · `2026-12-08 19:18:06` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 이거 너무 길지않아?
+```
+
+### #4919 · `2026-12-08 21:31:13` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+- **세션 ID**: `3e85207d-c87c-4c4d-9eab-60db48cfb6f9` | **채널**: `hook-session` | **추출 원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl)
+
+```text
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+### #4920 · `2026-12-08 21:31:21` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `hook-session` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
 ```

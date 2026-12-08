@@ -1,7 +1,7 @@
 # 💬 `upkeep` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 20:55:43`
-- **총 프롬프트 수**: **32건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-09 00:06:13`
+- **총 프롬프트 수**: **33건** (Append-only 영구 보존)
 
 ---
 
@@ -745,4 +745,11 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 <bash-input> gh repo edit coralstay/upkeep --visibility private --accept-visibility-change-consequences</bash-input>
+```
+
+### [33] `2026-12-08 21:31:21` · **Claude Code** (`hook-session` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/upkeep`)
+
+```text
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
 ```
