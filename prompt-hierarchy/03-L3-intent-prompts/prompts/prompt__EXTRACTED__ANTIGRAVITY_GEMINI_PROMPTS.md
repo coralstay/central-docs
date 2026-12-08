@@ -1,7 +1,7 @@
 # 🚀 Antigravity & Gemini 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-08 11:27:12`
-- **총 프롬프트 수**: **1,528건**
+- **추출 일시**: `2026-12-08 14:33:48`
+- **총 프롬프트 수**: **1,549건**
 
 ## 📦 프로젝트별 요약
 
@@ -11,14 +11,14 @@
 | `~/.gemini/antigravity-cli/brain/b22846a6` | **1건** |
 | `~/Coding-style-refactoring-principles` | **28건** |
 | `~/DataGripProjects/databases` | **11건** |
-| `~/github-gardenning` | **169건** |
-| `~/githubs` | **479건** |
+| `~/github-gardenning` | **184건** |
+| `~/githubs` | **483건** |
 | `~/githubs/Free-Ride` | **49건** |
 | `~/githubs/databases` | **36건** |
 | `~/githubs/ebpf-wire-to-code-tracer` | **153건** |
 | `~/githubs/freeride` | **113건** |
 | `~/githubs/freeride/doctree` | **87건** |
-| `~/githubs/freeride/handcrafted-python` | **240건** |
+| `~/githubs/freeride/handcrafted-python` | **242건** |
 | `~/githubs/handcrafted-cpp` | **28건** |
 | `~/githubs/stoneCpp` | **79건** |
 
@@ -4793,7 +4793,7 @@ pwd
 kuporbe가 중요하냐안하냐 이야기는 상황마다달라. 의도만남는다고? ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 지랄하고 좌뽜졌네!
 ```
 
-## 🧠 대화 세션 `d7d7085d-2361-43d5-be03-2844675c99ac` · `~/githubs/freeride/handcrafted-python` (240건 · `2026-10-30 22:41:52` ~ `2026-12-04 15:38:37`)
+## 🧠 대화 세션 `d7d7085d-2361-43d5-be03-2844675c99ac` · `~/githubs/freeride/handcrafted-python` (242건 · `2026-10-30 22:41:52` ~ `2026-12-08 11:37:28`)
 
 #### [1] `2026-10-30 22:41:52` · `Antigravity CLI` (`~/githubs/freeride/handcrafted-python`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
 
@@ -6330,6 +6330,18 @@ B안이 좋을거고. 디렉토리구조는 명령어 만든걸로 잡아져서 
 
 ```text
 아뇨 가장단순한걸로 런커맨드로하자.
+```
+
+#### [241] `2026-12-08 11:32:33` · `Antigravity CLI` (`~/githubs/freeride/handcrafted-python`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+아뇨 가장단순한걸로 런커맨드로하자.
+```
+
+#### [242] `2026-12-08 11:37:28` · `Antigravity CLI` (`~/githubs/freeride/handcrafted-python`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+진행하고. 그리고, ear 0% 문제 풀어야하는문제니까 드래프트에 넣어줘.
 ```
 
 ## 🧠 대화 세션 `146f4985-d8df-4e02-97ec-0ce0d74ab165` · `~/githubs/ebpf-wire-to-code-tracer` (67건 · `2026-11-04 12:42:13` ~ `2026-12-04 08:04:06`)
@@ -9445,7 +9457,7 @@ ebpf-wire-to-code-tracer 프로젝트의 모든 C/C++/eBPF 커널 코드, 데몬
 이어서 해. 쿼타 다됨. 이전문맥확인하고
 ```
 
-## 🧠 대화 세션 `acb4a18e-9233-4ccc-8397-1d48a31f7df9` · `~/github-gardenning` (94건 · `2026-11-05 23:14:07` ~ `2026-12-04 13:12:15`)
+## 🧠 대화 세션 `acb4a18e-9233-4ccc-8397-1d48a31f7df9` · `~/github-gardenning` (96건 · `2026-11-05 23:14:07` ~ `2026-12-08 11:55:48`)
 
 #### [1] `2026-11-05 23:14:07` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
 
@@ -10254,6 +10266,18 @@ ebpf 코딩에 네온모델ㅇ ㅣ적절할까? 구글 각 모델들 알려줘
       규칙 0/0, ROOT_DIR/mcp_* 잔류 파일 없음. 다시 재검증해.
 ```
 
+#### [95] `2026-12-08 11:40:50` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+기능 정합성 측면에서는 왜 그대로 무방하다는거야?
+```
+
+#### [96] `2026-12-08 11:55:48` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+다시 실험이 제대로 수행되었는지 재검증해줘
+```
+
 ## 🧠 대화 세션 `67f8c3b7-91e2-47c9-888a-9f619592dd91` · `~/githubs` (102건 · `2026-11-06 08:26:14` ~ `2026-11-12 01:11:34`)
 
 #### [1] `2026-11-06 08:26:14` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/67f8c3b7-91e2-47c9-888a-9f619592dd91/.system_generated/logs/transcript_full.jsonl)
@@ -10953,7 +10977,7 @@ IEEE 뿐만아니라 여러학회지 모르는 거잇으면뒤져. ICLR CVPR ACM
 그니까 너는 이상한게 자꾸 개발자를 지라티켓던지면구현하는사람으로 정의해. 그것말고 다른이야기하면 안된다는식으로. 그런데 다른이야기하면 안된다는식으로하자나?
 ```
 
-## 🧠 대화 세션 `771eb024-7e40-44d7-8794-57a7079eda4e` · `~/githubs` (182건 · `2026-11-12 10:25:56` ~ `2026-12-04 15:37:24`)
+## 🧠 대화 세션 `771eb024-7e40-44d7-8794-57a7079eda4e` · `~/githubs` (186건 · `2026-11-12 10:25:56` ~ `2026-12-08 12:24:21`)
 
 #### [1] `2026-11-12 10:25:56` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
@@ -12647,6 +12671,30 @@ career 디렉토리, cp 방식으로 바탕화면에 하나 만들어줘. 그리
 그리고, A 이상학점 가져오고 이걸 엮어서 설명하는 한문단.정도? 한문장이여도 좋아.
 ```
 
+#### [183] `2026-12-08 11:32:35` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+그리고, A 이상학점 가져오고 이걸 엮어서 설명하는 한문단.정도? 한문장이여도 좋아.
+```
+
+#### [184] `2026-12-08 11:37:06` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+실제로 맞는지 확인해봐.
+```
+
+#### [185] `2026-12-08 12:14:25` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+다시 문서 정합을 확인해. 그리고 캡스톤 파일 총 몇개니?
+```
+
+#### [186] `2026-12-08 12:24:21` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+다시한번 서브에이전트를 시켜서 문서정합을 찾고, 내가 누락된 게 어딨는지 내가찾아줄게 뭐가있는지 알아바줘.
+```
+
 ## 🧠 대화 세션 `31d90217-15ee-479a-96e9-2a7162bdc02e` · `~/githubs` (2건 · `2026-11-12 13:39:30` ~ `2026-11-12 13:45:12`)
 
 #### [1] `2026-11-12 13:39:30` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/31d90217-15ee-479a-96e9-2a7162bdc02e/.system_generated/logs/transcript_full.jsonl)
@@ -12886,7 +12934,7 @@ Chip Huyen (O'Reilly,  │ AI Engineering          │ System/User 분리,
 더이상 할게없다. 세션종료하자. 회고하고, 기록해봐
 ```
 
-## 🧠 대화 세션 `395a182f-5a4e-495b-86d0-afdcefd4a5c6` · `~/github-gardenning` (47건 · `2026-11-30 01:25:31` ~ `2026-12-04 15:37:46`)
+## 🧠 대화 세션 `395a182f-5a4e-495b-86d0-afdcefd4a5c6` · `~/github-gardenning` (60건 · `2026-11-30 01:25:31` ~ `2026-12-08 12:56:44`)
 
 #### [1] `2026-11-30 01:25:31` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
@@ -13170,4 +13218,82 @@ A안으로하고 좋은 소프트웨어 엔지니어 습관을 기준들을 적�
 
 ```text
 내 A 안으로 바꾸세요.
+```
+
+#### [48] `2026-12-08 11:33:17` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+내 A 안으로 바꾸세요.
+```
+
+#### [49] `2026-12-08 11:47:18` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+네가 실행해.
+```
+
+#### [50] `2026-12-08 11:51:47` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+Steward 이거 본거같은데? 내용이 뭐야?
+```
+
+#### [51] `2026-12-08 11:55:15` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+이 세션에서 뭘하려고했는지 요약해봐
+```
+
+#### [52] `2026-12-08 11:57:18` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+대문에 컴퓨테이셔널 씽킹은 주로 소프트웨어 엔지니어로써 일할때 사용하고, 현장경험을 통해 사람과 일하는 방식또한 익힌 사람이란걸 명시해줘.
+```
+
+#### [53] `2026-12-08 12:00:25` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+공사현장경험과 숙박업 운영 경험이있어.
+```
+
+#### [54] `2026-12-08 12:12:14` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+일단 대문 순서를 바꾸자. 일단 Reference-driven? 이런용어 안되. 이게 뭔지 몰라 안써. 다른 키워드를 하자면, 어떤 내용들이 들어갈지 키워드 4개부터 정해보자. 봐봐 이 프로젝트 목적과 의도는 몇가지 질문에서 시작되었어. 처음 대학생때 프로젝트만들었던 발화의도 추론 시스템(STT는 완성하지못함) 의 연장선에 있고, 또한 그떄 쯤 컴퓨테이셔널 씽킹 말고도 지금 추가한 현장과 숙박업에 대한 사람을 대할때의 생각들도 있어. 그러면서 프로그래밍과 실무 관련 서적 등 만화책보듯이 논문도 읽고 짧게 검증해보는 습관도 존재하고. 그러한 연장선에서 이 시스템이 만들어졌어. 어떠한 도서나 사실들 정보들을 보고 프로그래밍으로 표현하고, 이를 코드에 반영했을때 이 시스템은 언제 무너지는가 혹은 어떤 변화가 있는지 추적하기 위한 시스템이야. backlog.md cli 오픈소스로 태스크 카드 추적과 이 자연어로된 태스크를 추적하여 코드에 반영하는 시스템 부분도 있고 이를 다시 측정하는 방법이지. 전체 레포를 뒤져보고 어떻게하면 잘 표현할지 한번 생각해보고 내가 적은 프롬프트를 고려해서 coralstay 아래 첫번째 문단을 바꿔보자. 깨진 이미지는 다른걸로 바꾸던가. 센트럴 독스 레퍼런시즈 플랫폼은 런타임 환경으로 바꾸고. 주로 쓰는게 cli python, java,C 정도야. 사용한 언어만 적어둬. SQL TLA+ POSIX sh 뭐 이런거도 나쁘진않네. 하지만 써본거랑 아는거랑은 다르자나? 이런것도 나눠서 적을까?
+```
+
+#### [55] `2026-12-08 12:16:15` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+한번만들어봐. 그리고 결과를보고 하나씩 피드백줄께. 그리고 협업이 중요하진않아. 협업이란단어는 빼 나에대해서만 이야기할꺼야
+```
+
+#### [56] `2026-12-08 12:19:41` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+파이썬도 주로쓰는 언어는 아니야. 그리고 손에 익은 언어도 아니야. 프로그래밍안한지 오래됬어 프롬프트로 보고 제어만하고있다는 것도 알려줘.
+```
+
+#### [57] `2026-12-08 12:22:28` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+수정하는 방법은 위에서부터 아래로 한문단씩 피드백을 주면서 바꿀꺼야. 전체를 바꾸진마.
+```
+
+#### [58] `2026-12-08 12:24:55` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+우선반영해. 지금 깃헙 대문페이지보면서 피드백주면서 진행할거야.
+```
+
+#### [59] `2026-12-08 12:28:35` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+또한, 이 시스템은 어떠한 문서가 주어졌을때 llm 이 코드로 변환하는 기능이 있으며, 이를 보고 사람이 평가하는 기능도있습니다.  이는 프롬프트만 진행하고있는 현재상태를 보완하고, 컴퓨테이셔널 싱킹을 지속 훈련하는 목적과 퓨샷프롬프팅, RAG, 등의 목적을 동시 구현 및 달성하기 위한 장치입니다. <- 이걸 잘 레포를 잘 뒤져서 반영한다음 문구를 만들어줘
+```
+
+#### [60] `2026-12-08 12:56:44` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+또한, 이 시스템은 어떠한 문서가 주어졌을때 llm 이 코드로 변환하는 기능이 있으며, 이를 보고 사람이 평가하는 기능도있습니다.  이는 프롬프트만 진행하고있는 현재상태를 보완하고, 컴퓨테이셔널 싱킹을 지속 훈련하는 목적과 퓨샷프롬프팅, RAG, 등의 목적을 동시 구현 및 달성하기 위한 장치입니다. <- 이걸 잘 레포를 잘 뒤져서 반영한다음 문구를 만들어줘
 ```

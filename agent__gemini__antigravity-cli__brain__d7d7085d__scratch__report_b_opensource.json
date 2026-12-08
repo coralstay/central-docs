@@ -1,0 +1,1078 @@
+{
+  "track": "Track B: Technical Book Pinned-Release Open-Source & Official Docs Ingestor",
+  "generated_at": "2026-12-08T03:18:14Z",
+  "store_root": "~/githubs/freeride/.opensource",
+  "index_json": "~/githubs/freeride/.opensource/index.json",
+  "total_packages": 56,
+  "total_extracted_files": 156012,
+  "total_bytes": 1712959975,
+  "total_gib": 1.5953,
+  "disk_budget_max_gib": 9.5,
+  "within_disk_budget": true,
+  "free_disk_gib": 28.29,
+  "free_disk_floor_gib": 22.0,
+  "above_free_disk_floor": true,
+  "leftover_archive_files": [],
+  "total_symlinks_checked": 151,
+  "broken_symlinks": [],
+  "all_symlinks_resolving": true,
+  "git_opensource_leaks": {},
+  "git_status_clean_for_opensource": true,
+  "book_coverage": {
+    "total_tracks": 10,
+    "total_technical_books": 207,
+    "mapped_technical_books": 207,
+    "coverage_percent": 100.0,
+    "unmapped_books": [],
+    "per_track": {
+      "handcrafted-cpp": {
+        "has_git_dir": true,
+        "git_tracked_opensource_files": [],
+        "books_count": 30,
+        "mapped_books_count": 30,
+        "linked_packages": [
+          "linux",
+          "man-pages",
+          "tlpi-dist",
+          "libbpf",
+          "bcc",
+          "bpftrace",
+          "googletest",
+          "git",
+          "ostep-code"
+        ]
+      },
+      "handcrafted-java": {
+        "has_git_dir": true,
+        "git_tracked_opensource_files": [],
+        "books_count": 20,
+        "mapped_books_count": 20,
+        "linked_packages": [
+          "spring-framework",
+          "spring-boot",
+          "spring-security",
+          "hibernate-orm",
+          "tomcat",
+          "junit5",
+          "kotlin",
+          "Pro-Spring-7"
+        ]
+      },
+      "handcrafted-python": {
+        "has_git_dir": true,
+        "git_tracked_opensource_files": [],
+        "books_count": 25,
+        "mapped_books_count": 25,
+        "linked_packages": [
+          "cpython",
+          "numpy",
+          "pandas",
+          "pandas-docs",
+          "scipy",
+          "scikit-learn",
+          "pytorch",
+          "transformers",
+          "fluentpython-example-code-2e",
+          "LLMs-from-scratch",
+          "deep-learning-from-scratch",
+          "deep-learning-from-scratch-3",
+          "statsmodels"
+        ]
+      },
+      "handcrafted-ts": {
+        "has_git_dir": false,
+        "git_tracked_opensource_files": [],
+        "books_count": 4,
+        "mapped_books_count": 4,
+        "linked_packages": [
+          "TypeScript",
+          "TypeScript-Website",
+          "TypeScript-Website-Localizations",
+          "react",
+          "react.dev",
+          "next.js"
+        ]
+      },
+      "databases": {
+        "has_git_dir": true,
+        "git_tracked_opensource_files": [],
+        "books_count": 18,
+        "mapped_books_count": 18,
+        "linked_packages": [
+          "postgres",
+          "mysql-server",
+          "sqlite",
+          "sqlite-doc",
+          "mongo",
+          "sqlfluff"
+        ]
+      },
+      "coding-style-refactoring-principles": {
+        "has_git_dir": true,
+        "git_tracked_opensource_files": [],
+        "books_count": 35,
+        "mapped_books_count": 35,
+        "linked_packages": [
+          "junit5",
+          "googletest",
+          "jmeter",
+          "spring-framework",
+          "spring-boot",
+          "hibernate-orm",
+          "cpython"
+        ]
+      },
+      "devOps-LifeCycle": {
+        "has_git_dir": true,
+        "git_tracked_opensource_files": [],
+        "books_count": 27,
+        "mapped_books_count": 27,
+        "linked_packages": [
+          "kubernetes",
+          "kubernetes-website",
+          "moby",
+          "docker-docs",
+          "containerd",
+          "terraform",
+          "prometheus",
+          "opentelemetry-specification",
+          "graphql-spec",
+          "linux",
+          "postgres"
+        ]
+      },
+      "it-certifications": {
+        "has_git_dir": false,
+        "git_tracked_opensource_files": [],
+        "books_count": 8,
+        "mapped_books_count": 8,
+        "linked_packages": [
+          "linux",
+          "man-pages",
+          "openssl"
+        ]
+      },
+      "math": {
+        "has_git_dir": false,
+        "git_tracked_opensource_files": [],
+        "books_count": 13,
+        "mapped_books_count": 13,
+        "linked_packages": [
+          "sympy",
+          "statsmodels",
+          "numpy",
+          "scipy"
+        ]
+      },
+      "research": {
+        "has_git_dir": false,
+        "git_tracked_opensource_files": [],
+        "books_count": 27,
+        "mapped_books_count": 27,
+        "linked_packages": [
+          "mamba",
+          "catala",
+          "pytorch",
+          "transformers",
+          "LLMs-from-scratch",
+          "numpy",
+          "scipy",
+          "pandas",
+          "statsmodels",
+          "sympy",
+          "cpython",
+          "linux",
+          "openssl",
+          "postgres",
+          "mongo",
+          "kubernetes"
+        ]
+      }
+    }
+  },
+  "packages_summary": [
+    {
+      "slug": "LLMs-from-scratch",
+      "version": "v1.0.20",
+      "tarball_sha256": "2bad522501bc8874bc0e5bdc78c73b39ad9cb1d281507a836cbe9ac3dbc327e6",
+      "extracted_mib": 6.86,
+      "extracted_files_count": 342,
+      "doc_paths": [
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "research"
+      ],
+      "related_books_count": 7
+    },
+    {
+      "slug": "Pro-Spring-7",
+      "version": "main-e34aba3cda43",
+      "tarball_sha256": "0d0bf5bf0577cd4822c8471fa8d9ed6d2530a6f155b4d579c5cc3024a2796fd3",
+      "extracted_mib": 13.06,
+      "extracted_files_count": 1373,
+      "doc_paths": [
+        "README.adoc"
+      ],
+      "tracks": [
+        "handcrafted-java"
+      ],
+      "related_books_count": 3
+    },
+    {
+      "slug": "TypeScript",
+      "version": "v5.7.2",
+      "tarball_sha256": "fa57801450fa6886c6959e24b56b95633baccdc4b03bf285e8aa175ca600fbee",
+      "extracted_mib": 54.69,
+      "extracted_files_count": 876,
+      "doc_paths": [
+        "lib",
+        "src",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ],
+      "related_books_count": 4
+    },
+    {
+      "slug": "TypeScript-Website",
+      "version": "v2-4d5141c3fdf9",
+      "tarball_sha256": "e51f3c6411f849a950f789b917c3af2c15c97708b52a1e6a6a78471cbc27d6df",
+      "extracted_mib": 2.9,
+      "extracted_files_count": 413,
+      "doc_paths": [
+        "packages/documentation/copy/en",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ],
+      "related_books_count": 4
+    },
+    {
+      "slug": "TypeScript-Website-Localizations",
+      "version": "main-40b00e0a2434",
+      "tarball_sha256": "e14968422d90522faba39fdf7b1b7f87eab9d6f7d40030f7551d8348f55e894c",
+      "extracted_mib": 0.99,
+      "extracted_files_count": 129,
+      "doc_paths": [
+        "docs/documentation/ko",
+        "docs",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ],
+      "related_books_count": 4
+    },
+    {
+      "slug": "bcc",
+      "version": "v0.31.0",
+      "tarball_sha256": "ca091ec1cc55c2a2b39f153ac722a04fae0a2fb6abc571250af945ceaf9a5583",
+      "extracted_mib": 22.22,
+      "extracted_files_count": 1049,
+      "doc_paths": [
+        "docs",
+        "man",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ],
+      "related_books_count": 1
+    },
+    {
+      "slug": "bpftrace",
+      "version": "v0.22.1",
+      "tarball_sha256": "31369abf18a42a970ad094e7e92af9547208a38a4e4a3bcb0ffa470fb4f50016",
+      "extracted_mib": 4.42,
+      "extracted_files_count": 898,
+      "doc_paths": [
+        "docs",
+        "man",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ],
+      "related_books_count": 5
+    },
+    {
+      "slug": "catala",
+      "version": "1.0.0",
+      "tarball_sha256": "e57fd988f8def797a5846cb6d8ad4fe385adfcc948d2682a51625bb8fe414ecb",
+      "extracted_mib": 3.29,
+      "extracted_files_count": 423,
+      "doc_paths": [
+        "doc",
+        "README.md"
+      ],
+      "tracks": [
+        "research"
+      ],
+      "related_books_count": 6
+    },
+    {
+      "slug": "containerd",
+      "version": "v2.0.2",
+      "tarball_sha256": "472747a7a6b360a0864bab0ee00a8a6f51da5795171e6a60ab17aa80cbd850a2",
+      "extracted_mib": 7.28,
+      "extracted_files_count": 1318,
+      "doc_paths": [
+        "docs",
+        "README.md"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ],
+      "related_books_count": 5
+    },
+    {
+      "slug": "cpython",
+      "version": "v3.12.13",
+      "tarball_sha256": "ae96425e4b395ea2ebf1c1753ffa71ccdbbc0f715bd675646f5188ca5c8c7609",
+      "extracted_mib": 62.16,
+      "extracted_files_count": 2741,
+      "doc_paths": [
+        "Doc",
+        "README.rst"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "coding-style-refactoring-principles",
+        "research"
+      ],
+      "related_books_count": 16
+    },
+    {
+      "slug": "deep-learning-from-scratch",
+      "version": "master-07b11618cdb5",
+      "tarball_sha256": "7361109287b44b1eedadf9f5362778a1cbf3b548bf1bfe712fa2041a5d73ab0c",
+      "extracted_mib": 1.55,
+      "extracted_files_count": 72,
+      "doc_paths": [
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-python"
+      ],
+      "related_books_count": 2
+    },
+    {
+      "slug": "deep-learning-from-scratch-3",
+      "version": "master-b5f3cf12a9e4",
+      "tarball_sha256": "3cba91f79969be49dfa9202b9ce2437be316100fb8cea6658a5c018f58c7cd67",
+      "extracted_mib": 0.29,
+      "extracted_files_count": 128,
+      "doc_paths": [
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-python"
+      ],
+      "related_books_count": 1
+    },
+    {
+      "slug": "docker-docs",
+      "version": "main-5d9e0a17ab35",
+      "tarball_sha256": "b6c53b739f58df2a134df5470d4d1a7e4bd7db02fc0c0262dee75b55a0e5f6bd",
+      "extracted_mib": 9.27,
+      "extracted_files_count": 1045,
+      "doc_paths": [
+        "content/manuals",
+        "content/reference",
+        "README.md"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ],
+      "related_books_count": 7
+    },
+    {
+      "slug": "fluentpython-example-code-2e",
+      "version": "master-cf3161ca006b",
+      "tarball_sha256": "df3e613312c479ba37760b5de7ceda54f782f97fd975847dedaceba8cb714761",
+      "extracted_mib": 1.67,
+      "extracted_files_count": 493,
+      "doc_paths": [
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-python"
+      ],
+      "related_books_count": 1
+    },
+    {
+      "slug": "git",
+      "version": "v2.48.1",
+      "tarball_sha256": "89b94928cc3bcc70f942407e026da287415263869a360598c8095030c64d4a59",
+      "extracted_mib": 17.73,
+      "extracted_files_count": 2067,
+      "doc_paths": [
+        "Documentation",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ],
+      "related_books_count": 5
+    },
+    {
+      "slug": "googletest",
+      "version": "v1.15.2",
+      "tarball_sha256": "7b42b4d6ed48810c5362c265a17faebe90dc2373c885e5216439d37927f02926",
+      "extracted_mib": 3.83,
+      "extracted_files_count": 244,
+      "doc_paths": [
+        "docs",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-cpp",
+        "coding-style-refactoring-principles"
+      ],
+      "related_books_count": 29
+    },
+    {
+      "slug": "graphql-spec",
+      "version": "October2021",
+      "tarball_sha256": "423a0044a22419479ac4cf2c407eec81d6512042bc629207e487cecb735e48ac",
+      "extracted_mib": 0.68,
+      "extracted_files_count": 19,
+      "doc_paths": [
+        "spec",
+        "README.md"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ],
+      "related_books_count": 3
+    },
+    {
+      "slug": "hibernate-orm",
+      "version": "6.6.4",
+      "tarball_sha256": "7b065d4291fa4108a834147480ba464bd16a74036d5013f2aff7d37ce1fb369d",
+      "extracted_mib": 26.23,
+      "extracted_files_count": 6095,
+      "doc_paths": [
+        "documentation",
+        "README.adoc"
+      ],
+      "tracks": [
+        "handcrafted-java",
+        "coding-style-refactoring-principles"
+      ],
+      "related_books_count": 9
+    },
+    {
+      "slug": "jmeter",
+      "version": "v5.6.3",
+      "tarball_sha256": "f218c716bf105781f7f1c1d0945e2af393c49a0237d17e4370ed9a7e0204f7ce",
+      "extracted_mib": 17.05,
+      "extracted_files_count": 3009,
+      "doc_paths": [
+        "xdocs",
+        "README.md"
+      ],
+      "tracks": [
+        "coding-style-refactoring-principles"
+      ],
+      "related_books_count": 1
+    },
+    {
+      "slug": "junit5",
+      "version": "r5.11.4",
+      "tarball_sha256": "46145611c4e6fc6154aa977e6914e364a27cc801c3bd6b43032878aab44620e5",
+      "extracted_mib": 6.73,
+      "extracted_files_count": 1871,
+      "doc_paths": [
+        "documentation",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-java",
+        "coding-style-refactoring-principles"
+      ],
+      "related_books_count": 37
+    },
+    {
+      "slug": "kotlin",
+      "version": "v2.1.0",
+      "tarball_sha256": "a6fd757b4b3eb7ec689498f42dedc4e97d7922705462c31ccc695256418c0a80",
+      "extracted_mib": 11.35,
+      "extracted_files_count": 1339,
+      "doc_paths": [
+        "spec-docs",
+        "docs",
+        "ReadMe.md"
+      ],
+      "tracks": [
+        "handcrafted-java"
+      ],
+      "related_books_count": 2
+    },
+    {
+      "slug": "kubernetes",
+      "version": "v1.32.0",
+      "tarball_sha256": "3793859c53f09ebc92e013ea858b8916cc19d7fe288ec95882dada4e5a075d08",
+      "extracted_mib": 121.98,
+      "extracted_files_count": 16744,
+      "doc_paths": [
+        "api",
+        "docs",
+        "README.md"
+      ],
+      "tracks": [
+        "devOps-LifeCycle",
+        "research"
+      ],
+      "related_books_count": 15
+    },
+    {
+      "slug": "kubernetes-website",
+      "version": "release-1.32-a6b9d383dfe5",
+      "tarball_sha256": "47f75978ca0b8396f2ccd87ac45918e6d94996d56191f9312568eba2aec8b7a9",
+      "extracted_mib": 14.89,
+      "extracted_files_count": 2047,
+      "doc_paths": [
+        "content/en/docs",
+        "content/ko/docs",
+        "README.md"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ],
+      "related_books_count": 11
+    },
+    {
+      "slug": "libbpf",
+      "version": "v1.5.0",
+      "tarball_sha256": "53492aff6dd47e4da04ef5e672d753b9743848bdb38e9d90eafbe190b7983c44",
+      "extracted_mib": 1.96,
+      "extracted_files_count": 109,
+      "doc_paths": [
+        "docs",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ],
+      "related_books_count": 1
+    },
+    {
+      "slug": "linux",
+      "version": "v6.12.6",
+      "tarball_sha256": "24762fbc33490e2d6aeb22da9473086f8e3da50e627b0cc1fb45d0d0414a6b85",
+      "extracted_mib": 204.04,
+      "extracted_files_count": 19679,
+      "doc_paths": [
+        "Documentation",
+        "README"
+      ],
+      "tracks": [
+        "handcrafted-cpp",
+        "devOps-LifeCycle",
+        "it-certifications",
+        "research"
+      ],
+      "related_books_count": 31
+    },
+    {
+      "slug": "mamba",
+      "version": "v2.2.4",
+      "tarball_sha256": "cf97332dec38c6638afba341beff93ec97fabfd3c64b80654b0f164edeb5c195",
+      "extracted_mib": 0.61,
+      "extracted_files_count": 64,
+      "doc_paths": [
+        "README.md"
+      ],
+      "tracks": [
+        "research"
+      ],
+      "related_books_count": 2
+    },
+    {
+      "slug": "man-pages",
+      "version": "man-pages-6.9.1",
+      "tarball_sha256": "3ae3f8ad97487d2c1b14258231d97d03b4e569b915377f6dd4f6be7141c57ee0",
+      "extracted_mib": 9.18,
+      "extracted_files_count": 3098,
+      "doc_paths": [
+        "man",
+        "README"
+      ],
+      "tracks": [
+        "handcrafted-cpp",
+        "it-certifications"
+      ],
+      "related_books_count": 20
+    },
+    {
+      "slug": "moby",
+      "version": "v27.5.0",
+      "tarball_sha256": "f24e988f7b061ae25146f3be9fcdcab54f2e2bd820acc95dfbb29ce43ef47811",
+      "extracted_mib": 17.46,
+      "extracted_files_count": 2107,
+      "doc_paths": [
+        "docs",
+        "man",
+        "README.md"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ],
+      "related_books_count": 3
+    },
+    {
+      "slug": "mongo",
+      "version": "r8.0.4",
+      "tarball_sha256": "1fa8bb002983580fd3668099ce218778a294d864db4d3721fffc6782bea6ba2c",
+      "extracted_mib": 87.1,
+      "extracted_files_count": 6987,
+      "doc_paths": [
+        "docs",
+        "README.md"
+      ],
+      "tracks": [
+        "databases",
+        "research"
+      ],
+      "related_books_count": 3
+    },
+    {
+      "slug": "mysql-server",
+      "version": "mysql-8.0.40",
+      "tarball_sha256": "746c111747ba56ac9cdcd3d47867ee9f2e7d5d6230a1fd3401723db997e33f28",
+      "extracted_mib": 75.51,
+      "extracted_files_count": 3083,
+      "doc_paths": [
+        "Docs",
+        "man",
+        "README"
+      ],
+      "tracks": [
+        "databases"
+      ],
+      "related_books_count": 14
+    },
+    {
+      "slug": "next.js",
+      "version": "v15.1.3",
+      "tarball_sha256": "b1f73fb5319661f9bcfd296dc4533af83886ad279217df170ad9b536f02aa82b",
+      "extracted_mib": 8.75,
+      "extracted_files_count": 1805,
+      "doc_paths": [
+        "docs"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ],
+      "related_books_count": 1
+    },
+    {
+      "slug": "numpy",
+      "version": "v2.2.1",
+      "tarball_sha256": "56a34464472e252d7d25b2eb70f2f2fb6710f2837078bab4bd095ac77c39337e",
+      "extracted_mib": 30.7,
+      "extracted_files_count": 2091,
+      "doc_paths": [
+        "doc",
+        "doc/source",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "math",
+        "research"
+      ],
+      "related_books_count": 16
+    },
+    {
+      "slug": "openssl",
+      "version": "openssl-3.4.0",
+      "tarball_sha256": "1ca043a26fbea74cdf7faf623a6f14032a01117d141c4a5208ccac819ccc896b",
+      "extracted_mib": 37.33,
+      "extracted_files_count": 3360,
+      "doc_paths": [
+        "doc",
+        "README.md"
+      ],
+      "tracks": [
+        "it-certifications",
+        "research"
+      ],
+      "related_books_count": 6
+    },
+    {
+      "slug": "opentelemetry-specification",
+      "version": "v1.40.0",
+      "tarball_sha256": "3598c2e2562b88f50a39ede8de672fa920c69bcb084127d140f1e2f6410d4081",
+      "extracted_mib": 2.79,
+      "extracted_files_count": 203,
+      "doc_paths": [
+        "specification",
+        "README.md"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ],
+      "related_books_count": 10
+    },
+    {
+      "slug": "ostep-code",
+      "version": "master-ba628e3dd929",
+      "tarball_sha256": "d3b910f2065ec8f1bce35037db04ce2bb700f658193fcc0592ad4fe57c29b0e9",
+      "extracted_mib": 0.06,
+      "extracted_files_count": 70,
+      "doc_paths": [
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ],
+      "related_books_count": 3
+    },
+    {
+      "slug": "pandas",
+      "version": "v2.2.3",
+      "tarball_sha256": "19a2160b7fa82440ff3f1eb511331dcad354b3a8802072180472191664803356",
+      "extracted_mib": 9.08,
+      "extracted_files_count": 471,
+      "doc_paths": [
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "research"
+      ],
+      "related_books_count": 12
+    },
+    {
+      "slug": "pandas-docs",
+      "version": "2.2.3",
+      "tarball_sha256": "46b9e62c68473ec81ffaf4d5b014bb9a6423953bcd776ebe34d17166c1e48486",
+      "extracted_mib": 118.2,
+      "extracted_files_count": 4041,
+      "doc_paths": [
+        "user_guide",
+        "reference",
+        "getting_started",
+        "index.html"
+      ],
+      "tracks": [
+        "handcrafted-python"
+      ],
+      "related_books_count": 8
+    },
+    {
+      "slug": "postgres",
+      "version": "REL_17_2",
+      "tarball_sha256": "dea967b2c9fd112c27478354e3fcf8d5a5f00acc7cc6d8d185c3fae70b6eb67a",
+      "extracted_mib": 113.4,
+      "extracted_files_count": 6201,
+      "doc_paths": [
+        "doc/src/sgml",
+        "doc",
+        "doc/src",
+        "README.md"
+      ],
+      "tracks": [
+        "databases",
+        "devOps-LifeCycle",
+        "research"
+      ],
+      "related_books_count": 21
+    },
+    {
+      "slug": "prometheus",
+      "version": "v3.1.0",
+      "tarball_sha256": "b23aefb9e0018788ea048fd1c0dbac945c4acf7b20a6ab0cf81bd3e717a2995f",
+      "extracted_mib": 9.05,
+      "extracted_files_count": 1059,
+      "doc_paths": [
+        "docs",
+        "documentation",
+        "README.md"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ],
+      "related_books_count": 11
+    },
+    {
+      "slug": "pytorch",
+      "version": "v2.6.0",
+      "tarball_sha256": "acb54efa028f5f86984b9fa915483d76a7a6e98ab94b18a7864b768e8ffbe350",
+      "extracted_mib": 75.94,
+      "extracted_files_count": 7060,
+      "doc_paths": [
+        "docs",
+        "docs/source",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "research"
+      ],
+      "related_books_count": 19
+    },
+    {
+      "slug": "react",
+      "version": "v19.0.0",
+      "tarball_sha256": "aaa48d40bf0e46ae695222fac23b3c96b54a43e3089f4c9744c9595c3a90d3af",
+      "extracted_mib": 18.2,
+      "extracted_files_count": 5014,
+      "doc_paths": [
+        "packages/react",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ],
+      "related_books_count": 1
+    },
+    {
+      "slug": "react.dev",
+      "version": "main-3d9862bce961",
+      "tarball_sha256": "dbfc174817103e03a923dfd9a2fe126faeda8b4d33d153d052a94081791931e0",
+      "extracted_mib": 4.28,
+      "extracted_files_count": 248,
+      "doc_paths": [
+        "src/content",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-ts"
+      ],
+      "related_books_count": 2
+    },
+    {
+      "slug": "scikit-learn",
+      "version": "1.6.1",
+      "tarball_sha256": "88c1816c89d2b27f2506d155e1195d71fc9d935bbe1968ce02b0e9ddd659b2ff",
+      "extracted_mib": 17.5,
+      "extracted_files_count": 1228,
+      "doc_paths": [
+        "doc",
+        "README.rst"
+      ],
+      "tracks": [
+        "handcrafted-python"
+      ],
+      "related_books_count": 12
+    },
+    {
+      "slug": "scipy",
+      "version": "v1.15.0",
+      "tarball_sha256": "a9e29052fa3ebd4edd87544f5ee917bf13572321c5f6f9c8d579974cb0f06891",
+      "extracted_mib": 53.66,
+      "extracted_files_count": 2687,
+      "doc_paths": [
+        "doc/source",
+        "doc",
+        "README.rst"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "math",
+        "research"
+      ],
+      "related_books_count": 21
+    },
+    {
+      "slug": "spring-boot",
+      "version": "v3.4.1",
+      "tarball_sha256": "3271c90950293e7d442e4a83d280e2b8885b4546eb6b23b00712f2fa86e894cb",
+      "extracted_mib": 29.18,
+      "extracted_files_count": 9051,
+      "doc_paths": [
+        "spring-boot-project/spring-boot-docs",
+        "README.adoc"
+      ],
+      "tracks": [
+        "handcrafted-java",
+        "coding-style-refactoring-principles"
+      ],
+      "related_books_count": 12
+    },
+    {
+      "slug": "spring-framework",
+      "version": "v6.2.1",
+      "tarball_sha256": "455b1b11e5ad62652c1ed84b3f7b4a133ccc805211d30b344af740736c7eeb19",
+      "extracted_mib": 51.23,
+      "extracted_files_count": 9841,
+      "doc_paths": [
+        "framework-docs",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-java",
+        "coding-style-refactoring-principles"
+      ],
+      "related_books_count": 29
+    },
+    {
+      "slug": "spring-security",
+      "version": "6.4.2",
+      "tarball_sha256": "8121cf3c8f128ae278710c562138c05cedbae61f4a0e5b55b7314401b5aa14af",
+      "extracted_mib": 30.96,
+      "extracted_files_count": 4839,
+      "doc_paths": [
+        "docs",
+        "README.adoc"
+      ],
+      "tracks": [
+        "handcrafted-java"
+      ],
+      "related_books_count": 3
+    },
+    {
+      "slug": "sqlfluff",
+      "version": "3.3.0",
+      "tarball_sha256": "54375bc676e5e1a0ace3153c00cf8e0f97208a22c6e0c4c0741956940e9624e9",
+      "extracted_mib": 5.1,
+      "extracted_files_count": 537,
+      "doc_paths": [
+        "docs",
+        "docs/source",
+        "README.md"
+      ],
+      "tracks": [
+        "databases"
+      ],
+      "related_books_count": 6
+    },
+    {
+      "slug": "sqlite",
+      "version": "version-3.48.0",
+      "tarball_sha256": "e764585b074d837a949f0dbb683f53350f95df099f70061710329181477c6fe0",
+      "extracted_mib": 19.88,
+      "extracted_files_count": 821,
+      "doc_paths": [
+        "doc",
+        "README.md"
+      ],
+      "tracks": [
+        "databases"
+      ],
+      "related_books_count": 2
+    },
+    {
+      "slug": "sqlite-doc",
+      "version": "3.48.0",
+      "tarball_sha256": "3dc137fcd7c6acb326af60a61b9844dd15d3773cb05e7a9ce276c41f713d765a",
+      "extracted_mib": 32.21,
+      "extracted_files_count": 828,
+      "doc_paths": [
+        "index.html",
+        "lang.html",
+        "queryplanner.html"
+      ],
+      "tracks": [
+        "databases"
+      ],
+      "related_books_count": 8
+    },
+    {
+      "slug": "statsmodels",
+      "version": "v0.14.4",
+      "tarball_sha256": "72ae2139a6b1078a0bbdb5811a54a5ef197564ba65fdd173cb661cabbb315b12",
+      "extracted_mib": 34.97,
+      "extracted_files_count": 1915,
+      "doc_paths": [
+        "docs/source",
+        "docs",
+        "README.rst"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "math",
+        "research"
+      ],
+      "related_books_count": 8
+    },
+    {
+      "slug": "sympy",
+      "version": "sympy-1.13.3",
+      "tarball_sha256": "3cfd34ee7393c3786356b8ce49c3d6d212960d4c87c61d47e29a381cb5f41f58",
+      "extracted_mib": 27.89,
+      "extracted_files_count": 1883,
+      "doc_paths": [
+        "doc/src",
+        "doc",
+        "README.md"
+      ],
+      "tracks": [
+        "math",
+        "research"
+      ],
+      "related_books_count": 18
+    },
+    {
+      "slug": "terraform",
+      "version": "v1.10.3",
+      "tarball_sha256": "cd721c5c9fa192549680c71f3bf5b715cfb283311800af2e8d44bb4edc26a1d8",
+      "extracted_mib": 21.41,
+      "extracted_files_count": 4674,
+      "doc_paths": [
+        "docs",
+        "website",
+        "README.md"
+      ],
+      "tracks": [
+        "devOps-LifeCycle"
+      ],
+      "related_books_count": 3
+    },
+    {
+      "slug": "tlpi-dist",
+      "version": "260523",
+      "tarball_sha256": "7bb1155f6a90f382e18eaf961133d4f3b0583afd278416fba97406bdb0c606e2",
+      "extracted_mib": 1.44,
+      "extracted_files_count": 501,
+      "doc_paths": [
+        "README"
+      ],
+      "tracks": [
+        "handcrafted-cpp"
+      ],
+      "related_books_count": 7
+    },
+    {
+      "slug": "tomcat",
+      "version": "10.1.34",
+      "tarball_sha256": "9d60a85f43f2ba8dbbed58a8f5436a780cdce812fb68b5ef01b78c0a8535c57b",
+      "extracted_mib": 24.83,
+      "extracted_files_count": 3275,
+      "doc_paths": [
+        "webapps/docs",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-java"
+      ],
+      "related_books_count": 9
+    },
+    {
+      "slug": "transformers",
+      "version": "v4.48.0",
+      "tarball_sha256": "451956262179f782a3fb3aff8335862748603af81632c3a0147c19e969ff6a91",
+      "extracted_mib": 48.58,
+      "extracted_files_count": 2447,
+      "doc_paths": [
+        "docs/source/en",
+        "docs/source/ko",
+        "docs",
+        "docs/source",
+        "README.md"
+      ],
+      "tracks": [
+        "handcrafted-python",
+        "research"
+      ],
+      "related_books_count": 19
+    }
+  ]
+}

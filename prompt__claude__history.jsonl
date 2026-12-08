@@ -3205,3 +3205,6 @@
 {"display": "! gh pr merge 3 -R coralstay/coding-agent-git-commit-tool --merge", "pastedContents": {}, "timestamp": 1796365683834, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}
 {"display": "커밋함.", "pastedContents": {}, "timestamp": 1796365846003, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}
 {"display": "! gh pr merge 6 -R coralstay/upkeep --merge", "pastedContents": {}, "timestamp": 1796366200475, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}
+{"display": "네가 실행해.", "pastedContents": {}, "timestamp": 1796697476707, "project": "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws", "sessionId": "3e85207d-c87c-4c4d-9eab-60db48cfb6f9"}
+{"display": "! bash /private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/promote-all.sh", "pastedContents": {}, "timestamp": 1796697525252, "project": "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws", "sessionId": "3e85207d-c87c-4c4d-9eab-60db48cfb6f9"}
+{"display": "다시 확인해줘.", "pastedContents": {}, "timestamp": 1796702222649, "project": "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws", "sessionId": "3e85207d-c87c-4c4d-9eab-60db48cfb6f9"}

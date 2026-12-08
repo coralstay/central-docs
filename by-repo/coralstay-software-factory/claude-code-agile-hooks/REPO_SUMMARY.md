@@ -1,7 +1,7 @@
 # 📂 `coralstay-software-factory/claude-code-agile-hooks` 프롬프트 · 컨텍스트 계층 요약 (`L0`~`L4`)
 
-- **갱신 일시**: `2026-12-08 11:27:48`
-- **핵심 결정·메모리·규칙·플랜·마찰**: **35개** | **프롬프트(L3)**: **206건** | **Git 커밋(L4)**: **130건**
+- **갱신 일시**: `2026-12-08 14:34:32`
+- **핵심 결정·메모리·규칙·플랜·마찰**: **35개** | **프롬프트(L3)**: **206건** | **Git 커밋(L4)**: **131건**
 
 ## 🏛️ 계층별 자산 분포
 
@@ -11,7 +11,7 @@
 | 🏛️ L1 · Developer Spec & Long-Term Memory (저장소 규범 · ADR · 장기 메모리) | `01-L1-repo-context/` | 58 |  |
 | 🧩 L2 · Skills · Commands · Hooks (재사용 프롬프트 카탈로그 & 도구 스키마) | `02-L2-skills-tools/` | 41 |  |
 | 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 102 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (206건) |
-| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (130커밋) |
+| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (131커밋) |
 
 ## 🧭 핵심 결정 · 메모리 · 규칙 · 플랜 · 마찰
 

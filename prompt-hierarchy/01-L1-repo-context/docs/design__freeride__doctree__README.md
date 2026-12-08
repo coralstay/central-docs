@@ -194,9 +194,8 @@ doctree/
 │   │   ├── verify_rules.py                              # 전사 품질 게이트(코드 구문, 수식 LaTeX, 표 구조, 앵커 읽기 순서, 반복 루프) 검증기
 │   │   ├── section_ir.py                                # 통합 섹션형 .txt IR 파서·검증기 및 레거시 .py 데이터 모듈 마이그레이터
 │   │   └── book_structurer.py                           # 정제된 페이지 마크다운을 장·절 단위 섹션 IR로 병합·구조화하는 빌더
-│   └── doctree_cli/                                     # [도메인 6] CLI 명령 디스패처(18개 서브커맨드), Stdio MCP 서버/훅 및 Rich 터미널 렌더러
+│   └── doctree_cli/                                     # [도메인 6] CLI 명령 디스패처(18개 서브커맨드) 및 Rich 터미널 렌더러
 │       ├── command_dispatcher.py                        # argparse 서브커맨드(help/auth/status/classify/update/audit/layout/sync/pull/organize/ocr/vlm/validate/migrate/scaffold/parse/practice/snippet)
-│       ├── mcp_stdio_server.py                          # category_tree.yaml 분류 그래프 상시 검증용 Stdio MCP 서버 및 Antigravity 라이프사이클 훅(PreInvocation/Stop)
 │       └── terminal_tree_renderer.py                    # 고정 분류 트리 포매터 및 드라이브 스토리지 대시보드 렌더러
 │
 └── tests/                                               # src/doctree/ 와 1:1 대칭되는 테스트 모듈 + 선언형 명세(.feature/.yaml)
@@ -235,7 +234,6 @@ doctree/
         ├── doctree_workflows.feature                    # [선언형 명세] pytest-bdd 한글 Gherkin 실행 가능한 워크플로 시나리오 5종
         ├── cli_golden_transcripts.yaml                  # [선언형 명세] 실제 .venv/bin/doctree 바이너리 E2E 골든 트랜스크립트 14종
         ├── test_command_dispatcher.py                   # 전 CLI 서브커맨드 단위·통합·BDD·서브프로세스 E2E 검증
-        ├── test_mcp_stdio_server.py                     # Stdio MCP 서버(doctree_verify_category_tree) 및 Antigravity 훅(PreInvocation/Stop) 검증
         └── test_terminal_tree_renderer.py               # 터미널 분류 트리 및 계정 대시보드 렌더링 검증
 ```
 

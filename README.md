@@ -4,9 +4,9 @@
 
 `coralstay` 워크스페이스의 전 저장소 아키텍처·의사결정(ADR/Task/Dead-end)·에이전트 규칙·스킬과 멀티 에이전트(Claude Code · Antigravity · Codex · Cursor) 실행 중 축적된 프롬프트 코퍼스, 그리고 보유 도서·논문 234건의 공인 서지(`ISBN-13` · `DOI` · `arXiv`) 검증 대장을 단일 계층 구조(`L0`~`L4`)로 통합 보존하는 공개 아카이브입니다. ([`central-docs-collector`](https://github.com/coralstay/central-docs-collector)가 자동 생성·정화)
 
-- **최종 스냅샷**: `2026-12-08 11:28:26`
-- **수집 자산 수**: **1,848개** (마크다운 `1,585개` / 설정·스크립트·데이터셋 `263개`)
-- **영구 보존 프롬프트**: **4,817건** (원본 30일 TTL 만료분 Append-only 승계 포함)
+- **최종 스냅샷**: `2026-12-08 14:37:05`
+- **수집 자산 수**: **9,332개** (마크다운 `8,369개` / 설정·스크립트·데이터셋 `963개`)
+- **영구 보존 프롬프트**: **4,842건** (원본 30일 TTL 만료분 Append-only 승계 포함)
 
 ## 🧭 핵심 진입점 (GitHub 상대 경로 바로가기)
 
@@ -25,12 +25,12 @@
 
 | 관점 코드 | 관점 명칭 | 설명 | 파일 수 |
 | :--- | :--- | :--- | ---: |
-| `decision` | 🧭 의사결정 (Decisions & ADR) | 프로젝트 진행 중 확정된 아키텍처·기술·정책 의사결정 및 시행착오(Dead-end) 기록 | **975개** |
-| `prompt` | 💬 프롬프트 & 대화 기록 (Prompts) | Claude, Antigravity, Gemini 등에 입력한 모든 프롬프트 히스토리·명세·스탠드업 및 추출 아카이브 | **58개** |
-| `agent` | 🤖 AI 에이전트 & Antigravity | Claude, Antigravity, Gemini, Agents 지침·플랜·브레인 산출물 및 규칙 설정 | **268개** |
-| `skill` | 🧩 Skill · Command · Hook | 에이전트 스킬, 슬래시 커맨드, Git/에이전트 훅 스크립트 및 정책 계약 | **174개** |
-| `design` | 📐 설계 & 구현 (Design & Impl) | 소프트웨어 요구사항·아키텍처 설계서·구조 문서·다이어그램 및 구현 컨벤션 설정 | **302개** |
-| `ops-sec` | 🛡️ 운영 & 보안 (Ops & Security) | 보안 스캔·시크릿 가드레일·인프라·컨테이너·CI/CD·품질 게이트 정책 및 설정 | **71개** |
+| `decision` | 🧭 의사결정 (Decisions & ADR) | 프로젝트 진행 중 확정된 아키텍처·기술·정책 의사결정 및 시행착오(Dead-end) 기록 | **977개** |
+| `prompt` | 💬 프롬프트 & 대화 기록 (Prompts) | Claude, Antigravity, Gemini 등에 입력한 모든 프롬프트 히스토리·명세·스탠드업 및 추출 아카이브 | **61개** |
+| `agent` | 🤖 AI 에이전트 & Antigravity | Claude, Antigravity, Gemini, Agents 지침·플랜·브레인 산출물 및 규칙 설정 | **270개** |
+| `skill` | 🧩 Skill · Command · Hook | 에이전트 스킬, 슬래시 커맨드, Git/에이전트 훅 스크립트 및 정책 계약 | **182개** |
+| `design` | 📐 설계 & 구현 (Design & Impl) | 소프트웨어 요구사항·아키텍처 설계서·구조 문서·다이어그램 및 구현 컨벤션 설정 | **7,111개** |
+| `ops-sec` | 🛡️ 운영 & 보안 (Ops & Security) | 보안 스캔·시크릿 가드레일·인프라·컨테이너·CI/CD·품질 게이트 정책 및 설정 | **731개** |
 
 ## 🛡️ 공개 정화(Redaction) 및 저작권 원칙
 

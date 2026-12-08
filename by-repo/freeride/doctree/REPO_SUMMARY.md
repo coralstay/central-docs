@@ -1,7 +1,7 @@
 # 📂 `freeride/doctree` 프롬프트 · 컨텍스트 계층 요약 (`L0`~`L4`)
 
-- **갱신 일시**: `2026-12-08 11:27:48`
-- **핵심 결정·메모리·규칙·플랜·마찰**: **9개** | **프롬프트(L3)**: **188건** | **Git 커밋(L4)**: **11건**
+- **갱신 일시**: `2026-12-08 14:34:32`
+- **핵심 결정·메모리·규칙·플랜·마찰**: **10개** | **프롬프트(L3)**: **188건** | **Git 커밋(L4)**: **11건**
 
 ## 🏛️ 계층별 자산 분포
 
@@ -10,7 +10,7 @@
 | 🛡️ L0 · System / Constitution (최상위 불변 정책 · 전역 규칙) | `00-L0-system-policy/` | 2 |  |
 | 🏛️ L1 · Developer Spec & Long-Term Memory (저장소 규범 · ADR · 장기 메모리) | `01-L1-repo-context/` | 16 |  |
 | 🧩 L2 · Skills · Commands · Hooks (재사용 프롬프트 카탈로그 & 도구 스키마) | `02-L2-skills-tools/` | 2 |  |
-| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 7 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (188건) |
+| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 8 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (188건) |
 | 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (11커밋) |
 
 ## 🧭 핵심 결정 · 메모리 · 규칙 · 플랜 · 마찰
@@ -26,3 +26,4 @@
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/MEMORY.md`](file:///Users/coralstay/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/MEMORY.md) | [`agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__MEMORY.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__MEMORY.md) | 2026-10-21 14:41 |
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/gcp-setup-guidance-style.md`](file:///Users/coralstay/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/gcp-setup-guidance-style.md) | [`agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__gcp-setup-guidance-style.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__gcp-setup-guidance-style.md) | 2026-10-21 14:41 |
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/respond-in-korean.md`](file:///Users/coralstay/.claude/projects/githubs-gdrive-book-markdown-pipeline/memory/respond-in-korean.md) | [`agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__respond-in-korean.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/01-L1-repo-context/decisions/agent__claude__projects__githubs-gdrive-book-markdown-pipeline__memory__respond-in-korean.md) | 2026-10-12 19:28 |
+| `L3-intent-prompts` | `backlog-draft` | [`freeride/doctree/backlog/drafts/draft-1 - 2단-VLM·OCR-전사-파이프라인-오류-증폭률EAR-0-문제-해결-및-계측-무결성-확립.md`](file:///Users/coralstay/githubs/freeride/doctree/backlog/drafts/draft-1%20-%202단-VLM·OCR-전사-파이프라인-오류-증폭률EAR-0-문제-해결-및-계측-무결성-확립.md) | [`decision__freeride__doctree__backlog__drafts__draft-1_-_2단-VLM·OCR-전사-파이프라인-오류-증폭률EAR-0-문제-해결-및-계측-무결성-확립.md`](file:///Users/coralstay/central-docs/by-repo/freeride/doctree/03-L3-intent-prompts/plans/decision__freeride__doctree__backlog__drafts__draft-1_-_2단-VLM·OCR-전사-파이프라인-오류-증폭률EAR-0-문제-해결-및-계측-무결성-확립.md) | 2026-12-08 11:40 |

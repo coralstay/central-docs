@@ -1,11 +1,12 @@
 # 🔎 `coralstay-software-factory/claude-code-agile-hooks` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 11:27:48`
+- **추출 일시**: `2026-12-08 14:34:32`
 - **저장소 경로**: `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks`
-- **총 커밋 수**: **130건**
+- **총 커밋 수**: **131건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `d695695` | `2026-12-08 11:46` | `ai-antigravity` (G) | coralstay | feat(guide): switch workflow guide & README ownership rule to Weak Code Ownership (decision-25) |  |
 | `1c5bc51` | `2026-12-04 08:52` | `-` (E) | coralstay | Merge pull request #9 from coralstay/task/TASK-79 | TASK-79: 소스 · 테스트 94개 파일에 주석 4절 [왜] [동작] [확인] [한계] |
 | `d9427b3` | `2026-12-04 08:49` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-79 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `9e21ccc` | `2026-12-04 08:46` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-79 AC · DoD 체크, 검증 기록 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

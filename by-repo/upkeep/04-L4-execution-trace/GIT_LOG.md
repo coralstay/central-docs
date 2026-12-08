@@ -1,11 +1,12 @@
 # 🔎 `upkeep` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 11:27:48`
+- **추출 일시**: `2026-12-08 14:34:32`
 - **저장소 경로**: `~/githubs/upkeep`
-- **총 커밋 수**: **117건**
+- **총 커밋 수**: **118건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `d2469d1` | `2026-12-08 11:45` | `ai-antigravity` (G) | coralstay | feat(rules): switch Antigravity ownership rule to Weak Code Ownership (decision-25) |  |
 | `d79c2fb` | `2026-12-04 15:36` | `-` (E) | coralstay | Merge pull request #6 from coralstay/task/TASK-10 | TASK-10: scripts · runbook 소스 · 테스트에 주석 4절, tests/ lint 포함 |
 | `ec5a782` | `2026-12-04 15:35` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-10 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `71ff518` | `2026-12-04 15:35` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-10 AC · DoD 체크, 검증 기록 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

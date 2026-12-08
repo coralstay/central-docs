@@ -1,7 +1,7 @@
 # 💬 `_global` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 11:27:48`
-- **총 프롬프트 수**: **2,108건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-08 14:34:32`
+- **총 프롬프트 수**: **2,112건** (Append-only 영구 보존)
 
 ---
 
@@ -21329,4 +21329,32 @@ career 디렉토리, cp 방식으로 바탕화면에 하나 만들어줘. 그리
 
 ```text
 그리고, A 이상학점 가져오고 이걸 엮어서 설명하는 한문단.정도? 한문장이여도 좋아.
+```
+
+### [2109] `2026-12-08 11:32:35` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+그리고, A 이상학점 가져오고 이걸 엮어서 설명하는 한문단.정도? 한문장이여도 좋아.
+```
+
+### [2110] `2026-12-08 11:37:06` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+실제로 맞는지 확인해봐.
+```
+
+### [2111] `2026-12-08 12:14:25` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+다시 문서 정합을 확인해. 그리고 캡스톤 파일 총 몇개니?
+```
+
+### [2112] `2026-12-08 12:24:21` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+다시한번 서브에이전트를 시켜서 문서정합을 찾고, 내가 누락된 게 어딨는지 내가찾아줄게 뭐가있는지 알아바줘.
 ```

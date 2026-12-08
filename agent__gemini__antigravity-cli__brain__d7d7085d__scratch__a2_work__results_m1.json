@@ -1,0 +1,122 @@
+[
+  {
+    "track": "business",
+    "slug": "한국은행-경제금융용어-700선",
+    "title": "한국은행 경제금융용어 700선 (공식 발간본)",
+    "format": "pdf",
+    "category_hint": "business.insurance-finance",
+    "source_org": "한국은행 (Bank of Korea)",
+    "source_url": "https://file-cdn.bok.or.kr/portal/9b9ee59b5cdb4206abc5a1a3a1844ba6/4/202307101118324470.pdf?token=st=1796702517~exp=1796706117~acl=/portal/9b9ee59b5cdb4206abc5a1a3a1844ba6/4/202307101118324470.pdf*~hmac=1c2f1ebe1421e25ee90b6ed00d6da69bc7082e8137a01dab7b3aacd9da49f6a4",
+    "bytes": 146660208,
+    "sha256": "fc7b58012f172c40e5c8092e13dd9a8fb069ea0b511caee9bbf9965b5f4054a7",
+    "path": "~/githubs/freeride/business/contents/한국은행-경제금융용어-700선/한국은행-경제금융용어-700선.pdf"
+  },
+  {
+    "track": "business",
+    "slug": "기획재정부-시사경제용어사전",
+    "title": "기획재정부 시사경제용어사전 (3,029개 공식 경제·재정·세제·금융 용어 전수 수록)",
+    "format": "markdown",
+    "category_hint": "business.management-risk",
+    "source_org": "기획재정부 (경제배움e+)",
+    "source_url": "https://www.econedu.go.kr/user/playEcon/currEconTermDoc/menu/list",
+    "bytes": 2605647,
+    "sha256": "2ff08252a3b6e44454aaa34ded34c2891764d5407bd6478fd54a4b2d06c77aa1",
+    "path": "~/githubs/freeride/business/contents/기획재정부-시사경제용어사전/기획재정부-시사경제용어사전.md"
+  },
+  {
+    "track": "business",
+    "slug": "금융감독원-보험회사-신지급여력제도-K-ICS-해설서",
+    "title": "금융감독원 보험회사 신지급여력제도(K-ICS) 해설서",
+    "format": "pdf",
+    "category_hint": "business.insurance-finance",
+    "source_org": "금융감독원 (KDI 경제정보센터 공식 아카이브)",
+    "source_url": "https://eiec.kdi.re.kr/policy/callDownload.do?num=234375&filenum=1&dtime=20230109165708",
+    "bytes": 377755,
+    "sha256": "b0f3779e892c608778543317a89d47e7e5ca3620ecfb4ff216ff8c5203454257",
+    "path": "~/githubs/freeride/business/contents/금융감독원-보험회사-신지급여력제도-K-ICS-해설서/금융감독원-보험회사-신지급여력제도-K-ICS-해설서.pdf"
+  },
+  {
+    "track": "business",
+    "slug": "보험연구원-신지급여력제도-K-ICS-요구자본-및-가용자본-분석",
+    "title": "보험연구원(KIRI) 보험회사 K-ICS 지급여력제도 및 자본관리 공식 리포트",
+    "format": "pdf",
+    "category_hint": "business.insurance-finance",
+    "source_org": "보험연구원 (Korea Insurance Research Institute)",
+    "source_url": "https://www.kiri.or.kr/report/downloadFile.do?docId=907639",
+    "bytes": 268535,
+    "sha256": "3a9791cb253ba9e00113e44d8baf88795247aa665267d3dd33901ebc3557363a",
+    "path": "~/githubs/freeride/business/contents/보험연구원-신지급여력제도-K-ICS-요구자본-및-가용자본-분석/보험연구원-신지급여력제도-K-ICS-요구자본-및-가용자본-분석.pdf"
+  },
+  {
+    "track": "business",
+    "slug": "금융감독원-K-ICS-지급여력비율-산출기준-및-보험계리-용어",
+    "title": "금융감독원 K-ICS 지급여력비율 산출기준 ([별표 22]) 및 IFRS 17 보험계리 용어·산식 레퍼런스",
+    "format": "markdown",
+    "category_hint": "business.insurance-finance",
+    "source_org": "금융감독원 · 국가법령정보센터",
+    "source_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=126948197",
+    "bytes": 138743,
+    "sha256": "6dcfba9ae44fa98d357bf47927ad77a02f2b4b4754397bc1a0ff55889d9967fc",
+    "path": "~/githubs/freeride/business/contents/금융감독원-K-ICS-지급여력비율-산출기준-및-보험계리-용어/금융감독원-K-ICS-지급여력비율-산출기준-및-보험계리-용어.md"
+  },
+  {
+    "track": "business",
+    "slug": "금융위원회-공식-금융용어사전",
+    "title": "금융위원회 공식 금융용어사전 (229개 금융·자본시장·핀테크 정책용어 전수)",
+    "format": "markdown",
+    "category_hint": "business.insurance-finance",
+    "source_org": "금융위원회 (Financial Services Commission)",
+    "source_url": "https://www.fsc.go.kr/in090301",
+    "bytes": 74640,
+    "sha256": "9aec2e17d1a3c5b30cdd0dc99da3c68d03aa4934232bc62367b0149a5b5d0074",
+    "path": "~/githubs/freeride/business/contents/금융위원회-공식-금융용어사전/금융위원회-공식-금융용어사전.md"
+  },
+  {
+    "track": "business",
+    "slug": "한국회계기준원-K-IFRS-제1107호-금융상품-공시",
+    "title": "한국채택국제회계기준(K-IFRS) 기업회계기준서 제1107호 금융상품: 공시 (용어의 정의 포함)",
+    "format": "pdf",
+    "category_hint": "business.accounting",
+    "source_org": "한국회계기준원 (KASB)",
+    "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992455&fileSeq=2",
+    "bytes": 1052869,
+    "sha256": "e97b41cbc2c2f1e8c65a7adea24f03882ce195612c51d177f0547878f401114e",
+    "path": "~/githubs/freeride/business/contents/한국회계기준원-K-IFRS-제1107호-금융상품-공시/한국회계기준원-K-IFRS-제1107호-금융상품-공시.pdf"
+  },
+  {
+    "track": "business",
+    "slug": "한국회계기준원-K-IFRS-제1016호-유형자산",
+    "title": "한국채택국제회계기준(K-IFRS) 기업회계기준서 제1016호 유형자산 (용어의 정의 포함)",
+    "format": "pdf",
+    "category_hint": "business.accounting",
+    "source_org": "한국회계기준원 (KASB)",
+    "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49993243&fileSeq=1",
+    "bytes": 577393,
+    "sha256": "9659eabc4c9d866c43becee8040a5236f2764dcd5a14adf4aa06286daabb690d",
+    "path": "~/githubs/freeride/business/contents/한국회계기준원-K-IFRS-제1016호-유형자산/한국회계기준원-K-IFRS-제1016호-유형자산.pdf"
+  },
+  {
+    "track": "business",
+    "slug": "한국회계기준원-K-IFRS-제1027호-별도재무제표",
+    "title": "한국채택국제회계기준(K-IFRS) 기업회계기준서 제1027호 별도재무제표 (용어의 정의 포함)",
+    "format": "pdf",
+    "category_hint": "business.accounting",
+    "source_org": "한국회계기준원 (KASB)",
+    "source_url": "https://www.kasb.or.kr/commonFile/fileDownload.do?fileNo=-49992029&fileSeq=2",
+    "bytes": 600259,
+    "sha256": "8ac08da1b2c4cdd308ad3407b638e7b326448d81a4e116787bb8f97586c95cfe",
+    "path": "~/githubs/freeride/business/contents/한국회계기준원-K-IFRS-제1027호-별도재무제표/한국회계기준원-K-IFRS-제1027호-별도재무제표.pdf"
+  },
+  {
+    "track": "business",
+    "slug": "한국회계기준원-K-IFRS-개념체계-및-세무회계-핵심용어-산식",
+    "title": "한국채택국제회계기준(K-IFRS) 개념체계·기준서별 용어의 정의 및 세무회계 핵심 산식 레퍼런스",
+    "format": "markdown",
+    "category_hint": "business.accounting",
+    "source_org": "한국회계기준원(KASB) · 금융위원회 · 국세청 기준 종합",
+    "source_url": "https://www.kasb.or.kr/front/board/View3003.do?siteCd=002000000000000&gubun=3003&accstdSeq=217",
+    "bytes": 16048,
+    "sha256": "a97117dede76dda159ac2f9ceed72e811a0c6e90f1921ac545f6f8e9b2adc8c1",
+    "path": "~/githubs/freeride/business/contents/한국회계기준원-K-IFRS-개념체계-및-세무회계-핵심용어-산식/한국회계기준원-K-IFRS-개념체계-및-세무회계-핵심용어-산식.md"
+  }
+]

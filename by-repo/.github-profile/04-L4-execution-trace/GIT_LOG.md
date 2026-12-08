@@ -1,11 +1,16 @@
 # 🔎 `.github-profile` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 11:27:48`
+- **추출 일시**: `2026-12-08 14:34:32`
 - **저장소 경로**: `~/githubs/.github-profile`
-- **총 커밋 수**: **4건**
+- **총 커밋 수**: **9건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `aa8fab7` | `2026-12-08 12:51` | `ai-antigravity` (G) | coralstay | docs(profile): add paragraph on LLM doc-to-code conversion, human evaluation, CT training, and few-shot/RAG loop |  |
+| `8373e32` | `2026-12-08 12:21` | `ai-antigravity` (G) | coralstay | docs(profile): state honestly that hands-on coding stopped long ago and all code is inspected and controlled via CLI prompts |  |
+| `ab58a4f` | `2026-12-08 12:18` | `ai-antigravity` (G) | coralstay | docs(profile): restructure front-door around intent-to-code tracing, breaking-point measurement, local SVG badges, and core vs used languages |  |
+| `c39fadb` | `2026-12-08 12:02` | `ai-antigravity` (G) | coralstay | docs(profile): specify construction site and lodging operation field experience in intro |  |
+| `04a686f` | `2026-12-08 12:00` | `ai-antigravity` (G) | coralstay | docs(profile): state Computational Thinking as engineering tool alongside field-honed human collaboration |  |
 | `fba8c2f` | `2026-12-04 15:32` | `ai-antigravity` (G) | coralstay | docs: update profile front-door README with 23 public repos, Mermaid architecture, and I/O tables |  |
 | `72800ca` | `2026-11-29 18:40` | `-` (E) | coralstay | Merge pull request #1 from coralstay/chore/profile-readme-sync |  |
 | `1e52e59` | `2026-11-29 17:52` | `ai-claude-code` (G) | coralstay | docs: 프로필 README 를 현재 워크스페이스 구성에 맞춤 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

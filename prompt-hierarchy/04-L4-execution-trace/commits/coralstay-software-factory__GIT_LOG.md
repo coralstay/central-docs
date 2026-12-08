@@ -1,11 +1,12 @@
 # 🔎 `coralstay-software-factory` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 11:27:48`
+- **추출 일시**: `2026-12-08 14:34:32`
 - **저장소 경로**: `~/githubs/coralstay-software-factory`
-- **총 커밋 수**: **39건**
+- **총 커밋 수**: **40건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `1b2725d` | `2026-12-08 11:35` | `human` (G) | coralstay | Plan-Approved: TASK-25 |  |
 | `cf42cc4` | `2026-12-04 15:39` | `human` (G) | coralstay | Plan-Approved: TASK-25 |  |
 | `cbf8ce3` | `2026-12-04 15:39` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-2 → TASK-25 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `81434ff` | `2026-12-04 15:38` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

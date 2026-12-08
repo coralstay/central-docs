@@ -1,7 +1,7 @@
 # 📂 `freeride/handcrafted-python` 프롬프트 · 컨텍스트 계층 요약 (`L0`~`L4`)
 
-- **갱신 일시**: `2026-12-08 11:27:48`
-- **핵심 결정·메모리·규칙·플랜·마찰**: **2개** | **프롬프트(L3)**: **267건** | **Git 커밋(L4)**: **12건**
+- **갱신 일시**: `2026-12-08 14:34:32`
+- **핵심 결정·메모리·규칙·플랜·마찰**: **2개** | **프롬프트(L3)**: **269건** | **Git 커밋(L4)**: **12건**
 
 ## 🏛️ 계층별 자산 분포
 
@@ -10,7 +10,7 @@
 | 🛡️ L0 · System / Constitution (최상위 불변 정책 · 전역 규칙) | `00-L0-system-policy/` | 0 |  |
 | 🏛️ L1 · Developer Spec & Long-Term Memory (저장소 규범 · ADR · 장기 메모리) | `01-L1-repo-context/` | 36 |  |
 | 🧩 L2 · Skills · Commands · Hooks (재사용 프롬프트 카탈로그 & 도구 스키마) | `02-L2-skills-tools/` | 0 |  |
-| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 0 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (267건) |
+| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 0 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (269건) |
 | 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (12커밋) |
 
 ## 🧭 핵심 결정 · 메모리 · 규칙 · 플랜 · 마찰

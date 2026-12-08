@@ -1,6 +1,6 @@
 # 💬 `coralstay-software-factory/claude-code-agile-hooks` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 11:27:48`
+- **추출 일시**: `2026-12-08 14:34:32`
 - **총 프롬프트 수**: **206건** (Append-only 영구 보존)
 
 ---

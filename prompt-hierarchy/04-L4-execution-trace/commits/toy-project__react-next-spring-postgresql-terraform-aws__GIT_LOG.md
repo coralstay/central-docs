@@ -1,11 +1,22 @@
 # 🔎 `toy-project/react-next-spring-postgresql-terraform-aws` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 11:27:48`
+- **추출 일시**: `2026-12-08 14:34:32`
 - **저장소 경로**: `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`
-- **총 커밋 수**: **47건**
+- **총 커밋 수**: **58건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `b2bad36` | `2026-12-08 13:06` | `ai-claude-code` (G) | coralstay | chore: TASK-71 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `c786ea2` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-78 |  |
+| `57b8f40` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-77 |  |
+| `fc69eba` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-76 |  |
+| `7912382` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-75 |  |
+| `9957c31` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-74 |  |
+| `5e4ebce` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-73 |  |
+| `5a6a7b4` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-72 |  |
+| `a72cef5` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-71 |  |
+| `21d80b9` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-37 |  |
+| `39537c2` | `2026-12-08 11:39` | `ai-claude-code` (G) | coralstay | chore: DRAFT-24~31 승격(테스트 피라미드 7 + Q001), E2E 확대는 TASK-37 뒤, work-order 재생성 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `ee8a973` | `2026-12-04 14:02` | `ai-claude-code` (G) | coralstay | chore: DRAFT-31 [품질] source-header Q001 4절 적용 draft | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `e7157cd` | `2026-12-04 13:52` | `ai-claude-code` (G) | coralstay | chore: DRAFT-30 [테스트] 비기능 — 부하(k6)·DAST(ZAP)·배포 후 자동 확인 draft | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `457986d` | `2026-12-04 13:41` | `ai-claude-code` (G) | coralstay | chore: DRAFT-29 [테스트] 빌드·이미지·플랫폼 실측 테스트 draft | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

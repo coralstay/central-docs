@@ -1,11 +1,12 @@
 # 🔎 `dev-tools/dev-toolchain` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 11:27:48`
+- **추출 일시**: `2026-12-08 14:34:32`
 - **저장소 경로**: `~/githubs/dev-tools/dev-toolchain`
-- **총 커밋 수**: **92건**
+- **총 커밋 수**: **93건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `9adbe06` | `2026-12-08 11:45` | `ai-antigravity` (G) | coralstay | docs(decision-25): adopt global de facto Weak Code Ownership (Steward + isolated cross-agent edits) |  |
 | `3a1cfe4` | `2026-12-04 12:50` | `-` (E) | coralstay | Merge pull request #9 from coralstay/task/TASK-180 | TASK-180: 소스 · 테스트 42개 파일에 주석 4절 [왜] [동작] [확인] [한계] |
 | `c30133d` | `2026-12-04 10:50` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-180 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `6004420` | `2026-12-04 10:50` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-180 AC · DoD 체크, 검증 기록 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
