@@ -113,3 +113,15 @@ Scope Filter: Layer=ALL | Proto=ALL | RingBuf Drops=0 | Primary: libcrypto_mock.
 3. **가짜 TUI 메뉴 & 시뮬레이터 고정 MCP 게이트웨이**:
    - [run_interactive_tui](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py#L2597-L2603)의 메뉴 `5`(패치 전후 비교)와 `6`(오버플로 시뮬레이션)은 하드코딩된 고정 문장만 출력하며, 메뉴 `7`(HTML 내보내기)은 실제 파일 쓰기 없이 완료 메시지만 출력합니다.
    - [MCPGatewayServer.capture_trace](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py#L2216-L2230)는 `mode="live"`, `pid`, `iface` 인자를 전달하지 않아 MCP 클라이언트가 호출할 때 언제나 시뮬레이터 모드로만 동작합니다.
+
+
+---
+
+## 3. [2026-11-22 ~ 2026-12-08 업데이트] Round 1~3 재검증 및 4계층 테스트 피라미드(`D·A·B·C`) 최종 실측 요약
+
+> [!IMPORTANT]
+> **최종 감사 상태 갱신 (2026-12-08)**: 위 초기 감사의 `CRITICAL-1 ~ HIGH-5` 및 Round 1~3 레드팀 결함(`P1~P8`, `S1~S3`)에 대해 **커널 eBPF C 코어 6개 모듈(`<= 320B` 스택), 데몬 `.eh_frame` 언와인드 안전 Uprobe, 소켓 역할 분리(`P7`), 20-스레드 뮤텍스 핸드오프(`S3`), REST UID 격리(`P6`), 그리고 `D·A·B·C` 실전 테스트 피라미드 전 계층(10,000패킷 JIT 퍼징 217ns/pkt, `netns+veth+tc netem` 실재전송 37건, 무수정 OpenSSL `libcrypto.so.3` 1,124/1,124 대칭 포착, 관측 오버헤드 `+2.7%` & 3,700B 정답지 오차 0B)은 모두 `PASS` 확정**되었습니다.
+> 현재 남은 마감 항목은 유저스페이스 [tracer_agent.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py)의 **3건**(① `extract_stripped_disassembly`의 `self.lib_path` 하드코딩, ② macOS `TEST-11` `POST /api/v1/traces < 500ms` 10회 중 8회 통과 스폰 지터, ③ macOS 원격 `--mode live` 직렬 SSH `6.0s`/`35.0s` 타임아웃)뿐입니다.
+
+- **전체 실험 데이터 및 테스트 피라미드 상세 보존 본문**: [04_zero_trust_redteam_and_test_pyramid_report.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/experiment_archives/04_zero_trust_redteam_and_test_pyramid_report.md)
+- **실행 스크립트 원본 보존 경로**: [scratch/](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/scratch) (`full_reverify_round3.py`, `master_experiment_validity_audit.py`, `macos_exp_sla_and_p8c_breakdown.py`, `p4_agent_fair_recheck.py`, `pyramid_abcd_suite.py`, `check_openssl_l7.py`)

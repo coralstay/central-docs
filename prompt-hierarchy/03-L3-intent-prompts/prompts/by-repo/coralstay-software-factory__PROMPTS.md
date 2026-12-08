@@ -1,7 +1,7 @@
 # 💬 `coralstay-software-factory` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 17:46:00`
-- **총 프롬프트 수**: **301건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-08 20:55:43`
+- **총 프롬프트 수**: **304건** (Append-only 영구 보존)
 
 ---
 
@@ -2314,4 +2314,25 @@ draft 만들어. omnivim 링크는 확인해봐 어떤지.
 
 ```text
 <bash-input>gh pr merge 1 -R coralstay/coralstay --merge</bash-input>
+```
+
+### [302] `2026-12-08 18:14:47` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/coralstay-software-factory`)
+
+```text
+서명확인해봐
+```
+
+### [303] `2026-12-08 18:22:30` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/coralstay-software-factory`)
+
+```text
+<bash-input> gh pr merge 3 -R coralstay/troubleshooting --merge && gh pr merge 4 -R coralstay/coralstay-software-factory --merge</bash-input>
+```
+
+### [304] `2026-12-08 18:39:24` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/coralstay-software-factory`)
+
+```text
+1,3 진행하는데 업킵의 관례가 지금사용하는방식과 맞지않아.
 ```

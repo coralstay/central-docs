@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T17:48:56.752014+09:00",
+  "generated_at": "2026-12-08T20:58:20.861094+09:00",
   "workspace_root": "~/githubs",
   "target_dir": "~/central-docs",
-  "total_count": 9335,
-  "decision_digest_count": 405,
-  "extracted_prompt_count": 4870,
+  "total_count": 9341,
+  "decision_digest_count": 409,
+  "extracted_prompt_count": 4916,
   "preserved_prompt_count": 108,
-  "git_commit_count": 941,
+  "git_commit_count": 975,
   "redaction_stats": {
-    "LOCAL_HOST_USER": 15609,
+    "LOCAL_HOST_USER": 15726,
     "PII_EMAIL": 1514,
     "PII_CERT_NO": 15,
     "PRIVATE_IPV4": 1124,
@@ -24,27 +24,41 @@
     "LEGACY_ACCOUNT_HANDLE": 92,
     "THIRD_PARTY_REAL_NAME": 36,
     "PROFANITY": 9,
-    "TARGET_OR_PAST_ORG": 77
+    "TARGET_OR_PAST_ORG": 81
   },
   "counts_by_category": {
-    "decision": 977,
+    "decision": 980,
     "prompt": 61,
-    "agent": 272,
+    "agent": 274,
     "skill": 182,
-    "design": 7112,
+    "design": 7113,
     "ops-sec": 731
   },
   "counts_by_hierarchy": {
-    "L0-system-policy": 709,
-    "L1-repo-context": 7433,
+    "L0-system-policy": 710,
+    "L1-repo-context": 7434,
     "L2-skills-tools": 182,
-    "L3-intent-prompts": 934,
+    "L3-intent-prompts": 938,
     "L4-execution-trace": 77
   },
   "audit_warnings": [
     "미분류 문서 파일 6855건 발견 (확인 필요)"
   ],
   "items": [
+    {
+      "category": "decision",
+      "subcategory": "backlog-draft",
+      "project": "coralstay-software-factory",
+      "origin_scope": "workspace",
+      "source_path": "~/githubs/coralstay-software-factory/backlog/archive/drafts/draft-1 - design-build-diagrams.py-실행-권한755을-git-에-반영한다.md",
+      "display_rel_path": "coralstay-software-factory/backlog/archive/drafts/draft-1 - design-build-diagrams.py-실행-권한755을-git-에-반영한다.md",
+      "flat_filename": "decision__coralstay-software-factory__backlog__archive__drafts__draft-1_-_design-build-diagrams.py-실행-권한755을-git-에-반영한다.md",
+      "extension": ".md",
+      "size_bytes": 841,
+      "modified_at": "2026-12-08 18:23",
+      "sha256": "236551ac2cf17815",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
     {
       "category": "decision",
       "subcategory": "backlog-config",
@@ -100,20 +114,6 @@
       "modified_at": "2026-10-30 20:48",
       "sha256": "cef5fee36d8b0e1d",
       "hierarchy_layer": "L1-repo-context"
-    },
-    {
-      "category": "decision",
-      "subcategory": "backlog-draft",
-      "project": "coralstay-software-factory",
-      "origin_scope": "workspace",
-      "source_path": "~/githubs/coralstay-software-factory/backlog/drafts/draft-1 - design-build-diagrams.py-실행-권한755을-git-에-반영한다.md",
-      "display_rel_path": "coralstay-software-factory/backlog/drafts/draft-1 - design-build-diagrams.py-실행-권한755을-git-에-반영한다.md",
-      "flat_filename": "decision__coralstay-software-factory__backlog__drafts__draft-1_-_design-build-diagrams.py-실행-권한755을-git-에-반영한다.md",
-      "extension": ".md",
-      "size_bytes": 841,
-      "modified_at": "2026-11-29 18:40",
-      "sha256": "236551ac2cf17815",
-      "hierarchy_layer": "L3-intent-prompts"
     },
     {
       "category": "decision",
@@ -334,9 +334,9 @@
       "display_rel_path": "coralstay-software-factory/backlog/tasks/task-25 - 주석-4절-적용-design-build-diagrams.py-에-왜-동작-확인-한계-실행-권한755-반영.md",
       "flat_filename": "decision__coralstay-software-factory__backlog__tasks__task-25_-_주석-4절-적용-design-build-diagrams.py-에-왜-동작-확인-한계-실행-권한755-반영.md",
       "extension": ".md",
-      "size_bytes": 2527,
-      "modified_at": "2026-12-04 15:39",
-      "sha256": "2ddb826a0fc4ac4a",
+      "size_bytes": 3456,
+      "modified_at": "2026-12-08 18:23",
+      "sha256": "f59ed1d03a6b073d",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -418,9 +418,9 @@
       "display_rel_path": "coralstay-software-factory/backlog/work-order.md",
       "flat_filename": "decision__coralstay-software-factory__backlog__work-order.md",
       "extension": ".md",
-      "size_bytes": 755,
-      "modified_at": "2026-12-04 15:38",
-      "sha256": "495a887fa86a9361",
+      "size_bytes": 882,
+      "modified_at": "2026-12-08 18:23",
+      "sha256": "0d5a3ba7395e3ea5",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -1639,6 +1639,34 @@
       "size_bytes": 2268,
       "modified_at": "2026-11-29 18:05",
       "sha256": "cfa80f1d5db829be",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
+      "subcategory": "backlog-draft",
+      "project": "coralstay-software-factory/claude-code-agile-hooks",
+      "origin_scope": "workspace",
+      "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-13 - 안내문-·-README-담당-규칙-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다.md",
+      "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-13 - 안내문-·-README-담당-규칙-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다.md",
+      "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__drafts__draft-13_-_안내문-·-README-담당-규칙-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다.md",
+      "extension": ".md",
+      "size_bytes": 1162,
+      "modified_at": "2026-12-08 18:51",
+      "sha256": "dbbf53b19b0f58e4",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
+      "subcategory": "backlog-draft",
+      "project": "coralstay-software-factory/claude-code-agile-hooks",
+      "origin_scope": "workspace",
+      "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-14 - 문맥-오염-격리-훅quarantine_bak_guard-.bak-물리-열람-차단-및-열람-금지-발화-시-.bak-격리-유도A안.md",
+      "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-14 - 문맥-오염-격리-훅quarantine_bak_guard-.bak-물리-열람-차단-및-열람-금지-발화-시-.bak-격리-유도A안.md",
+      "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__drafts__draft-14_-_문맥-오염-격리-훅quarantine_bak_guard-.bak-물리-열람-차단-및-열람-금지-발화-시-.bak-격리-유도A안.md",
+      "extension": ".md",
+      "size_bytes": 7403,
+      "modified_at": "2026-12-08 19:01",
+      "sha256": "499d2130e34069ba",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -6574,6 +6602,20 @@
       "subcategory": "backlog-draft",
       "project": "dev-tools/dev-toolchain",
       "origin_scope": "workspace",
+      "source_path": "~/githubs/dev-tools/dev-toolchain/backlog/drafts/draft-20 - decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md",
+      "display_rel_path": "dev-tools/dev-toolchain/backlog/drafts/draft-20 - decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md",
+      "flat_filename": "decision__dev-tools__dev-toolchain__backlog__drafts__draft-20_-_decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md",
+      "extension": ".md",
+      "size_bytes": 1428,
+      "modified_at": "2026-12-08 18:51",
+      "sha256": "2ec10915ccd23c73",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
+      "subcategory": "backlog-draft",
+      "project": "dev-tools/dev-toolchain",
+      "origin_scope": "workspace",
       "source_path": "~/githubs/dev-tools/dev-toolchain/backlog/drafts/draft-3 - 핀-갱신-정책-결정-코드-변경-없는-커밋은-갱신-대상-제외.md",
       "display_rel_path": "dev-tools/dev-toolchain/backlog/drafts/draft-3 - 핀-갱신-정책-결정-코드-변경-없는-커밋은-갱신-대상-제외.md",
       "flat_filename": "decision__dev-tools__dev-toolchain__backlog__drafts__draft-3_-_핀-갱신-정책-결정-코드-변경-없는-커밋은-갱신-대상-제외.md",
@@ -10648,6 +10690,20 @@
       "subcategory": "backlog-draft",
       "project": "dev-tools/source-header",
       "origin_scope": "workspace",
+      "source_path": "~/githubs/dev-tools/source-header/backlog/archive/drafts/draft-11 - upkeep-runbook-소스.py·.c-헤더·표식-적용.md",
+      "display_rel_path": "dev-tools/source-header/backlog/archive/drafts/draft-11 - upkeep-runbook-소스.py·.c-헤더·표식-적용.md",
+      "flat_filename": "decision__dev-tools__source-header__backlog__archive__drafts__draft-11_-_upkeep-runbook-소스.py·.c-헤더·표식-적용.md",
+      "extension": ".md",
+      "size_bytes": 1019,
+      "modified_at": "2026-12-08 18:40",
+      "sha256": "ebb5bf37785170cc",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
+      "subcategory": "backlog-draft",
+      "project": "dev-tools/source-header",
+      "origin_scope": "workspace",
       "source_path": "~/githubs/dev-tools/source-header/backlog/archive/drafts/draft-13 - 적용-카드-마감-testFirst-게이트-해소-후-Done-TASK-4·5·12·13·15·24.md",
       "display_rel_path": "dev-tools/source-header/backlog/archive/drafts/draft-13 - 적용-카드-마감-testFirst-게이트-해소-후-Done-TASK-4·5·12·13·15·24.md",
       "flat_filename": "decision__dev-tools__source-header__backlog__archive__drafts__draft-13_-_적용-카드-마감-testFirst-게이트-해소-후-Done-TASK-4·5·12·13·15·24.md",
@@ -11005,20 +11061,6 @@
       "size_bytes": 1708,
       "modified_at": "2026-11-02 11:26",
       "sha256": "f1b60683107d5767",
-      "hierarchy_layer": "L3-intent-prompts"
-    },
-    {
-      "category": "decision",
-      "subcategory": "backlog-draft",
-      "project": "dev-tools/source-header",
-      "origin_scope": "workspace",
-      "source_path": "~/githubs/dev-tools/source-header/backlog/drafts/draft-11 - upkeep-runbook-소스.py·.c-헤더·표식-적용.md",
-      "display_rel_path": "dev-tools/source-header/backlog/drafts/draft-11 - upkeep-runbook-소스.py·.c-헤더·표식-적용.md",
-      "flat_filename": "decision__dev-tools__source-header__backlog__drafts__draft-11_-_upkeep-runbook-소스.py·.c-헤더·표식-적용.md",
-      "extension": ".md",
-      "size_bytes": 1019,
-      "modified_at": "2026-11-26 16:29",
-      "sha256": "ebb5bf37785170cc",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -11703,7 +11745,7 @@
       "flat_filename": "decision__claude__hooks-logs__bounty-board.json",
       "extension": ".json",
       "size_bytes": 206177,
-      "modified_at": "2026-12-08 13:19",
+      "modified_at": "2026-12-08 18:51",
       "sha256": "2872a270e55de7fc",
       "hierarchy_layer": "L4-execution-trace"
     },
@@ -11730,9 +11772,9 @@
       "display_rel_path": "~/.claude/hooks-logs/dead-rules-audit.jsonl",
       "flat_filename": "decision__claude__hooks-logs__dead-rules-audit.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 658393,
-      "modified_at": "2026-12-08 13:19",
-      "sha256": "045a22959880e78e",
+      "size_bytes": 667355,
+      "modified_at": "2026-12-08 18:51",
+      "sha256": "9aeccabcd705a36e",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -11744,9 +11786,9 @@
       "display_rel_path": "~/.claude/hooks-logs/nerf-receipts.jsonl",
       "flat_filename": "decision__claude__hooks-logs__nerf-receipts.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 9728588,
-      "modified_at": "2026-12-08 17:36",
-      "sha256": "071daa726ca87052",
+      "size_bytes": 9798359,
+      "modified_at": "2026-12-08 18:52",
+      "sha256": "1830e49235b9b2b2",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -11801,8 +11843,8 @@
       "flat_filename": "decision__EXTRACTED__CODEX_MEMORIES_GOALS.md",
       "extension": ".md",
       "size_bytes": 389,
-      "modified_at": "2026-12-08 17:44",
-      "sha256": "78ae937c7c838b40",
+      "modified_at": "2026-12-08 20:54",
+      "sha256": "6d759db46644fd73",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -13074,9 +13116,9 @@
       "display_rel_path": "toy-project/react-next-spring-postgresql-terraform-aws/backlog/tasks/task-71 - 테스트-경계-지도·피라미드-계층-타깃·커버리지-게이트.md",
       "flat_filename": "decision__toy-project__react-next-spring-postgresql-terraform-aws__backlog__tasks__task-71_-_테스트-경계-지도·피라미드-계층-타깃·커버리지-게이트.md",
       "extension": ".md",
-      "size_bytes": 8370,
-      "modified_at": "2026-12-08 17:34",
-      "sha256": "a3ca00dcaf573380",
+      "size_bytes": 10100,
+      "modified_at": "2026-12-08 18:18",
+      "sha256": "4ada101d24f71320",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13088,9 +13130,9 @@
       "display_rel_path": "toy-project/react-next-spring-postgresql-terraform-aws/backlog/tasks/task-72 - 테스트-백엔드-단위·슬라이스-확대서비스-단위·WebMvcTest·DataJpaTest.md",
       "flat_filename": "decision__toy-project__react-next-spring-postgresql-terraform-aws__backlog__tasks__task-72_-_테스트-백엔드-단위·슬라이스-확대서비스-단위·WebMvcTest·DataJpaTest.md",
       "extension": ".md",
-      "size_bytes": 3183,
-      "modified_at": "2026-12-08 11:38",
-      "sha256": "21b3abd933f9a981",
+      "size_bytes": 3189,
+      "modified_at": "2026-12-08 18:39",
+      "sha256": "452d9a577b4592e3",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13214,9 +13256,9 @@
       "display_rel_path": "toy-project/react-next-spring-postgresql-terraform-aws/backlog/work-order.md",
       "flat_filename": "decision__toy-project__react-next-spring-postgresql-terraform-aws__backlog__work-order.md",
       "extension": ".md",
-      "size_bytes": 2845,
-      "modified_at": "2026-12-08 11:39",
-      "sha256": "19061a2020396711",
+      "size_bytes": 2749,
+      "modified_at": "2026-12-08 18:19",
+      "sha256": "f64284cf80bfb835",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13270,9 +13312,9 @@
       "display_rel_path": "troubleshooting/backlog/tasks/task-2 - 주석-4절-적용-troubleshooting-1-재현-코드-2개에-왜-동작-확인-한계-source-header-decision-1.md",
       "flat_filename": "decision__troubleshooting__backlog__tasks__task-2_-_주석-4절-적용-troubleshooting-1-재현-코드-2개에-왜-동작-확인-한계-source-header-decision-1.md",
       "extension": ".md",
-      "size_bytes": 2197,
-      "modified_at": "2026-12-04 15:38",
-      "sha256": "90115b3f4dee201e",
+      "size_bytes": 3267,
+      "modified_at": "2026-12-08 18:23",
+      "sha256": "b3ae564041f6f1a4",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13284,9 +13326,9 @@
       "display_rel_path": "troubleshooting/backlog/work-order.md",
       "flat_filename": "decision__troubleshooting__backlog__work-order.md",
       "extension": ".md",
-      "size_bytes": 458,
-      "modified_at": "2026-12-04 15:38",
-      "sha256": "83a6420349adeeb3",
+      "size_bytes": 597,
+      "modified_at": "2026-12-08 18:23",
+      "sha256": "babe1d7909f189cc",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13462,13 +13504,13 @@
       "subcategory": "backlog-draft",
       "project": "upkeep",
       "origin_scope": "workspace",
-      "source_path": "~/githubs/upkeep/backlog/drafts/draft-19 - Antigravity-전역-규칙에-sh-py-경계-한-줄-—-처음-진입점만-sh-나머지는-pydecision-26.md",
-      "display_rel_path": "upkeep/backlog/drafts/draft-19 - Antigravity-전역-규칙에-sh-py-경계-한-줄-—-처음-진입점만-sh-나머지는-pydecision-26.md",
-      "flat_filename": "decision__upkeep__backlog__drafts__draft-19_-_Antigravity-전역-규칙에-sh-py-경계-한-줄-—-처음-진입점만-sh-나머지는-pydecision-26.md",
+      "source_path": "~/githubs/upkeep/backlog/drafts/draft-19 - Antigravity-전역-규칙-남의-담당-저장소는-draft-읽기만-·-sh-py-경계-·-주석-4절-형식.md",
+      "display_rel_path": "upkeep/backlog/drafts/draft-19 - Antigravity-전역-규칙-남의-담당-저장소는-draft-읽기만-·-sh-py-경계-·-주석-4절-형식.md",
+      "flat_filename": "decision__upkeep__backlog__drafts__draft-19_-_Antigravity-전역-규칙-남의-담당-저장소는-draft-읽기만-·-sh-py-경계-·-주석-4절-형식.md",
       "extension": ".md",
-      "size_bytes": 1485,
-      "modified_at": "2026-11-29 18:47",
-      "sha256": "9ec4ce8aea5163c9",
+      "size_bytes": 1733,
+      "modified_at": "2026-12-08 18:52",
+      "sha256": "bab0de31245ab3a3",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13732,9 +13774,9 @@
       "display_rel_path": "~/.claude + ~/.gemini (전수 추출 시계열 통합본)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md",
       "extension": ".md",
-      "size_bytes": 3029274,
-      "modified_at": "2026-12-08 17:45",
-      "sha256": "97ec69ae1bb3d98b",
+      "size_bytes": 3077234,
+      "modified_at": "2026-12-08 20:54",
+      "sha256": "7a25eb2a3041b1e4",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13746,9 +13788,9 @@
       "display_rel_path": "~/.claude + ~/.gemini + ~/.codex + ~/.cursor (JSONL 통합 데이터셋)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 2991929,
-      "modified_at": "2026-12-08 17:45",
-      "sha256": "8c23e0d0613d4c09",
+      "size_bytes": 3039760,
+      "modified_at": "2026-12-08 20:54",
+      "sha256": "7098e07b59358ccb",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13760,9 +13802,9 @@
       "display_rel_path": "~/.claude/history.jsonl + projects/**/*.jsonl",
       "flat_filename": "prompt__EXTRACTED__CLAUDE_PROMPTS_BY_PROJECT.md",
       "extension": ".md",
-      "size_bytes": 1332223,
-      "modified_at": "2026-12-08 17:45",
-      "sha256": "ea648e3ca6343d9d",
+      "size_bytes": 1335981,
+      "modified_at": "2026-12-08 20:54",
+      "sha256": "ce39f3eaa4c026d0",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13775,8 +13817,8 @@
       "flat_filename": "prompt__EXTRACTED__CODEX_CURSOR_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 92703,
-      "modified_at": "2026-12-08 17:45",
-      "sha256": "527d0499d2b61473",
+      "modified_at": "2026-12-08 20:54",
+      "sha256": "9a197d7ca600011b",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13788,9 +13830,9 @@
       "display_rel_path": "~/.gemini/antigravity*/history.jsonl + brain/**/transcript.jsonl",
       "flat_filename": "prompt__EXTRACTED__ANTIGRAVITY_GEMINI_PROMPTS.md",
       "extension": ".md",
-      "size_bytes": 894991,
-      "modified_at": "2026-12-08 17:45",
-      "sha256": "23875e00de579bef",
+      "size_bytes": 932913,
+      "modified_at": "2026-12-08 20:54",
+      "sha256": "2e32ac2aeaa4626b",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13900,9 +13942,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/history.jsonl",
       "flat_filename": "prompt__gemini__antigravity-cli__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 549416,
-      "modified_at": "2026-12-08 17:40",
-      "sha256": "66dca3a939543367",
+      "size_bytes": 571290,
+      "modified_at": "2026-12-08 19:18",
+      "sha256": "d60ed60d6b3d7ed1",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13914,9 +13956,9 @@
       "display_rel_path": "~/.claude/history.jsonl",
       "flat_filename": "prompt__claude__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 855368,
-      "modified_at": "2026-12-08 16:36",
-      "sha256": "17cc12d79df08a4c",
+      "size_bytes": 857970,
+      "modified_at": "2026-12-08 18:50",
+      "sha256": "21f508d316383719",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -14558,9 +14600,9 @@
       "display_rel_path": "~/.claude/hooks-logs/standup/2026-12-08.md",
       "flat_filename": "prompt__claude__hooks-logs__standup__2026-12-08.md",
       "extension": ".md",
-      "size_bytes": 7773,
-      "modified_at": "2026-12-08 17:19",
-      "sha256": "5448106c79a10f2a",
+      "size_bytes": 15429,
+      "modified_at": "2026-12-08 18:49",
+      "sha256": "934d278152a919f2",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -14848,6 +14890,20 @@
       "subcategory": "antigravity-global-rule",
       "project": "global-antigravity",
       "origin_scope": "global-antigravity",
+      "source_path": "~/.gemini/config/rules/quarantined-context-guard.md",
+      "display_rel_path": "~/.gemini/config/rules/quarantined-context-guard.md",
+      "flat_filename": "agent__gemini__config__rules__quarantined-context-guard.md",
+      "extension": ".md",
+      "size_bytes": 1874,
+      "modified_at": "2026-12-08 19:00",
+      "sha256": "364f3ba44f14858d",
+      "hierarchy_layer": "L0-system-policy"
+    },
+    {
+      "category": "agent",
+      "subcategory": "antigravity-global-rule",
+      "project": "global-antigravity",
+      "origin_scope": "global-antigravity",
       "source_path": "~/.gemini/config/rules/technical-decision-framework.md",
       "display_rel_path": "~/.gemini/config/rules/technical-decision-framework.md",
       "flat_filename": "agent__gemini__config__rules__technical-decision-framework.md",
@@ -15118,9 +15174,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_zero_trust_forensic_audit_report.md",
       "flat_filename": "agent__gemini__antigravity-cli__brain__acb4a18e__ebpf_zero_trust_forensic_audit_report.md",
       "extension": ".md",
-      "size_bytes": 19002,
-      "modified_at": "2026-11-12 12:31",
-      "sha256": "94b9df9ab2ce5b29",
+      "size_bytes": 20832,
+      "modified_at": "2026-12-08 17:56",
+      "sha256": "a9f816fd480029ee",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -15132,9 +15188,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_zero_trust_forensic_audit_report.md.metadata.json",
       "flat_filename": "agent__gemini__antigravity-cli__brain__acb4a18e__ebpf_zero_trust_forensic_audit_report.md.metadata.json",
       "extension": ".json",
-      "size_bytes": 567,
-      "modified_at": "2026-11-12 12:31",
-      "sha256": "9f6ef53a78730594",
+      "size_bytes": 348,
+      "modified_at": "2026-12-08 17:56",
+      "sha256": "e199aa1df1076f3e",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -15401,6 +15457,20 @@
       "size_bytes": 27588,
       "modified_at": "2026-12-08 12:18",
       "sha256": "8701aa036fa77513",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "agent",
+      "subcategory": "antigravity-brain-meta",
+      "project": "global-antigravity-cli",
+      "origin_scope": "global-antigravity",
+      "source_path": "~/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/scratch/report_hotel_commerce.json",
+      "display_rel_path": "~/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/scratch/report_hotel_commerce.json",
+      "flat_filename": "agent__gemini__antigravity-cli__brain__d7d7085d__scratch__report_hotel_commerce.json",
+      "extension": ".json",
+      "size_bytes": 3812,
+      "modified_at": "2026-12-08 17:55",
+      "sha256": "847c9636daa157c9",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -17820,9 +17890,9 @@
       "display_rel_path": "~/.claude/projects/githubs/memory/MEMORY.md",
       "flat_filename": "agent__claude__projects__githubs__memory__MEMORY.md",
       "extension": ".md",
-      "size_bytes": 2639,
-      "modified_at": "2026-11-29 20:21",
-      "sha256": "035c2073d023b9ba",
+      "size_bytes": 2603,
+      "modified_at": "2026-12-08 18:51",
+      "sha256": "82a5012a12158bf6",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -17988,9 +18058,9 @@
       "display_rel_path": "~/.claude/projects/githubs/memory/project-agent-repo-split.md",
       "flat_filename": "agent__claude__projects__githubs__memory__project-agent-repo-split.md",
       "extension": ".md",
-      "size_bytes": 2168,
-      "modified_at": "2026-11-29 20:01",
-      "sha256": "1325df4ecf2b0a7c",
+      "size_bytes": 2758,
+      "modified_at": "2026-12-08 18:51",
+      "sha256": "2c1393320110d06b",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -18002,9 +18072,9 @@
       "display_rel_path": "~/.claude/projects/githubs/memory/public-release-2026-11-12.md",
       "flat_filename": "agent__claude__projects__githubs__memory__public-release-2026-11-12.md",
       "extension": ".md",
-      "size_bytes": 4862,
-      "modified_at": "2026-11-17 21:21",
-      "sha256": "c65e559612d0e1db",
+      "size_bytes": 5619,
+      "modified_at": "2026-12-08 18:44",
+      "sha256": "051e1695d1627a0f",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -19137,8 +19207,8 @@
       "flat_filename": "skill__freeride__doctree__.agents__skills__doctree__SKILL.md",
       "extension": ".md",
       "size_bytes": 6169,
-      "modified_at": "2026-12-08 17:07",
-      "sha256": "e65a13a9eab0c916",
+      "modified_at": "2026-12-08 17:51",
+      "sha256": "c4b5d20e0417759d",
       "hierarchy_layer": "L2-skills-tools"
     },
     {
@@ -20075,7 +20145,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__manifest.json",
       "extension": ".json",
       "size_bytes": 10490,
-      "modified_at": "2026-12-08 17:38",
+      "modified_at": "2026-12-08 20:48",
       "sha256": "8eee0b01499ea567",
       "hierarchy_layer": "L2-skills-tools"
     },
@@ -20942,9 +21012,9 @@
       "display_rel_path": ".github-profile/README.md",
       "flat_filename": "design__.github-profile__README.md",
       "extension": ".md",
-      "size_bytes": 22039,
-      "modified_at": "2026-12-08 17:36",
-      "sha256": "ab63d0000b035632",
+      "size_bytes": 22084,
+      "modified_at": "2026-12-08 18:23",
+      "sha256": "fc08e769b9bfff46",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -23281,8 +23351,8 @@
       "flat_filename": "design__freeride__README.md",
       "extension": ".md",
       "size_bytes": 24356,
-      "modified_at": "2026-12-08 17:08",
-      "sha256": "5bbe080e869694fe",
+      "modified_at": "2026-12-08 17:51",
+      "sha256": "36263b7dc2598cc7",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -118803,8 +118873,8 @@
       "flat_filename": "design__freeride__doctree__README.md",
       "extension": ".md",
       "size_bytes": 60322,
-      "modified_at": "2026-12-08 17:04",
-      "sha256": "e0b1c34ffc7c5e0b",
+      "modified_at": "2026-12-08 17:55",
+      "sha256": "5625e58de2fa3b02",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -118816,9 +118886,9 @@
       "display_rel_path": "freeride/doctree/config/category_tree.yaml",
       "flat_filename": "design__freeride__doctree__config__category_tree.yaml",
       "extension": ".yaml",
-      "size_bytes": 8511,
-      "modified_at": "2026-12-08 12:25",
-      "sha256": "4bb350b13132849f",
+      "size_bytes": 8785,
+      "modified_at": "2026-12-08 18:07",
+      "sha256": "6685c52d881d8a05",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -118858,9 +118928,9 @@
       "display_rel_path": "freeride/doctree/config/local_corpus_map.yaml",
       "flat_filename": "design__freeride__doctree__config__local_corpus_map.yaml",
       "extension": ".yaml",
-      "size_bytes": 117401,
-      "modified_at": "2026-12-08 17:03",
-      "sha256": "2d82d4f17ff13940",
+      "size_bytes": 126856,
+      "modified_at": "2026-12-08 18:08",
+      "sha256": "a09b1f5de0cf8d77",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -119796,9 +119866,23 @@
       "display_rel_path": "github-gardenning/GITHUB_PROFILE_README.md",
       "flat_filename": "design__github-gardenning__GITHUB_PROFILE_README.md",
       "extension": ".md",
-      "size_bytes": 22039,
-      "modified_at": "2026-12-08 17:36",
-      "sha256": "ab63d0000b035632",
+      "size_bytes": 22084,
+      "modified_at": "2026-12-08 18:23",
+      "sha256": "fc08e769b9bfff46",
+      "hierarchy_layer": "L1-repo-context"
+    },
+    {
+      "category": "design",
+      "subcategory": "workspace-doc",
+      "project": "github-gardenning",
+      "origin_scope": "workspace",
+      "source_path": "~/github-gardenning/PROJECT_LIMITS_AND_IDEAS.md",
+      "display_rel_path": "github-gardenning/PROJECT_LIMITS_AND_IDEAS.md",
+      "flat_filename": "design__github-gardenning__PROJECT_LIMITS_AND_IDEAS.md",
+      "extension": ".md",
+      "size_bytes": 4182,
+      "modified_at": "2026-12-08 18:15",
+      "sha256": "e49cee5f57e5f458",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -130086,9 +130170,9 @@
       "display_rel_path": "~/.claude/hooks-logs/context-hogs.jsonl",
       "flat_filename": "ops-sec__claude__hooks-logs__context-hogs.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 372809,
-      "modified_at": "2026-12-08 13:21",
-      "sha256": "1f873e4aa8aad9e9",
+      "size_bytes": 373709,
+      "modified_at": "2026-12-08 18:40",
+      "sha256": "91ba609e9ad640c0",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -130171,8 +130255,8 @@
       "flat_filename": "ops-sec__claude__hooks-logs__pipeline__3e85207d-c87c-4c4d-9eab-60db48cfb6f9.json",
       "extension": ".json",
       "size_bytes": 477,
-      "modified_at": "2026-12-08 17:16",
-      "sha256": "b1c6200570f1b8ee",
+      "modified_at": "2026-12-08 18:51",
+      "sha256": "2627d28996e7ffac",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -130241,8 +130325,8 @@
       "flat_filename": "ops-sec__claude__hooks-logs__pipeline__69deb7c6-da2d-47a4-869b-e47cca0c76b5.json",
       "extension": ".json",
       "size_bytes": 482,
-      "modified_at": "2026-12-04 15:39",
-      "sha256": "ed8d8ae2ee893ddf",
+      "modified_at": "2026-12-08 18:52",
+      "sha256": "2c2fbaf5a421af5c",
       "hierarchy_layer": "L4-execution-trace"
     },
     {

@@ -215,6 +215,16 @@ corpora:
   track: business
   slug: FAO-WHO-Codex-CXC-1-1969-식품위생일반원칙-및-HACCP
   category_id: business.hotel-standards
+- id: contents:business/공정거래위원회-상품정보제공고시-품목별-필수속성-별표전수
+  kind: contents
+  track: business
+  slug: 공정거래위원회-상품정보제공고시-품목별-필수속성-별표전수
+  category_id: business.hotel-commerce
+- id: contents:business/공정거래위원회-소비자분쟁해결기준-품목별-보증기간-내용연수-별표전수
+  kind: contents
+  track: business
+  slug: 공정거래위원회-소비자분쟁해결기준-품목별-보증기간-내용연수-별표전수
+  category_id: business.hotel-commerce
 - id: contents:business/글로벌-호텔회계-USALI-및-STR-경영지표-레퍼런스
   kind: contents
   track: business
@@ -940,6 +950,16 @@ corpora:
   track: law
   slug: 개인정보의-안전성-확보조치-기준
   category_id: law.administrative-public
+- id: contents:law/건강기능식품에_관한_법률
+  kind: contents
+  track: law
+  slug: 건강기능식품에_관한_법률
+  category_id: law.hotel-commerce-product
+- id: contents:law/건강기능식품에_관한_법률_시행령
+  kind: contents
+  track: law
+  slug: 건강기능식품에_관한_법률_시행령
+  category_id: law.hotel-commerce-product
 - id: contents:law/건설공사-공동도급운영규정
   kind: contents
   track: law
@@ -1085,6 +1105,11 @@ corpora:
   track: law
   slug: 고용보험법_시행령
   category_id: law.labor-social
+- id: contents:law/고효율에너지기자재_보급_촉진에_관한_규정
+  kind: contents
+  track: law
+  slug: 고효율에너지기자재_보급_촉진에_관한_규정
+  category_id: law.hotel-commerce-product
 - id: contents:law/공간정보의_구축_및_관리_등에_관한_법률
   kind: contents
   track: law
@@ -1525,6 +1550,11 @@ corpora:
   track: law
   slug: 기계설비법_시행령
   category_id: law.tourism-hospitality-facility
+- id: contents:law/기능성화장품_심사에_관한_규정
+  kind: contents
+  track: law
+  slug: 기능성화장품_심사에_관한_규정
+  category_id: law.hotel-commerce-product
 - id: contents:law/남녀고용평등과_일ㆍ가정_양립_지원에_관한_법률
   kind: contents
   track: law
@@ -1620,6 +1650,21 @@ corpora:
   track: law
   slug: 다중이용업소의_안전관리에_관한_특별법_시행령
   category_id: law.architecture-fire-safety
+- id: contents:law/대규모유통업에서의_거래_공정화에_관한_법률
+  kind: contents
+  track: law
+  slug: 대규모유통업에서의_거래_공정화에_관한_법률
+  category_id: law.hotel-commerce-product
+- id: contents:law/대규모유통업에서의_거래_공정화에_관한_법률_시행령
+  kind: contents
+  track: law
+  slug: 대규모유통업에서의_거래_공정화에_관한_법률_시행령
+  category_id: law.hotel-commerce-product
+- id: contents:law/대기전력저감_프로그램_운용규정
+  kind: contents
+  track: law
+  slug: 대기전력저감_프로그램_운용규정
+  category_id: law.hotel-commerce-product
 - id: contents:law/대외무역관리규정
   kind: contents
   track: law
@@ -2045,6 +2090,21 @@ corpora:
   track: law
   slug: 상표법_시행령
   category_id: law.intellectual-property
+- id: contents:law/생활화학제품_및_살생물제의_안전관리에_관한_법률
+  kind: contents
+  track: law
+  slug: 생활화학제품_및_살생물제의_안전관리에_관한_법률
+  category_id: law.hotel-commerce-product
+- id: contents:law/생활화학제품_및_살생물제의_안전관리에_관한_법률_시행규칙
+  kind: contents
+  track: law
+  slug: 생활화학제품_및_살생물제의_안전관리에_관한_법률_시행규칙
+  category_id: law.hotel-commerce-product
+- id: contents:law/생활화학제품_및_살생물제의_안전관리에_관한_법률_시행령
+  kind: contents
+  track: law
+  slug: 생활화학제품_및_살생물제의_안전관리에_관한_법률_시행령
+  category_id: law.hotel-commerce-product
 - id: contents:law/세무사법
   kind: contents
   track: law
@@ -2100,6 +2160,11 @@ corpora:
   track: law
   slug: 소방시설_설치_및_관리에_관한_법률_시행령
   category_id: law.architecture-fire-safety
+- id: contents:law/소비자분쟁해결기준
+  kind: contents
+  track: law
+  slug: 소비자분쟁해결기준
+  category_id: law.hotel-commerce-product
 - id: contents:law/소액사건심판법
   kind: contents
   track: law
@@ -2115,6 +2180,16 @@ corpora:
   track: law
   slug: 수도법_시행령
   category_id: law.tourism-hospitality-facility
+- id: contents:law/수입식품안전관리_특별법
+  kind: contents
+  track: law
+  slug: 수입식품안전관리_특별법
+  category_id: law.hotel-commerce-product
+- id: contents:law/수입식품안전관리_특별법_시행령
+  kind: contents
+  track: law
+  slug: 수입식품안전관리_특별법_시행령
+  category_id: law.hotel-commerce-product
 - id: contents:law/수출용_원재료에_대한_관세_등_환급에_관한_특례법
   kind: contents
   track: law
@@ -2165,6 +2240,21 @@ corpora:
   track: law
   slug: 식물신품종_보호법
   category_id: law.intellectual-property
+- id: contents:law/식품_등의_표시ㆍ광고에_관한_법률
+  kind: contents
+  track: law
+  slug: 식품_등의_표시ㆍ광고에_관한_법률
+  category_id: law.hotel-commerce-product
+- id: contents:law/식품_등의_표시ㆍ광고에_관한_법률_시행규칙
+  kind: contents
+  track: law
+  slug: 식품_등의_표시ㆍ광고에_관한_법률_시행규칙
+  category_id: law.hotel-commerce-product
+- id: contents:law/식품_등의_표시ㆍ광고에_관한_법률_시행령
+  kind: contents
+  track: law
+  slug: 식품_등의_표시ㆍ광고에_관한_법률_시행령
+  category_id: law.hotel-commerce-product
 - id: contents:law/식품_및_축산물_안전관리인증기준
   kind: contents
   track: law
@@ -2220,6 +2310,16 @@ corpora:
   track: law
   slug: 실용신안법_시행령
   category_id: law.intellectual-property
+- id: contents:law/약관의_규제에_관한_법률
+  kind: contents
+  track: law
+  slug: 약관의_규제에_관한_법률
+  category_id: law.hotel-commerce-product
+- id: contents:law/약관의_규제에_관한_법률_시행령
+  kind: contents
+  track: law
+  slug: 약관의_규제에_관한_법률_시행령
+  category_id: law.hotel-commerce-product
 - id: contents:law/양도소득세-사무처리규정
   kind: contents
   track: law
@@ -2345,6 +2445,21 @@ corpora:
   track: law
   slug: 자산재평가법
   category_id: law.appraisal-land
+- id: contents:law/자원의_절약과_재활용촉진에_관한_법률
+  kind: contents
+  track: law
+  slug: 자원의_절약과_재활용촉진에_관한_법률
+  category_id: law.hotel-commerce-product
+- id: contents:law/자원의_절약과_재활용촉진에_관한_법률_시행규칙
+  kind: contents
+  track: law
+  slug: 자원의_절약과_재활용촉진에_관한_법률_시행규칙
+  category_id: law.hotel-commerce-product
+- id: contents:law/자원의_절약과_재활용촉진에_관한_법률_시행령
+  kind: contents
+  track: law
+  slug: 자원의_절약과_재활용촉진에_관한_법률_시행령
+  category_id: law.hotel-commerce-product
 - id: contents:law/자유무역협정의_이행을_위한_관세법의_특례에_관한_법률
   kind: contents
   track: law
@@ -2390,6 +2505,16 @@ corpora:
   track: law
   slug: 저작권법_시행령
   category_id: law.intellectual-property
+- id: contents:law/전기ㆍ전자제품_및_자동차의_자원순환에_관한_법률
+  kind: contents
+  track: law
+  slug: 전기ㆍ전자제품_및_자동차의_자원순환에_관한_법률
+  category_id: law.hotel-commerce-product
+- id: contents:law/전기ㆍ전자제품_및_자동차의_자원순환에_관한_법률_시행령
+  kind: contents
+  track: law
+  slug: 전기ㆍ전자제품_및_자동차의_자원순환에_관한_법률_시행령
+  category_id: law.hotel-commerce-product
 - id: contents:law/전기안전관리법
   kind: contents
   track: law
@@ -2400,6 +2525,66 @@ corpora:
   track: law
   slug: 전기안전관리법_시행령
   category_id: law.tourism-hospitality-facility
+- id: contents:law/전기용품_및_생활용품_안전관리법
+  kind: contents
+  track: law
+  slug: 전기용품_및_생활용품_안전관리법
+  category_id: law.hotel-commerce-product
+- id: contents:law/전기용품_및_생활용품_안전관리법_시행규칙
+  kind: contents
+  track: law
+  slug: 전기용품_및_생활용품_안전관리법_시행규칙
+  category_id: law.hotel-commerce-product
+- id: contents:law/전기용품_및_생활용품_안전관리법_시행령
+  kind: contents
+  track: law
+  slug: 전기용품_및_생활용품_안전관리법_시행령
+  category_id: law.hotel-commerce-product
+- id: contents:law/전자금융거래법
+  kind: contents
+  track: law
+  slug: 전자금융거래법
+  category_id: law.hotel-commerce-product
+- id: contents:law/전자금융거래법_시행령
+  kind: contents
+  track: law
+  slug: 전자금융거래법_시행령
+  category_id: law.hotel-commerce-product
+- id: contents:law/전자상거래_등에서의_상품_등의_정보제공에_관한_고시
+  kind: contents
+  track: law
+  slug: 전자상거래_등에서의_상품_등의_정보제공에_관한_고시
+  category_id: law.hotel-commerce-product
+- id: contents:law/전자상거래_등에서의_소비자보호에_관한_법률
+  kind: contents
+  track: law
+  slug: 전자상거래_등에서의_소비자보호에_관한_법률
+  category_id: law.hotel-commerce-product
+- id: contents:law/전자상거래_등에서의_소비자보호에_관한_법률_시행규칙
+  kind: contents
+  track: law
+  slug: 전자상거래_등에서의_소비자보호에_관한_법률_시행규칙
+  category_id: law.hotel-commerce-product
+- id: contents:law/전자상거래_등에서의_소비자보호에_관한_법률_시행령
+  kind: contents
+  track: law
+  slug: 전자상거래_등에서의_소비자보호에_관한_법률_시행령
+  category_id: law.hotel-commerce-product
+- id: contents:law/전파법
+  kind: contents
+  track: law
+  slug: 전파법
+  category_id: law.hotel-commerce-product
+- id: contents:law/전파법_시행령
+  kind: contents
+  track: law
+  slug: 전파법_시행령
+  category_id: law.hotel-commerce-product
+- id: contents:law/제조물_책임법
+  kind: contents
+  track: law
+  slug: 제조물_책임법
+  category_id: law.hotel-commerce-product
 - id: contents:law/조사사무처리규정
   kind: contents
   track: law
@@ -2460,6 +2645,11 @@ corpora:
   track: law
   slug: 주류_면허_등에_관한_법률_시행령
   category_id: law.tourism-hospitality-facility
+- id: contents:law/주류의_통신판매에_관한_명령위임_고시
+  kind: contents
+  track: law
+  slug: 주류의_통신판매에_관한_명령위임_고시
+  category_id: law.hotel-commerce-product
 - id: contents:law/주세법
   kind: contents
   track: law
@@ -2795,6 +2985,16 @@ corpora:
   track: law
   slug: 폐기물관리법_시행령
   category_id: law.tourism-hospitality-facility
+- id: contents:law/표시ㆍ광고의_공정화에_관한_법률
+  kind: contents
+  track: law
+  slug: 표시ㆍ광고의_공정화에_관한_법률
+  category_id: law.hotel-commerce-product
+- id: contents:law/표시ㆍ광고의_공정화에_관한_법률_시행령
+  kind: contents
+  track: law
+  slug: 표시ㆍ광고의_공정화에_관한_법률_시행령
+  category_id: law.hotel-commerce-product
 - id: contents:law/표준-개인정보-보호지침
   kind: contents
   track: law
@@ -2805,6 +3005,16 @@ corpora:
   track: law
   slug: 피난기구의_화재안전성능기준(NFPC_301)
   category_id: law.architecture-fire-safety
+- id: contents:law/하도급거래_공정화에_관한_법률
+  kind: contents
+  track: law
+  slug: 하도급거래_공정화에_관한_법률
+  category_id: law.hotel-commerce-product
+- id: contents:law/하도급거래_공정화에_관한_법률_시행령
+  kind: contents
+  track: law
+  slug: 하도급거래_공정화에_관한_법률_시행령
+  category_id: law.hotel-commerce-product
 - id: contents:law/행정규제기본법
   kind: contents
   track: law
@@ -2905,6 +3115,26 @@ corpora:
   track: law
   slug: 호텔업_등급결정업무_위탁_및_등급결정에_관한_요령
   category_id: law.tourism-hospitality-facility
+- id: contents:law/화장품_안전기준_등에_관한_규정
+  kind: contents
+  track: law
+  slug: 화장품_안전기준_등에_관한_규정
+  category_id: law.hotel-commerce-product
+- id: contents:law/화장품법
+  kind: contents
+  track: law
+  slug: 화장품법
+  category_id: law.hotel-commerce-product
+- id: contents:law/화장품법_시행규칙
+  kind: contents
+  track: law
+  slug: 화장품법_시행규칙
+  category_id: law.hotel-commerce-product
+- id: contents:law/화장품법_시행령
+  kind: contents
+  track: law
+  slug: 화장품법_시행령
+  category_id: law.hotel-commerce-product
 - id: contents:law/화재로-인한-재해보상과-보험가입에-관한-법률
   kind: contents
   track: law
@@ -2935,6 +3165,11 @@ corpora:
   track: law
   slug: 회계기준전문-기업회계기준-전문-2025.02.14개정
   category_id: law.tax-accounting
+- id: contents:law/효율관리기자재_운용규정
+  kind: contents
+  track: law
+  slug: 효율관리기자재_운용규정
+  category_id: law.hotel-commerce-product
 - id: contents:research/A-Modern-Compiler-for-the-French-Tax-Code-Mlang-2021
   kind: contents
   track: research

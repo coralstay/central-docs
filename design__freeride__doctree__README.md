@@ -1,6 +1,6 @@
 # 📚 doctree — 구글 드라이브 & 로컬 기술 도서 PDF 스냅샷·분류·레이아웃 규격·보안 감사 CLI
 
-> 원본 PDF를 단 한 바이트도 내려받지 않고 구글 드라이브의 도서 메타데이터(`file_id`, `SHA-256`, 폴더 경로, 용량)만 수집해 일별 스냅샷(`snapshots/YYYY-MM-DD.json`)으로 기록하고, 16개 대분야·55개 세부분야 고정 분류 체계 검증(`category_tree.yaml` / `content_category_map.yaml`), 다일차 변경 추적(Diff), 중복·파일명 린팅, 프로젝트 레이아웃 프로필 CLI 입출력(`project_layout_profiles.yaml`), 그리고 다운로드 전·후 이중 PDF 위협 감사(VirusTotal / MetaDefender / OTX & 로컬 바이트 정적 분석)를 수행하는 파이썬 CLI 도구입니다.
+> 원본 PDF를 단 한 바이트도 내려받지 않고 구글 드라이브의 도서 메타데이터(`file_id`, `SHA-256`, 폴더 경로, 용량)만 수집해 일별 스냅샷(`snapshots/YYYY-MM-DD.json`)으로 기록하고, 18개 대분야·81개 세부분야 고정 분류 체계 검증(`category_tree.yaml` / `content_category_map.yaml`), 다일차 변경 추적(Diff), 중복·파일명 린팅, 프로젝트 레이아웃 프로필 CLI 입출력(`project_layout_profiles.yaml`), 그리고 다운로드 전·후 이중 PDF 위협 감사(VirusTotal / MetaDefender / OTX & 로컬 바이트 정적 분석)를 수행하는 파이썬 CLI 도구입니다.
 
 ---
 
@@ -31,7 +31,7 @@
 | 핵심 특징 | 동작 방식 및 보장 수준 |
 |---|---|
 | ① 무다운로드 경량 스냅샷 & 5종 변경 추적 | Google Drive API v3(`drive.readonly`)로 메타데이터와 `sha256Checksum`만 수집하여 `snapshots/YYYY-MM-DD.json`(한국 표준시 KST 기준)에 원자적으로 기록하고, 직전 스냅샷 대비 [추가 · 삭제 · 이름 변경 · 폴더 이동 · 내용(SHA-256) 변경] 5가지를 파일 ID 기준으로 정확히 분리 감지합니다. |
-| ② 파일 ID 기반 결정론적 16대 분야 분류 | 파일명이나 드라이브 폴더가 바뀌어도 고유한 Google Drive `file_id`만을 키로 사용하여 [`config/category_tree.yaml`](config/category_tree.yaml)(16개 대분야·55개 세부분야)과 `config/content_category_map.yaml`([예시](config/content_category_map.example.yaml))에 따라 100% 결정론적으로 분류합니다. |
+| ② 파일 ID 기반 결정론적 16대 분야 분류 | 파일명이나 드라이브 폴더가 바뀌어도 고유한 Google Drive `file_id`만을 키로 사용하여 [`config/category_tree.yaml`](config/category_tree.yaml)(18개 대분야·81개 세부분야)과 `config/content_category_map.yaml`([예시](config/content_category_map.example.yaml))에 따라 100% 결정론적으로 분류합니다. |
 | ③ 무결성 우선 스냅샷 보호 가드 (Fail-Safe) | 인증 실패, API 조회 오류, 조회 결과 0건, YAML 스키마 오류, 엄격 모드(`--strict`) 미분류·보안 위협 감지 시 기존 스냅샷 파일을 단 1바이트도 건드리지 않고 그대로 보존한 채 종료 코드 `1`로 안전하게 중단합니다. |
 | ④ 중복·동명 이종 파일·파일명 린터 | 스냅샷 레코드 전체를 순수 함수로 전수 검사하여 완전 중복(`exact_duplicate`, SHA-256 동일), 동명 이종 파일(`same_title_different_content`), 확장자 누락(`missing_pdf_extension`), `Copy of ` 접두어(`copy_of_prefix`), 앞뒤 공백(`surrounding_whitespace`) 경고를 검출합니다. |
 | ⑤ 다운로드 전·후 이중 PDF 보안 감사 (`audit`) | 다운로드 전(원격)에는 드라이브 스냅샷의 `SHA-256` 해시를 VirusTotal API v3(및 로컬 캐시 `.vt_cache.json`)로 대조하고, 다운로드 후(로컬)에는 워크스페이스 `*/contents/*.pdf`의 원시 바이트를 스캔해 `%PDF-` 헤더·`%%EOF` 무결성과 6대 위험 실행 태그(`/JavaScript`, `/JS`, `/Launch`, `/EmbeddedFiles`, `/RichMedia`, `/XFA`) 및 다중 위협 인텔리전스(VT·MetaDefender·OTX) 평판을 교차 검증합니다. |
@@ -46,7 +46,7 @@
 
 > [!IMPORTANT]
 > 5대 아키텍처 규칙 (Architectural Invariants)
-> 1. 분류 체계의 단일 진실 공급원 (`config/category_tree.yaml`): 16개 대분야와 55개 세부분야의 ID·이름·출력 순서는 오직 `config/category_tree.yaml`로만 정의됩니다. 콘텐츠가 0권인 빈 세부분야도 터미널 트리에서 생략하지 않고 그대로 표시합니다.
+> 1. 분류 체계의 단일 진실 공급원 (`config/category_tree.yaml`): 18개 대분야와 81개 세부분야의 ID·이름·출력 순서는 오직 `config/category_tree.yaml`로만 정의됩니다. 콘텐츠가 0권인 빈 세부분야도 터미널 트리에서 생략하지 않고 그대로 표시합니다.
 > 2. 추측 기반 자동 분류 금지 (`config/content_category_map.yaml`): 도서의 카테고리 배정은 오직 `content_category_map.yaml`의 `file_id -> category_id` 명시적 매핑으로만 이루어집니다. 폴더 경로(`folder_path`)나 책 제목(`name`/`title`)으로 카테고리를 유추하지 않으며, 미등록 파일 ID는 항상 트리 바깥의 `[미분류·검토 대기]` 영역에 격리합니다.
 > 3. macOS `NFD` ↔ 표준 `NFC` 유니코드 경계 정규화: Google Drive API 응답이나 macOS(APFS) 파일시스템에서 유입되는 한글 자모 분리(`NFD`, 예: `ㅎ+ㅏ+ㄴ`) 문자열은 수집·비교·린팅·감사 경계에서 즉시 표준 완성형(`NFC`, 예: `한`)으로 정규화하여 오탐을 원천 차단합니다.
 > 4. 원자적 파일 갱신(`Atomic Replace`) 및 순수 JSON 스냅샷 유지: 스냅샷(`YYYY-MM-DD.json`), 해시 캐시(`.vt_cache.json`), 레이아웃 프로필 설정(`project_layout_profiles.yaml`)은 항상 임시 파일(`.tmp`)에 먼저 기록한 뒤 `os.replace`로 원자적 교체를 수행합니다. 별도의 수동 마크다운 대장(`도서목록.md`, `변경이력.md`, `분류검토.md`)이나 `ledger/` 디렉터리는 생성하지 않습니다.
@@ -71,7 +71,7 @@ flowchart TB
         DISP["doctree_cli / command_dispatcher.py<br>(명령 라우팅 & 통합 경계 예외 방어)"]
         ENV["runtime_env / workspace_settings.py · layout_profile_store.py · boundary_errors.py<br>(고정 설정 WorkspaceSettings · 레이아웃 입출력 · DoctreeBoundaryError)"]
         FETCH["drive_sync / drive_pdf_fetcher.py<br>(PDF 메타데이터·SHA-256 수집 & NFD→NFC 정규화)"]
-        TAX["content_taxonomy / category_classifier.py<br>(16개 대분야·55개 세부분야 고정 분류 검증)"]
+        TAX["content_taxonomy / category_classifier.py<br>(18개 대분야·81개 세부분야 고정 분류 검증)"]
         LINT["content_taxonomy / duplicate_and_naming_linter.py<br>(SHA-256 완전 중복·동명 이종·파일명 규칙 점검)"]
         AUDIT["pdf_threat_audit / threat_intel_client.py & pdf_byte_inspector.py<br>(해시 평판 대조 & 로컬 PDF 헤더/EOF/위험 태그 바이트 스캔)"]
         DIFF["drive_sync / snapshot_diff_tracker.py<br>(직전 스냅샷 로드 · 5종 Diff 계산 · 원자적 저장)"]
@@ -122,7 +122,7 @@ flowchart TB
    - Step 3 (중복·파일명 린팅 및 해시 위협 감사): [`run_checks`](src/doctree/content_taxonomy/duplicate_and_naming_linter.py#L141-L148)로 중복·파일명 경고를 집계하고, [`audit_drive_records`](src/doctree/pdf_threat_audit/threat_intel_client.py#L290-L309)로 VirusTotal 해시 평판을 점검합니다(`--strict`에서 악성/의심 감지 시 저장 차단).
    - Step 4 (Diff 계산 및 원자적 저장): [`record_run`](src/doctree/drive_sync/snapshot_diff_tracker.py#L180-L195)이 직전 스냅샷을 먼저 읽어 5종 변경 사항(`추가·삭제·이름 변경·폴더 이동·내용 변경`)을 계산한 뒤, KST 기준 오늘자 `snapshots/YYYY-MM-DD.json`에 `.json.tmp` → `os.replace`로 원자적 저장을 수행합니다.
 3. `doctree classify [--strict] [--snapshot PATH]` (완전 오프라인 분류 트리 검토):
-   - 네트워크나 구글 드라이브 인증을 전혀 호출하지 않고, 지정한 스냅샷(생략 시 `snapshots/` 내 최신 날짜 스냅샷)과 `config/*.yaml`만 읽어 터미널에 16개 대분야·55개 세부분야 트리와 `[미분류·검토 대기]` 목록을 출력합니다.
+   - 네트워크나 구글 드라이브 인증을 전혀 호출하지 않고, 지정한 스냅샷(생략 시 `snapshots/` 내 최신 날짜 스냅샷)과 `config/*.yaml`만 읽어 터미널에 18개 대분야·81개 세부분야 트리와 `[미분류·검토 대기]` 목록을 출력합니다.
 4. `doctree audit [--strict] [--track] [PATHS...]` (원격 스냅샷 해시 + 로컬 PDF 바이트 + 트랙 IR 통합 감사):
    - 원격 스냅샷 레코드의 `SHA-256` 해시 평판과 로컬 워크스페이스(`*/contents/*.pdf`) 파일들의 실제 `SHA-256`, `%PDF-` 헤더, `%%EOF` 종료 마커, 6종 위험 실행 태그(`/JavaScript`, `/JS`, `/Launch`, `/EmbeddedFiles`, `/RichMedia`, `/XFA`), 그리고 `--track` 지정 시 `.doctree-track.yaml`·스캐폴드·`content_data/` 섹션 IR 구문 무결성을 전수 점검합니다.
 5. `doctree layout <get|set|add|remove>` & `doctree scaffold <profile> <path> [--check | --overwrite | --reset [--apply]]`:
@@ -142,7 +142,7 @@ doctree/
 ├── AGENTS.md                                            # 분류 및 스냅샷 아키텍처 규칙 정의서
 │
 ├── config/                                              # 순수 YAML 설정 데이터 (파이썬 코드 없음)
-│   ├── category_tree.yaml                               # 18개 대분야·79개 세부분야 고정 분류 트리 정의 (category_tree_file)
+│   ├── category_tree.yaml                               # 18개 대분야·81개 세부분야 고정 분류 트리 정의 (category_tree_file)
 │   ├── content_category_map.example.yaml                # Google Drive 파일 ID(file_id) ↔ 세부분야 ID(category_id) 배정표 예시 (복사해서 content_category_map.yaml로 사용, 실제 파일은 .gitignore 대상)
 │   ├── local_corpus_map.yaml                            # 로컬 비-드라이브 코퍼스(법령·국가기준·용어집) 및 버전 고정 오픈소스(.opensource) ➔ category_id 배정표
 │   └── project_layout_profiles.yaml                     # 로컬 워크스페이스 프로젝트 프로필(handcrafted/toolchain) 규격 (project_layout_profiles_file)
@@ -248,7 +248,7 @@ doctree/
 - `snapshots/`는 개인 드라이브 메타데이터가 담기므로 git에 커밋하지 않습니다(`.gitignore` 대상).
 
 #### 🗂️ 고정 분류 트리 및 새 콘텐츠(새 책) 추가 방법 (`config/`)
-- 현재 콘텐츠 목록의 16개 분야와 55개 세부분야는 [`config/category_tree.yaml`](config/category_tree.yaml)에 고정되어 있습니다. 이름과 출력 순서는 이 파일의 목록 순서를 따르며, 콘텐츠가 없는 빈 분야와 세부분야도 그대로 유지합니다.
+- 현재 콘텐츠 목록의 18개 분야와 81개 세부분야는 [`config/category_tree.yaml`](config/category_tree.yaml)에 고정되어 있습니다. 이름과 출력 순서는 이 파일의 목록 순서를 따르며, 콘텐츠가 없는 빈 분야와 세부분야도 그대로 유지합니다.
 - `config/content_category_map.yaml`(개인 Drive 파일 ID가 담기므로 `.gitignore` 대상, [`config/content_category_map.example.yaml`](config/content_category_map.example.yaml)을 복사해 시작)은 Google Drive 파일 ID(`file_id`)를 세부분야 ID(`category_id`)에 연결합니다. 파일 이름이나 폴더를 바꿔도 파일 ID가 같으면 분류가 유지되며, `title`은 관리용 설명일 뿐 자동 매칭에 사용하지 않습니다.
 - 새 콘텐츠(새 책) 추가 워크플로:
   1. 구글 드라이브에 새 PDF를 올린 뒤 `doctree update` 또는 `doctree classify`를 실행하면 `[미분류·검토 대기]` 섹션에 파일 ID(`id=...`)와 함께 표시됩니다.
@@ -538,7 +538,7 @@ doctree auth
 | `GOOGLE_SERVICE_ACCOUNT_FILE` | `credentials.json` | 인증 키 파일 경로 (`token.json`은 같은 폴더에 생성) |
 | `GOOGLE_DRIVE_FOLDER_ID` | (없음 = 드라이브 전체) | 지정 시 해당 폴더 하위 트리만 상대 경로로 스캔 |
 | `DOCTREE_SNAPSHOTS_DIR` | `snapshots/` | 일별 스냅샷 출력 디렉터리 |
-| `DOCTREE_CATEGORY_TREE_FILE` | `config/category_tree.yaml` | 16개 대분야·55개 세부분야 고정 분류 트리 정의 파일 (`category_tree_file`) |
+| `DOCTREE_CATEGORY_TREE_FILE` | `config/category_tree.yaml` | 18개 대분야·81개 세부분야 고정 분류 트리 정의 파일 (`category_tree_file`) |
 | `DOCTREE_CONTENT_CATEGORY_MAP_FILE` | `config/content_category_map.yaml` | Drive 파일 ID별 세부분야 배정 매핑 파일 (`content_category_map_file`) |
 | `DOCTREE_PROJECT_LAYOUT_PROFILES_FILE` | `config/project_layout_profiles.yaml` | 프로젝트 유형별 디렉터리·필수 파일 레이아웃 규격 파일 (`project_layout_profiles_file`) |
 | `VIRUSTOTAL_API_KEY` | (선택) | 설정 시 드라이브 및 로컬 PDF의 SHA-256 해시를 VirusTotal API v3로 조회 (`snapshots/.vt_cache.json` 캐싱) |
@@ -567,7 +567,7 @@ doctree layout add <PROFILE> <FIELD> <ITEMS...>            # 레이아웃 프로
 doctree layout remove <PROFILE> <FIELD> <ITEMS...>         # 레이아웃 프로필 목록 필드에서 항목 제거
 doctree sync [--snapshot PATH] [--workspace-dir DIR]       # [Step 1] 드라이브 스냅샷(SHA-256) ⟷ 로컬 contents/(SHA-256) 3-Way 동기화 비교
 doctree pull <QUERY> <PROJECT> [--output-name NAME]        # [Step 1] 드라이브 단일 PDF를 특정 로컬 프로젝트의 contents/로 내려받기 및 해시 검증
-doctree pull --missing [--track TRACK] [--apply]           # [Step 1] 미배치 드라이브 도서 전체를 55개 세부분야-15개 트랙 매핑으로 일괄 배정·다운로드
+doctree pull --missing [--track TRACK] [--apply]           # [Step 1] 미배치 드라이브 도서 전체를 81개 세부분야-15개 트랙 매핑으로 일괄 배정·다운로드
 doctree organize <PROJECT> [--flatten] [--apply]           # [Step 1] contents/ 내 PDF를 contents/<도서명>/<도서명>.pdf 1단계 NFC 평탄 구조로 정준 배치
 doctree scaffold <PROFILE> <PATH> [--overwrite] [--check]  # [Step 2] 로컬 프로젝트 폴더·필수 파일·스크립트·gitignore 표준 구조 강제 생성 및 검증
 doctree scaffold <PROFILE> <PATH> --reset [--apply] [--lang LANG] # [Step 2] 비표준 항목·파생물을 비우고 순수 뼈대 + contents/ 원본만 남도록 초기화

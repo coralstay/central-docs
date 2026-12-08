@@ -143,6 +143,8 @@ categories:
         name: "보험계리·지급여력 기준(K-ICS·계리실무)"
       - id: "business.hotel-standards"
         name: "호텔 등급평가·USALI·F&B·시설위생 데팩토 표준"
+      - id: "business.hotel-commerce"
+        name: "호텔 FF&E·OS&E·F&B 커머스 표준·상품고시·분쟁해결 별표"
   - id: "learning"
     name: "학습·글쓰기·교양"
     subcategories:
@@ -191,6 +193,8 @@ categories:
         name: "건축법·실내건축·다중이용업소·소방·건설 법규"
       - id: "law.tourism-hospitality-facility"
         name: "관광진흥·호텔등급·식품위생·공중위생·시설관리 법규"
+      - id: "law.hotel-commerce-product"
+        name: "호텔 커머스·상품고시·제품안전·화장품·식음료·전자금융 법규"
   - id: "opensource"
     name: "기술 도서 연동 오픈소스·공식문서(배포 버전 고정)"
     subcategories:

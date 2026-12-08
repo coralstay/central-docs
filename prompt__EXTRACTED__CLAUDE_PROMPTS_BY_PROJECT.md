@@ -1,7 +1,7 @@
 # 🤖 Claude Code 프로젝트별 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-08 17:45:02`
-- **총 프롬프트 수**: **3,263건**
+- **추출 일시**: `2026-12-08 20:54:54`
+- **총 프롬프트 수**: **3,278건**
 
 ## 📦 프로젝트별 요약
 
@@ -27,7 +27,7 @@
 | `~/claude-settings/backlog` | **116건** |
 | `~/git-format` | **41건** |
 | `~/github-gardenning` | **2건** |
-| `~/githubs` | **293건** |
+| `~/githubs` | **296건** |
 | `~/githubs-work/ao-sandbox-wt/SB-1` | **2건** |
 | `~/githubs/.github-profile` | **3건** |
 | `~/githubs/agent-orchestartor` | **28건** |
@@ -35,7 +35,7 @@
 | `~/githubs/claude-rails` | **94건** |
 | `~/githubs/claude-rails/hooks` | **4건** |
 | `~/githubs/coding-agent-git-commit-tool` | **7건** |
-| `~/githubs/coralstay-software-factory` | **292건** |
+| `~/githubs/coralstay-software-factory` | **295건** |
 | `~/githubs/coralstay-software-factory/components` | **4건** |
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator` | **53건** |
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator/design` | **2건** |
@@ -46,7 +46,7 @@
 | `~/githubs/coralstay-software-factory/components/coding-agent-git-commit-tool` | **14건** |
 | `~/githubs/coralstay-software-factory/components/interlock` | **1건** |
 | `~/githubs/dev-tools/central-docs-collector` | **3건** |
-| `~/githubs/dev-tools/dev-toolchain` | **30건** |
+| `~/githubs/dev-tools/dev-toolchain` | **32건** |
 | `~/githubs/dev-tools/ebpf-wire-to-code-tracer` | **9건** |
 | `~/githubs/dev-tools/omnivim` | **4건** |
 | `~/githubs/dev-tools/source-header` | **125건** |
@@ -66,9 +66,9 @@
 | `~/githubs/langtoolchain` | **304건** |
 | `~/githubs/react-next-spring-postgresql-terraform-aws` | **55건** |
 | `~/githubs/stoneCpp` | **1건** |
-| `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **124건** |
+| `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **126건** |
 | `~/githubs/troubleshooting` | **6건** |
-| `~/githubs/upkeep` | **27건** |
+| `~/githubs/upkeep` | **32건** |
 | `~/githubs/usage` | **21건** |
 | `~/simple_react_spring_web` | **140건** |
 | `~/simple_react_spring_web/.claude/worktrees/implementer-workspace` | **15건** |
@@ -7575,7 +7575,7 @@ github 아래에 마크다운들 모아두는 파이썬파일 하나있어. 그�
 cd ..
 ```
 
-## 📂 `~/githubs` (293건)
+## 📂 `~/githubs` (296건)
 
 #### [1] `2026-08-30 13:02:36` (세션: `5922701e-02d` · [원본](file:///Users/coralstay/.claude/history.jsonl))
 
@@ -9494,6 +9494,24 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 ! gh pr merge 6 -R coralstay/upkeep --merge
 ```
 
+#### [294] `2026-12-08 18:22:30` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/history.jsonl))
+
+```text
+! gh pr merge 3 -R coralstay/troubleshooting --merge && gh pr merge 4 -R coralstay/coralstay-software-factory --merge
+```
+
+#### [295] `2026-12-08 18:44:35` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/history.jsonl))
+
+```text
+! gh repo edit coralstay/upkeep --visibility private --accept-visibility-change-consequences
+```
+
+#### [296] `2026-12-08 18:45:10` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+이어서 하자.
+```
+
 ## 📂 `~/githubs-work/ao-sandbox-wt/SB-1` (2건)
 
 #### [1] `2026-11-17 23:23:37` (세션: `fb0ef0be-34a` · [원본](file:///Users/coralstay/.claude/projects/githubs-work-ao-sandbox-wt-SB-1/fb0ef0be-34a5-4bb5-849e-3ede7e58bd3f.jsonl))
@@ -11020,7 +11038,7 @@ Signed-off-by는 사람 커밋에만 붙이고 GF-128 진행해
 Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
 ```
 
-## 📂 `~/githubs/coralstay-software-factory` (292건)
+## 📂 `~/githubs/coralstay-software-factory` (295건)
 
 #### [1] `2026-09-26 04:49:45` (세션: `631191b1-a5e` · [원본](file:///Users/coralstay/.claude/hooks-logs/sessions/631191b1-a5ea-49ed-a82e-5db97a22b62c.jsonl))
 
@@ -12978,6 +12996,24 @@ hooks main 상황좀 알려줘. A0-29 내용 알려주고, 깃헙 메인보호 �
 <bash-input>gh pr merge 1 -R coralstay/coralstay --merge</bash-input>
 ```
 
+#### [293] `2026-12-08 18:14:47` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+서명확인해봐
+```
+
+#### [294] `2026-12-08 18:22:30` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+<bash-input> gh pr merge 3 -R coralstay/troubleshooting --merge && gh pr merge 4 -R coralstay/coralstay-software-factory --merge</bash-input>
+```
+
+#### [295] `2026-12-08 18:39:24` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+1,3 진행하는데 업킵의 관례가 지금사용하는방식과 맞지않아.
+```
+
 ## 📂 `~/githubs/coralstay-software-factory/components` (4건)
 
 #### [1] `2026-10-05 16:15:31` (세션: `963a795d-e4f` · [원본](file:///Users/coralstay/.claude/hooks-logs/transcript_backups/963a795d-e4f4-45e2-89d8-11817c196929-20261011T085547Z.jsonl))
@@ -14150,7 +14186,7 @@ c 맞아.
 자 봐봐 작업이 지금 토끼굴파는거처럼되는데, 주석을 모두 달고, 그 레포를 복사해서 퍼블릭에 공개하는거자나
 ```
 
-## 📂 `~/githubs/dev-tools/dev-toolchain` (30건)
+## 📂 `~/githubs/dev-tools/dev-toolchain` (32건)
 
 #### [1] `2026-10-31 21:43:39` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
 
@@ -14330,6 +14366,18 @@ c 맞아.
 
 ```text
 <bash-input> gh pr merge 9 -R coralstay/dev-toolchain --merge</bash-input>
+```
+
+#### [31] `2026-12-08 18:49:19` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+위크오너쉽인데, 내가 클로드로 세션 관리하고 일하기에 하나의 프로세스를 연단말이야? 어떻게할까?
+```
+
+#### [32] `2026-12-08 18:50:50` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+아뇨. 다른 레포에서 할일이 필요하면 드래프트로 만들고 읽기만 한다.
 ```
 
 ## 📂 `~/githubs/dev-tools/ebpf-wire-to-code-tracer` (9건)
@@ -20936,7 +20984,7 @@ rocky 리눅스 버전몇이냐
 깃허브 레포 이름 바꿔 알고리즘 공부로. 그리고 docs 디렉토리 아래에는 깃 로그들 뒤져보았을때 docs아래폴더 추적이 불가능해야되
 ```
 
-## 📂 `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` (124건)
+## 📂 `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` (126건)
 
 #### [1] `2026-10-28 16:19:29` (세션: `2640a17a-690` · [원본](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/2640a17a-6905-42de-9733-51764d1a79dd.jsonl))
 
@@ -21683,6 +21731,18 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 다시 확인해봐
 ```
 
+#### [125] `2026-12-08 18:19:01` (세션: `3e85207d-c87` · [원본](file:///Users/coralstay/.claude/history.jsonl))
+
+```text
+! python3 ~/.claude/hooks/claude-code-agile-hooks/work_order.py
+```
+
+#### [126] `2026-12-08 18:19:01` (세션: `3e85207d-c87` · [원본](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl))
+
+```text
+<bash-input> python3 ~/.claude/hooks/claude-code-agile-hooks/work_order.py</bash-input>
+```
+
 ## 📂 `~/githubs/troubleshooting` (6건)
 
 #### [1] `2026-11-06 19:56:16` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
@@ -21721,7 +21781,7 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 CI 카드 먼저 정의하고 같이 진행해. 아그리고 저번에 작업하기로한 퍼블릭에 올리고, 라이센스 거는 작업은 왜 안되니
 ```
 
-## 📂 `~/githubs/upkeep` (27건)
+## 📂 `~/githubs/upkeep` (32건)
 
 #### [1] `2026-11-06 04:59:10` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
 
@@ -22401,6 +22461,36 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 <bash-input> gh pr merge 6 -R coralstay/upkeep --merge</bash-input>
+```
+
+#### [28] `2026-12-08 18:40:04` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/hooks-logs/sessions/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+트러블슈팅 레포나 업킵 레포는 필요없다고봐.
+```
+
+#### [29] `2026-12-08 18:41:57` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+업킵은 지워. 안에 내용이뭐야?
+```
+
+#### [30] `2026-12-08 18:43:09` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+아니다 업킵은 남기고 다른용어 없을까?
+```
+
+#### [31] `2026-12-08 18:43:45` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+이걸 공개하는게맞아? 안에있는 정보가뭔데
+```
+
+#### [32] `2026-12-08 18:44:35` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+<bash-input> gh repo edit coralstay/upkeep --visibility private --accept-visibility-change-consequences</bash-input>
 ```
 
 ## 📂 `~/githubs/usage` (21건)

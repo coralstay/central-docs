@@ -1,7 +1,7 @@
 # 📂 `coralstay-software-factory` 프롬프트 · 컨텍스트 계층 요약 (`L0`~`L4`)
 
-- **갱신 일시**: `2026-12-08 17:46:00`
-- **핵심 결정·메모리·규칙·플랜·마찰**: **16개** | **프롬프트(L3)**: **301건** | **Git 커밋(L4)**: **40건**
+- **갱신 일시**: `2026-12-08 20:55:43`
+- **핵심 결정·메모리·규칙·플랜·마찰**: **16개** | **프롬프트(L3)**: **304건** | **Git 커밋(L4)**: **47건**
 
 ## 🏛️ 계층별 자산 분포
 
@@ -10,8 +10,8 @@
 | 🛡️ L0 · System / Constitution (최상위 불변 정책 · 전역 규칙) | `00-L0-system-policy/` | 0 |  |
 | 🏛️ L1 · Developer Spec & Long-Term Memory (저장소 규범 · ADR · 장기 메모리) | `01-L1-repo-context/` | 53 |  |
 | 🧩 L2 · Skills · Commands · Hooks (재사용 프롬프트 카탈로그 & 도구 스키마) | `02-L2-skills-tools/` | 0 |  |
-| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 24 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (301건) |
-| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (40커밋) |
+| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 24 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (304건) |
+| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (47커밋) |
 
 ## 🧭 핵심 결정 · 메모리 · 규칙 · 플랜 · 마찰
 
@@ -32,4 +32,4 @@
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-coralstay-software-factory/memory/reply-in-korean.md`](file:///Users/coralstay/.claude/projects/githubs-coralstay-software-factory/memory/reply-in-korean.md) | [`agent__claude__projects__githubs-coralstay-software-factory__memory__reply-in-korean.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/01-L1-repo-context/decisions/agent__claude__projects__githubs-coralstay-software-factory__memory__reply-in-korean.md) | 2026-10-30 10:33 |
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-coralstay-software-factory/memory/test-first-ac-tdd.md`](file:///Users/coralstay/.claude/projects/githubs-coralstay-software-factory/memory/test-first-ac-tdd.md) | [`agent__claude__projects__githubs-coralstay-software-factory__memory__test-first-ac-tdd.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/01-L1-repo-context/decisions/agent__claude__projects__githubs-coralstay-software-factory__memory__test-first-ac-tdd.md) | 2026-10-11 17:33 |
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/githubs-coralstay-software-factory/memory/workflow-decisions-2026-10-12.md`](file:///Users/coralstay/.claude/projects/githubs-coralstay-software-factory/memory/workflow-decisions-2026-10-12.md) | [`decision__claude__projects__githubs-coralstay-software-factory__memory__workflow-decisions-2026-10-12.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/01-L1-repo-context/decisions/decision__claude__projects__githubs-coralstay-software-factory__memory__workflow-decisions-2026-10-12.md) | 2026-10-12 14:45 |
-| `L3-intent-prompts` | `backlog-draft` | [`coralstay-software-factory/backlog/drafts/draft-1 - design-build-diagrams.py-실행-권한755을-git-에-반영한다.md`](file:///Users/coralstay/githubs/coralstay-software-factory/backlog/drafts/draft-1%20-%20design-build-diagrams.py-실행-권한755을-git-에-반영한다.md) | [`decision__coralstay-software-factory__backlog__drafts__draft-1_-_design-build-diagrams.py-실행-권한755을-git-에-반영한다.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/03-L3-intent-prompts/plans/decision__coralstay-software-factory__backlog__drafts__draft-1_-_design-build-diagrams.py-실행-권한755을-git-에-반영한다.md) | 2026-11-29 18:40 |
+| `L3-intent-prompts` | `backlog-draft` | [`coralstay-software-factory/backlog/archive/drafts/draft-1 - design-build-diagrams.py-실행-권한755을-git-에-반영한다.md`](file:///Users/coralstay/githubs/coralstay-software-factory/backlog/archive/drafts/draft-1%20-%20design-build-diagrams.py-실행-권한755을-git-에-반영한다.md) | [`decision__coralstay-software-factory__backlog__archive__drafts__draft-1_-_design-build-diagrams.py-실행-권한755을-git-에-반영한다.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/03-L3-intent-prompts/plans/decision__coralstay-software-factory__backlog__archive__drafts__draft-1_-_design-build-diagrams.py-실행-권한755을-git-에-반영한다.md) | 2026-12-08 18:23 |

@@ -1,8 +1,8 @@
 # 📑 `00-L0-system-policy` 전 저장소 통합 자산 인덱스
 
-- **갱신 일시**: `2026-12-08 17:47:51`
+- **갱신 일시**: `2026-12-08 20:56:59`
 - **규약 및 템플릿**: [`LAYER_SPEC.md`](./LAYER_SPEC.md)
-- **배치된 실물 파일**: **709개**
+- **배치된 실물 파일**: **710개**
 
 ## 📂 레이어 배치 실물 파일 상세 목록
 
@@ -691,6 +691,7 @@
 | `global-antigravity` | `antigravity-config` | [`~/.gemini/config/config.json`](file:///Users/coralstay/.gemini/config/config.json) | [`files/agent__gemini__config__config.json`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__config.json) | 2026-10-22 19:35 |
 | `global-antigravity` | `antigravity-global-rule` | [`~/.gemini/config/rules/coralstay-repo-ownership.md`](file:///Users/coralstay/.gemini/config/rules/coralstay-repo-ownership.md) | [`files/agent__gemini__config__rules__coralstay-repo-ownership.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__rules__coralstay-repo-ownership.md) | 2026-12-08 11:48 |
 | `global-antigravity` | `antigravity-global-rule` | [`~/.gemini/config/rules/freeride-doctree.md`](file:///Users/coralstay/.gemini/config/rules/freeride-doctree.md) | [`files/agent__gemini__config__rules__freeride-doctree.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__rules__freeride-doctree.md) | 2026-12-08 11:33 |
+| `global-antigravity` | `antigravity-global-rule` | [`~/.gemini/config/rules/quarantined-context-guard.md`](file:///Users/coralstay/.gemini/config/rules/quarantined-context-guard.md) | [`files/agent__gemini__config__rules__quarantined-context-guard.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__rules__quarantined-context-guard.md) | 2026-12-08 19:00 |
 | `global-antigravity` | `antigravity-global-rule` | [`~/.gemini/config/rules/technical-decision-framework.md`](file:///Users/coralstay/.gemini/config/rules/technical-decision-framework.md) | [`files/agent__gemini__config__rules__technical-decision-framework.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__config__rules__technical-decision-framework.md) | 2026-11-30 08:52 |
 | `global-antigravity-cli` | `antigravity-settings` | [`~/.gemini/antigravity-cli/settings.json`](file:///Users/coralstay/.gemini/antigravity-cli/settings.json) | [`files/agent__gemini__antigravity-cli__settings.json`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__gemini__antigravity-cli__settings.json) | 2026-11-26 17:18 |
 | `global-claude` | `global-claude-config` | [`~/.claude/settings.json`](file:///Users/coralstay/.claude/settings.json) | [`files/agent__claude__settings.json`](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/files/agent__claude__settings.json) | 2026-11-21 13:19 |

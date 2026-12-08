@@ -221,7 +221,7 @@ digraph BTreeIndex {
 
   doctree/
   ├── config/
-  │   ├── category_tree.yaml            : 18개 대분야·79개 세부분야 고정 분류 트리 정의서
+  │   ├── category_tree.yaml            : 18개 대분야·81개 세부분야 고정 분류 트리 정의서
   │   ├── content_category_map.yaml     : 구글 드라이브 파일 ID를 세부분야 ID에 연결한 배정 매핑표
   │   ├── local_corpus_map.yaml         : 로컬 비-드라이브 코퍼스(법령·기준·용어집) 및 버전 고정 오픈소스(.opensource) 배정표
   │   └── project_layout_profiles.yaml  : 로컬 프로젝트 폴더 구조 템플릿(handcrafted, toolchain) 정의서

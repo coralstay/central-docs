@@ -1,7 +1,7 @@
 # 💬 `dev-tools/dev-toolchain` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 17:46:00`
-- **총 프롬프트 수**: **376건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-08 20:55:43`
+- **총 프롬프트 수**: **378건** (Append-only 영구 보존)
 
 ---
 
@@ -2635,4 +2635,18 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 <bash-input> gh pr merge 9 -R coralstay/dev-toolchain --merge</bash-input>
+```
+
+### [377] `2026-12-08 18:49:19` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/dev-tools/dev-toolchain`)
+
+```text
+위크오너쉽인데, 내가 클로드로 세션 관리하고 일하기에 하나의 프로세스를 연단말이야? 어떻게할까?
+```
+
+### [378] `2026-12-08 18:50:50` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/dev-tools/dev-toolchain`)
+
+```text
+아뇨. 다른 레포에서 할일이 필요하면 드래프트로 만들고 읽기만 한다.
 ```

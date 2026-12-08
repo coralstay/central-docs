@@ -51,13 +51,13 @@ doctree audit --self-check
 
 ### C. 도서 대장 · 3-Way 동기화 · 일괄 다운로드 · 폴더 정준화 (`classify` / `sync` / `pull` / `organize`)
 ```bash
-# 오프라인 최신 스냅샷 기준 18대 대분야·79개 세부분야 분류 트리 확인 (Drive API 호출 없음)
+# 오프라인 최신 스냅샷 기준 18대 대분야·81개 세부분야 분류 트리 확인 (Drive API 호출 없음)
 doctree classify [--strict]
 
 # 드라이브 스냅샷(SHA-256) ⟷ 로컬 전체 트랙 contents/(SHA-256) 3-Way 비교 및 로컬 코퍼스·오픈소스 매핑 동기화
 doctree sync [--sync-corpus]
 
-# 미배치 드라이브 도서 전체를 79개 세부분야-15개 트랙 매핑으로 배정 (미리보기 -> --apply)
+# 미배치 드라이브 도서 전체를 81개 세부분야-15개 트랙 매핑으로 배정 (미리보기 -> --apply)
 doctree pull --missing
 doctree pull --missing --apply [--track <트랙명>]
 

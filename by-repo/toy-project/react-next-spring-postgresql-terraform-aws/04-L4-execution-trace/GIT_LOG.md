@@ -1,11 +1,17 @@
 # 🔎 `toy-project/react-next-spring-postgresql-terraform-aws` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 17:46:00`
+- **추출 일시**: `2026-12-08 20:55:43`
 - **저장소 경로**: `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`
-- **총 커밋 수**: **59건**
+- **총 커밋 수**: **65건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `9a8d9b7` | `2026-12-08 18:39` | `ai-claude-code` (G) | coralstay | chore: TASK-72 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `a977b92` | `2026-12-08 18:29` | `ai-claude-code` (G) | coralstay | chore: work-order 재생성(TASK-71 Done 반영) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `0e7bcb5` | `2026-12-08 18:18` | `ai-claude-code` (G) | coralstay | chore: TASK-71 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `22127de` | `2026-12-08 18:08` | `ai-claude-code` (G) | coralstay | chore: TASK-71 AC·DoD 체크, 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `9b705b2` | `2026-12-08 17:57` | `ai-claude-code` (G) | coralstay | test: TASK-71 DoD 표식(D1·D2) + 검증·리뷰 노트 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `7c5ee37` | `2026-12-08 17:46` | `ai-claude-code` (G) | coralstay | fix: TASK-71 리뷰 반영 — 분기 하한 여유, Sonar 스캔은 임계 끔, 층 분류·경계 검사 강화 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `1c7e61f` | `2026-12-08 17:16` | `ai-claude-code` (G) | coralstay | feat: TASK-71 테스트 경계 지도·피라미드 계층 타깃·커버리지 게이트 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `b2bad36` | `2026-12-08 13:06` | `ai-claude-code` (G) | coralstay | chore: TASK-71 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `c786ea2` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-78 |  |

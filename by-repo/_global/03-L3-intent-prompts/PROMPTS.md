@@ -1,7 +1,7 @@
 # 💬 `_global` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 17:46:00`
-- **총 프롬프트 수**: **2,119건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-08 20:55:43`
+- **총 프롬프트 수**: **2,135건** (Append-only 영구 보존)
 
 ---
 
@@ -21406,4 +21406,207 @@ SK 인가봄. 지산센터 성수동
 
 ```text
 2.없다. 3.없다 4.비포애프터없다 그냥 바르면되지 5.없다. 6.없다.1만 다시 리스트업
+```
+
+### [2120] `2026-12-08 18:05:31` · **Antigravity CLI** (`brain-transcript` · 세션: `146f4985-d8d`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/146f4985-d8df-4e02-97ec-0ce0d74ab165/.system_generated/logs/transcript_full.jsonl) (`~/githubs/ebpf-wire-to-code-tracer`)
+
+```text
+### ebpf 구현 세션 전달용 마감 프롬프트
+
+    독립 제로트러스트 감사(BPF_PROG_TEST_RUN 1만 패킷 퍼징, ip netns+veth+tc
+    netem 망 E2E, 무수정 OpenSSL/CPython E2E, 고부하 오버헤드·커널 정답지 대조
+    포함) 결과 커널 eBPF C 코어 6개 모듈과 데몬은 전 계층 통과했으나,
+    유저스페이스 `tracer_agent.py`에서 아래 3건의 실제 결함이 실측 적발되었다.
+    테스트 기준을 완화하거나 하드코딩으로 우회하지 말고 근본 원인을 수정한 뒤
+    실측 검증 결과를 보고하라.
+
+    ### 수정 대상 3건
+
+    1. **[결함 1 — Stripped 메인 바이너리 역어셈블리 대상 모듈 하드코딩
+    버그]**
+       - **현상**: `strip --strip-all` 처리된 메인 실행 바이너리(예: `--binary
+       /tmp/s1m_strip --uprobe-offset 0xe64`)를 `--mode live`로 추적하면
+       `bottleneck_summary.primary_suspect`는 `"s1m_strip+0xe64"`로 정확히
+       잡히지만, `ai_diagnosis.json`의 `stripped_assembly_evidence` 키와
+       역어셈블 내용이 엉뚱한 `"libcrypto_mock.so+0xe64"`로 기록된다.
+       - **원인**: `tracer_agent.py`의
+       `BinarySymbolicator.extract_stripped_disassembly()`(L677~722 부근)가
+       실제 stripped 홉이 속한 모듈(`self.binary_path` vs `self.lib_path` 또는
+       `<module>+0x<offset>`의 실제 파일 경로)을 구분하지 않고 무조건
+       `self.lib_path`(`libcrypto_mock.so`)만 역어셈블한다.
+       - **요구사항**: stripped 홉의 실제 모듈 경로(로컬 Linux 실행 시 해당
+       바이너리/라이브러리 파일, macOS → `ebpf-vm` 원격 `--mode live` 실행 시
+       원격 ELF 대상 `objdump -d --start-address=... --stop-address=...`)에서
+       실제 명령어를 추출해 정확한 `<module_name>+0x<offset>` 키로 기록하라.
+
+    2. **[결함 2 — macOS `TEST-11` (`POST /api/v1/traces < 500ms`) 10회 연속
+    호출 시 20% SLA 위반]**
+       - **현상**: `ebpf-vm`에서는 10회 연속 `71.9~356.8ms`(10/10 통과)이나,
+       macOS에서 `POST /api/v1/traces`(`{"mode": "baseline"}`)를 10회 연속
+       호출하면 콜드 1회차(`1292.6ms`) 및 중간 지터(`757.1ms`)로 `8/10`만
+       통과한다(`test_verification_suite.py` 단독 실행에서도 `531.5ms > 500ms`
+       간헐 실패 재현).
+       - **원인**: `MCPGatewayServer.capture_trace()` →
+       `run_tracer_pipeline()` 호출마다 심볼/DWARF 외부 서브프로세스(~198ms)와
+       Graphviz `dot -Tsvg` 외부 서브프로세스(~135ms) 및 HTML 렌더링을 매번
+       요청 스레드 안에서 동기로 실행해 기본 바닥 비용이 ~334ms에 달한다.
+       - **요구사항 (`test_verification_suite.py`의 `< 500.0` ms 어설션 완화
+       절대 금지)**:
+         - `(파일 경로, mtime, 크기)` 기준으로 프로세스 내 심볼 테이블·DWARF
+         소스·역어셈블리 캐시를 재사용하여 반복 외부 서브프로세스 스폰을
+         제거하라.
+         - Graphviz `.dot` 입력 문자열 해시 기준 인메모리/디스크 SVG 캐시(또는
+         REST `POST /api/v1/traces` 즉시 응답 경로 최적화, 단
+         `mcp_trace_<mode>.dot/.svg` 및 `GET /`, `ebpf_render_topology` 등
+         기존 계약 100% 유지)를 적용해 **새 Python 프로세스 기동 직후 콜드
+         1회차를 포함한 10회 연속 `POST /api/v1/traces`가 macOS에서 전량 `<
+         300ms` (10/10 `< 500ms`)** 이내에 들어오게 하라.
+
+    3. **[결함 3 — `macOS → ebpf-vm` 임의 커스텀 원격 바이너리 `--mode live`
+    직렬 SSH 타임아웃(`6.0s` / `35.0s`) 실패]**
+       - **현상**: `ebpf-vm`에 띄운 임의 커스텀 C++ 서버(예: `--binary
+       /tmp/custom_srv --port 19702`)를 macOS에서 `python3 tracer_agent.py
+       --mode live`로 추적하면 ① 사전 원격 파일/심볼 확인
+       SSH(`ConnectTimeout=3`, `timeout=6.0`)에서 연속 SSH 핸드셰이크 지연 시
+       `TimeoutExpired`(`rc=1`)가 나거나, ② `execute_c_kernel_simulation()`의
+       `krayctl trace` 서브프로세스 `timeout=35.0`(L1744 부근)이 `rsync` +
+       48-훅 attach + 3초 캡처 + 48-훅
+       `bpf_link__destroy()`(`synchronize_rcu()`) 해제 시간(`31.7s ~ 35.5s`)에
+       걸려 `TimeoutExpired`(`rc=1`)로 실패한다.
+       - **요구사항**:
+         - macOS 원격 SSH 호출에 OpenSSH 멀티플렉싱(`-o ControlMaster=auto -o
+         ControlPath=/tmp/kray-ssh-%C -o ControlPersist=60s`)을 적용하고,
+         불필요한 다중 직렬 SSH 왕복을 합치며 개별 원격 메타 조회
+         타임아웃(`6.0s → 20.0s`)과 `krayctl trace` 타임아웃(`35.0s →
+         90.0s`)을 충분히 확보하라.
+         - 가능하면 `tracer_daemon.c`에서 `-L` 계층 필터 등으로 어태치하지
+         않을 BPF 프로그램은 `tracer_kernel_bpf__load()` 전에
+         `bpf_program__set_autoload(prog, false)` 처리해 불필요한 커널
+         로드/해제 비용도 함께 줄여라.
+
+    ### 필수 실측 검증 게이트 (모두 통과 및 수치 보고 필수)
+    1. **결함 1 실측**: `ebpf-vm`에서 `strip --strip-all` 처리된 커스텀 C++
+    바이너리(`/tmp/...`)에 `--uprobe-offset`으로 `--mode live` 실행 시
+    `stripped_assembly_evidence`의 키가 `libcrypto_mock.so+...`가 아닌 실제
+    타깃 바이너리명(`<binary>+0x...`)이고 실제 AArch64 기계어 명령어가 들어
+    있음을 출력으로 증명할 것.
+    2. **결함 2 실측**: macOS에서 **새 프로세스 콜드 기동 직후 첫 요청을
+    포함해 `POST /api/v1/traces` 10회 연속 호출** 시 10회 각각의
+    소요시간(ms)과 `10/10 < 500ms` 통과를 실측 출력할 것.
+    3. **결함 3 실측**: `ebpf-vm`의 `/tmp/`에 새로 컴파일한 커스텀 C++ 서버를
+    띄우고 **macOS 호스트에서 `python3 tracer_agent.py --mode live --binary
+    /tmp/<custom_bin> --port <port>`를 3회 연속 실행**해 `3/3` 모두 `rc=0`,
+    타깃 생존, 커스텀 함수 심볼명 정확 포착을 증명할 것.
+    4. **전체 회귀 및 청결 게이트**: macOS & `ebpf-vm` 클린 빌드(`-Wall
+    -Werror` 및 6개 BPF `-Wframe-larger-than=320` 0 경고), `test_progs
+    all`(7/7), `test_live_packets.py`(23/23),
+    `test_failure_conditions.py`(8/8), `test_verification_suite.py`(24/24),
+    `unittest discover`(68/68), `./krayctl verify all-100 --live`(100/100),
+    그리고 검증 후 잔류 프로세스/방화벽/임시 파일 0건 클린업까지 확인할 것.
+```
+
+### [2121] `2026-12-08 18:22:30` · **Claude Code** (`history.jsonl` · 세션: `69deb7c6-da2`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl) (`~/githubs`)
+
+```text
+! gh pr merge 3 -R coralstay/troubleshooting --merge && gh pr merge 4 -R coralstay/coralstay-software-factory --merge
+```
+
+### [2122] `2026-12-08 18:44:35` · **Claude Code** (`history.jsonl` · 세션: `69deb7c6-da2`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl) (`~/githubs`)
+
+```text
+! gh repo edit coralstay/upkeep --visibility private --accept-visibility-change-consequences
+```
+
+### [2123] `2026-12-08 18:45:10` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs`)
+
+```text
+이어서 하자.
+```
+
+### [2124] `2026-12-08 18:54:53` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+사업자등록은 이미있자나? 꼭필요한게 뭐니? 건보 자격득실이랑 고용보험 정도인가? 지금당장필요한거만 다시 리스트업해봐
+```
+
+### [2125] `2026-12-08 18:56:02` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+[관련_기관]에서 나를 뽑아? 안뽑아?
+```
+
+### [2126] `2026-12-08 18:59:06` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+그냥 [관련_기관]안쓰고 개별 인테리어업체들이 ai 돌리지않을까?
+```
+
+### [2127] `2026-12-08 19:00:45` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+어 그래서 아마 안될꺼야.
+```
+
+### [2128] `2026-12-08 19:03:10` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+대규모 퍼널 어떻게 할거냐고? 리빙데이터인지 검증하고 데이터분석돌리거나 뭐가있을가?
+```
+
+### [2129] `2026-12-08 19:04:06` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+~/githubs 아래 에있는 프로젝트들의 목적이뭐야? 이걸로 퍼널분석도 가능함.
+```
+
+### [2130] `2026-12-08 19:08:29` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+아니. 깃허브에도 이걸 남겨둘까? 대문에? 어떻게할까?
+```
+
+### [2131] `2026-12-08 19:12:14` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+이 도구의 활용법 이라고해서 지금 정리하거 좀더 세분화 시켜서 표로 하나만들어두자.
+```
+
+### [2132] `2026-12-08 19:12:45` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+아니. 내가 까먹어서 그래. 어디 적어둘곳없나?
+```
+
+### [2133] `2026-12-08 19:14:56` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+아니다 필요없다.
+```
+
+### [2134] `2026-12-08 19:15:14` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+이 이야기말고 다른거 뭐있었찌? 레쥬메 보여줘봐
+```
+
+### [2135] `2026-12-08 19:18:06` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+이거 너무 길지않아?
 ```

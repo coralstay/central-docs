@@ -1,11 +1,18 @@
 # 🔎 `coralstay-software-factory` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 17:46:00`
+- **추출 일시**: `2026-12-08 20:55:43`
 - **저장소 경로**: `~/githubs/coralstay-software-factory`
-- **총 커밋 수**: **40건**
+- **총 커밋 수**: **47건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `d53d0d7` | `2026-12-08 18:22` | `-` (E) | coralstay | Merge pull request #4 from coralstay/task/TASK-25 | TASK-25: design/build-diagrams.py 주석 4절 + 실행 권한 755 |
+| `7412bfc` | `2026-12-08 18:18` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-1 보관 — 실행 권한은 TASK-25 가 반영 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `9f757d6` | `2026-12-08 18:18` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-25 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `772ebab` | `2026-12-08 18:18` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-25 AC · DoD 체크, 검증 기록 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `5552c20` | `2026-12-08 18:17` | `ai-claude-code` (G) | coralstay | docs(TASK-25): design/build-diagrams.py 에 [왜] [동작] [확인] [한계] 4절, 실행 권한 755 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `6bfa51c` | `2026-12-08 18:15` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-25 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `23aa947` | `2026-12-08 18:15` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신(TASK-25) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `1b2725d` | `2026-12-08 11:35` | `human` (G) | coralstay | Plan-Approved: TASK-25 |  |
 | `cf42cc4` | `2026-12-04 15:39` | `human` (G) | coralstay | Plan-Approved: TASK-25 |  |
 | `cbf8ce3` | `2026-12-04 15:39` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-2 → TASK-25 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

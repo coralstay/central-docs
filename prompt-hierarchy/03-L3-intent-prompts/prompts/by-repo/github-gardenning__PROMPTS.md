@@ -1,7 +1,7 @@
 # 💬 `github-gardenning` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 17:46:00`
-- **총 프롬프트 수**: **201건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-08 20:55:43`
+- **총 프롬프트 수**: **213건** (Append-only 영구 보존)
 
 ---
 
@@ -1718,4 +1718,186 @@ D 안 까지도해. 지금까지한테스트들은 테스트 피라미드 어디
 
 ```text
 1.전체시스템흐름도 지식코드화 이부분 섹션 전부 지워.
+```
+
+### [202] `2026-12-08 17:45:24` · **Antigravity CLI** (`history.jsonl` · 세션: `395a182f-5a4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/github-gardenning`)
+
+```text
+2. 23개 프로젝트 요약 명세 (만든 의도 · 역할과 책임 · 입력 · 출력)
+[기반 환경] 런타임 고정 · 서명 분리 · 대문 (3개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+01
+dev-toolchain	도구 자동 업데이트로 실험 기준선이 흔들리는 변수를 없애고 동일한 런타임 환경을 재현하기 위해 제작	언어 런타임(asdf), 오픈소스 48종(.bundle), 저장소 심링크·주 담당(Steward) 단일 선언 및 드리프트 검증 (dev-toolchain)	.tool-versions, workspace/{repos,links,tools}.tsv	고정된 로컬 런타임·버전별 워크트리, 불일치 시 exit 1
+02
+upkeep	사람의 최종 승인권(Touch ID)과 AI 에이전트 서명 신원을 암호학적으로 분리하고 운영 실수를 막기 위해 제작	Secure Enclave 기반 3신원(human / ai-claude-code / ai-antigravity) SSH 서명 분리, 저장소 재초기화·이관 가드 및 마찰 기록 관리	하드웨어 공개키, 운영 백로그 카드, 사용자 Touch ID 승인	분리된 Git 서명 환경, 안전한 저장소 재초기화·마찰 기록
+03
+coralstay	23개 저장소가 어떤 질문에서 출발해 어떻게 맞물려 돌아가는지 한눈에 안내하기 위해 제작	자체 정적 SVG 배지, 전체 시스템 추적 흐름도 및 23개 저장소 입출력 요약 대문 제공	아키텍처 다이어그램 및 저장소별 입출력 명세	github.com/coralstay 프로필 대문 및 로컬 루트 안내서
+[1단계 · 지식의 코드 표현] 도서·논문·정보를 코드로 옮기고 짧게 검증 (9개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+04
+freeride	234권 도서·논문의 내용을 눈으로만 읽지 않고 짧은 실행 코드와 테스트 단위로 옮겨 동작과 한계를 확인하기 위해 제작	하위 실습 저장소·스캐폴딩 트랙의 공통 토폴로지(layout.yaml), 저작권 원본 3중 격리(.gitignore), 표준 카타 디렉터리 규격 정의	layout.yaml 컴포넌트 선언 및 공통 카타 규약	전 트랙 표준 검증 구조(main.*, test.*, PITFALLS.md, .skeleton/)
+05
+doctree	기술 PDF에서 서식 왜곡·악성 객체 없이 코드와 본문을 정확히 뽑아내고 실습 뼈대를 만들기 위해 제작	234권 서재 SHA-256 동기화·분류, 64B 슬라이딩 윈도 PDF 위협 감사, 2단 VLM 추출(평문 교정 + 선택적 비전 34%), 트랙 스캐폴딩 (doctree)	Google Drive 메타(readonly), 로컬 PDF, category_tree.yaml	정적 도서 분류표, 무왜곡(EAR 0%) 마크다운/IR, 초기화된 코드 스켈레톤
+06
+handcrafted-python	추출 파이프라인이 언제 무너지는지 통계로 실증하고 CPython 내부·ML/LLM 원리를 코드로 검증하기 위해 제작	13권(7,344p) 층화 표본 100쪽 대응표본 통제 실험(순수 파이썬 정확 통계 엔진 stats.py) 수행 및 Python·ML 검증 모듈/스니펫 추출	100쪽 고정 표본, Python/ML 도서 예제 및 오픈소스 참조	통제 실험 성적표(EAR 0.00%), 검증 모듈 및 스니펫
+07
+handcrafted-cpp	CMake 재빌드 지연 없이 C/C++17·알고리즘·리눅스 시스템 코드를 즉각 실행하고 가짜 통과 테스트를 걸러내기 위해 제작	libgtest_main.a 직접 링크 기반 0.1초 고속 테스트 러너 구동 및 C++/알고리즘/시스템 코드 실험 (신규 추출 파이프라인 재적용 중)	C++17·알고리즘·TLPI 예제, main.cpp/test.cpp	고속 단위 테스트 판정 및 가짜 통과(EXPECT_TRUE(true)) 반증 기록
+08
+handcrafted-java	AI 정답 대필이 차단된 빈 스켈레톤 위에서 Java 25 언어·JVM 명세(JLS/JVMS) 원전이 어떻게 동작하는지 검증하기 위해 제작	JLS 25 1~19장 챕터별 TODO·@Disabled 빈 스캐폴드 제공 및 JDK 25 --enable-preview + JUnit 6 실행 검증 (스켈레톤 리셋 상태)	JLS 25 챕터 명세, 스켈레톤에 채우는 *Demo.java	JLS 규약별 컴파일·단위 테스트 검증 결과 및 JVM 스니펫
+09
+databases	책에 적힌 DB 이론이 실제 엔진별 옵티마이저 실행계획·MVCC·락 경합에서 언제 달라지는지 눈으로 확인하기 위해 제작	18권 DB 서적 기반 7종 DBMS 컨테이너(PostgreSQL, MySQL, Oracle XE 등) 구동 및 실행계획(EXPLAIN) 비교 (실재 쿼리 전환 중)	schema.sql, main.sql·test.sql	엔진별 실행계획·성능 실측치 및 SQL 안티패턴 경계
+10
+devOps-LifeCycle	클라우드 아키텍처의 상태 전이 버그와 ‘아무것도 안 검사하고 통과하는 공허한 명세’가 언제 무너지는지 오프라인에서 잡기 위해 제작	30개 AWS 시나리오의 Terraform mock_provider 테스트, OPA 정책 검증, 66개 TLA+ 불변식(고의 버그 주입 반증 포함) 수행	Terraform 모듈 36종, spec.tla/.cfg, OPA Rego 정책	고의 버그 주입을 잡아낸 상태 불변식 및 오프라인 IaC 검증 리포트
+11
+coding-style-refactoring-principles	9대 설계·리팩터링·테스트 서적의 원칙을 코드에 적용했을 때 결합도와 테스트 안정성이 어떻게 바뀌는지 확인하기 위해 제작	명령-조회 분리(CQS) 상태 검증 테스트와 다언어(Python·Java·C++·TS) 동작 보존 리팩터링 실험 (원서 예제 기반 재구축 중)	코드 스멜·강결합 예제 코드 및 리팩터링 과제	하류 훅 게이트와 코드 판정 기준(Q-1)에 반영할 품질 규칙
+12
+omnivim	에디터마다 다른 단축키 마찰을 없애고 144개 텍스트 편집 동작을 바이트 단위 결과로 즉시 검증하기 위해 제작	4개 환경(Neovim·Vim·IdeaVim·VS Code) 키바인딩 단일 원천 동기화 및 헤드리스 Neovim 0.1초 바이트 diff 채점기(omnivim-ai) 운영	공통 키맵(vimrc_practical.vim), 실제 키 입력 시퀀스	크로스 에디터 설정 동기화 및 무-LLM 결정론적 편집 채점 결과
+[2단계 · 자연어 태스크-코드 추적] Backlog.md 자연어 카드를 코드와 커밋으로 연결 (5개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+13
+coralstay-software-factory	한 세션이 구현과 검증을 동시에 맡을 때 생기는 자기합리화로 시스템이 무너지는 지점을 프로세스 격리로 끊기 위해 제작	Backlog.md 태스크 분해 + ‘독립 프로세스 스폰 및 kill -9 회수’ 아키텍처(Sigkill Foundry) 5부작 SDD 설계서, 전파 계약(Refs:), 반증 질문(Q-1~Q-20) 정의	아키텍처 요구사항, 논증 사슬, Graphviz/Mermaid 도식 원본	상위 설계 계약서(26문서) 및 테마 적응형 SVG 다이어그램(21종)
+14
+agent-orchestrator	Backlog.md에 적힌 자연어 태스크 카드를 격리된 워크트리에서 코드로 실행하고 독립된 프로세스로 판정하기 위해 제작	미병합 브랜치 락 확인, 태스크별 git worktree 격리 스폰($1 상한·push 차단), SIGTERM -> SIGKILL 회수, 백로그 상태 기반 독립 Verdict 판정	Backlog.md 태스크 ID, 할당 정책(AllocationPolicy), 판정 기준(Q-1)	격리된 태스크 브랜치 커밋, 실패 시 원인 추적용 보존 워크트리
+15
+claude-code-agile-hooks	자연어 지시만으로는 에이전트가 절차를 건너뛰며 무너지는 지점을 밀리초 단위 실행 훅으로 가로채 측정·차단하기 위해 제작	훅 간 import 0건 독립 스크립트 39종으로 계획 승인(Touch ID %GK), 선행 테스트(TDD), 설정 변조 차단, Backlog.md 위상 정렬 순서를 강제 (agile-hooks-install, work-order)	도구 실행 이벤트 JSON(PreToolUse 등), backlog/ 태스크 카드	허용(exit 0) 또는 사유 피드백 차단(exit 2), 세션 파이프라인 추적 로그
+16
+coding-agent-git-commit-tool	어떤 자연어 태스크 카드(Task-Id)가 어떤 코드 커밋으로 바뀌었는지 누락·우회 없이 역추적하기 위해 제작	우회 불가능한 prepare-commit-msg 단일 훅에서 커밋 제목 규격 검사 및 태스크·에이전트 출처 트레일러 자동 기록	git commit -m/-F 메시지, task/<ID> 브랜치명, 에이전트 환경변수	Task-Id·AI-Agent·Signed-off-by가 박힌 추적 가능한 커밋
+17
+source-header	직접 코드를 짜지 않고 프롬프트로 제어�…
+```
+
+### [203] `2026-12-08 17:45:25` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+2. 23개 프로젝트 요약 명세 (만든 의도 · 역할과 책임 · 입력 · 출력)
+[기반 환경] 런타임 고정 · 서명 분리 · 대문 (3개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+01
+dev-toolchain	도구 자동 업데이트로 실험 기준선이 흔들리는 변수를 없애고 동일한 런타임 환경을 재현하기 위해 제작	언어 런타임(asdf), 오픈소스 48종(.bundle), 저장소 심링크·주 담당(Steward) 단일 선언 및 드리프트 검증 (dev-toolchain)	.tool-versions, workspace/{repos,links,tools}.tsv	고정된 로컬 런타임·버전별 워크트리, 불일치 시 exit 1
+02
+upkeep	사람의 최종 승인권(Touch ID)과 AI 에이전트 서명 신원을 암호학적으로 분리하고 운영 실수를 막기 위해 제작	Secure Enclave 기반 3신원(human / ai-claude-code / ai-antigravity) SSH 서명 분리, 저장소 재초기화·이관 가드 및 마찰 기록 관리	하드웨어 공개키, 운영 백로그 카드, 사용자 Touch ID 승인	분리된 Git 서명 환경, 안전한 저장소 재초기화·마찰 기록
+03
+coralstay	23개 저장소가 어떤 질문에서 출발해 어떻게 맞물려 돌아가는지 한눈에 안내하기 위해 제작	자체 정적 SVG 배지, 전체 시스템 추적 흐름도 및 23개 저장소 입출력 요약 대문 제공	아키텍처 다이어그램 및 저장소별 입출력 명세	github.com/coralstay 프로필 대문 및 로컬 루트 안내서
+[1단계 · 지식의 코드 표현] 도서·논문·정보를 코드로 옮기고 짧게 검증 (9개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+04
+freeride	234권 도서·논문의 내용을 눈으로만 읽지 않고 짧은 실행 코드와 테스트 단위로 옮겨 동작과 한계를 확인하기 위해 제작	하위 실습 저장소·스캐폴딩 트랙의 공통 토폴로지(layout.yaml), 저작권 원본 3중 격리(.gitignore), 표준 카타 디렉터리 규격 정의	layout.yaml 컴포넌트 선언 및 공통 카타 규약	전 트랙 표준 검증 구조(main.*, test.*, PITFALLS.md, .skeleton/)
+05
+doctree	기술 PDF에서 서식 왜곡·악성 객체 없이 코드와 본문을 정확히 뽑아내고 실습 뼈대를 만들기 위해 제작	234권 서재 SHA-256 동기화·분류, 64B 슬라이딩 윈도 PDF 위협 감사, 2단 VLM 추출(평문 교정 + 선택적 비전 34%), 트랙 스캐폴딩 (doctree)	Google Drive 메타(readonly), 로컬 PDF, category_tree.yaml	정적 도서 분류표, 무왜곡(EAR 0%) 마크다운/IR, 초기화된 코드 스켈레톤
+06
+handcrafted-python	추출 파이프라인이 언제 무너지는지 통계로 실증하고 CPython 내부·ML/LLM 원리를 코드로 검증하기 위해 제작	13권(7,344p) 층화 표본 100쪽 대응표본 통제 실험(순수 파이썬 정확 통계 엔진 stats.py) 수행 및 Python·ML 검증 모듈/스니펫 추출	100쪽 고정 표본, Python/ML 도서 예제 및 오픈소스 참조	통제 실험 성적표(EAR 0.00%), 검증 모듈 및 스니펫
+07
+handcrafted-cpp	CMake 재빌드 지연 없이 C/C++17·알고리즘·리눅스 시스템 코드를 즉각 실행하고 가짜 통과 테스트를 걸러내기 위해 제작	libgtest_main.a 직접 링크 기반 0.1초 고속 테스트 러너 구동 및 C++/알고리즘/시스템 코드 실험 (신규 추출 파이프라인 재적용 중)	C++17·알고리즘·TLPI 예제, main.cpp/test.cpp	고속 단위 테스트 판정 및 가짜 통과(EXPECT_TRUE(true)) 반증 기록
+08
+handcrafted-java	AI 정답 대필이 차단된 빈 스켈레톤 위에서 Java 25 언어·JVM 명세(JLS/JVMS) 원전이 어떻게 동작하는지 검증하기 위해 제작	JLS 25 1~19장 챕터별 TODO·@Disabled 빈 스캐폴드 제공 및 JDK 25 --enable-preview + JUnit 6 실행 검증 (스켈레톤 리셋 상태)	JLS 25 챕터 명세, 스켈레톤에 채우는 *Demo.java	JLS 규약별 컴파일·단위 테스트 검증 결과 및 JVM 스니펫
+09
+databases	책에 적힌 DB 이론이 실제 엔진별 옵티마이저 실행계획·MVCC·락 경합에서 언제 달라지는지 눈으로 확인하기 위해 제작	18권 DB 서적 기반 7종 DBMS 컨테이너(PostgreSQL, MySQL, Oracle XE 등) 구동 및 실행계획(EXPLAIN) 비교 (실재 쿼리 전환 중)	schema.sql, main.sql·test.sql	엔진별 실행계획·성능 실측치 및 SQL 안티패턴 경계
+10
+devOps-LifeCycle	클라우드 아키텍처의 상태 전이 버그와 ‘아무것도 안 검사하고 통과하는 공허한 명세’가 언제 무너지는지 오프라인에서 잡기 위해 제작	30개 AWS 시나리오의 Terraform mock_provider 테스트, OPA 정책 검증, 66개 TLA+ 불변식(고의 버그 주입 반증 포함) 수행	Terraform 모듈 36종, spec.tla/.cfg, OPA Rego 정책	고의 버그 주입을 잡아낸 상태 불변식 및 오프라인 IaC 검증 리포트
+11
+coding-style-refactoring-principles	9대 설계·리팩터링·테스트 서적의 원칙을 코드에 적용했을 때 결합도와 테스트 안정성이 어떻게 바뀌는지 확인하기 위해 제작	명령-조회 분리(CQS) 상태 검증 테스트와 다언어(Python·Java·C++·TS) 동작 보존 리팩터링 실험 (원서 예제 기반 재구축 중)	코드 스멜·강결합 예제 코드 및 리팩터링 과제	하류 훅 게이트와 코드 판정 기준(Q-1)에 반영할 품질 규칙
+12
+omnivim	에디터마다 다른 단축키 마찰을 없애고 144개 텍스트 편집 동작을 바이트 단위 결과로 즉시 검증하기 위해 제작	4개 환경(Neovim·Vim·IdeaVim·VS Code) 키바인딩 단일 원천 동기화 및 헤드리스 Neovim 0.1초 바이트 diff 채점기(omnivim-ai) 운영	공통 키맵(vimrc_practical.vim), 실제 키 입력 시퀀스	크로스 에디터 설정 동기화 및 무-LLM 결정론적 편집 채점 결과
+[2단계 · 자연어 태스크-코드 추적] Backlog.md 자연어 카드를 코드와 커밋으로 연결 (5개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+13
+coralstay-software-factory	한 세션이 구현과 검증을 동시에 맡을 때 생기는 자기합리화로 시스템이 무너지는 지점을 프로세스 격리로 끊기 위해 제작	Backlog.md 태스크 분해 + ‘독립 프로세스 스폰 및 kill -9 회수’ 아키텍처(Sigkill Foundry) 5부작 SDD 설계서, 전파 계약(Refs:), 반증 질문(Q-1~Q-20) 정의	아키텍처 요구사항, 논증 사슬, Graphviz/Mermaid 도식 원본	상위 설계 계약서(26문서) 및 테마 적응형 SVG 다이어그램(21종)
+14
+agent-orchestrator	Backlog.md에 적힌 자연어 태스크 카드를 격리된 워크트리에서 코드로 실행하고 독립된 프로세스로 판정하기 위해 제작	미병합 브랜치 락 확인, 태스크별 git worktree 격리 스폰($1 상한·push 차단), SIGTERM -> SIGKILL 회수, 백로그 상태 기반 독립 Verdict 판정	Backlog.md 태스크 ID, 할당 정책(AllocationPolicy), 판정 기준(Q-1)	격리된 태스크 브랜치 커밋, 실패 시 원인 추적용 보존 워크트리
+15
+claude-code-agile-hooks	자연어 지시만으로는 에이전트가 절차를 건너뛰며 무너지는 지점을 밀리초 단위 실행 훅으로 가로채 측정·차단하기 위해 제작	훅 간 import 0건 독립 스크립트 39종으로 계획 승인(Touch ID %GK), 선행 테스트(TDD), 설정 변조 차단, Backlog.md 위상 정렬 순서를 강제 (agile-hooks-install, work-order)	도구 실행 이벤트 JSON(PreToolUse 등), backlog/ 태스크 카드	허용(exit 0) 또는 사유 피드백 차단(exit 2), 세션 파이프라인 추적 로그
+16
+coding-agent-git-commit-tool	어떤 자연어 태스크 카드(Task-Id)가 어떤 코드 커밋으로 바뀌었는지 누락·우회 없이 역추적하기 위해 제작	우회 불가능한 prepare-commit-msg 단일 훅에서 커밋 제목 규격 검사 및 태스크·에이전트 출처 트레일러 자동 기록	git commit -m/-F 메시지, task/<ID> 브랜치명, 에이전트 환경변수	Task-Id·AI-Agent·Signed-off-by가 박힌 추적 가능한 커밋
+17
+source-header	직접 코드를 짜지 않고 프롬프트로 제어할 때도 각 파일이 ‘왜 만들었고 어떻게 확인하며 어디서 한계가 오는지’ 스스로 밝히게 하기 위해 제작	외부 의존성 없는 23종 확장자 SPDX 라이선스 검증, [왜·동작·확인·한계] 4단 머리말 검사(Q001), 파일 하단 번호 노트(---- N) 매칭 린트 (source-header)	23종 확장자 소스·문서 파일 및 .source-header.json	라이선스·설계 의도·한계 기술 정합성 판정 및 초기화 헤더
+[3단계 · 붕괴 지점과 변화 측정] 실환경·커널 실측 및 프롬프트·결정 역추적 (6개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+18
+react-next-spring-postgresql-terraform-aws	앞서 세운 규칙과 태스크 추적 체계가 실제 풀스택 웹·DB·인프라 변경에서 어디서 마찰을 겪고 어떻게 동작하는지 시험하기 위해 제작	Next.js 16 · Spring Boot 4(Java 25) · PostgreSQL 18(SQLState 분리·비풀링 마이그레이션) · Rocky VM k3s · 월 $30 Spot 비용 하드 게이트 통합 타겟	HTTP/OAuth 요청, DB 트랜잭션, Terraform·VM 설정	경계면 검증된 풀스택 베이스라인 및 실전 붕괴·마찰 측정 데이터
+19
+ebpf-wire-to-code-tracer	패킷부터 소켓·스케줄러·유저 코드까지의 실제 지연을 재고, 유저스페이스 시뮬레이터의 ‘가짜 정상 판정’이 실커널에서 무너지는 지점을 잡기 위해 제작	C/Python 기반 L2~L7 6계층 eBPF 프로토타입(krayctl) 구현 및 Rocky Linux 실커널 대조 검증 (무음 폴백·오프셋 불일치 적발 실험장)	커널·RFC 명세, progs/*.bpf.c 이벤트, 실커널 네트워크 트래픽	계층별 지연 실측치 및 시뮬레이터 vs 실커널 괴리 감사 리포트
+20
+troubleshooting	실제 시스템이 무너진 장애 상황에서 추측을 버리고 업스트림 원전 코드와 최소 재현 실험으로 정확한 붕괴 조건을 규명하기 위해 제작	장애별 원인 분석서와 100% 재현·복구 코드 보관 (사례 #1: OpenSSH·Secretive 원전 대조로 SOCK_STREAM 4B short read 붕괴 조건 0/5 -> 5/5 재현 및 C 프레임 재조립 실증)	장애 현상, 업스트림 C/Swift 원문, 분할 바이트 스트림(secretive_repro.py)	결정론적 재현 스크립트, C 재조립 릴레이(framing_demo.c), 근본 원인 보고서
+21
+central-docs-collector	30일 뒤 사라지는 자연어 프롬프트와 태스크 결정·실행 흔적을 유실·민감정보 노출 없이 모아 시계열 변화를 추적하기 위해 제작	4대 AI 도구 프롬프트 Append-only 병합, 다계층 개인정보·시크릿·저작권 정화 필터, L0~L4 5계층 분류 및 launchd 주기 스냅샷 (central-docs)	워크스페이스 문서·Backlog.md 카드·커밋 및 로컬 세션 로그	정화 완료된 공개 중앙 아카이브(central-docs) 및 커버리지 감사표
+22
+central-docs	어떤 도서를 읽고 어떤 자연어 프롬프트와 의사결정 카드를 거쳐 시스템이 변해왔는지 원장 그대로 검증·열람할 수 있게 하기 위해 제작	1,838개 설계·태스크·규칙 자산(L0~L4), 4,770건 정화 프롬프트 원장, 234건 보유 도서·논문 ISBN-13(체크섬 100%·판권 OCR 25권)·DOI·arXiv 대장 공개	central-docs-collector 정화 산출물 및 서지 검증 대장	저장소별 by-repo/, 계층별 prompt-hierarchy/, verified-library-catalog.md
+23
+github-gardenning	4,770건의 자연어 프롬프트와 코드 커밋을 대조해 의도가 코드로 반영될 때 실제로 어떤 변화가 일어났는지 재측정·정리하기 위해 제작	전체 워크스페이스 트리 맵(maps/00~06), 프롬프트 의도별 코드 결정·붕괴 방어 매핑(prompt-methods/01~09), 프로필 대문 설계 원본 보관	전 저장소 코드베이스·커밋·프롬프트 코퍼스 및 서지 메타데이터	9편의 의도-코드 추적 보고서 및 워크스페이스 종합 지도
+보조 확장 트랙 및 구 이력 보관 조직:
+
+freeride/layout.yaml에는 독립 Git 저장소 외에 도메인 확장용 로컬 스캐폴딩 폴더 7종(handcrafted-ts, math, real-estate, architecture, business, learning, research)이 정의되어 있습니다.
+재초기화 이전의 초기 실험 커밋·PR·이슈 원형(18개 저장소)은 읽기 전용 보관 조직 coralstay-archive 에 전부 공개(Public · Archived)되어 있습니다. 이건 마음에 드는데, 좀더 다른 용어없을까? 그리고 입력 출력 이런단어말고 좀더 IT 용어들을 썻으면좋겠어. 실무에서 쓰는용어들로
+```
+
+### [204] `2026-12-08 17:48:20` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+A안으로 하고, 그리고 각 프로젝트별 하지못하거나 아이디어나 해야할일들이 생각나서 메모하려하는데, 어떻게 갈무리할까?
+```
+
+### [205] `2026-12-08 17:51:53` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+지금까지한 실험들 모두 리포트로 남아있지? 그리고 2건 보완필요하다니까 그것도 구현자쪽에 프롬프트 넣을꺼야 만들어봐
+```
+
+### [206] `2026-12-08 17:54:49` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+1안으로진행. 일단 대문에는 기록만하는거야. 물론 깃허브 기능이있긴한데.. 어떻게할까?
+```
+
+### [207] `2026-12-08 17:57:58` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+추천안대로 진행하자.
+```
+
+### [208] `2026-12-08 18:05:59` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+대문 이정도면 다른사람이 이해하기 쉬울까?
+```
+
+### [209] `2026-12-08 18:08:09` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+1~4 모두진행할거고. 나한테 물어야할것만 물어봐.
+```
+
+### [210] `2026-12-08 18:13:40` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+일단 EAR 0% 이거 실험 설계 잘못됨. 다시 해야함. 이거 프로젝트에서 해야할일로 남겨둬
+```
+
+### [211] `2026-12-08 18:21:04` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+첫 번쨰 소개문구에 파이프라인 운영이아니라 쓰는것도있고 에러터져서 만드는것도있고 다시해야할것도 있고한데 뭐라고해?
+```
+
+### [212] `2026-12-08 18:23:17` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+A 안으로해.
+```
+
+### [213] `2026-12-08 18:34:32` · **Antigravity CLI** (`brain-transcript` · 세션: `395a182f-5a4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+어떻게끄니?
 ```

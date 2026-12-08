@@ -1,7 +1,7 @@
 # 💬 `freeride/handcrafted-python` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 17:46:00`
-- **총 프롬프트 수**: **272건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-08 20:55:43`
+- **총 프롬프트 수**: **278건** (Append-only 영구 보존)
 
 ---
 
@@ -2004,4 +2004,46 @@ B안이 좋을거고. 디렉토리구조는 명령어 만든걸로 잡아져서 
 
 ```text
 호텔 기준으로잡지않아도 그런가? 필수 고시 속성 등등 DB들이 어떤 모양인데? 어떤게필요할까? githubs 아래 레포들 모두 체크하고 어떤게필요할지 생각해봐
+```
+
+### [273] `2026-12-08 17:46:19` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+호텔을 기준으로해.
+```
+
+### [274] `2026-12-08 18:02:13` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+디비스키마는 왜 찾는거야? 갑자기 포스트그레스큐엘 이야기는 왜나왔어? 핸드크래프티드 시리즈중에 파이썬 말고는 모두 지워. 다른건 나중에 만들거야.
+```
+
+### [275] `2026-12-08 18:04:51` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+지우지말고, 이전프롬프트가 영향을 주는지 알려줘. 실제로는 빈 프로젝트코 스캐폴딩만 되어있어야해.
+```
+
+### [276] `2026-12-08 18:36:22` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+md.bak 으로 바꾸고 남겨둬. 그리고 이거 어떠한 파일이나 문맥 등 코딩에이전트가 읽지 말아야하는 규칙으로 두고싶어. 그리고 내가 이거는 네가 읽으면안되. 지금과같은일이발생한다면 .bak 으로바꿔를 훅으로만들어. 클로드 훅쪽에 드래프트 만들면될꺼같아.
+```
+
+### [277] `2026-12-08 18:52:46` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+2. A안으로하자. 그리고 당장은 필요없어. 어떤파일인지 확인해볼래? 뭘 잘못 읽었는지?
+```
+
+### [278] `2026-12-08 19:07:13` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+토큰너무많이먹는다 껏다가 킬까?
 ```

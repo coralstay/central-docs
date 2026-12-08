@@ -5,13 +5,17 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 41fe8e1b-243b-46de-b62f-e4d11454d6a5
-  modified: 2026-11-12T07:37:01.944Z
+  modified: 2026-12-08T09:44:51.240Z
 ---
 
 2026-11-12 공개 전환 완료. 개인 계정 `coralstay`의 원본 저장소 11개가 PUBLIC이다: central-docs-collector, omnivim, source-header, dev-toolchain,
 coralstay-software-factory, agent-orchestrator, claude-code-agile-hooks, coding-agent-git-commit-tool, doctree, upkeep, troubleshooting.
 나머지 9개는 비공개: freeride 계열 7개(freeride, handcrafted-cpp·java·python, coding-style-refactoring-principles, databases, devOps-LifeCycle),
 react-next-spring-postgresql-terraform-aws(toy-project), coralstay(프로필).
+
+**2026-12-08 변경: upkeep 은 다시 PRIVATE.** 내용 점검(비밀값 0, 대신 아직 안 고친 보안 약점 기록 — DRAFT-18 같은 gh 토큰 · SSH 키 공유, DRAFT-6 · 10 — 과 키 구성 · 과거 민감정보 위치 표)을 본 유저가 직접 `gh repo edit --visibility private` 했다. README 의 'Private 전용'과 맞춘 것. 지금 공개 저장소는 10개. troubleshooting 은 공개 유지(업스트림용 분석).
+같은 날 유저는 upkeep 을 지우려다 남기기로 했고, 이름(upkeep)이 무슨 뜻인지 와닿지 않아 다른 이름을 검토 중이다(후보 workspace-ops 등, 미정).
+(참고: source-header TASK-28 은 2026-11-30 유저 결정으로 상태만 To Do 로 바뀌었다 — 내용은 그대로.)
 
 **Why:** 사용자 목표는 "주석을 모두 달고 그 레포를 공개"다. 처음엔 이력 없는 `-public` 복사본 11개를 만들어 올렸으나(검사·서명 검증 완료) 사용자가
 "조직·복사본 말고 그냥 개인 레포에 공개"로 바꿔 복사본 11개를 삭제하고 원본을 공개로 전환했다. 복사본 삭제는 훅이 `gh repo delete`를 막아 사용자가 직접 했다.

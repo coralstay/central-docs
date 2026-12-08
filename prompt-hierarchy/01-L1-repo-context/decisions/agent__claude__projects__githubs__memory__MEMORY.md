@@ -7,10 +7,10 @@
 - [Root-cause naming](feedback_root_cause_naming.md) — name the defect (e.g. short read), not the trigger (concurrency); read the code before proposing fixes
 - [Secretive short read](reference_secretive_short_read.md) — agent framing defect behind "communication with agent failed"; write-up in ~/githubs/troubleshooting (troubleshooting-1), upstream post deferred (post later)
 - [Source note format](source-note-format.md) — frontmatter + line-end `# ---- N` markers + bottom notes block; spec lives in source-header README (TASK-23)
-- [Public release 2026-11-12](public-release-2026-11-12.md) — 11 originals PUBLIC on personal account; 2026-11-17 all 18 coralstay-archive old-history repos also PUBLIC (user accepted gmail exposure); security settings off on purpose
+- [Public release 2026-11-12](public-release-2026-11-12.md) — originals made PUBLIC 2026-11-12; upkeep back to PRIVATE 2026-12-08 (security-weakness records); troubleshooting stays public
 - [Delete merged branches](feedback-delete-merged-branches.md) — after PR merge, delete remote branch without asking (verify ahead_by=0)
 - [agent-orchestrator](project-agent-orchestrator.md) — user will keep developing it; started 2026-11-17 with a minimal single-agent run
 - [Plain terms](feedback-plain-terms.md) — explain file names/jargon in plain words first (user didn't know "스니펫"); CLAUDE.md.snippet = "안내문"
-- [Agent repo split](project-agent-repo-split.md) — 2026-11-22 per-repo owners: Claude vs Antigravity vs other Claude sessions; never edit the other agent's repos
+- [Agent repo split](project-agent-repo-split.md) — per-repo Steward; for work in another agent's repo: create a draft there and only read (2026-12-08), never edit its code
 - [One card per repo](feedback-one-card-per-repo.md) — every backlog-repo change gets its own card in that repo, even chmod/one line; no bundling or hook exemptions
 - [Merge request format](feedback-merge-request-format.md) — when a PR needs merging, give the ready `! gh pr merge` command plus context (repo, card, what changed, checks) up front

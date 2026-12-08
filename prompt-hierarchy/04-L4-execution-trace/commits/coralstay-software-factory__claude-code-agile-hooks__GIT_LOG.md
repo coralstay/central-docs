@@ -1,11 +1,13 @@
 # 🔎 `coralstay-software-factory/claude-code-agile-hooks` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 17:46:00`
+- **추출 일시**: `2026-12-08 20:55:43`
 - **저장소 경로**: `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks`
-- **총 커밋 수**: **131건**
+- **총 커밋 수**: **133건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `eccaeb1` | `2026-12-08 19:05` | `ai-antigravity` (G) | coralstay | chore(backlog): 문맥 오염 격리 및 *.bak 열람 차단 훅 초안 추가(DRAFT-14) |  |
+| `57867d6` | `2026-12-08 18:52` | `ai-claude-code` (G) | coralstay | chore(backlog): 안내문 담당 규칙 초안 — 남의 담당 저장소는 draft + 읽기만(DRAFT-13) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `d695695` | `2026-12-08 11:46` | `ai-antigravity` (G) | coralstay | feat(guide): switch workflow guide & README ownership rule to Weak Code Ownership (decision-25) |  |
 | `1c5bc51` | `2026-12-04 08:52` | `-` (E) | coralstay | Merge pull request #9 from coralstay/task/TASK-79 | TASK-79: 소스 · 테스트 94개 파일에 주석 4절 [왜] [동작] [확인] [한계] |
 | `d9427b3` | `2026-12-04 08:49` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-79 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

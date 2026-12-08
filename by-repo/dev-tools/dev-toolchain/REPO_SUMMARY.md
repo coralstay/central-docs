@@ -1,7 +1,7 @@
 # 📂 `dev-tools/dev-toolchain` 프롬프트 · 컨텍스트 계층 요약 (`L0`~`L4`)
 
-- **갱신 일시**: `2026-12-08 17:46:00`
-- **핵심 결정·메모리·규칙·플랜·마찰**: **62개** | **프롬프트(L3)**: **376건** | **Git 커밋(L4)**: **93건**
+- **갱신 일시**: `2026-12-08 20:55:43`
+- **핵심 결정·메모리·규칙·플랜·마찰**: **63개** | **프롬프트(L3)**: **378건** | **Git 커밋(L4)**: **94건**
 
 ## 🏛️ 계층별 자산 분포
 
@@ -10,8 +10,8 @@
 | 🛡️ L0 · System / Constitution (최상위 불변 정책 · 전역 규칙) | `00-L0-system-policy/` | 2 |  |
 | 🏛️ L1 · Developer Spec & Long-Term Memory (저장소 규범 · ADR · 장기 메모리) | `01-L1-repo-context/` | 60 |  |
 | 🧩 L2 · Skills · Commands · Hooks (재사용 프롬프트 카탈로그 & 도구 스키마) | `02-L2-skills-tools/` | 1 |  |
-| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 305 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (376건) |
-| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (93커밋) |
+| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 306 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (378건) |
+| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (94커밋) |
 
 ## 🧭 핵심 결정 · 메모리 · 규칙 · 플랜 · 마찰
 
@@ -71,6 +71,7 @@
 | `L3-intent-prompts` | `backlog-draft` | [`dev-tools/dev-toolchain/backlog/drafts/draft-18 - 루트-README-디렉터리-트리를-workspace-목록과-맞춘다.md`](file:///Users/coralstay/githubs/dev-tools/dev-toolchain/backlog/drafts/draft-18%20-%20루트-README-디렉터리-트리를-workspace-목록과-맞춘다.md) | [`decision__dev-tools__dev-toolchain__backlog__drafts__draft-18_-_루트-README-디렉터리-트리를-workspace-목록과-맞춘다.md`](file:///Users/coralstay/central-docs/by-repo/dev-tools/dev-toolchain/03-L3-intent-prompts/plans/decision__dev-tools__dev-toolchain__backlog__drafts__draft-18_-_루트-README-디렉터리-트리를-workspace-목록과-맞춘다.md) | 2026-11-17 22:00 |
 | `L3-intent-prompts` | `backlog-draft` | [`dev-tools/dev-toolchain/backlog/drafts/draft-19 - dev-toolchain-을-py-로-옮긴다진입점-install.sh-·-uninstall.sh-만-sh-—-단계별-카드로-쪼갤-상위-계획.md`](file:///Users/coralstay/githubs/dev-tools/dev-toolchain/backlog/drafts/draft-19%20-%20dev-toolchain-을-py-로-옮긴다진입점-install.sh-·-uninstall.sh-만-sh-—-단계별-카드로-쪼갤-상위-계획.md) | [`decision__dev-tools__dev-toolchain__backlog__drafts__draft-19_-_dev-toolchain-을-py-로-옮긴다진입점-install.sh-·-uninstall.sh-만-sh-—-단계별-카드로-쪼갤-상위-계획.md`](file:///Users/coralstay/central-docs/by-repo/dev-tools/dev-toolchain/03-L3-intent-prompts/plans/decision__dev-tools__dev-toolchain__backlog__drafts__draft-19_-_dev-toolchain-을-py-로-옮긴다진입점-install.sh-·-uninstall.sh-만-sh-—-단계별-카드로-쪼갤-상위-계획.md) | 2026-11-29 18:47 |
 | `L3-intent-prompts` | `backlog-draft` | [`dev-tools/dev-toolchain/backlog/drafts/draft-2 - report-잔재-정리.md`](file:///Users/coralstay/githubs/dev-tools/dev-toolchain/backlog/drafts/draft-2%20-%20report-잔재-정리.md) | [`decision__dev-tools__dev-toolchain__backlog__drafts__draft-2_-_report-잔재-정리.md`](file:///Users/coralstay/central-docs/by-repo/dev-tools/dev-toolchain/03-L3-intent-prompts/plans/decision__dev-tools__dev-toolchain__backlog__drafts__draft-2_-_report-잔재-정리.md) | 2026-09-20 20:33 |
+| `L3-intent-prompts` | `backlog-draft` | [`dev-tools/dev-toolchain/backlog/drafts/draft-20 - decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md`](file:///Users/coralstay/githubs/dev-tools/dev-toolchain/backlog/drafts/draft-20%20-%20decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md) | [`decision__dev-tools__dev-toolchain__backlog__drafts__draft-20_-_decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md`](file:///Users/coralstay/central-docs/by-repo/dev-tools/dev-toolchain/03-L3-intent-prompts/plans/decision__dev-tools__dev-toolchain__backlog__drafts__draft-20_-_decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md) | 2026-12-08 18:51 |
 | `L3-intent-prompts` | `backlog-draft` | [`dev-tools/dev-toolchain/backlog/drafts/draft-3 - 핀-갱신-정책-결정-코드-변경-없는-커밋은-갱신-대상-제외.md`](file:///Users/coralstay/githubs/dev-tools/dev-toolchain/backlog/drafts/draft-3%20-%20핀-갱신-정책-결정-코드-변경-없는-커밋은-갱신-대상-제외.md) | [`decision__dev-tools__dev-toolchain__backlog__drafts__draft-3_-_핀-갱신-정책-결정-코드-변경-없는-커밋은-갱신-대상-제외.md`](file:///Users/coralstay/central-docs/by-repo/dev-tools/dev-toolchain/03-L3-intent-prompts/plans/decision__dev-tools__dev-toolchain__backlog__drafts__draft-3_-_핀-갱신-정책-결정-코드-변경-없는-커밋은-갱신-대상-제외.md) | 2026-09-20 20:33 |
 | `L3-intent-prompts` | `backlog-draft` | [`dev-tools/dev-toolchain/backlog/drafts/draft-4 - 뒤로가기-non-raw-터미널-폴백-조합-검증.md`](file:///Users/coralstay/githubs/dev-tools/dev-toolchain/backlog/drafts/draft-4%20-%20뒤로가기-non-raw-터미널-폴백-조합-검증.md) | [`decision__dev-tools__dev-toolchain__backlog__drafts__draft-4_-_뒤로가기-non-raw-터미널-폴백-조합-검증.md`](file:///Users/coralstay/central-docs/by-repo/dev-tools/dev-toolchain/03-L3-intent-prompts/plans/decision__dev-tools__dev-toolchain__backlog__drafts__draft-4_-_뒤로가기-non-raw-터미널-폴백-조합-검증.md) | 2026-09-20 20:33 |
 | `L3-intent-prompts` | `backlog-draft` | [`dev-tools/dev-toolchain/backlog/drafts/draft-5 - ~-.local-share-langtoolchain-~-.local-bin-ltl-채우기.md`](file:///Users/coralstay/githubs/dev-tools/dev-toolchain/backlog/drafts/draft-5%20-%20~-.local-share-langtoolchain-~-.local-bin-ltl-채우기.md) | [`decision__dev-tools__dev-toolchain__backlog__drafts__draft-5_-_~-.local-share-langtoolchain-~-.local-bin-ltl-채우기.md`](file:///Users/coralstay/central-docs/by-repo/dev-tools/dev-toolchain/03-L3-intent-prompts/plans/decision__dev-tools__dev-toolchain__backlog__drafts__draft-5_-_~-.local-share-langtoolchain-~-.local-bin-ltl-채우기.md) | 2026-09-21 06:41 |

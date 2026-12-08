@@ -1,11 +1,16 @@
 # 🔎 `github-gardenning` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 17:46:00`
+- **추출 일시**: `2026-12-08 20:55:43`
 - **저장소 경로**: `~/github-gardenning`
-- **총 커밋 수**: **15건**
+- **총 커밋 수**: **20건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `188b69b` | `2026-12-08 18:32` | `ai-antigravity` (G) | coralstay | docs(profile): refine intro definition to honest engineering workbench tone (Option A) |  |
+| `d4c5c98` | `2026-12-08 18:16` | `ai-antigravity` (G) | coralstay | docs(profile): retract flawed EAR 0% claim and log experiment redesign TODO |  |
+| `9b53290` | `2026-12-08 18:13` | `ai-antigravity` (G) | coralstay | docs(profile): polish intro definition, compact diagram boxes, and decode internal symbols |  |
+| `3776c6d` | `2026-12-08 18:00` | `ai-antigravity` (G) | coralstay | docs(profile): add Git-tracked project limits & ideas ledger section |  |
+| `5de7902` | `2026-12-08 17:52` | `ai-antigravity` (G) | coralstay | docs(profile): adopt RFC/architecture catalog terminology (Option A) for 23 repositories |  |
 | `8db8836` | `2026-12-08 17:37` | `ai-antigravity` (G) | coralstay | docs(profile): remove legacy section 1 static system flowchart |  |
 | `000efe2` | `2026-12-08 17:33` | `ai-antigravity` (G) | coralstay | docs(profile): rewrite program flow diagram using repo names and plain human-friendly descriptions |  |
 | `7fec117` | `2026-12-08 17:25` | `ai-antigravity` (G) | coralstay | docs(profile): remove prose notes and highlight JVM orchestrator process-kill & task-card prompt injection |  |

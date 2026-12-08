@@ -1,7 +1,7 @@
 # 💬 전체 AI 프롬프트 통합 시계열 아카이브 (Claude · Antigravity · Codex · Cursor)
 
-- **추출 일시**: `2026-12-08 17:45:02`
-- **총 고유 프롬프트 수**: **4,870건** (Claude Code: 3,263건 / Antigravity: 1,574건 / Codex: 29건 / Cursor: 4건)
+- **추출 일시**: `2026-12-08 20:54:54`
+- **총 고유 프롬프트 수**: **4,916건** (Claude Code: 3,278건 / Antigravity: 1,605건 / Codex: 29건 / Cursor: 4건)
 - **추출 출처**: `~/.claude/**`, `~/.gemini/antigravity*/**`, `~/.codex/{thread_history_1.sqlite,sessions/**}`, `~/.cursor/projects/*/agent-transcripts/**`
 
 ---
@@ -42985,4 +42985,515 @@ D 안 까지도해. 지금까지한테스트들은 테스트 피라미드 어디
 
 ```text
 호텔 기준으로잡지않아도 그런가? 필수 고시 속성 등등 DB들이 어떤 모양인데? 어떤게필요할까? githubs 아래 레포들 모두 체크하고 어떤게필요할지 생각해봐
+```
+
+### #4871 · `2026-12-08 17:45:24` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+
+```text
+2. 23개 프로젝트 요약 명세 (만든 의도 · 역할과 책임 · 입력 · 출력)
+[기반 환경] 런타임 고정 · 서명 분리 · 대문 (3개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+01
+dev-toolchain	도구 자동 업데이트로 실험 기준선이 흔들리는 변수를 없애고 동일한 런타임 환경을 재현하기 위해 제작	언어 런타임(asdf), 오픈소스 48종(.bundle), 저장소 심링크·주 담당(Steward) 단일 선언 및 드리프트 검증 (dev-toolchain)	.tool-versions, workspace/{repos,links,tools}.tsv	고정된 로컬 런타임·버전별 워크트리, 불일치 시 exit 1
+02
+upkeep	사람의 최종 승인권(Touch ID)과 AI 에이전트 서명 신원을 암호학적으로 분리하고 운영 실수를 막기 위해 제작	Secure Enclave 기반 3신원(human / ai-claude-code / ai-antigravity) SSH 서명 분리, 저장소 재초기화·이관 가드 및 마찰 기록 관리	하드웨어 공개키, 운영 백로그 카드, 사용자 Touch ID 승인	분리된 Git 서명 환경, 안전한 저장소 재초기화·마찰 기록
+03
+coralstay	23개 저장소가 어떤 질문에서 출발해 어떻게 맞물려 돌아가는지 한눈에 안내하기 위해 제작	자체 정적 SVG 배지, 전체 시스템 추적 흐름도 및 23개 저장소 입출력 요약 대문 제공	아키텍처 다이어그램 및 저장소별 입출력 명세	github.com/coralstay 프로필 대문 및 로컬 루트 안내서
+[1단계 · 지식의 코드 표현] 도서·논문·정보를 코드로 옮기고 짧게 검증 (9개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+04
+freeride	234권 도서·논문의 내용을 눈으로만 읽지 않고 짧은 실행 코드와 테스트 단위로 옮겨 동작과 한계를 확인하기 위해 제작	하위 실습 저장소·스캐폴딩 트랙의 공통 토폴로지(layout.yaml), 저작권 원본 3중 격리(.gitignore), 표준 카타 디렉터리 규격 정의	layout.yaml 컴포넌트 선언 및 공통 카타 규약	전 트랙 표준 검증 구조(main.*, test.*, PITFALLS.md, .skeleton/)
+05
+doctree	기술 PDF에서 서식 왜곡·악성 객체 없이 코드와 본문을 정확히 뽑아내고 실습 뼈대를 만들기 위해 제작	234권 서재 SHA-256 동기화·분류, 64B 슬라이딩 윈도 PDF 위협 감사, 2단 VLM 추출(평문 교정 + 선택적 비전 34%), 트랙 스캐폴딩 (doctree)	Google Drive 메타(readonly), 로컬 PDF, category_tree.yaml	정적 도서 분류표, 무왜곡(EAR 0%) 마크다운/IR, 초기화된 코드 스켈레톤
+06
+handcrafted-python	추출 파이프라인이 언제 무너지는지 통계로 실증하고 CPython 내부·ML/LLM 원리를 코드로 검증하기 위해 제작	13권(7,344p) 층화 표본 100쪽 대응표본 통제 실험(순수 파이썬 정확 통계 엔진 stats.py) 수행 및 Python·ML 검증 모듈/스니펫 추출	100쪽 고정 표본, Python/ML 도서 예제 및 오픈소스 참조	통제 실험 성적표(EAR 0.00%), 검증 모듈 및 스니펫
+07
+handcrafted-cpp	CMake 재빌드 지연 없이 C/C++17·알고리즘·리눅스 시스템 코드를 즉각 실행하고 가짜 통과 테스트를 걸러내기 위해 제작	libgtest_main.a 직접 링크 기반 0.1초 고속 테스트 러너 구동 및 C++/알고리즘/시스템 코드 실험 (신규 추출 파이프라인 재적용 중)	C++17·알고리즘·TLPI 예제, main.cpp/test.cpp	고속 단위 테스트 판정 및 가짜 통과(EXPECT_TRUE(true)) 반증 기록
+08
+handcrafted-java	AI 정답 대필이 차단된 빈 스켈레톤 위에서 Java 25 언어·JVM 명세(JLS/JVMS) 원전이 어떻게 동작하는지 검증하기 위해 제작	JLS 25 1~19장 챕터별 TODO·@Disabled 빈 스캐폴드 제공 및 JDK 25 --enable-preview + JUnit 6 실행 검증 (스켈레톤 리셋 상태)	JLS 25 챕터 명세, 스켈레톤에 채우는 *Demo.java	JLS 규약별 컴파일·단위 테스트 검증 결과 및 JVM 스니펫
+09
+databases	책에 적힌 DB 이론이 실제 엔진별 옵티마이저 실행계획·MVCC·락 경합에서 언제 달라지는지 눈으로 확인하기 위해 제작	18권 DB 서적 기반 7종 DBMS 컨테이너(PostgreSQL, MySQL, Oracle XE 등) 구동 및 실행계획(EXPLAIN) 비교 (실재 쿼리 전환 중)	schema.sql, main.sql·test.sql	엔진별 실행계획·성능 실측치 및 SQL 안티패턴 경계
+10
+devOps-LifeCycle	클라우드 아키텍처의 상태 전이 버그와 ‘아무것도 안 검사하고 통과하는 공허한 명세’가 언제 무너지는지 오프라인에서 잡기 위해 제작	30개 AWS 시나리오의 Terraform mock_provider 테스트, OPA 정책 검증, 66개 TLA+ 불변식(고의 버그 주입 반증 포함) 수행	Terraform 모듈 36종, spec.tla/.cfg, OPA Rego 정책	고의 버그 주입을 잡아낸 상태 불변식 및 오프라인 IaC 검증 리포트
+11
+coding-style-refactoring-principles	9대 설계·리팩터링·테스트 서적의 원칙을 코드에 적용했을 때 결합도와 테스트 안정성이 어떻게 바뀌는지 확인하기 위해 제작	명령-조회 분리(CQS) 상태 검증 테스트와 다언어(Python·Java·C++·TS) 동작 보존 리팩터링 실험 (원서 예제 기반 재구축 중)	코드 스멜·강결합 예제 코드 및 리팩터링 과제	하류 훅 게이트와 코드 판정 기준(Q-1)에 반영할 품질 규칙
+12
+omnivim	에디터마다 다른 단축키 마찰을 없애고 144개 텍스트 편집 동작을 바이트 단위 결과로 즉시 검증하기 위해 제작	4개 환경(Neovim·Vim·IdeaVim·VS Code) 키바인딩 단일 원천 동기화 및 헤드리스 Neovim 0.1초 바이트 diff 채점기(omnivim-ai) 운영	공통 키맵(vimrc_practical.vim), 실제 키 입력 시퀀스	크로스 에디터 설정 동기화 및 무-LLM 결정론적 편집 채점 결과
+[2단계 · 자연어 태스크-코드 추적] Backlog.md 자연어 카드를 코드와 커밋으로 연결 (5개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+13
+coralstay-software-factory	한 세션이 구현과 검증을 동시에 맡을 때 생기는 자기합리화로 시스템이 무너지는 지점을 프로세스 격리로 끊기 위해 제작	Backlog.md 태스크 분해 + ‘독립 프로세스 스폰 및 kill -9 회수’ 아키텍처(Sigkill Foundry) 5부작 SDD 설계서, 전파 계약(Refs:), 반증 질문(Q-1~Q-20) 정의	아키텍처 요구사항, 논증 사슬, Graphviz/Mermaid 도식 원본	상위 설계 계약서(26문서) 및 테마 적응형 SVG 다이어그램(21종)
+14
+agent-orchestrator	Backlog.md에 적힌 자연어 태스크 카드를 격리된 워크트리에서 코드로 실행하고 독립된 프로세스로 판정하기 위해 제작	미병합 브랜치 락 확인, 태스크별 git worktree 격리 스폰($1 상한·push 차단), SIGTERM -> SIGKILL 회수, 백로그 상태 기반 독립 Verdict 판정	Backlog.md 태스크 ID, 할당 정책(AllocationPolicy), 판정 기준(Q-1)	격리된 태스크 브랜치 커밋, 실패 시 원인 추적용 보존 워크트리
+15
+claude-code-agile-hooks	자연어 지시만으로는 에이전트가 절차를 건너뛰며 무너지는 지점을 밀리초 단위 실행 훅으로 가로채 측정·차단하기 위해 제작	훅 간 import 0건 독립 스크립트 39종으로 계획 승인(Touch ID %GK), 선행 테스트(TDD), 설정 변조 차단, Backlog.md 위상 정렬 순서를 강제 (agile-hooks-install, work-order)	도구 실행 이벤트 JSON(PreToolUse 등), backlog/ 태스크 카드	허용(exit 0) 또는 사유 피드백 차단(exit 2), 세션 파이프라인 추적 로그
+16
+coding-agent-git-commit-tool	어떤 자연어 태스크 카드(Task-Id)가 어떤 코드 커밋으로 바뀌었는지 누락·우회 없이 역추적하기 위해 제작	우회 불가능한 prepare-commit-msg 단일 훅에서 커밋 제목 규격 검사 및 태스크·에이전트 출처 트레일러 자동 기록	git commit -m/-F 메시지, task/<ID> 브랜치명, 에이전트 환경변수	Task-Id·AI-Agent·Signed-off-by가 박힌 추적 가능한 커밋
+17
+source-header	직접 코드를 짜지 않고 프롬프트로 제어�…
+```
+
+### #4872 · `2026-12-08 17:45:25` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+2. 23개 프로젝트 요약 명세 (만든 의도 · 역할과 책임 · 입력 · 출력)
+[기반 환경] 런타임 고정 · 서명 분리 · 대문 (3개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+01
+dev-toolchain	도구 자동 업데이트로 실험 기준선이 흔들리는 변수를 없애고 동일한 런타임 환경을 재현하기 위해 제작	언어 런타임(asdf), 오픈소스 48종(.bundle), 저장소 심링크·주 담당(Steward) 단일 선언 및 드리프트 검증 (dev-toolchain)	.tool-versions, workspace/{repos,links,tools}.tsv	고정된 로컬 런타임·버전별 워크트리, 불일치 시 exit 1
+02
+upkeep	사람의 최종 승인권(Touch ID)과 AI 에이전트 서명 신원을 암호학적으로 분리하고 운영 실수를 막기 위해 제작	Secure Enclave 기반 3신원(human / ai-claude-code / ai-antigravity) SSH 서명 분리, 저장소 재초기화·이관 가드 및 마찰 기록 관리	하드웨어 공개키, 운영 백로그 카드, 사용자 Touch ID 승인	분리된 Git 서명 환경, 안전한 저장소 재초기화·마찰 기록
+03
+coralstay	23개 저장소가 어떤 질문에서 출발해 어떻게 맞물려 돌아가는지 한눈에 안내하기 위해 제작	자체 정적 SVG 배지, 전체 시스템 추적 흐름도 및 23개 저장소 입출력 요약 대문 제공	아키텍처 다이어그램 및 저장소별 입출력 명세	github.com/coralstay 프로필 대문 및 로컬 루트 안내서
+[1단계 · 지식의 코드 표현] 도서·논문·정보를 코드로 옮기고 짧게 검증 (9개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+04
+freeride	234권 도서·논문의 내용을 눈으로만 읽지 않고 짧은 실행 코드와 테스트 단위로 옮겨 동작과 한계를 확인하기 위해 제작	하위 실습 저장소·스캐폴딩 트랙의 공통 토폴로지(layout.yaml), 저작권 원본 3중 격리(.gitignore), 표준 카타 디렉터리 규격 정의	layout.yaml 컴포넌트 선언 및 공통 카타 규약	전 트랙 표준 검증 구조(main.*, test.*, PITFALLS.md, .skeleton/)
+05
+doctree	기술 PDF에서 서식 왜곡·악성 객체 없이 코드와 본문을 정확히 뽑아내고 실습 뼈대를 만들기 위해 제작	234권 서재 SHA-256 동기화·분류, 64B 슬라이딩 윈도 PDF 위협 감사, 2단 VLM 추출(평문 교정 + 선택적 비전 34%), 트랙 스캐폴딩 (doctree)	Google Drive 메타(readonly), 로컬 PDF, category_tree.yaml	정적 도서 분류표, 무왜곡(EAR 0%) 마크다운/IR, 초기화된 코드 스켈레톤
+06
+handcrafted-python	추출 파이프라인이 언제 무너지는지 통계로 실증하고 CPython 내부·ML/LLM 원리를 코드로 검증하기 위해 제작	13권(7,344p) 층화 표본 100쪽 대응표본 통제 실험(순수 파이썬 정확 통계 엔진 stats.py) 수행 및 Python·ML 검증 모듈/스니펫 추출	100쪽 고정 표본, Python/ML 도서 예제 및 오픈소스 참조	통제 실험 성적표(EAR 0.00%), 검증 모듈 및 스니펫
+07
+handcrafted-cpp	CMake 재빌드 지연 없이 C/C++17·알고리즘·리눅스 시스템 코드를 즉각 실행하고 가짜 통과 테스트를 걸러내기 위해 제작	libgtest_main.a 직접 링크 기반 0.1초 고속 테스트 러너 구동 및 C++/알고리즘/시스템 코드 실험 (신규 추출 파이프라인 재적용 중)	C++17·알고리즘·TLPI 예제, main.cpp/test.cpp	고속 단위 테스트 판정 및 가짜 통과(EXPECT_TRUE(true)) 반증 기록
+08
+handcrafted-java	AI 정답 대필이 차단된 빈 스켈레톤 위에서 Java 25 언어·JVM 명세(JLS/JVMS) 원전이 어떻게 동작하는지 검증하기 위해 제작	JLS 25 1~19장 챕터별 TODO·@Disabled 빈 스캐폴드 제공 및 JDK 25 --enable-preview + JUnit 6 실행 검증 (스켈레톤 리셋 상태)	JLS 25 챕터 명세, 스켈레톤에 채우는 *Demo.java	JLS 규약별 컴파일·단위 테스트 검증 결과 및 JVM 스니펫
+09
+databases	책에 적힌 DB 이론이 실제 엔진별 옵티마이저 실행계획·MVCC·락 경합에서 언제 달라지는지 눈으로 확인하기 위해 제작	18권 DB 서적 기반 7종 DBMS 컨테이너(PostgreSQL, MySQL, Oracle XE 등) 구동 및 실행계획(EXPLAIN) 비교 (실재 쿼리 전환 중)	schema.sql, main.sql·test.sql	엔진별 실행계획·성능 실측치 및 SQL 안티패턴 경계
+10
+devOps-LifeCycle	클라우드 아키텍처의 상태 전이 버그와 ‘아무것도 안 검사하고 통과하는 공허한 명세’가 언제 무너지는지 오프라인에서 잡기 위해 제작	30개 AWS 시나리오의 Terraform mock_provider 테스트, OPA 정책 검증, 66개 TLA+ 불변식(고의 버그 주입 반증 포함) 수행	Terraform 모듈 36종, spec.tla/.cfg, OPA Rego 정책	고의 버그 주입을 잡아낸 상태 불변식 및 오프라인 IaC 검증 리포트
+11
+coding-style-refactoring-principles	9대 설계·리팩터링·테스트 서적의 원칙을 코드에 적용했을 때 결합도와 테스트 안정성이 어떻게 바뀌는지 확인하기 위해 제작	명령-조회 분리(CQS) 상태 검증 테스트와 다언어(Python·Java·C++·TS) 동작 보존 리팩터링 실험 (원서 예제 기반 재구축 중)	코드 스멜·강결합 예제 코드 및 리팩터링 과제	하류 훅 게이트와 코드 판정 기준(Q-1)에 반영할 품질 규칙
+12
+omnivim	에디터마다 다른 단축키 마찰을 없애고 144개 텍스트 편집 동작을 바이트 단위 결과로 즉시 검증하기 위해 제작	4개 환경(Neovim·Vim·IdeaVim·VS Code) 키바인딩 단일 원천 동기화 및 헤드리스 Neovim 0.1초 바이트 diff 채점기(omnivim-ai) 운영	공통 키맵(vimrc_practical.vim), 실제 키 입력 시퀀스	크로스 에디터 설정 동기화 및 무-LLM 결정론적 편집 채점 결과
+[2단계 · 자연어 태스크-코드 추적] Backlog.md 자연어 카드를 코드와 커밋으로 연결 (5개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+13
+coralstay-software-factory	한 세션이 구현과 검증을 동시에 맡을 때 생기는 자기합리화로 시스템이 무너지는 지점을 프로세스 격리로 끊기 위해 제작	Backlog.md 태스크 분해 + ‘독립 프로세스 스폰 및 kill -9 회수’ 아키텍처(Sigkill Foundry) 5부작 SDD 설계서, 전파 계약(Refs:), 반증 질문(Q-1~Q-20) 정의	아키텍처 요구사항, 논증 사슬, Graphviz/Mermaid 도식 원본	상위 설계 계약서(26문서) 및 테마 적응형 SVG 다이어그램(21종)
+14
+agent-orchestrator	Backlog.md에 적힌 자연어 태스크 카드를 격리된 워크트리에서 코드로 실행하고 독립된 프로세스로 판정하기 위해 제작	미병합 브랜치 락 확인, 태스크별 git worktree 격리 스폰($1 상한·push 차단), SIGTERM -> SIGKILL 회수, 백로그 상태 기반 독립 Verdict 판정	Backlog.md 태스크 ID, 할당 정책(AllocationPolicy), 판정 기준(Q-1)	격리된 태스크 브랜치 커밋, 실패 시 원인 추적용 보존 워크트리
+15
+claude-code-agile-hooks	자연어 지시만으로는 에이전트가 절차를 건너뛰며 무너지는 지점을 밀리초 단위 실행 훅으로 가로채 측정·차단하기 위해 제작	훅 간 import 0건 독립 스크립트 39종으로 계획 승인(Touch ID %GK), 선행 테스트(TDD), 설정 변조 차단, Backlog.md 위상 정렬 순서를 강제 (agile-hooks-install, work-order)	도구 실행 이벤트 JSON(PreToolUse 등), backlog/ 태스크 카드	허용(exit 0) 또는 사유 피드백 차단(exit 2), 세션 파이프라인 추적 로그
+16
+coding-agent-git-commit-tool	어떤 자연어 태스크 카드(Task-Id)가 어떤 코드 커밋으로 바뀌었는지 누락·우회 없이 역추적하기 위해 제작	우회 불가능한 prepare-commit-msg 단일 훅에서 커밋 제목 규격 검사 및 태스크·에이전트 출처 트레일러 자동 기록	git commit -m/-F 메시지, task/<ID> 브랜치명, 에이전트 환경변수	Task-Id·AI-Agent·Signed-off-by가 박힌 추적 가능한 커밋
+17
+source-header	직접 코드를 짜지 않고 프롬프트로 제어할 때도 각 파일이 ‘왜 만들었고 어떻게 확인하며 어디서 한계가 오는지’ 스스로 밝히게 하기 위해 제작	외부 의존성 없는 23종 확장자 SPDX 라이선스 검증, [왜·동작·확인·한계] 4단 머리말 검사(Q001), 파일 하단 번호 노트(---- N) 매칭 린트 (source-header)	23종 확장자 소스·문서 파일 및 .source-header.json	라이선스·설계 의도·한계 기술 정합성 판정 및 초기화 헤더
+[3단계 · 붕괴 지점과 변화 측정] 실환경·커널 실측 및 프롬프트·결정 역추적 (6개)
+저장소	만든 의도	역할과 책임	입력 (In)	출력 (Out)
+18
+react-next-spring-postgresql-terraform-aws	앞서 세운 규칙과 태스크 추적 체계가 실제 풀스택 웹·DB·인프라 변경에서 어디서 마찰을 겪고 어떻게 동작하는지 시험하기 위해 제작	Next.js 16 · Spring Boot 4(Java 25) · PostgreSQL 18(SQLState 분리·비풀링 마이그레이션) · Rocky VM k3s · 월 $30 Spot 비용 하드 게이트 통합 타겟	HTTP/OAuth 요청, DB 트랜잭션, Terraform·VM 설정	경계면 검증된 풀스택 베이스라인 및 실전 붕괴·마찰 측정 데이터
+19
+ebpf-wire-to-code-tracer	패킷부터 소켓·스케줄러·유저 코드까지의 실제 지연을 재고, 유저스페이스 시뮬레이터의 ‘가짜 정상 판정’이 실커널에서 무너지는 지점을 잡기 위해 제작	C/Python 기반 L2~L7 6계층 eBPF 프로토타입(krayctl) 구현 및 Rocky Linux 실커널 대조 검증 (무음 폴백·오프셋 불일치 적발 실험장)	커널·RFC 명세, progs/*.bpf.c 이벤트, 실커널 네트워크 트래픽	계층별 지연 실측치 및 시뮬레이터 vs 실커널 괴리 감사 리포트
+20
+troubleshooting	실제 시스템이 무너진 장애 상황에서 추측을 버리고 업스트림 원전 코드와 최소 재현 실험으로 정확한 붕괴 조건을 규명하기 위해 제작	장애별 원인 분석서와 100% 재현·복구 코드 보관 (사례 #1: OpenSSH·Secretive 원전 대조로 SOCK_STREAM 4B short read 붕괴 조건 0/5 -> 5/5 재현 및 C 프레임 재조립 실증)	장애 현상, 업스트림 C/Swift 원문, 분할 바이트 스트림(secretive_repro.py)	결정론적 재현 스크립트, C 재조립 릴레이(framing_demo.c), 근본 원인 보고서
+21
+central-docs-collector	30일 뒤 사라지는 자연어 프롬프트와 태스크 결정·실행 흔적을 유실·민감정보 노출 없이 모아 시계열 변화를 추적하기 위해 제작	4대 AI 도구 프롬프트 Append-only 병합, 다계층 개인정보·시크릿·저작권 정화 필터, L0~L4 5계층 분류 및 launchd 주기 스냅샷 (central-docs)	워크스페이스 문서·Backlog.md 카드·커밋 및 로컬 세션 로그	정화 완료된 공개 중앙 아카이브(central-docs) 및 커버리지 감사표
+22
+central-docs	어떤 도서를 읽고 어떤 자연어 프롬프트와 의사결정 카드를 거쳐 시스템이 변해왔는지 원장 그대로 검증·열람할 수 있게 하기 위해 제작	1,838개 설계·태스크·규칙 자산(L0~L4), 4,770건 정화 프롬프트 원장, 234건 보유 도서·논문 ISBN-13(체크섬 100%·판권 OCR 25권)·DOI·arXiv 대장 공개	central-docs-collector 정화 산출물 및 서지 검증 대장	저장소별 by-repo/, 계층별 prompt-hierarchy/, verified-library-catalog.md
+23
+github-gardenning	4,770건의 자연어 프롬프트와 코드 커밋을 대조해 의도가 코드로 반영될 때 실제로 어떤 변화가 일어났는지 재측정·정리하기 위해 제작	전체 워크스페이스 트리 맵(maps/00~06), 프롬프트 의도별 코드 결정·붕괴 방어 매핑(prompt-methods/01~09), 프로필 대문 설계 원본 보관	전 저장소 코드베이스·커밋·프롬프트 코퍼스 및 서지 메타데이터	9편의 의도-코드 추적 보고서 및 워크스페이스 종합 지도
+보조 확장 트랙 및 구 이력 보관 조직:
+
+freeride/layout.yaml에는 독립 Git 저장소 외에 도메인 확장용 로컬 스캐폴딩 폴더 7종(handcrafted-ts, math, real-estate, architecture, business, learning, research)이 정의되어 있습니다.
+재초기화 이전의 초기 실험 커밋·PR·이슈 원형(18개 저장소)은 읽기 전용 보관 조직 coralstay-archive 에 전부 공개(Public · Archived)되어 있습니다. 이건 마음에 드는데, 좀더 다른 용어없을까? 그리고 입력 출력 이런단어말고 좀더 IT 용어들을 썻으면좋겠어. 실무에서 쓰는용어들로
+```
+
+### #4873 · `2026-12-08 17:46:19` · **Antigravity CLI** (`~/githubs/freeride/handcrafted-python`)
+- **세션 ID**: `d7d7085d-2361-43d5-be03-2844675c99ac` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+호텔을 기준으로해.
+```
+
+### #4874 · `2026-12-08 17:48:20` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+A안으로 하고, 그리고 각 프로젝트별 하지못하거나 아이디어나 해야할일들이 생각나서 메모하려하는데, 어떻게 갈무리할까?
+```
+
+### #4875 · `2026-12-08 17:51:53` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+지금까지한 실험들 모두 리포트로 남아있지? 그리고 2건 보완필요하다니까 그것도 구현자쪽에 프롬프트 넣을꺼야 만들어봐
+```
+
+### #4876 · `2026-12-08 17:54:49` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+1안으로진행. 일단 대문에는 기록만하는거야. 물론 깃허브 기능이있긴한데.. 어떻게할까?
+```
+
+### #4877 · `2026-12-08 17:57:58` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+추천안대로 진행하자.
+```
+
+### #4878 · `2026-12-08 18:02:13` · **Antigravity CLI** (`~/githubs/freeride/handcrafted-python`)
+- **세션 ID**: `d7d7085d-2361-43d5-be03-2844675c99ac` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+디비스키마는 왜 찾는거야? 갑자기 포스트그레스큐엘 이야기는 왜나왔어? 핸드크래프티드 시리즈중에 파이썬 말고는 모두 지워. 다른건 나중에 만들거야.
+```
+
+### #4879 · `2026-12-08 18:04:51` · **Antigravity CLI** (`~/githubs/freeride/handcrafted-python`)
+- **세션 ID**: `d7d7085d-2361-43d5-be03-2844675c99ac` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+지우지말고, 이전프롬프트가 영향을 주는지 알려줘. 실제로는 빈 프로젝트코 스캐폴딩만 되어있어야해.
+```
+
+### #4880 · `2026-12-08 18:05:31` · **Antigravity CLI** (`~/githubs/ebpf-wire-to-code-tracer`)
+- **세션 ID**: `146f4985-d8df-4e02-97ec-0ce0d74ab165` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/146f4985-d8df-4e02-97ec-0ce0d74ab165/.system_generated/logs/transcript_full.jsonl)
+
+```text
+### ebpf 구현 세션 전달용 마감 프롬프트
+
+    독립 제로트러스트 감사(BPF_PROG_TEST_RUN 1만 패킷 퍼징, ip netns+veth+tc
+    netem 망 E2E, 무수정 OpenSSL/CPython E2E, 고부하 오버헤드·커널 정답지 대조
+    포함) 결과 커널 eBPF C 코어 6개 모듈과 데몬은 전 계층 통과했으나,
+    유저스페이스 `tracer_agent.py`에서 아래 3건의 실제 결함이 실측 적발되었다.
+    테스트 기준을 완화하거나 하드코딩으로 우회하지 말고 근본 원인을 수정한 뒤
+    실측 검증 결과를 보고하라.
+
+    ### 수정 대상 3건
+
+    1. **[결함 1 — Stripped 메인 바이너리 역어셈블리 대상 모듈 하드코딩
+    버그]**
+       - **현상**: `strip --strip-all` 처리된 메인 실행 바이너리(예: `--binary
+       /tmp/s1m_strip --uprobe-offset 0xe64`)를 `--mode live`로 추적하면
+       `bottleneck_summary.primary_suspect`는 `"s1m_strip+0xe64"`로 정확히
+       잡히지만, `ai_diagnosis.json`의 `stripped_assembly_evidence` 키와
+       역어셈블 내용이 엉뚱한 `"libcrypto_mock.so+0xe64"`로 기록된다.
+       - **원인**: `tracer_agent.py`의
+       `BinarySymbolicator.extract_stripped_disassembly()`(L677~722 부근)가
+       실제 stripped 홉이 속한 모듈(`self.binary_path` vs `self.lib_path` 또는
+       `<module>+0x<offset>`의 실제 파일 경로)을 구분하지 않고 무조건
+       `self.lib_path`(`libcrypto_mock.so`)만 역어셈블한다.
+       - **요구사항**: stripped 홉의 실제 모듈 경로(로컬 Linux 실행 시 해당
+       바이너리/라이브러리 파일, macOS → `ebpf-vm` 원격 `--mode live` 실행 시
+       원격 ELF 대상 `objdump -d --start-address=... --stop-address=...`)에서
+       실제 명령어를 추출해 정확한 `<module_name>+0x<offset>` 키로 기록하라.
+
+    2. **[결함 2 — macOS `TEST-11` (`POST /api/v1/traces < 500ms`) 10회 연속
+    호출 시 20% SLA 위반]**
+       - **현상**: `ebpf-vm`에서는 10회 연속 `71.9~356.8ms`(10/10 통과)이나,
+       macOS에서 `POST /api/v1/traces`(`{"mode": "baseline"}`)를 10회 연속
+       호출하면 콜드 1회차(`1292.6ms`) 및 중간 지터(`757.1ms`)로 `8/10`만
+       통과한다(`test_verification_suite.py` 단독 실행에서도 `531.5ms > 500ms`
+       간헐 실패 재현).
+       - **원인**: `MCPGatewayServer.capture_trace()` →
+       `run_tracer_pipeline()` 호출마다 심볼/DWARF 외부 서브프로세스(~198ms)와
+       Graphviz `dot -Tsvg` 외부 서브프로세스(~135ms) 및 HTML 렌더링을 매번
+       요청 스레드 안에서 동기로 실행해 기본 바닥 비용이 ~334ms에 달한다.
+       - **요구사항 (`test_verification_suite.py`의 `< 500.0` ms 어설션 완화
+       절대 금지)**:
+         - `(파일 경로, mtime, 크기)` 기준으로 프로세스 내 심볼 테이블·DWARF
+         소스·역어셈블리 캐시를 재사용하여 반복 외부 서브프로세스 스폰을
+         제거하라.
+         - Graphviz `.dot` 입력 문자열 해시 기준 인메모리/디스크 SVG 캐시(또는
+         REST `POST /api/v1/traces` 즉시 응답 경로 최적화, 단
+         `mcp_trace_<mode>.dot/.svg` 및 `GET /`, `ebpf_render_topology` 등
+         기존 계약 100% 유지)를 적용해 **새 Python 프로세스 기동 직후 콜드
+         1회차를 포함한 10회 연속 `POST /api/v1/traces`가 macOS에서 전량 `<
+         300ms` (10/10 `< 500ms`)** 이내에 들어오게 하라.
+
+    3. **[결함 3 — `macOS → ebpf-vm` 임의 커스텀 원격 바이너리 `--mode live`
+    직렬 SSH 타임아웃(`6.0s` / `35.0s`) 실패]**
+       - **현상**: `ebpf-vm`에 띄운 임의 커스텀 C++ 서버(예: `--binary
+       /tmp/custom_srv --port 19702`)를 macOS에서 `python3 tracer_agent.py
+       --mode live`로 추적하면 ① 사전 원격 파일/심볼 확인
+       SSH(`ConnectTimeout=3`, `timeout=6.0`)에서 연속 SSH 핸드셰이크 지연 시
+       `TimeoutExpired`(`rc=1`)가 나거나, ② `execute_c_kernel_simulation()`의
+       `krayctl trace` 서브프로세스 `timeout=35.0`(L1744 부근)이 `rsync` +
+       48-훅 attach + 3초 캡처 + 48-훅
+       `bpf_link__destroy()`(`synchronize_rcu()`) 해제 시간(`31.7s ~ 35.5s`)에
+       걸려 `TimeoutExpired`(`rc=1`)로 실패한다.
+       - **요구사항**:
+         - macOS 원격 SSH 호출에 OpenSSH 멀티플렉싱(`-o ControlMaster=auto -o
+         ControlPath=/tmp/kray-ssh-%C -o ControlPersist=60s`)을 적용하고,
+         불필요한 다중 직렬 SSH 왕복을 합치며 개별 원격 메타 조회
+         타임아웃(`6.0s → 20.0s`)과 `krayctl trace` 타임아웃(`35.0s →
+         90.0s`)을 충분히 확보하라.
+         - 가능하면 `tracer_daemon.c`에서 `-L` 계층 필터 등으로 어태치하지
+         않을 BPF 프로그램은 `tracer_kernel_bpf__load()` 전에
+         `bpf_program__set_autoload(prog, false)` 처리해 불필요한 커널
+         로드/해제 비용도 함께 줄여라.
+
+    ### 필수 실측 검증 게이트 (모두 통과 및 수치 보고 필수)
+    1. **결함 1 실측**: `ebpf-vm`에서 `strip --strip-all` 처리된 커스텀 C++
+    바이너리(`/tmp/...`)에 `--uprobe-offset`으로 `--mode live` 실행 시
+    `stripped_assembly_evidence`의 키가 `libcrypto_mock.so+...`가 아닌 실제
+    타깃 바이너리명(`<binary>+0x...`)이고 실제 AArch64 기계어 명령어가 들어
+    있음을 출력으로 증명할 것.
+    2. **결함 2 실측**: macOS에서 **새 프로세스 콜드 기동 직후 첫 요청을
+    포함해 `POST /api/v1/traces` 10회 연속 호출** 시 10회 각각의
+    소요시간(ms)과 `10/10 < 500ms` 통과를 실측 출력할 것.
+    3. **결함 3 실측**: `ebpf-vm`의 `/tmp/`에 새로 컴파일한 커스텀 C++ 서버를
+    띄우고 **macOS 호스트에서 `python3 tracer_agent.py --mode live --binary
+    /tmp/<custom_bin> --port <port>`를 3회 연속 실행**해 `3/3` 모두 `rc=0`,
+    타깃 생존, 커스텀 함수 심볼명 정확 포착을 증명할 것.
+    4. **전체 회귀 및 청결 게이트**: macOS & `ebpf-vm` 클린 빌드(`-Wall
+    -Werror` 및 6개 BPF `-Wframe-larger-than=320` 0 경고), `test_progs
+    all`(7/7), `test_live_packets.py`(23/23),
+    `test_failure_conditions.py`(8/8), `test_verification_suite.py`(24/24),
+    `unittest discover`(68/68), `./krayctl verify all-100 --live`(100/100),
+    그리고 검증 후 잔류 프로세스/방화벽/임시 파일 0건 클린업까지 확인할 것.
+```
+
+### #4881 · `2026-12-08 18:05:59` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+대문 이정도면 다른사람이 이해하기 쉬울까?
+```
+
+### #4882 · `2026-12-08 18:08:09` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+1~4 모두진행할거고. 나한테 물어야할것만 물어봐.
+```
+
+### #4883 · `2026-12-08 18:13:40` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+일단 EAR 0% 이거 실험 설계 잘못됨. 다시 해야함. 이거 프로젝트에서 해야할일로 남겨둬
+```
+
+### #4884 · `2026-12-08 18:14:47` · **Claude Code** (`~/githubs/coralstay-software-factory`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+서명확인해봐
+```
+
+### #4885 · `2026-12-08 18:19:01` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+- **세션 ID**: `3e85207d-c87c-4c4d-9eab-60db48cfb6f9` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl)
+
+```text
+! python3 ~/.claude/hooks/claude-code-agile-hooks/work_order.py
+```
+
+### #4886 · `2026-12-08 18:19:01` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+- **세션 ID**: `3e85207d-c87c-4c4d-9eab-60db48cfb6f9` | **채널**: `project-transcript` | **추출 원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl)
+
+```text
+<bash-input> python3 ~/.claude/hooks/claude-code-agile-hooks/work_order.py</bash-input>
+```
+
+### #4887 · `2026-12-08 18:21:04` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+첫 번쨰 소개문구에 파이프라인 운영이아니라 쓰는것도있고 에러터져서 만드는것도있고 다시해야할것도 있고한데 뭐라고해?
+```
+
+### #4888 · `2026-12-08 18:22:30` · **Claude Code** (`~/githubs`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl)
+
+```text
+! gh pr merge 3 -R coralstay/troubleshooting --merge && gh pr merge 4 -R coralstay/coralstay-software-factory --merge
+```
+
+### #4889 · `2026-12-08 18:22:30` · **Claude Code** (`~/githubs/coralstay-software-factory`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+<bash-input> gh pr merge 3 -R coralstay/troubleshooting --merge && gh pr merge 4 -R coralstay/coralstay-software-factory --merge</bash-input>
+```
+
+### #4890 · `2026-12-08 18:23:17` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+A 안으로해.
+```
+
+### #4891 · `2026-12-08 18:34:32` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+어떻게끄니?
+```
+
+### #4892 · `2026-12-08 18:36:22` · **Antigravity CLI** (`~/githubs/freeride/handcrafted-python`)
+- **세션 ID**: `d7d7085d-2361-43d5-be03-2844675c99ac` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+md.bak 으로 바꾸고 남겨둬. 그리고 이거 어떠한 파일이나 문맥 등 코딩에이전트가 읽지 말아야하는 규칙으로 두고싶어. 그리고 내가 이거는 네가 읽으면안되. 지금과같은일이발생한다면 .bak 으로바꿔를 훅으로만들어. 클로드 훅쪽에 드래프트 만들면될꺼같아.
+```
+
+### #4893 · `2026-12-08 18:39:24` · **Claude Code** (`~/githubs/coralstay-software-factory`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+1,3 진행하는데 업킵의 관례가 지금사용하는방식과 맞지않아.
+```
+
+### #4894 · `2026-12-08 18:40:04` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `hook-session` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+트러블슈팅 레포나 업킵 레포는 필요없다고봐.
+```
+
+### #4895 · `2026-12-08 18:41:57` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+업킵은 지워. 안에 내용이뭐야?
+```
+
+### #4896 · `2026-12-08 18:43:09` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+아니다 업킵은 남기고 다른용어 없을까?
+```
+
+### #4897 · `2026-12-08 18:43:45` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+이걸 공개하는게맞아? 안에있는 정보가뭔데
+```
+
+### #4898 · `2026-12-08 18:44:35` · **Claude Code** (`~/githubs`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl)
+
+```text
+! gh repo edit coralstay/upkeep --visibility private --accept-visibility-change-consequences
+```
+
+### #4899 · `2026-12-08 18:44:35` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+<bash-input> gh repo edit coralstay/upkeep --visibility private --accept-visibility-change-consequences</bash-input>
+```
+
+### #4900 · `2026-12-08 18:45:10` · **Claude Code** (`~/githubs`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+이어서 하자.
+```
+
+### #4901 · `2026-12-08 18:49:19` · **Claude Code** (`~/githubs/dev-tools/dev-toolchain`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+위크오너쉽인데, 내가 클로드로 세션 관리하고 일하기에 하나의 프로세스를 연단말이야? 어떻게할까?
+```
+
+### #4902 · `2026-12-08 18:50:50` · **Claude Code** (`~/githubs/dev-tools/dev-toolchain`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+아뇨. 다른 레포에서 할일이 필요하면 드래프트로 만들고 읽기만 한다.
+```
+
+### #4903 · `2026-12-08 18:52:46` · **Antigravity CLI** (`~/githubs/freeride/handcrafted-python`)
+- **세션 ID**: `d7d7085d-2361-43d5-be03-2844675c99ac` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+2. A안으로하자. 그리고 당장은 필요없어. 어떤파일인지 확인해볼래? 뭘 잘못 읽었는지?
+```
+
+### #4904 · `2026-12-08 18:54:53` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+사업자등록은 이미있자나? 꼭필요한게 뭐니? 건보 자격득실이랑 고용보험 정도인가? 지금당장필요한거만 다시 리스트업해봐
+```
+
+### #4905 · `2026-12-08 18:56:02` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+[관련_기관]에서 나를 뽑아? 안뽑아?
+```
+
+### #4906 · `2026-12-08 18:59:06` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+그냥 [관련_기관]안쓰고 개별 인테리어업체들이 ai 돌리지않을까?
+```
+
+### #4907 · `2026-12-08 19:00:45` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+어 그래서 아마 안될꺼야.
+```
+
+### #4908 · `2026-12-08 19:03:10` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+대규모 퍼널 어떻게 할거냐고? 리빙데이터인지 검증하고 데이터분석돌리거나 뭐가있을가?
+```
+
+### #4909 · `2026-12-08 19:04:06` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+~/githubs 아래 에있는 프로젝트들의 목적이뭐야? 이걸로 퍼널분석도 가능함.
+```
+
+### #4910 · `2026-12-08 19:07:13` · **Antigravity CLI** (`~/githubs/freeride/handcrafted-python`)
+- **세션 ID**: `d7d7085d-2361-43d5-be03-2844675c99ac` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+토큰너무많이먹는다 껏다가 킬까?
+```
+
+### #4911 · `2026-12-08 19:08:29` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+아니. 깃허브에도 이걸 남겨둘까? 대문에? 어떻게할까?
+```
+
+### #4912 · `2026-12-08 19:12:14` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+이 도구의 활용법 이라고해서 지금 정리하거 좀더 세분화 시켜서 표로 하나만들어두자.
+```
+
+### #4913 · `2026-12-08 19:12:45` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+아니. 내가 까먹어서 그래. 어디 적어둘곳없나?
+```
+
+### #4914 · `2026-12-08 19:14:56` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+아니다 필요없다.
+```
+
+### #4915 · `2026-12-08 19:15:14` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+이 이야기말고 다른거 뭐있었찌? 레쥬메 보여줘봐
+```
+
+### #4916 · `2026-12-08 19:18:06` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+이거 너무 길지않아?
 ```

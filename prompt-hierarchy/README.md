@@ -1,6 +1,6 @@
 # 🏛️ 프롬프트 · 컨텍스트 5계층 헌장 및 통합 디렉터리 (`prompt-hierarchy/`)
 
-- **최종 갱신**: `2026-12-08 17:47:51`
+- **최종 갱신**: `2026-12-08 20:56:59`
 - **문헌 · Chip Huyen 근거**: [`references/chip-huyen-ai-engineering.md`](file:///Users/coralstay/central-docs/references/chip-huyen-ai-engineering.md) · [`references/prompt-hierarchy-papers.md`](file:///Users/coralstay/central-docs/references/prompt-hierarchy-papers.md)
 - **저장소별 계층 트리**: [`by-repo/`](file:///Users/coralstay/central-docs/by-repo)
 
@@ -19,8 +19,8 @@ L0 (System / Constitution)  >  L1 (Repo Spec & Memory)  >  L2 (Skills / Hooks)
 
 | 계층 | 폴더 | 권한 등급 | 수집 현황 | 바로가기 |
 | :--- | :--- | :--- | ---: | :--- |
-| 🛡️ L0 · System / Constitution (최상위 불변 정책 · 전역 규칙) | `00-L0-system-policy/` | 최고 우선순위 (Rank 0 — Global Invariant) | **709개** | [규약·템플릿](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/LAYER_SPEC.md) · [전체 목록](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/LAYER_INDEX.md) |
-| 🏛️ L1 · Developer Spec & Long-Term Memory (저장소 규범 · ADR · 장기 메모리) | `01-L1-repo-context/` | 높은 우선순위 (Rank 1 — Core & Semantic Memory) | **7,433개** | [규약·템플릿](file:///Users/coralstay/central-docs/prompt-hierarchy/01-L1-repo-context/LAYER_SPEC.md) · [전체 목록](file:///Users/coralstay/central-docs/prompt-hierarchy/01-L1-repo-context/LAYER_INDEX.md) |
+| 🛡️ L0 · System / Constitution (최상위 불변 정책 · 전역 규칙) | `00-L0-system-policy/` | 최고 우선순위 (Rank 0 — Global Invariant) | **710개** | [규약·템플릿](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/LAYER_SPEC.md) · [전체 목록](file:///Users/coralstay/central-docs/prompt-hierarchy/00-L0-system-policy/LAYER_INDEX.md) |
+| 🏛️ L1 · Developer Spec & Long-Term Memory (저장소 규범 · ADR · 장기 메모리) | `01-L1-repo-context/` | 높은 우선순위 (Rank 1 — Core & Semantic Memory) | **7,434개** | [규약·템플릿](file:///Users/coralstay/central-docs/prompt-hierarchy/01-L1-repo-context/LAYER_SPEC.md) · [전체 목록](file:///Users/coralstay/central-docs/prompt-hierarchy/01-L1-repo-context/LAYER_INDEX.md) |
 | 🧩 L2 · Skills · Commands · Hooks (재사용 프롬프트 카탈로그 & 도구 스키마) | `02-L2-skills-tools/` | 중상 우선순위 (Rank 2 — Reusable Promptware & Tool Schema) | **182개** | [규약·템플릿](file:///Users/coralstay/central-docs/prompt-hierarchy/02-L2-skills-tools/LAYER_SPEC.md) · [전체 목록](file:///Users/coralstay/central-docs/prompt-hierarchy/02-L2-skills-tools/LAYER_INDEX.md) |
-| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 중간 우선순위 (Rank 3 — Runtime User Intent & Working Plan) | **934개 + 프롬프트 4,870건** | [규약·템플릿](file:///Users/coralstay/central-docs/prompt-hierarchy/03-L3-intent-prompts/LAYER_SPEC.md) · [전체 목록](file:///Users/coralstay/central-docs/prompt-hierarchy/03-L3-intent-prompts/LAYER_INDEX.md) |
-| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 최저 권한 / 관측 증거 (Rank 4 — Untrusted Observation & Provenance Trail) | **77개 + 커밋 941건** | [규약·템플릿](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/LAYER_SPEC.md) · [전체 목록](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/LAYER_INDEX.md) |
+| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 중간 우선순위 (Rank 3 — Runtime User Intent & Working Plan) | **938개 + 프롬프트 4,916건** | [규약·템플릿](file:///Users/coralstay/central-docs/prompt-hierarchy/03-L3-intent-prompts/LAYER_SPEC.md) · [전체 목록](file:///Users/coralstay/central-docs/prompt-hierarchy/03-L3-intent-prompts/LAYER_INDEX.md) |
+| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 최저 권한 / 관측 증거 (Rank 4 — Untrusted Observation & Provenance Trail) | **77개 + 커밋 975건** | [규약·템플릿](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/LAYER_SPEC.md) · [전체 목록](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/LAYER_INDEX.md) |

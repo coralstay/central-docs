@@ -1,11 +1,17 @@
 # 🔎 `troubleshooting` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 17:46:00`
+- **추출 일시**: `2026-12-08 20:55:43`
 - **저장소 경로**: `~/githubs/troubleshooting`
-- **총 커밋 수**: **26건**
+- **총 커밋 수**: **32건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `40bfe01` | `2026-12-08 18:22` | `-` (E) | coralstay | Merge pull request #3 from coralstay/task/TASK-2 | TASK-2: troubleshooting-1 재현 코드 2개에 주석 4절 |
+| `3d5a9f7` | `2026-12-08 18:18` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-2 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `6653040` | `2026-12-08 18:18` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-2 AC · DoD 체크, 검증 기록 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `89b63c5` | `2026-12-08 18:17` | `ai-claude-code` (G) | coralstay | docs(TASK-2): troubleshooting-1 재현 코드 2개에 [왜] [동작] [확인] [한계] 4절 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `9ece156` | `2026-12-08 18:15` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-2 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `10e107c` | `2026-12-08 18:15` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신(TASK-2) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `92dc171` | `2026-12-08 11:35` | `human` (G) | coralstay | Plan-Approved: TASK-2 |  |
 | `cd344f4` | `2026-12-04 15:39` | `human` (G) | coralstay | Plan-Approved: TASK-2 |  |
 | `33b4bd4` | `2026-12-04 15:39` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-2 → TASK-2 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

@@ -1,11 +1,12 @@
 # 🔎 `dev-tools/source-header` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 17:46:00`
+- **추출 일시**: `2026-12-08 20:55:43`
 - **저장소 경로**: `~/githubs/dev-tools/source-header`
-- **총 커밋 수**: **240건**
+- **총 커밋 수**: **241건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `aa0ecee` | `2026-12-08 18:40` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-11 보관 — upkeep TASK-10 이 runbook 헤더 · 4절을 대신함 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `027f2ac` | `2026-12-04 12:54` | `-` (E) | coralstay | Merge pull request #6 from coralstay/chore/archive-task-26-27 |  |
 | `cefc3ec` | `2026-12-04 12:52` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-26 보관 — agile-hooks TASK-79 가 대신함, 표식은 선택 사항 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `d56f775` | `2026-12-04 12:52` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-26 보관 사유 기록 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

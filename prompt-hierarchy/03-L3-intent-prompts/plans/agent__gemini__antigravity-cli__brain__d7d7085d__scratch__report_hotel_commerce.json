@@ -1,0 +1,66 @@
+{
+  "law_pack_21": {
+    "before": 522,
+    "after": 564,
+    "new_count": 42,
+    "merged_count": 6,
+    "errors": [
+      {
+        "pack": "21_호텔_FFnE_OSnE_FnB_커머스_법령고시",
+        "order": 42,
+        "title": "식품의 기준 및 규격",
+        "error": "Body too short (895 bytes) for 식품의 기준 및 규격 (https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000288500&chrClsCd=010202)"
+      },
+      {
+        "pack": "21_호텔_FFnE_OSnE_FnB_커머스_법령고시",
+        "order": 33,
+        "title": "생활화학제품 및 살균제 안전관리법 시행령",
+        "error": "Could not resolve on law.go.kr: '생활화학제품 및 살균제 안전관리법 시행령'"
+      },
+      {
+        "pack": "21_호텔_FFnE_OSnE_FnB_커머스_법령고시",
+        "order": 32,
+        "title": "생활화학제품 및 살균제 안전관리법",
+        "error": "Could not resolve on law.go.kr: '생활화학제품 및 살균제 안전관리법'"
+      }
+    ]
+  },
+  "business_hotel_commerce": [
+    {
+      "track": "business",
+      "slug": "공정거래위원회-상품정보제공고시-품목별-필수속성-별표전수",
+      "title": "공정거래위원회 전자상거래 상품정보제공고시 본문 및 38개 품목별 필수 고시 속성 별표 전수",
+      "format": "markdown",
+      "category_hint": "business.hotel-commerce",
+      "source_org": "공정거래위원회 · 국가법령정보센터",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000213455&chrClsCd=010202",
+      "bytes": 12500,
+      "sha256": "4c6f057dbefd0232f21197fc1bfdb283c3e4535f8738dd0aad54814e9ef56d2f",
+      "path": "~/githubs/freeride/business/contents/공정거래위원회-상품정보제공고시-품목별-필수속성-별표전수/공정거래위원회-상품정보제공고시-품목별-필수속성-별표전수.md"
+    },
+    {
+      "track": "business",
+      "slug": "공정거래위원회-소비자분쟁해결기준-품목별-보증기간-내용연수-별표전수",
+      "title": "공정거래위원회 소비자분쟁해결기준 및 [별표 1~4] 품목별 해결기준·품질보증기간·내용연수표 전수",
+      "format": "markdown",
+      "category_hint": "business.hotel-commerce",
+      "source_org": "공정거래위원회 · 국가법령정보센터",
+      "source_url": "https://www.law.go.kr/LSW/admRulLsInfoR.do?admRulSeq=2100000270136&chrClsCd=010202",
+      "bytes": 279307,
+      "sha256": "e97d3e926a307a8cf917137ec6d7bbc4774517b44ca997f45977a8340172c6fe",
+      "path": "~/githubs/freeride/business/contents/공정거래위원회-소비자분쟁해결기준-품목별-보증기간-내용연수-별표전수/공정거래위원회-소비자분쟁해결기준-품목별-보증기간-내용연수-별표전수.md"
+    },
+    {
+      "track": "business",
+      "slug": "호텔-6대품목-FFnE-OSnE-FnB-커머스-DB스키마-및-시그킬파운더리-규칙명세서",
+      "title": "호텔 기준 6대 품목(등·가구·베개·화장품·식음료·전자기기) 커머스 PostgreSQL 18 DB 스키마 및 Sigkill Foundry 규칙 명세서",
+      "format": "markdown",
+      "category_hint": "business.hotel-commerce",
+      "source_org": "coralstay freeride · Sigkill Foundry Architecture Reference",
+      "source_url": "https://www.law.go.kr/행정규칙/전자상거래등에서의상품등의정보제공에관한고시",
+      "bytes": 20367,
+      "sha256": "ebb694f592bc163e7dac11a5fc10388fb99148beaa7f14f13cb39d167a8d2d75",
+      "path": "~/githubs/freeride/business/contents/호텔-6대품목-FFnE-OSnE-FnB-커머스-DB스키마-및-시그킬파운더리-규칙명세서/호텔-6대품목-FFnE-OSnE-FnB-커머스-DB스키마-및-시그킬파운더리-규칙명세서.md"
+    }
+  ]
+}
