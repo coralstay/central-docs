@@ -221,23 +221,24 @@ digraph BTreeIndex {
 
   doctree/
   ├── config/
-  │   ├── category_tree.yaml            : 16개 대분야·55개 세부분야 고정 분류 트리 정의서
+  │   ├── category_tree.yaml            : 18개 대분야·79개 세부분야 고정 분류 트리 정의서
   │   ├── content_category_map.yaml     : 구글 드라이브 파일 ID를 세부분야 ID에 연결한 배정 매핑표
+  │   ├── local_corpus_map.yaml         : 로컬 비-드라이브 코퍼스(법령·기준·용어집) 및 버전 고정 오픈소스(.opensource) 배정표
   │   └── project_layout_profiles.yaml  : 로컬 프로젝트 폴더 구조 템플릿(handcrafted, toolchain) 정의서
   │
   ├── src/doctree/                   : PyPA 표준 src-layout + 스스로 설명하는(Self-Documenting) 모듈 구조 (tests/ 와 1:1 대칭)
   │   │                                [작명·패키지 원칙: Code Complete 2판 Ch.5.2/6.6(패키지 분할), Ch.7.3/11.1(문제 지향적 명명), Ch.32(Self-Documenting Code)
   │   │                                 적용 PEP: PEP 517/518/621, PEP 544(Protocol), PEP 557(dataclass slots), PEP 562(모듈 __getattr__), PEP 563/604(타입), PEP 589(TypedDict), StrEnum(3.11)]
   │   ├── runtime_env/{workspace_settings,layout_profile_store,project_scaffolder,project_resetter,track_manifest,boundary_errors}.py
-  │   ├── drive_sync/{contents_organizer,drive_pdf_fetcher,snapshot_diff_tracker,workspace_sync_engine,workspace_tree_auditor}.py
+  │   ├── drive_sync/{contents_organizer,drive_pdf_fetcher,local_corpus_auditor,snapshot_diff_tracker,workspace_sync_engine,workspace_tree_auditor}.py
   │   ├── content_taxonomy/{category_classifier,duplicate_and_naming_linter,practice_kata_builder,snippet_registry}.py
   │   ├── pdf_threat_audit/{pdf_byte_inspector,pdf_page_ingestor,threat_intel_client}.py
   │   ├── pipeline/{book_structurer,ocr_pdf.swift,section_ir,two_stage_vlm,verify_rules,vision_ocr,vlm_prompts}.py
-  │   └── doctree_cli/{command_dispatcher,terminal_tree_renderer}.py   (18개 CLI 서브커맨드: pull --missing/organize --flatten/audit --tree --fast --self-check/scaffold --reset 포함)
+  │   └── doctree_cli/{command_dispatcher,terminal_tree_renderer}.py   (18개 CLI 서브커맨드: sync --sync-corpus/pull --missing/organize --flatten/audit --tree --fast --self-check/scaffold --reset 포함)
   │
   ├── tests/                         : src/doctree/ 와 1:1 동일한 6개 도메인 디렉토리·파일 구조의 오프라인 단위·통합·E2E 테스트
   │   ├── runtime_env/{test_workspace_settings,test_layout_profile_store,test_project_scaffolder,test_project_resetter,test_track_manifest,test_boundary_errors}.py
-  │   ├── drive_sync/{test_contents_organizer,test_drive_pdf_fetcher,test_snapshot_diff_tracker,test_workspace_sync_engine,test_workspace_tree_auditor}.py
+  │   ├── drive_sync/{test_contents_organizer,test_drive_pdf_fetcher,test_local_corpus_auditor,test_snapshot_diff_tracker,test_workspace_sync_engine,test_workspace_tree_auditor}.py
   │   ├── content_taxonomy/{test_category_classifier,test_duplicate_and_naming_linter,test_practice_kata_builder,test_snippet_registry}.py
   │   ├── pdf_threat_audit/{test_pdf_byte_inspector,test_pdf_page_ingestor,test_threat_intel_client}.py
   │   ├── pipeline/{test_book_structurer,test_section_ir,test_two_stage_vlm,test_verify_rules,test_vision_ocr,test_vlm_prompts}.py

@@ -1,7 +1,7 @@
 # 💬 `toy-project/react-next-spring-postgresql-terraform-aws` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 14:34:32`
-- **총 프롬프트 수**: **176건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-08 17:46:00`
+- **총 프롬프트 수**: **179건** (Append-only 영구 보존)
 
 ---
 
@@ -1224,16 +1224,37 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 ! bash /private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/promote-all.sh
 ```
 
-### [175] `2026-12-08 11:38:45` · **Claude Code** (`project-transcript` · 세션: `3e85207d-c87`)
+### [175] `2026-12-08 11:38:45` · **Claude Code** (`history.jsonl` · 세션: `3e85207d-c87`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl) (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+
+```text
+! bash /private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/promote-all.sh
+```
+
+### [176] `2026-12-08 11:38:45` · **Claude Code** (`project-transcript` · 세션: `3e85207d-c87`)
 - **원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl) (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
 
 ```text
 <bash-input> bash /private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/promote-all.sh</bash-input>
 ```
 
-### [176] `2026-12-08 12:57:02` · **Claude Code** (`project-transcript` · 세션: `3e85207d-c87`)
+### [177] `2026-12-08 11:38:45` · **Claude Code** (`project-transcript` · 세션: `3e85207d-c87`)
+- **원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl) (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+
+```text
+<bash-input> bash /private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/promote-all.sh</bash-input>
+```
+
+### [178] `2026-12-08 12:57:02` · **Claude Code** (`project-transcript` · 세션: `3e85207d-c87`)
 - **원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl) (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
 
 ```text
 다시 확인해줘.
+```
+
+### [179] `2026-12-08 16:36:21` · **Claude Code** (`project-transcript` · 세션: `3e85207d-c87`)
+- **원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl) (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+
+```text
+다시 확인해봐
 ```

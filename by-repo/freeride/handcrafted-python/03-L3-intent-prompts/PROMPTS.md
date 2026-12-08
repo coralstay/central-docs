@@ -1,7 +1,7 @@
 # 💬 `freeride/handcrafted-python` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 14:34:32`
-- **총 프롬프트 수**: **269건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-08 17:46:00`
+- **총 프롬프트 수**: **272건** (Append-only 영구 보존)
 
 ---
 
@@ -1983,4 +1983,25 @@ B안이 좋을거고. 디렉토리구조는 명령어 만든걸로 잡아져서 
 
 ```text
 진행하고. 그리고, ear 0% 문제 풀어야하는문제니까 드래프트에 넣어줘.
+```
+
+### [270] `2026-12-08 16:36:45` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+진행하고. 그리고, ear 0% 문제 풀어야하는문제니까 드래프트에 넣어줘.
+```
+
+### [271] `2026-12-08 17:31:13` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+호텔업으로 넘어가면, 봐야할 도메인들이 등 가구, 배게 화장품, 식음료 전자기기 등등이있지 커머스계열일거야. 어떤 서류들이 들어가야지 코드로 표현했을때 결국 시크킬파운더리에 들어가는 태스크, 그리고 그프롬프팅이 결국 제품에 잘 반영될까?
+```
+
+### [272] `2026-12-08 17:40:27` · **Antigravity CLI** (`brain-transcript` · 세션: `d7d7085d-236`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl) (`~/githubs/freeride/handcrafted-python`)
+
+```text
+호텔 기준으로잡지않아도 그런가? 필수 고시 속성 등등 DB들이 어떤 모양인데? 어떤게필요할까? githubs 아래 레포들 모두 체크하고 어떤게필요할지 생각해봐
 ```

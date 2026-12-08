@@ -6,7 +6,7 @@
 
 [![저장소](./badges/repos.svg)](https://github.com/coralstay?tab=repositories)
 [![런타임 환경](./badges/runtime.svg)](https://github.com/coralstay/dev-toolchain)
-[![작업 방식](./badges/languages.svg)](#1-런타임-환경과-코드베이스-구성-직접-코딩이-아닌-프롬프트-제어)
+[![작업 방식](./badges/languages.svg)](https://github.com/coralstay/coralstay-software-factory)
 [![추적 기록](./badges/archive.svg)](https://github.com/coralstay/central-docs)
 
 </div>
@@ -15,82 +15,58 @@
 
 이 공간의 23개 저장소는 대학 시절 만들던 **발화 의도 추론 시스템(당시 앞단 STT는 완성하지 못함)** 에서 품었던 질문—*“사람의 자연어 발화 속 의도를 어떻게 놓치지 않고 시스템 동작으로 옮길 것인가”*—의 연장선에 있습니다.
 
-문제를 쪼개고 규칙과 불변식으로 따지는 **컴퓨테이셔널 씽킹(Computational Thinking)** 은 주로 소프트웨어 엔지니어로서 일할 때 사용하고, **공사 현장 경험과 숙박업 운영 경험**을 거치며 현장에서 사람을 대하고 사람과 일하는 방식 또한 익혔습니다. 직접 손으로 코드를 치며 프로그래밍을 안 한 지는 오래되었고, 현재는 **직접 코딩하는 대신 터미널(`CLI`)에서 자연어 프롬프트로 결과를 읽고 방향과 제약을 제어만 하고 있습니다.** 여기에 프로그래밍·실무 서적([`234권`](https://github.com/coralstay/central-docs/blob/main/references/verified-library-catalog.md))과 논문을 **만화책 보듯 읽고 짧게 검증해보는 오랜 습관**이 이어지며 지금의 시스템이 만들어졌습니다.
-
-이 시스템의 목적은 분명합니다. **어떠한 도서나 사실·정보를 보고 프로그래밍으로 표현해 코드에 반영했을 때, 이 시스템은 언제 무너지는가 혹은 어떤 변화가 생기는가를 추적하고 다시 측정하기 위한 시스템**입니다. 직접 코드를 타이핑하지 않고 프롬프트로 제어하기 때문에, 오픈소스 [`Backlog.md`](https://github.com/MrLesk/Backlog.md) CLI로 자연어 태스크 카드를 추적해 코드에 반영하고, 내가 읽고 통제할 수 있는 한글 헤더([`source-header`](https://github.com/coralstay/source-header))·39종 물리 훅·테스트·커널 트레이서·중앙 아카이브([`central-docs`](https://github.com/coralstay/central-docs))로 언제 무너지고 무엇이 바뀌는지 다시 측정합니다.
-
-또한 어떠한 문서(도서·논문 문단, 수식, 표, 타 언어 코드)가 주어졌을 때 이를 구조화([`doctree`](https://github.com/coralstay/doctree) 2단 VLM·섹션 IR)한 뒤 **LLM이 원문 근거에 기반한 실행 코드와 단위 테스트로 변환하고, 그 결과를 사람이 직접 읽고 평가·승인하는 기능**([`handcrafted-python`](https://github.com/coralstay/handcrafted-python) 샌드박스 실행 검증·파일럿 대조 검수 및 `@snippet` 승인 레지스트리)을 갖추고 있습니다. 이는 **① 프롬프트로만 진행하고 있는 현재 상태를 보완**하고, **② 문서 속 개념이 코드·불변식·테스트로 치환되는 과정을 평가하며 컴퓨테이셔널 씽킹을 지속 훈련**하는 동시에, **③ 실행 검증과 사람 평가를 통과한 `문서 ↔ 코드 ↔ 테스트·오답 경계(PITFALLS)` 쌍을 축적해 퓨샷 프롬프팅(Few-shot Prompting)과 RAG 목적을 함께 구현·달성**하기 위한 장치입니다.
-
----
-
-## 1. 런타임 환경과 코드베이스 구성 (`직접 코딩이 아닌 프롬프트 제어`)
-
-손으로 직접 코딩하지 않은 지 오래되었기 때문에, 파이썬을 포함한 아래 언어들은 제 손에 익어 직접 타이핑하는 언어가 아닙니다. 제가 직접 다루는 것은 **`CLI` 환경에서의 자연어 프롬프트·태스크 카드·검증 결과 독해와 제어**이며, 아래 언어들은 그 제어를 통해 이 시스템 안에 생성·검증된 코드들의 실제 분포입니다.
-
-- **런타임 환경**: `macOS arm64` 로컬 호스트 + 커널·클러스터 실측용 `Rocky Linux` VM (`eBPF` · `k3s`) + [`dev-toolchain`](https://github.com/coralstay/dev-toolchain) 버전 고정 런타임(`asdf` + 오프라인 `@oss` 번들 `48종`)
-
-| 구분 | 항목 | 시스템 내 실제 역할과 제어 방식 (코드 실측 기준) |
-| :--- | :--- | :--- |
-| **직접 다루는 조작 계층**<br>*(직접 읽고 판단·승인·통제)* | **`CLI` · `자연어 프롬프트` · `Backlog.md` · `Touch ID 서명`** | • 코드를 직접 타이핑하는 대신 요구사항과 반증 조건을 자연어 프롬프트([`4,770건`](https://github.com/coralstay/central-docs))와 `Backlog.md` 카드로 정의하고, 계획 승인(`Plan-Approved` 하드웨어 서명)과 실행 로그·주석 독해로 제어 |
-| **본체 구현에 주로 생성된 언어**<br>*(프롬프트로 제어·검수하는 본체 코드)* | **`Python` · `Java` · `C`** | • **`Python` (`9.2만 줄`, 14개 저장소)**: 손에 익어 직접 짜는 언어가 아니며, 도서·프롬프트 수집기([`doctree`](https://github.com/coralstay/doctree), [`central-docs-collector`](https://github.com/coralstay/central-docs-collector))·39종 훅([`claude-code-agile-hooks`](https://github.com/coralstay/claude-code-agile-hooks))·린터를 에이전트로 구현하고 `[왜·동작·확인·한계]` 주석과 테스트로 읽으며 제어<br>• **`Java` (`3.6만 줄`, 3개 저장소)**: 프로세스 격리 오케스트레이터([`agent-orchestrator`](https://github.com/coralstay/agent-orchestrator)), JLS 25 명세 검증, Spring 백엔드<br>• **`C` (`8.4천 줄`, 3개 저장소)**: 리눅스 커널 `eBPF` L2~L7 트레이서([`ebpf-wire-to-code-tracer`](https://github.com/coralstay/ebpf-wire-to-code-tracer)), `SOCK_STREAM` short read 프레임 재조립 재현([`troubleshooting`](https://github.com/coralstay/troubleshooting)) |
-| **특정 검증 · 명세 · 타겟에 동원한 언어**<br>*(실험 목적별로 가져다 쓴 도구)* | **`POSIX sh` · `SQL` · `TLA+` · `TypeScript` · `C++` · `Terraform`** | • **`POSIX sh` (`2.2만 줄`)**: 런타임 부트스트랩([`dev-toolchain`](https://github.com/coralstay/dev-toolchain)), 운영 재초기화 가드([`upkeep`](https://github.com/coralstay/upkeep)), 저장소 진입 스크립트<br>• **`SQL` · `TLA+`**: 7종 DBMS 실행계획·락 비교([`databases`](https://github.com/coralstay/databases)), 고의 버그 주입 상태 전이 붕괴 반증([`devOps-LifeCycle`](https://github.com/coralstay/devOps-LifeCycle))<br>• **`TypeScript` · `C++` · `Terraform`**: 풀스택 타겟 UI([`react-next-spring-postgresql-terraform-aws`](https://github.com/coralstay/react-next-spring-postgresql-terraform-aws)), GTest `0.1초` 러너([`handcrafted-cpp`](https://github.com/coralstay/handcrafted-cpp)), 클라우드 비용·모의 배포 검증 |
-
----
-
-## 2. 전체 시스템 흐름도 (지식 코드화 ➔ 자연어 태스크 반영 ➔ 붕괴·변화 측정)
+### 전체 프로그램 동작 흐름 (저장소별 실제 역할과 연결 과정)
 
 ```mermaid
 flowchart TD
-    subgraph L0["[기반 환경] 런타임 버전 고정 · 서명 분리 · 대문 (3개 저장소 + @oss 48종)"]
-        R01["01. dev-toolchain<br/>언어 런타임 · @oss 48종 번들 · 배치 SSOT"]
-        R02["02. upkeep<br/>인간(Touch ID)/AI 서명키 분리 · 운영 가드"]
-        R03["03. coralstay (.github-profile)<br/>시스템 전체 구조 대문 · 진입점"]
+    subgraph BASE["0. 기반 환경과 서명 분리 (dev-toolchain · upkeep)"]
+        ENV["dev-toolchain · upkeep<br/>모든 저장소의 언어 버전과 오프라인 오픈소스 도구(Backlog.md 등 48종)를 고정하고<br/>사람(Touch ID 하드웨어 키)과 AI 에이전트의 서명 키를 물리적으로 분리"]
     end
 
-    subgraph L1["[1단계 · 지식의 코드 표현] 234권 도서·논문의 내용을 짧은 코드와 실험으로 표현·검증 (9개 저장소)"]
-        R04["04. freeride<br/>카타 트랙 공통 토폴로지 (layout.yaml)"]
-        R05["05. doctree<br/>234권 대장 · 2단 VLM 추출 · 스캐폴더"]
-        R06["06. handcrafted-python<br/>100쪽 통제 실험 · CPython/ML 검증"]
-        R07["07. handcrafted-cpp<br/>C/C++17 · 알고리즘 · Linux/BPF 실험"]
-        R08["08. handcrafted-java<br/>Java 25 JLS/JVMS 원전 검증"]
-        R09["09. databases<br/>7종 DBMS 실행계획 · MVCC · 락 실험"]
-        R10["10. devOps-LifeCycle<br/>AWS IaC · 66개 TLA+ 상태 붕괴 반증"]
-        R11["11. coding-style-refactoring-principles<br/>9대 설계 고전 리팩터링 · CQS 테스트"]
-        R12["12. omnivim<br/>4대 에디터 키맵 단일화 · 144팁 바이트 채점"]
-        R04 --> R05
-        R05 --> R06 & R07 & R08 & R09 & R10 & R11
+    subgraph STEP1["1. 문서를 읽고 두 갈래 코드로 축적 (freeride · doctree · 실습 저장소들)"]
+        DOCTREE["doctree<br/>기술 서적·문서(PDF)를 광학 인식(OCR)과 시각 모델(VLM)로 깨짐 없이 읽어 구조화하고<br/>장·절별 코드 실습 뼈대를 자동 생성"]
+
+        subgraph TRACKS["freeride 하위 실습 저장소 (handcrafted-python/cpp/java · databases · devOps-LifeCycle · coding-style-refactoring-principles)"]
+            LLM_DOC["갈래 A · LLM이 해석한 자연어-코드 파일<br/>문서 내용을 바탕으로 정리한 목표 코드와 자주 틀리는 주의사항"]
+            HUMAN_DOC["갈래 B · 사람이 직접 타이핑한 동작 코드<br/>빈 뼈대 위에 직접 손으로 치고(omnivim) 테스트까지 통과시킨 검증된 코드"]
+        end
+
+        PICK{"참고할 코드 선택<br/>(LLM 정리본 vs 사람 작성본)"}
+
+        DOCTREE --> LLM_DOC & HUMAN_DOC
+        LLM_DOC -->|"LLM 정리본 선택"| PICK
+        HUMAN_DOC -->|"사람 작성본 선택"| PICK
     end
 
-    subgraph L2["[2단계 · 자연어 태스크-코드 추적] Backlog.md 자연어 카드를 격리 실행·훅·커밋으로 코드에 연결 (5개 저장소)"]
-        R13["13. coralstay-software-factory<br/>독립 프로세스 스폰·회수 설계 (SDD)"]
-        R14["14. agent-orchestrator<br/>Backlog.md 태스크별 worktree 스폰·판정"]
-        R15["15. claude-code-agile-hooks<br/>39종 절차·TDD·보안·서명 물리 게이트"]
-        R16["16. coding-agent-git-commit-tool<br/>Task-Id · 에이전트 출처 트레일러 기록"]
-        R17["17. source-header<br/>SPDX 헤더 · [왜·동작·확인·한계] 린터"]
-        R13 --> R14 & R15 & R16
+    subgraph STEP2["2. 태스크 승인 · 프로세스 킬 문맥 초기화 · 격리 구현 (coralstay-software-factory 계열)"]
+        PLAN["Backlog.md + claude-code-agile-hooks (태스크 초안 작성 · 1차 사람 승인)<br/>구현 계획·완료 조건·작업 순서를 훅으로 검사한 뒤 사람이 승인해야 정식 태스크 카드로 확정"]
+        KILL1["작성 에이전트 프로세스 강제 종료 (coralstay-software-factory 원칙)<br/>태스크 카드가 확정되면 카드를 쓰던 Claude / CLI 에이전트 프로세스를 kill로 종료해 이전 문맥을 비움"]
+        SIGN["upkeep + claude-code-agile-hooks (2차 Touch ID 착수 승인)<br/>사람이 하드웨어 키(Touch ID)로 직접 계획 승인 서명 커밋을 남겨야 코드 작업 착수 허용"]
+        ORCH["agent-orchestrator (단일 JVM 오케스트레이터 스폰 · 프롬프트 주입)<br/>전용 작업 공간(git worktree)을 열고 문맥이 비워진 새 CLI 에이전트 프로세스를 부를 때<br/>확정된 태스크 카드 + 1단계에서 고른 참고 코드 파일을 프롬프트로 함께 주입"]
+        GATE["claude-code-agile-hooks · source-header · coding-agent-git-commit-tool<br/>선행 테스트·파일 머리말(왜·동작·확인·한계) 통과 시 태스크 ID·에이전트 출처를 커밋에 자동 기록하고<br/>문맥이 분리된 별도 검증 프로세스가 코드 리뷰와 테스트 커버리지를 독립 판정"]
+        KILL2["agent-orchestrator 프로세스 강제 회수 · 3차 사람 최종 병합<br/>작업 종료 즉시 에이전트 프로세스를 kill로 제거해 문맥을 폐기하고 완료 여부를 판정<br/>(에이전트는 원격 push 차단 ➔ 사람이 최종 코드 리뷰 후 PR 병합)"]
+
+        PLAN --> KILL1 --> SIGN --> ORCH --> GATE --> KILL2
     end
 
-    subgraph L3["[3단계 · 붕괴 지점과 변화 측정] 코드 반영 후 시스템이 무너지는 조건을 실측·기록·역추적 (6개 저장소)"]
-        R18["18. react-next-spring-postgresql-terraform-aws<br/>풀스택 · Rocky VM · 월 $30 경계 검증 타겟"]
-        R19["19. ebpf-wire-to-code-tracer<br/>L2~L7 커널 추적 · 시뮬레이터 괴리 실측"]
-        R20["20. troubleshooting<br/>실전 장애(short read) 100% 재현 · C 복구"]
-        R21["21. central-docs-collector<br/>프롬프트·결정·커밋 다계층 정화 수집기"]
-        R22["22. central-docs<br/>4,770 프롬프트 · 234권 서지 검증 공개 원장"]
-        R23["23. github-gardenning<br/>프롬프트 의도 -> 코드 변화 역추적 분석"]
-        R21 --> R22
-        R22 --> R23
+    subgraph STEP3["3. 실환경 커널 측정 및 기록 · 역추적 (타겟 서비스 · eBPF 측정기 · 중앙 아카이브)"]
+        TARGET["react-next-spring-postgresql-terraform-aws<br/>검증·병합된 코드가 리눅스 서버(Rocky Linux VM)와 풀스택 애플리케이션 환경에서 실제 구동"]
+        EBPF["ebpf-wire-to-code-tracer (리눅스 커널 나노초 측정기)<br/>애플리케이션 로그로는 보이지 않는 네트워크 패킷 수신 ➔ 커널 대기·스케줄러 지연 ➔ 실제 함수 실행까지<br/>전 구간 시간을 나노초 단위로 실측해 숨은 병목과 시뮬레이터 착시를 판별"]
+        ARCHIVE["troubleshooting · central-docs-collector ➔ central-docs · github-gardenning<br/>실측된 장애·병목은 최소 코드로 재현해 남기고, 모든 프롬프트·결정·커밋 변화를 정화·보관하여<br/>다음 태스크 카드의 개선 근거로 다시 전달"]
+
+        TARGET --> EBPF --> ARCHIVE
     end
 
-    L0 -->|"고정 런타임 · @oss 번들 · 서명키 공급"| L1 & L2 & L3
-    L1 -->|"검증된 코드 규칙 · 오답 경계(PITFALLS) · 판정 기준"| L2
-    L2 -->|"자연어 태스크(Backlog.md) -> 코드 반영 및 게이트 검증"| L3
-    R18 & R19 & R20 -->|"붕괴 지점 · 실패 패턴 · 실행 흔적"| R21
-    R22 & R23 -->|"변화 재측정 및 다음 실험·규칙 보정"| L1 & L2
+    ENV -->|"고정 런타임 · 오픈소스 번들 공급"| DOCTREE
+    ENV -->|"고정 런타임 · 분리된 서명 키 공급"| PLAN
+    PICK -->|"선택한 참고 코드를 프롬프트에 첨부"| ORCH
+    KILL2 -->|"사람 최종 리뷰 후 PR 병합"| TARGET
+    ARCHIVE -->|"실측된 병목 · 개선점을 다음 태스크 카드로 환류"| PLAN
 ```
 
 ---
 
-## 3. 23개 프로젝트 요약 명세 (만든 의도 · 역할과 책임 · 입력 · 출력)
+## 2. 23개 프로젝트 요약 명세 (만든 의도 · 역할과 책임 · 입력 · 출력)
 
 ### [기반 환경] 런타임 고정 · 서명 분리 · 대문 (`3개`)
 
@@ -147,7 +123,7 @@ flowchart TD
 
 ---
 
-## 4. 로컬 워크스페이스 디렉터리 구조 (`~/githubs`)
+## 3. 로컬 워크스페이스 디렉터리 구조 (`~/githubs`)
 
 로컬 루트(`~/githubs`)는 단일 `PATH` 진입점(`bin/` 55종 CLI)과 포크 없는 오프라인 오픈소스 번들 보관소(`opensource/` 48종, `Backlog.md`·`ruff`·`googletest`·`shellspec` 등 포함)로 묶여 재현됩니다.
 

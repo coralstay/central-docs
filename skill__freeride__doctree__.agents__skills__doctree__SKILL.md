@@ -45,19 +45,19 @@ doctree audit <트랙_경로...> --track --strict
 # 워크스페이스 전체 스냅샷 ⟷ 15개 트랙의 category_tree.yaml 분류 그래프·1단계 평탄(NFC)·원시 바이트 전수 검증
 doctree audit --tree --track --strict
 
-# 분류 그래프 검증기 자체가 고의 결함을 모두 포착하는지 샌드박스 결함 주입 자가진단(7/7 시나리오)
+# 분류 그래프 검증기 자체가 고의 결함을 모두 포착하는지 샌드박스 결함 주입 자가진단(9/9 시나리오)
 doctree audit --self-check
 ```
 
 ### C. 도서 대장 · 3-Way 동기화 · 일괄 다운로드 · 폴더 정준화 (`classify` / `sync` / `pull` / `organize`)
 ```bash
-# 오프라인 최신 스냅샷 기준 16대 대분야·55개 세부분야 분류 트리 확인 (Drive API 호출 없음)
+# 오프라인 최신 스냅샷 기준 18대 대분야·79개 세부분야 분류 트리 확인 (Drive API 호출 없음)
 doctree classify [--strict]
 
-# 드라이브 스냅샷(SHA-256) ⟷ 로컬 전체 트랙 contents/(SHA-256) 3-Way 비교
-doctree sync
+# 드라이브 스냅샷(SHA-256) ⟷ 로컬 전체 트랙 contents/(SHA-256) 3-Way 비교 및 로컬 코퍼스·오픈소스 매핑 동기화
+doctree sync [--sync-corpus]
 
-# 미배치 드라이브 도서 전체를 55개 세부분야-15개 트랙 매핑으로 배정 (미리보기 -> --apply)
+# 미배치 드라이브 도서 전체를 79개 세부분야-15개 트랙 매핑으로 배정 (미리보기 -> --apply)
 doctree pull --missing
 doctree pull --missing --apply [--track <트랙명>]
 

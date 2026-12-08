@@ -1,11 +1,12 @@
 # 🔎 `toy-project/react-next-spring-postgresql-terraform-aws` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 14:34:32`
+- **추출 일시**: `2026-12-08 17:46:00`
 - **저장소 경로**: `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`
-- **총 커밋 수**: **58건**
+- **총 커밋 수**: **59건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `1c7e61f` | `2026-12-08 17:16` | `ai-claude-code` (G) | coralstay | feat: TASK-71 테스트 경계 지도·피라미드 계층 타깃·커버리지 게이트 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `b2bad36` | `2026-12-08 13:06` | `ai-claude-code` (G) | coralstay | chore: TASK-71 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `c786ea2` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-78 |  |
 | `57b8f40` | `2026-12-08 11:59` | `human` (G) | coralstay | Plan-Approved: TASK-77 |  |

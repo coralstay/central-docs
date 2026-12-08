@@ -142,8 +142,9 @@ doctree/
 ├── AGENTS.md                                            # 분류 및 스냅샷 아키텍처 규칙 정의서
 │
 ├── config/                                              # 순수 YAML 설정 데이터 (파이썬 코드 없음)
-│   ├── category_tree.yaml                               # 16개 대분야·55개 세부분야 고정 분류 트리 정의 (category_tree_file)
+│   ├── category_tree.yaml                               # 18개 대분야·79개 세부분야 고정 분류 트리 정의 (category_tree_file)
 │   ├── content_category_map.example.yaml                # Google Drive 파일 ID(file_id) ↔ 세부분야 ID(category_id) 배정표 예시 (복사해서 content_category_map.yaml로 사용, 실제 파일은 .gitignore 대상)
+│   ├── local_corpus_map.yaml                            # 로컬 비-드라이브 코퍼스(법령·국가기준·용어집) 및 버전 고정 오픈소스(.opensource) ➔ category_id 배정표
 │   └── project_layout_profiles.yaml                     # 로컬 워크스페이스 프로젝트 프로필(handcrafted/toolchain) 규격 (project_layout_profiles_file)
 │
 ├── snapshots/                                           # 일별 드라이브 스냅샷 원장 (.gitignore 대상 — 개인 메타데이터 보호)
@@ -171,9 +172,10 @@ doctree/
 │   │   ├── project_resetter.py                          # 비표준 항목·파생물을 비우고 순수 뼈대 + contents/ 원본만 남기는 초기화기 (Step 2)
 │   │   ├── track_manifest.py                            # 트랙별 .doctree-track.yaml 언어·실행기 매니페스트 로더
 │   │   └── boundary_errors.py                           # ExternalBoundary(4종)·BoundaryKind(6종)·DoctreeBoundaryError 통합 예외 계층
-│   ├── drive_sync/                                      # [도메인 2] 구글 드라이브 API 수집, 일별 스냅샷 변경 추적, 폴더 정준화 및 도서 트리 감사·동기화
+│   ├── drive_sync/                                      # [도메인 2] 구글 드라이브 API 수집, 일별 스냅샷 변경 추적, 폴더 정준화 및 도서·로컬 코퍼스 트리 감사·동기화
 │   │   ├── contents_organizer.py                        # contents/ 내 PDF를 contents/<도서명>/<도서명>.pdf 평탄·NFC 규격으로 정준 배치(--flatten 포함)
 │   │   ├── drive_pdf_fetcher.py                         # Google Drive API v3(about.get, files.list) 연동 및 DrivePdfRecord 생성
+│   │   ├── local_corpus_auditor.py                      # 비-드라이브 로컬 코퍼스(법령·국가기준·용어집) 및 버전 고정 오픈소스(.opensource) 매핑 동기화·양방향 검증기
 │   │   ├── snapshot_diff_tracker.py                     # KST 자정 기준 스냅샷 원자적 저장 및 5종 변경(Changes) 비교기
 │   │   ├── workspace_sync_engine.py                     # 로컬 contents/ 고속 해시 스캔, 3-Way 정합성 대조(sync) 및 청크 스트리밍 가져오기(pull) (Step 1)
 │   │   └── workspace_tree_auditor.py                    # category_tree.yaml 분류 그래프 기반 미배치 일괄 배치(pull --missing), 정합성 검증(audit --tree) 및 결함 주입 자가진단(--self-check)
@@ -210,6 +212,7 @@ doctree/
     │   ├── drive_api_cassettes.yaml                     # [선언형 명세] Google Drive API v3 about.get & files.list 페이지네이션 카세트
     │   ├── test_contents_organizer.py                   # contents/<도서명>/<도서명>.pdf 평탄·NFC 디렉토리 정준화(--flatten 포함) 검증
     │   ├── test_drive_pdf_fetcher.py                    # OAuth/서비스 계정 인증, 폴더 트리 해석, 슬래시 파일명, 카세트 통합 검증
+    │   ├── test_local_corpus_auditor.py                 # 로컬 코퍼스·버전 고정 오픈소스(.opensource) 매핑 로드·동기화·양방향 검증 테스트
     │   ├── test_snapshot_diff_tracker.py                # 스냅샷 원자적 저장, 동일 일자 덮어쓰기, 5종 Diff 및 변경 여부 검증
     │   ├── test_workspace_sync_engine.py                # 고속 로컬 해시 캐시, 3-Way 비교(sync) 및 청크 스트리밍 다운로드(pull) 검증 (Step 1)
     │   └── test_workspace_tree_auditor.py               # category_tree.yaml 분류 그래프 매핑·pull --missing·정합성 감사·자가진단 검증

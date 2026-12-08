@@ -1,6 +1,6 @@
 # 🔎 `dev-tools/omnivim` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-08 14:34:32`
+- **추출 일시**: `2026-12-08 17:46:00`
 - **저장소 경로**: `~/githubs/dev-tools/omnivim`
 - **총 커밋 수**: **11건**
 

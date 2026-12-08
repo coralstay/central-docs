@@ -1,7 +1,7 @@
 # 💬 전체 AI 프롬프트 통합 시계열 아카이브 (Claude · Antigravity · Codex · Cursor)
 
-- **추출 일시**: `2026-12-08 14:33:48`
-- **총 고유 프롬프트 수**: **4,842건** (Claude Code: 3,260건 / Antigravity: 1,549건 / Codex: 29건 / Cursor: 4건)
+- **추출 일시**: `2026-12-08 17:45:02`
+- **총 고유 프롬프트 수**: **4,870건** (Claude Code: 3,263건 / Antigravity: 1,574건 / Codex: 29건 / Cursor: 4건)
 - **추출 출처**: `~/.claude/**`, `~/.gemini/antigravity*/**`, `~/.codex/{thread_history_1.sqlite,sessions/**}`, `~/.cursor/projects/*/agent-transcripts/**`
 
 ---
@@ -42644,127 +42644,345 @@ career 디렉토리, cp 방식으로 바탕화면에 하나 만들어줘. 그리
 ```
 
 ### #4825 · `2026-12-08 11:38:45` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+- **세션 ID**: `3e85207d-c87c-4c4d-9eab-60db48cfb6f9` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl)
+
+```text
+! bash /private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/promote-all.sh
+```
+
+### #4826 · `2026-12-08 11:38:45` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
 - **세션 ID**: `3e85207d-c87c-4c4d-9eab-60db48cfb6f9` | **채널**: `project-transcript` | **추출 원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl)
 
 ```text
 <bash-input> bash /private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/promote-all.sh</bash-input>
 ```
 
-### #4826 · `2026-12-08 11:40:50` · **Antigravity CLI** (`~/github-gardenning`)
+### #4827 · `2026-12-08 11:38:45` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+- **세션 ID**: `3e85207d-c87c-4c4d-9eab-60db48cfb6f9` | **채널**: `project-transcript` | **추출 원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl)
+
+```text
+<bash-input> bash /private/tmp/claude-501/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9/scratchpad/promote-all.sh</bash-input>
+```
+
+### #4828 · `2026-12-08 11:40:50` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 기능 정합성 측면에서는 왜 그대로 무방하다는거야?
 ```
 
-### #4827 · `2026-12-08 11:47:18` · **Antigravity CLI** (`~/github-gardenning`)
+### #4829 · `2026-12-08 11:47:18` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 네가 실행해.
 ```
 
-### #4828 · `2026-12-08 11:51:47` · **Antigravity CLI** (`~/github-gardenning`)
+### #4830 · `2026-12-08 11:51:47` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 Steward 이거 본거같은데? 내용이 뭐야?
 ```
 
-### #4829 · `2026-12-08 11:55:15` · **Antigravity CLI** (`~/github-gardenning`)
+### #4831 · `2026-12-08 11:55:15` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 이 세션에서 뭘하려고했는지 요약해봐
 ```
 
-### #4830 · `2026-12-08 11:55:48` · **Antigravity CLI** (`~/github-gardenning`)
+### #4832 · `2026-12-08 11:55:48` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 다시 실험이 제대로 수행되었는지 재검증해줘
 ```
 
-### #4831 · `2026-12-08 11:57:18` · **Antigravity CLI** (`~/github-gardenning`)
+### #4833 · `2026-12-08 11:57:18` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 대문에 컴퓨테이셔널 씽킹은 주로 소프트웨어 엔지니어로써 일할때 사용하고, 현장경험을 통해 사람과 일하는 방식또한 익힌 사람이란걸 명시해줘.
 ```
 
-### #4832 · `2026-12-08 12:00:25` · **Antigravity CLI** (`~/github-gardenning`)
+### #4834 · `2026-12-08 12:00:25` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 공사현장경험과 숙박업 운영 경험이있어.
 ```
 
-### #4833 · `2026-12-08 12:12:14` · **Antigravity CLI** (`~/github-gardenning`)
+### #4835 · `2026-12-08 12:12:14` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 일단 대문 순서를 바꾸자. 일단 Reference-driven? 이런용어 안되. 이게 뭔지 몰라 안써. 다른 키워드를 하자면, 어떤 내용들이 들어갈지 키워드 4개부터 정해보자. 봐봐 이 프로젝트 목적과 의도는 몇가지 질문에서 시작되었어. 처음 대학생때 프로젝트만들었던 발화의도 추론 시스템(STT는 완성하지못함) 의 연장선에 있고, 또한 그떄 쯤 컴퓨테이셔널 씽킹 말고도 지금 추가한 현장과 숙박업에 대한 사람을 대할때의 생각들도 있어. 그러면서 프로그래밍과 실무 관련 서적 등 만화책보듯이 논문도 읽고 짧게 검증해보는 습관도 존재하고. 그러한 연장선에서 이 시스템이 만들어졌어. 어떠한 도서나 사실들 정보들을 보고 프로그래밍으로 표현하고, 이를 코드에 반영했을때 이 시스템은 언제 무너지는가 혹은 어떤 변화가 있는지 추적하기 위한 시스템이야. backlog.md cli 오픈소스로 태스크 카드 추적과 이 자연어로된 태스크를 추적하여 코드에 반영하는 시스템 부분도 있고 이를 다시 측정하는 방법이지. 전체 레포를 뒤져보고 어떻게하면 잘 표현할지 한번 생각해보고 내가 적은 프롬프트를 고려해서 coralstay 아래 첫번째 문단을 바꿔보자. 깨진 이미지는 다른걸로 바꾸던가. 센트럴 독스 레퍼런시즈 플랫폼은 런타임 환경으로 바꾸고. 주로 쓰는게 cli python, java,C 정도야. 사용한 언어만 적어둬. SQL TLA+ POSIX sh 뭐 이런거도 나쁘진않네. 하지만 써본거랑 아는거랑은 다르자나? 이런것도 나눠서 적을까?
 ```
 
-### #4834 · `2026-12-08 12:14:25` · **Antigravity CLI** (`~/githubs`)
+### #4836 · `2026-12-08 12:14:25` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 다시 문서 정합을 확인해. 그리고 캡스톤 파일 총 몇개니?
 ```
 
-### #4835 · `2026-12-08 12:16:15` · **Antigravity CLI** (`~/github-gardenning`)
+### #4837 · `2026-12-08 12:16:15` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 한번만들어봐. 그리고 결과를보고 하나씩 피드백줄께. 그리고 협업이 중요하진않아. 협업이란단어는 빼 나에대해서만 이야기할꺼야
 ```
 
-### #4836 · `2026-12-08 12:19:41` · **Antigravity CLI** (`~/github-gardenning`)
+### #4838 · `2026-12-08 12:19:41` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 파이썬도 주로쓰는 언어는 아니야. 그리고 손에 익은 언어도 아니야. 프로그래밍안한지 오래됬어 프롬프트로 보고 제어만하고있다는 것도 알려줘.
 ```
 
-### #4837 · `2026-12-08 12:22:28` · **Antigravity CLI** (`~/github-gardenning`)
+### #4839 · `2026-12-08 12:22:28` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 수정하는 방법은 위에서부터 아래로 한문단씩 피드백을 주면서 바꿀꺼야. 전체를 바꾸진마.
 ```
 
-### #4838 · `2026-12-08 12:24:21` · **Antigravity CLI** (`~/githubs`)
+### #4840 · `2026-12-08 12:24:21` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 다시한번 서브에이전트를 시켜서 문서정합을 찾고, 내가 누락된 게 어딨는지 내가찾아줄게 뭐가있는지 알아바줘.
 ```
 
-### #4839 · `2026-12-08 12:24:55` · **Antigravity CLI** (`~/github-gardenning`)
+### #4841 · `2026-12-08 12:24:55` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 우선반영해. 지금 깃헙 대문페이지보면서 피드백주면서 진행할거야.
 ```
 
-### #4840 · `2026-12-08 12:28:35` · **Antigravity CLI** (`~/github-gardenning`)
+### #4842 · `2026-12-08 12:28:35` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 또한, 이 시스템은 어떠한 문서가 주어졌을때 llm 이 코드로 변환하는 기능이 있으며, 이를 보고 사람이 평가하는 기능도있습니다.  이는 프롬프트만 진행하고있는 현재상태를 보완하고, 컴퓨테이셔널 싱킹을 지속 훈련하는 목적과 퓨샷프롬프팅, RAG, 등의 목적을 동시 구현 및 달성하기 위한 장치입니다. <- 이걸 잘 레포를 잘 뒤져서 반영한다음 문구를 만들어줘
 ```
 
-### #4841 · `2026-12-08 12:56:44` · **Antigravity CLI** (`~/github-gardenning`)
+### #4843 · `2026-12-08 12:56:44` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 또한, 이 시스템은 어떠한 문서가 주어졌을때 llm 이 코드로 변환하는 기능이 있으며, 이를 보고 사람이 평가하는 기능도있습니다.  이는 프롬프트만 진행하고있는 현재상태를 보완하고, 컴퓨테이셔널 싱킹을 지속 훈련하는 목적과 퓨샷프롬프팅, RAG, 등의 목적을 동시 구현 및 달성하기 위한 장치입니다. <- 이걸 잘 레포를 잘 뒤져서 반영한다음 문구를 만들어줘
 ```
 
-### #4842 · `2026-12-08 12:57:02` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+### #4844 · `2026-12-08 12:57:02` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
 - **세션 ID**: `3e85207d-c87c-4c4d-9eab-60db48cfb6f9` | **채널**: `project-transcript` | **추출 원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl)
 
 ```text
 다시 확인해줘.
+```
+
+### #4845 · `2026-12-08 16:36:21` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+- **세션 ID**: `3e85207d-c87c-4c4d-9eab-60db48cfb6f9` | **채널**: `project-transcript` | **추출 원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl)
+
+```text
+다시 확인해봐
+```
+
+### #4846 · `2026-12-08 16:36:37` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+다시한번 서브에이전트를 시켜서 문서정합을 찾고, 내가 누락된 게 어딨는지 내가찾아줄게 뭐가있는지 알아바줘.
+```
+
+### #4847 · `2026-12-08 16:36:41` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+또한, 이 시스템은 어떠한 문서가 주어졌을때 llm 이 코드로 변환하는 기능이 있으며, 이를 보고 사람이 평가하는 기능도있습니다.  이는 프롬프트만 진행하고있는 현재상태를 보완하고, 컴퓨테이셔널 싱킹을 지속 훈련하는 목적과 퓨샷프롬프팅, RAG, 등의 목적을 동시 구현 및 달성하기 위한 장치입니다. <- 이걸 잘 레포를 잘 뒤져서 반영한다음 문구를 만들어줘
+```
+
+### #4848 · `2026-12-08 16:36:45` · **Antigravity CLI** (`~/githubs/freeride/handcrafted-python`)
+- **세션 ID**: `d7d7085d-2361-43d5-be03-2844675c99ac` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+진행하고. 그리고, ear 0% 문제 풀어야하는문제니까 드래프트에 넣어줘.
+```
+
+### #4849 · `2026-12-08 16:36:49` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+다시 실험이 제대로 수행되었는지 재검증해줘
+```
+
+### #4850 · `2026-12-08 16:39:57` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+문제를 쪼개고 규칙과 불변식으로 따지는 컴퓨테이셔널 씽킹(Computational Thinking) 은 주로 소프트웨어 엔지니어로서 일할 때 사용하고, 공사 현장 경험과 숙박업 운영 경험을 거치며 현장에서 사람을 대하고 사람과 일하는 방식 또한 익혔습니다. 직접 손으로 코드를 치며 프로그래밍을 안 한 지는 오래되었고, 현재는 직접 코딩하는 대신 터미널(CLI)에서 자연어 프롬프트로 결과를 읽고 방향과 제약을 제어만 하고 있습니다. 여기에 프로그래밍·실무 서적(234권)과 논문을 만화책 보듯 읽고 짧게 검증해보는 오랜 습관이 이어지며 지금의 시스템이 만들어졌습니다 -> 이문단 너무길어. 3줄로 300자 만ㄷ르어봐. 키워드는 컴퓨테이셔널 씽킹이고 이것이 훈련으로 얻어졌다는것, 그리고 이를 실물과 가상 즉 소프트웨어엔지니어링에 적용한다는걸 줄여봐
+```
+
+### #4851 · `2026-12-08 16:43:40` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+이 문단의 의도가 뭐야? 프레임워크가 필요한데? 갑자기 왜나와? 컴퓨테이셔널 씽킹이란게?핵심 사고 도구인 컴퓨테이셔널 씽킹(Computational Thinking) 은 서적(234권)·논문을 만화책 보듯 읽고 짧게 검증해 온 반복 훈련으로 얻어졌습니다.
+이렇게 훈련된 사고를 실물(공사 현장·숙박업 운영에서 사람을 대하고 일하는 현장)과 가상(소프트웨어 엔지니어링 시스템 설계) 양쪽에 맞게 적용합니다.
+직접 손으로 프로그래밍하지 않은 지는 오래되어, 현재는 터미널(CLI)에서 자연어 프롬프트로 결과를 읽고 방향과 제약을 제어만 하고 있습니다.
+
+이 시스템의 목적은 분명합니다. 어떠한 도서나 사실·정보를 보고 프로그래밍으로 표현해 코드에 반영했을 때, 이 시스템은 언제 무너지는가 혹은 어떤 변화가 생기는가를 추적하고 다시 측정하기 위한 시스템입니다. 직접 코드를 타이핑하지 않고 프롬프트로 제어하기 때문에, 오픈소스 Backlog.md CLI로 자연어 태스크 카드를 추적해 코드에 반영하고, 내가 읽고 통제할 수 있는 한글 헤더(source-header)·39종 물리 훅·테스트·커널 트레이서·중앙 아카이브(central-docs)로 언제 무너지고 무엇이 바뀌는지 다시 측정합니다.
+
+또한 어떠한 문서(도서·논문 문단, 수식, 표, 타 언어 코드)가 주어졌을 때 이를 구조화(doctree 2단 VLM·섹션 IR)한 뒤 LLM이 원문 근거에 기반한 실행 코드와 단위 테스트로 변환하고, 그 결과를 사람이 직접 읽고 평가·승인하는 기능(handcrafted-python 샌드박스 실행 검증·파일럿 대조 검수 및 @snippet 승인 레지스트리)을 갖추고 있습니다. 이는 ① 프롬프트로만 진행하고 있는 현재 상태를 보완하고, ② 문서 속 개념이 코드·불변식·테스트로 치환되는 과정을 평가하며 컴퓨테이셔널 씽킹을 지속 훈련하는 동시에, ③ 실행 검증과 사람 평가를 통과한 문서 ↔ 코드 ↔ 테스트·오답 경계(PITFALLS) 쌍을 축적해 퓨샷 프롬프팅(Few-shot Prompting)과 RAG 목적을 함께 구현·달성하기 위한 장치입니다. 이많은게 지금 여기 필요할까?
+```
+
+### #4852 · `2026-12-08 16:45:23` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+걍 지워.
+```
+
+### #4853 · `2026-12-08 16:51:32` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+1. 런타임 환경과 코드베이스 구성 (직접 코딩이 아닌 프롬프트 제어)
+손으로 직접 코딩하지 않은 지 오래되었기 때문에, 파이썬을 포함한 아래 언어들은 제 손에 익어 직접 타이핑하는 언어가 아닙니다. 제가 직접 다루는 것은 CLI 환경에서의 자연어 프롬프트·태스크 카드·검증 결과 독해와 제어이며, 아래 언어들은 그 제어를 통해 이 시스템 안에 생성·검증된 코드들의 실제 분포입니다.
+
+런타임 환경: macOS arm64 로컬 호스트 + 커널·클러스터 실측용 Rocky Linux VM (eBPF · k3s) + dev-toolchain 버전 고정 런타임(asdf + 오프라인 @oss 번들 48종)
+구분    항목    시스템 내 실제 역할과 제어 방식 (코드 실측 기준)
+직접 다루는 조작 계층
+(직접 읽고 판단·승인·통제)    CLI · 자연어 프롬프트 · Backlog.md · Touch ID 서명    • 코드를 직접 타이핑하는 대신 요구사항과 반증 조건을 자연어 프롬프트(4,770건)와 Backlog.md 카드로 정의하고, 계획 승인(Plan-Approved 하드웨어 서명)과 실행 로그·주석 독해로 제어
+본체 구현에 주로 생성된 언어
+(프롬프트로 제어·검수하는 본체 코드)    Python · Java · C    • Python (9.2만 줄, 14개 저장소): 손에 익어 직접 짜는 언어가 아니며, 도서·프롬프트 수집기(doctree, central-docs-collector)·39종 훅(claude-code-agile-hooks)·린터를 에이전트로 구현하고 [왜·동작·확인·한계] 주석과 테스트로 읽으며 제어
+• Java (3.6만 줄, 3개 저장소): 프로세스 격리 오케스트레이터(agent-orchestrator), JLS 25 명세 검증, Spring 백엔드
+• C (8.4천 줄, 3개 저장소): 리눅스 커널 eBPF L2~L7 트레이서(ebpf-wire-to-code-tracer), SOCK_STREAM short read 프레임 재조립 재현(troubleshooting)
+특정 검증 · 명세 · 타겟에 동원한 언어
+(실험 목적별로 가져다 쓴 도구)    POSIX sh · SQL · TLA+ · TypeScript · C++ · Terraform    • POSIX sh (2.2만 줄): 런타임 부트스트랩(dev-toolchain), 운영 재초기화 가드(upkeep), 저장소 진입 스크립트
+• SQL · TLA+: 7종 DBMS 실행계획·락 비교(databases), 고의 버그 주입 상태 전이 붕괴 반증(devOps-LifeCycle)
+• TypeScript · C++ · Terraform: 풀스택 타겟 UI(react-next-spring-postgresql-terraform-aws), GTest 0.1초 러너(handcrafted-cpp), 클라우드 비용·모의 배포 검증 이거도 지워
+```
+
+### #4854 · `2026-12-08 16:55:04` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+프로그램 동작으로 설명할게. 쉬운 다이어그램으로 하나 만들어줘. 어떠한 문서가 주어진다면 이를 OCR 내지는 구조화 (doctree쪽확인해서 키워드 가져와) 한다음 이를 코드로 만든 템플릿(이것도 이름이 있어 가져와) 으로 만들고. 이를 llm이 해석한 자연어 - 코드 라고 정의한다. 그리고 다른파일 하나는 사람이 직접 타이핑하는데, 이것은 동작가능한 코드이다.(이 코드는 이후 react simple web app 처럼 어플리케이션에서 참고하는 데이터이다. 사람쪽을 택할 수도 있고, llm이 만든 파일을 선택할수도있어.) 일단 여기까지 그려봐.
+```
+
+### #4855 · `2026-12-08 16:57:09` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+SK 인가봄. 지산센터 성수동
+```
+
+### #4856 · `2026-12-08 17:00:14` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+
+```text
+1.면접손익 질문 방어용숫자 OCC ADR 수기식 누락. 2.2는 가능함. 3은 연락안됨.
+```
+
+### #4857 · `2026-12-08 17:07:08` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+프로그램 기본 동작흐름 계속 하자. 소프트웨어 팩토리 계열로 넘어와 이때. 독트리계열은 문서를만들기만하자나? 사람이 타이핑하고. 이때 소프트웨어 팩토리계열에선 어떠한 소프트웨어 프로젝트가 진행되면 깃허브에 fork 된 backlog.md 와 클로드훅, 그리고 여러장치들(뭔가더있는데 네가찾아봐, 그리고 검증도) 에서는 결국 backlog.md 포맷에 맞는 태스크 카드를 하나만들꺼야. 여기서 독트리쪽에서만든 여러파일들을 찾아서 가져오고 이때 해당 파일(독트리쪽) 이 태스크 ID 카드 구현시 프롬프트로 들어갈거야.
+```
+
+### #4858 · `2026-12-08 17:10:10` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+1.면접손익 질문 방어용숫자 OCC ADR 수기식 누락. 2.2는 가능함. 3은 연락안됨.
+```
+
+### #4859 · `2026-12-08 17:15:33` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+내가 타이핑한 용어말고 프로젝트에서 쓰는용어로 바꿔줘.그리고 승인절차나 소프트웨어팩토리에서 어떤일이벌어지는지 알 수있게. 그리고 이것과 함께, ebpf 측정기의 역할도 정의해줘
+```
+
+### #4860 · `2026-12-08 17:18:13` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+뭐 그래도 되. 방어선이아니라 그냥 당연히 해야하는거자나
+```
+
+### #4861 · `2026-12-08 17:19:07` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+누락된거 리스트업해주고, 컨티넘 서류없다.
+```
+
+### #4862 · `2026-12-08 17:21:26` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+2.없다. 3.없다 4.비포애프터없다 그냥 바르면되지 5.없다. 6.없다.1만 다시 리스트업
+```
+
+### #4863 · `2026-12-08 17:23:45` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+3단계 사람 승인 경계 (human-signers): ① 초안(draft)에서 정식 태스크(task-<ID>)로의 승격 승인, ② Secure Enclave Touch ID로 직접 서명하는 착수 승인(Plan-Approved: <ID>), ③ 완료 판정(Verdict) 이후 최종 코드 리뷰 및 PR 병합(에이전트 프로세스는 git push 물리 차단)은 항상 사람이 수행합니다.
+Sigkill Foundry 프로세스·컨텍스트 격리: Implementer(구현)와 Reviewer·Verifier(판정)가 추론 컨텍스트를 공유하며 자기합리화하지 못하도록 독립 헤드리스 프로세스(claude -p)와 전용 git worktree로 격리하고, 태스크가 끝나면 SIGTERM ➔ SIGKILL로 프로세스와 세션 컨텍스트를 즉시 폐기합니다.
+eBPF 측정기 (ebpf-wire-to-code-tracer · kray / krayctl)의 역할: 애플리케이션 언어 런타임(JVM·Node·Go 등)의 시계가 켜지기 전후에 리눅스 커널 내부에서 발생하는 4대 사각지대—① 소켓 수신 버퍼 적체(L5 sk_rcvbuf Dwell), ② 스레드 핸드오프 futex 락·CPU 런큐 대기(L6 Pre-Compute), ③ 함수 실행 중 페이지 폴트·블록 I/O·스케줄러 선점 착시(L7 On/Off-CPU 분리), ④ 송신 반환 후 커널 내부 드롭·재전송(L4 kfree_skb)—를 L2 XDP ~ L7 Uprobe 전 구간 단일 64비트 req_id 나노초 타임스탬프로 실측해, 유저스페이스 로그·시뮬레이터의 ‘가짜 정상 판정’을 반증하고 다음 Backlog.md 태스크의 정량 근거([VERDICT])를 공급합니다. -> 이거 지워. 그리고 에이전트오케스트레이터가 jvm 이란것과 태스크카드 작성되면 해당 클로드나 cli 에이전트들 프로세스킬로 제거하고 문맥지운다는것. 즉, 프로세스를 부를때 태스크카드가 프롬프트로 들어가야함. 이것 반영해.
+```
+
+### #4864 · `2026-12-08 17:27:15` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+전체 시스템 흐름도기 떄문에, 리포지토리 이름으로 사람에게 친숙한 언어로 동작을 설명하면서 그려줘.
+```
+
+### #4865 · `2026-12-08 17:29:05` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+테스트 방식은 어떻게했니? 다른테스트방식은 없을까?
+```
+
+### #4866 · `2026-12-08 17:31:13` · **Antigravity CLI** (`~/githubs/freeride/handcrafted-python`)
+- **세션 ID**: `d7d7085d-2361-43d5-be03-2844675c99ac` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+호텔업으로 넘어가면, 봐야할 도메인들이 등 가구, 배게 화장품, 식음료 전자기기 등등이있지 커머스계열일거야. 어떤 서류들이 들어가야지 코드로 표현했을때 결국 시크킬파운더리에 들어가는 태스크, 그리고 그프롬프팅이 결국 제품에 잘 반영될까?
+```
+
+### #4867 · `2026-12-08 17:32:59` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+A+B+C 가 E2E 성격인가?
+```
+
+### #4868 · `2026-12-08 17:34:08` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+D 안 까지도해. 지금까지한테스트들은 테스트 피라미드 어디에 위치하는가
+```
+
+### #4869 · `2026-12-08 17:36:04` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `395a182f-5a4e-495b-86d0-afdcefd4a5c6` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/395a182f-5a4e-495b-86d0-afdcefd4a5c6/.system_generated/logs/transcript_full.jsonl)
+
+```text
+1.전체시스템흐름도 지식코드화 이부분 섹션 전부 지워.
+```
+
+### #4870 · `2026-12-08 17:40:27` · **Antigravity CLI** (`~/githubs/freeride/handcrafted-python`)
+- **세션 ID**: `d7d7085d-2361-43d5-be03-2844675c99ac` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/.system_generated/logs/transcript_full.jsonl)
+
+```text
+호텔 기준으로잡지않아도 그런가? 필수 고시 속성 등등 DB들이 어떤 모양인데? 어떤게필요할까? githubs 아래 레포들 모두 체크하고 어떤게필요할지 생각해봐
 ```

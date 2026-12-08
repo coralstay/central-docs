@@ -1,7 +1,7 @@
 # 💬 `_global` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-08 14:34:32`
-- **총 프롬프트 수**: **2,112건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-08 17:46:00`
+- **총 프롬프트 수**: **2,119건** (Append-only 영구 보존)
 
 ---
 
@@ -21357,4 +21357,53 @@ career 디렉토리, cp 방식으로 바탕화면에 하나 만들어줘. 그리
 
 ```text
 다시한번 서브에이전트를 시켜서 문서정합을 찾고, 내가 누락된 게 어딨는지 내가찾아줄게 뭐가있는지 알아바줘.
+```
+
+### [2113] `2026-12-08 16:36:37` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+다시한번 서브에이전트를 시켜서 문서정합을 찾고, 내가 누락된 게 어딨는지 내가찾아줄게 뭐가있는지 알아바줘.
+```
+
+### [2114] `2026-12-08 16:57:09` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+SK 인가봄. 지산센터 성수동
+```
+
+### [2115] `2026-12-08 17:00:14` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
+
+```text
+1.면접손익 질문 방어용숫자 OCC ADR 수기식 누락. 2.2는 가능함. 3은 연락안됨.
+```
+
+### [2116] `2026-12-08 17:10:10` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+1.면접손익 질문 방어용숫자 OCC ADR 수기식 누락. 2.2는 가능함. 3은 연락안됨.
+```
+
+### [2117] `2026-12-08 17:18:13` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+뭐 그래도 되. 방어선이아니라 그냥 당연히 해야하는거자나
+```
+
+### [2118] `2026-12-08 17:19:07` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+누락된거 리스트업해주고, 컨티넘 서류없다.
+```
+
+### [2119] `2026-12-08 17:21:26` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+2.없다. 3.없다 4.비포애프터없다 그냥 바르면되지 5.없다. 6.없다.1만 다시 리스트업
 ```

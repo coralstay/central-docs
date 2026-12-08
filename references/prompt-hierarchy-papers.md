@@ -1,6 +1,6 @@
 # 🎓 프롬프트 · 컨텍스트 계층구조 핵심 논문 & 엔지니어링 문헌
 
-- **최종 갱신**: `2026-12-08 14:35:38`
+- **최종 갱신**: `2026-12-08 17:47:51`
 - **저작권 원칙**: `coralstay-software-factory/design/참고-노트/README.md` 기준 준수 — **원문 PDF·HTML·초록 전문 사본을 보관하지 않고**, 원문 URL 링크·정확한 라이선스·자기 말로 쓴 한국어 읽기 노트만 보관합니다.
 - **상위 목차**: [`references/README.md`](./README.md) · [`chip-huyen-ai-engineering.md`](./chip-huyen-ai-engineering.md)
 - **공식 BibTeX 서지 메타데이터**: [`papers/BIBLIOGRAPHY.bib`](file:///Users/coralstay/central-docs/references/papers/BIBLIOGRAPHY.bib)

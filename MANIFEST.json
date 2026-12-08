@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T14:37:07.945947+09:00",
+  "generated_at": "2026-12-08T17:48:56.752014+09:00",
   "workspace_root": "~/githubs",
   "target_dir": "~/central-docs",
-  "total_count": 9332,
+  "total_count": 9335,
   "decision_digest_count": 405,
-  "extracted_prompt_count": 4842,
-  "preserved_prompt_count": 106,
-  "git_commit_count": 922,
+  "extracted_prompt_count": 4870,
+  "preserved_prompt_count": 108,
+  "git_commit_count": 941,
   "redaction_stats": {
-    "LOCAL_HOST_USER": 15584,
+    "LOCAL_HOST_USER": 15609,
     "PII_EMAIL": 1514,
     "PII_CERT_NO": 15,
     "PRIVATE_IPV4": 1124,
@@ -29,16 +29,16 @@
   "counts_by_category": {
     "decision": 977,
     "prompt": 61,
-    "agent": 270,
+    "agent": 272,
     "skill": 182,
-    "design": 7111,
+    "design": 7112,
     "ops-sec": 731
   },
   "counts_by_hierarchy": {
     "L0-system-policy": 709,
-    "L1-repo-context": 7432,
+    "L1-repo-context": 7433,
     "L2-skills-tools": 182,
-    "L3-intent-prompts": 932,
+    "L3-intent-prompts": 934,
     "L4-execution-trace": 77
   },
   "audit_warnings": [
@@ -11744,9 +11744,9 @@
       "display_rel_path": "~/.claude/hooks-logs/nerf-receipts.jsonl",
       "flat_filename": "decision__claude__hooks-logs__nerf-receipts.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 9715077,
-      "modified_at": "2026-12-08 14:07",
-      "sha256": "1d0e798b8382555a",
+      "size_bytes": 9728588,
+      "modified_at": "2026-12-08 17:36",
+      "sha256": "071daa726ca87052",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -11801,8 +11801,8 @@
       "flat_filename": "decision__EXTRACTED__CODEX_MEMORIES_GOALS.md",
       "extension": ".md",
       "size_bytes": 389,
-      "modified_at": "2026-12-08 14:33",
-      "sha256": "73f316725d5bc78a",
+      "modified_at": "2026-12-08 17:44",
+      "sha256": "78ae937c7c838b40",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -13074,9 +13074,9 @@
       "display_rel_path": "toy-project/react-next-spring-postgresql-terraform-aws/backlog/tasks/task-71 - 테스트-경계-지도·피라미드-계층-타깃·커버리지-게이트.md",
       "flat_filename": "decision__toy-project__react-next-spring-postgresql-terraform-aws__backlog__tasks__task-71_-_테스트-경계-지도·피라미드-계층-타깃·커버리지-게이트.md",
       "extension": ".md",
-      "size_bytes": 7051,
-      "modified_at": "2026-12-08 13:43",
-      "sha256": "5656efb3c2f97dfd",
+      "size_bytes": 8370,
+      "modified_at": "2026-12-08 17:34",
+      "sha256": "a3ca00dcaf573380",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13732,9 +13732,9 @@
       "display_rel_path": "~/.claude + ~/.gemini (전수 추출 시계열 통합본)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md",
       "extension": ".md",
-      "size_bytes": 3007052,
-      "modified_at": "2026-12-08 14:33",
-      "sha256": "c2261e53b3c8177f",
+      "size_bytes": 3029274,
+      "modified_at": "2026-12-08 17:45",
+      "sha256": "97ec69ae1bb3d98b",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13746,9 +13746,9 @@
       "display_rel_path": "~/.claude + ~/.gemini + ~/.codex + ~/.cursor (JSONL 통합 데이터셋)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 2969899,
-      "modified_at": "2026-12-08 14:33",
-      "sha256": "a02a148d4802bb80",
+      "size_bytes": 2991929,
+      "modified_at": "2026-12-08 17:45",
+      "sha256": "8c23e0d0613d4c09",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13760,9 +13760,9 @@
       "display_rel_path": "~/.claude/history.jsonl + projects/**/*.jsonl",
       "flat_filename": "prompt__EXTRACTED__CLAUDE_PROMPTS_BY_PROJECT.md",
       "extension": ".md",
-      "size_bytes": 1331270,
-      "modified_at": "2026-12-08 14:33",
-      "sha256": "befcd4deb435cfef",
+      "size_bytes": 1332223,
+      "modified_at": "2026-12-08 17:45",
+      "sha256": "ea648e3ca6343d9d",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13775,8 +13775,8 @@
       "flat_filename": "prompt__EXTRACTED__CODEX_CURSOR_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 92703,
-      "modified_at": "2026-12-08 14:33",
-      "sha256": "9cc41a965bb4f114",
+      "modified_at": "2026-12-08 17:45",
+      "sha256": "527d0499d2b61473",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13788,9 +13788,9 @@
       "display_rel_path": "~/.gemini/antigravity*/history.jsonl + brain/**/transcript.jsonl",
       "flat_filename": "prompt__EXTRACTED__ANTIGRAVITY_GEMINI_PROMPTS.md",
       "extension": ".md",
-      "size_bytes": 877351,
-      "modified_at": "2026-12-08 14:33",
-      "sha256": "09b0a4569f26d5b0",
+      "size_bytes": 894991,
+      "modified_at": "2026-12-08 17:45",
+      "sha256": "23875e00de579bef",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13900,9 +13900,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/history.jsonl",
       "flat_filename": "prompt__gemini__antigravity-cli__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 534670,
-      "modified_at": "2026-12-08 12:56",
-      "sha256": "4e43607014db336f",
+      "size_bytes": 549416,
+      "modified_at": "2026-12-08 17:40",
+      "sha256": "66dca3a939543367",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13914,9 +13914,9 @@
       "display_rel_path": "~/.claude/history.jsonl",
       "flat_filename": "prompt__claude__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 855151,
-      "modified_at": "2026-12-08 12:57",
-      "sha256": "7cd071499dd3ebfe",
+      "size_bytes": 855368,
+      "modified_at": "2026-12-08 16:36",
+      "sha256": "17cc12d79df08a4c",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -14558,9 +14558,9 @@
       "display_rel_path": "~/.claude/hooks-logs/standup/2026-12-08.md",
       "flat_filename": "prompt__claude__hooks-logs__standup__2026-12-08.md",
       "extension": ".md",
-      "size_bytes": 3861,
-      "modified_at": "2026-12-08 14:07",
-      "sha256": "5efb5e68678ac401",
+      "size_bytes": 7773,
+      "modified_at": "2026-12-08 17:19",
+      "sha256": "5448106c79a10f2a",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -15359,6 +15359,34 @@
       "size_bytes": 29007,
       "modified_at": "2026-11-12 19:16",
       "sha256": "b1beeb224ae52d7e",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "agent",
+      "subcategory": "antigravity-brain-meta",
+      "project": "global-antigravity-cli",
+      "origin_scope": "global-antigravity",
+      "source_path": "~/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/scratch/report_a1_laws.json",
+      "display_rel_path": "~/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/scratch/report_a1_laws.json",
+      "flat_filename": "agent__gemini__antigravity-cli__brain__d7d7085d__scratch__report_a1_laws.json",
+      "extension": ".json",
+      "size_bytes": 101021,
+      "modified_at": "2026-12-08 16:56",
+      "sha256": "d9c0d263c0816bb9",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "agent",
+      "subcategory": "antigravity-brain-meta",
+      "project": "global-antigravity-cli",
+      "origin_scope": "global-antigravity",
+      "source_path": "~/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/scratch/report_a2_standards_glossaries.json",
+      "display_rel_path": "~/.gemini/antigravity-cli/brain/d7d7085d-2361-43d5-be03-2844675c99ac/scratch/report_a2_standards_glossaries.json",
+      "flat_filename": "agent__gemini__antigravity-cli__brain__d7d7085d__scratch__report_a2_standards_glossaries.json",
+      "extension": ".json",
+      "size_bytes": 33573,
+      "modified_at": "2026-12-08 16:56",
+      "sha256": "97ded44b707d308a",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -19108,9 +19136,9 @@
       "display_rel_path": "freeride/doctree/.agents/skills/doctree/SKILL.md",
       "flat_filename": "skill__freeride__doctree__.agents__skills__doctree__SKILL.md",
       "extension": ".md",
-      "size_bytes": 6101,
-      "modified_at": "2026-12-04 15:30",
-      "sha256": "83fcba8dacc45579",
+      "size_bytes": 6169,
+      "modified_at": "2026-12-08 17:07",
+      "sha256": "e65a13a9eab0c916",
       "hierarchy_layer": "L2-skills-tools"
     },
     {
@@ -20047,7 +20075,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__manifest.json",
       "extension": ".json",
       "size_bytes": 10490,
-      "modified_at": "2026-12-08 14:27",
+      "modified_at": "2026-12-08 17:38",
       "sha256": "8eee0b01499ea567",
       "hierarchy_layer": "L2-skills-tools"
     },
@@ -20914,9 +20942,9 @@
       "display_rel_path": ".github-profile/README.md",
       "flat_filename": "design__.github-profile__README.md",
       "extension": ".md",
-      "size_bytes": 26929,
-      "modified_at": "2026-12-08 12:30",
-      "sha256": "6c673d1031984619",
+      "size_bytes": 22039,
+      "modified_at": "2026-12-08 17:36",
+      "sha256": "ab63d0000b035632",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -23252,9 +23280,9 @@
       "display_rel_path": "freeride/README.md",
       "flat_filename": "design__freeride__README.md",
       "extension": ".md",
-      "size_bytes": 24125,
-      "modified_at": "2026-12-08 11:33",
-      "sha256": "804b44c0a7c508cd",
+      "size_bytes": 24356,
+      "modified_at": "2026-12-08 17:08",
+      "sha256": "5bbe080e869694fe",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -118774,9 +118802,9 @@
       "display_rel_path": "freeride/doctree/README.md",
       "flat_filename": "design__freeride__doctree__README.md",
       "extension": ".md",
-      "size_bytes": 59704,
-      "modified_at": "2026-12-08 11:33",
-      "sha256": "1fd84ce4670ea77e",
+      "size_bytes": 60322,
+      "modified_at": "2026-12-08 17:04",
+      "sha256": "e0b1c34ffc7c5e0b",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -118819,6 +118847,20 @@
       "size_bytes": 31729,
       "modified_at": "2026-10-27 16:19",
       "sha256": "37d2f22cf2a8869b",
+      "hierarchy_layer": "L1-repo-context"
+    },
+    {
+      "category": "design",
+      "subcategory": "impl-convention",
+      "project": "freeride/doctree",
+      "origin_scope": "workspace",
+      "source_path": "~/githubs/freeride/doctree/config/local_corpus_map.yaml",
+      "display_rel_path": "freeride/doctree/config/local_corpus_map.yaml",
+      "flat_filename": "design__freeride__doctree__config__local_corpus_map.yaml",
+      "extension": ".yaml",
+      "size_bytes": 117401,
+      "modified_at": "2026-12-08 17:03",
+      "sha256": "2d82d4f17ff13940",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -119754,9 +119796,9 @@
       "display_rel_path": "github-gardenning/GITHUB_PROFILE_README.md",
       "flat_filename": "design__github-gardenning__GITHUB_PROFILE_README.md",
       "extension": ".md",
-      "size_bytes": 26929,
-      "modified_at": "2026-12-08 12:30",
-      "sha256": "6c673d1031984619",
+      "size_bytes": 22039,
+      "modified_at": "2026-12-08 17:36",
+      "sha256": "ab63d0000b035632",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -120049,7 +120091,7 @@
       "flat_filename": "design__toy-project__react-next-spring-postgresql-terraform-aws__README.md",
       "extension": ".md",
       "size_bytes": 101106,
-      "modified_at": "2026-12-08 13:21",
+      "modified_at": "2026-12-08 16:36",
       "sha256": "f16f8429494cad43",
       "hierarchy_layer": "L1-repo-context"
     },
@@ -120175,7 +120217,7 @@
       "flat_filename": "design__toy-project__react-next-spring-postgresql-terraform-aws__diagrams__test-boundaries.dot",
       "extension": ".dot",
       "size_bytes": 4040,
-      "modified_at": "2026-12-08 13:21",
+      "modified_at": "2026-12-08 16:36",
       "sha256": "2e185e27763bbb33",
       "hierarchy_layer": "L1-repo-context"
     },
@@ -120272,9 +120314,9 @@
       "display_rel_path": "toy-project/react-next-spring-postgresql-terraform-aws/docs/test-boundaries.md",
       "flat_filename": "design__toy-project__react-next-spring-postgresql-terraform-aws__docs__test-boundaries.md",
       "extension": ".md",
-      "size_bytes": 18030,
-      "modified_at": "2026-12-08 13:26",
-      "sha256": "cc381bbb292c34bf",
+      "size_bytes": 18688,
+      "modified_at": "2026-12-08 17:25",
+      "sha256": "90a0e6801f991abc",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -130129,8 +130171,8 @@
       "flat_filename": "ops-sec__claude__hooks-logs__pipeline__3e85207d-c87c-4c4d-9eab-60db48cfb6f9.json",
       "extension": ".json",
       "size_bytes": 477,
-      "modified_at": "2026-12-08 14:07",
-      "sha256": "abd053e9fe9acd24",
+      "modified_at": "2026-12-08 17:16",
+      "sha256": "b1c6200570f1b8ee",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -130409,7 +130451,7 @@
       "flat_filename": "ops-sec__toy-project__react-next-spring-postgresql-terraform-aws__.github__workflows__ci.yml",
       "extension": ".yml",
       "size_bytes": 7061,
-      "modified_at": "2026-12-08 13:21",
+      "modified_at": "2026-12-08 16:36",
       "sha256": "b3e41df96934ddaa",
       "hierarchy_layer": "L0-system-policy"
     },
@@ -130479,7 +130521,7 @@
       "flat_filename": "ops-sec__toy-project__react-next-spring-postgresql-terraform-aws__Makefile",
       "extension": "",
       "size_bytes": 11724,
-      "modified_at": "2026-12-08 13:21",
+      "modified_at": "2026-12-08 16:36",
       "sha256": "4f60e55a9b17ccac",
       "hierarchy_layer": "L0-system-policy"
     },
