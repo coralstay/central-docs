@@ -1,6 +1,6 @@
 # 📚 Chip Huyen — AI Engineering & Prompt Engineering 레퍼런스 모음
 
-- **최종 갱신**: `2026-12-08 08:24:50`
+- **최종 갱신**: `2026-12-08 11:28:09`
 - **상위 목차**: [`references/README.md`](./README.md) · [`PROMPT_HIERARCHY.md`](file:///Users/coralstay/central-docs/PROMPT_HIERARCHY.md) · [`prompt-hierarchy/`](file:///Users/coralstay/central-docs/prompt-hierarchy)
 
 ## 1. Chip Huyen 공식 링크 전수 목록
