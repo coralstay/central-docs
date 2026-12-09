@@ -1,13 +1,13 @@
 # 📑 `04-L4-execution-trace` 전 저장소 통합 자산 인덱스
 
-- **갱신 일시**: `2026-12-10 01:32:47`
+- **갱신 일시**: `2026-12-10 04:41:40`
 - **규약 및 템플릿**: [`LAYER_SPEC.md`](./LAYER_SPEC.md)
 - **배치된 실물 파일**: **78개**
 
 ## 🔎 저장소별 Git 커밋 이력 (`commits/`) & 완전성 감사 (`logs/`)
 
 - 🛡️ **[완전성 · 누락 감사 리포트 (`logs/COVERAGE_AUDIT.md`)](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/logs/COVERAGE_AUDIT.md)**
-- **총 추출 커밋**: **785건** (**22개** Git 저장소)
+- **총 추출 커밋**: **1,027건** (**23개** Git 저장소)
 
 | 저장소 | 커밋 수 | 레이어 내 `GIT_LOG.md` |
 | :--- | ---: | :--- |
@@ -20,6 +20,7 @@
 | `dev-tools/dev-toolchain` | 106 | [`dev-tools__dev-toolchain__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/dev-tools__dev-toolchain__GIT_LOG.md) |
 | `dev-tools/ebpf-wire-to-code-tracer` | 8 | [`dev-tools__ebpf-wire-to-code-tracer__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/dev-tools__ebpf-wire-to-code-tracer__GIT_LOG.md) |
 | `dev-tools/omnivim` | 11 | [`dev-tools__omnivim__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/dev-tools__omnivim__GIT_LOG.md) |
+| `dev-tools/source-header` | 242 | [`dev-tools__source-header__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/dev-tools__source-header__GIT_LOG.md) |
 | `freeride` | 8 | [`freeride__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/freeride__GIT_LOG.md) |
 | `freeride/coding-style-refactoring-principles` | 12 | [`freeride__coding-style-refactoring-principles__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/freeride__coding-style-refactoring-principles__GIT_LOG.md) |
 | `freeride/databases` | 10 | [`freeride__databases__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/freeride__databases__GIT_LOG.md) |
