@@ -1,5 +1,5 @@
 {
-  "summary": "eBPF-WireToCode-Tracer 제로트러스트 감사 마스터 리포트: 초기 감사부터 Round 1~3 레드팀 재검증, 보강 실험 유효성 감사, 4계층 테스트 피라미드(D·A·B·C) 실측 결과 및 잔여 보완 3건을 통합 보존한 문서.",
-  "updatedAt": "2026-12-08T08:56:08.923991Z",
+  "summary": "Append Section 4 (2026-12-09 Round 4 step 5097 independent live verification, CRITICAL-1..HIGH-5 resolution table, and interleaved ABABAB observer-effect re-measurement).",
+  "updatedAt": "2026-12-09T05:47:43.424183Z",
   "userFacing": true
 }

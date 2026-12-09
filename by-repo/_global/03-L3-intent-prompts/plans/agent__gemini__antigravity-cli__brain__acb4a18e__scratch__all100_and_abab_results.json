@@ -1,0 +1,77 @@
+{
+  "pre_repo_digest": "c1a448f50576227e68e90fb19e9134987e28f3d84f14e40449cf1943282e6ed0",
+  "verify_all_100_live": {
+    "rc": 0,
+    "sec": 705.22,
+    "total_lines": 814,
+    "tail": "[PASS #099/100] [Verdict Cap] Empirical Proof: Exact Event Cap (-c 3) & Post-Capture Bottleneck Verdict -> (empirical_action=test-verdict-and-max-events, rc=0)\n[PASS #100/100] [Full Cert ] Master 7-Layer Wire-to-Code End-to-End Production Certification Trace -> (events=18, rc=0)\n\n[+] TARGET VM LIVE VERIFICATION COMPLETE: 100/100 SCENARIOS PASSED ON ROCKY LINUX 9.8 KERNEL.\n\n[+] VERIFIED ALL 100/100 REAL-WORLD SINGLE-VM PRODUCTION LAB SCENARIOS (1..100) PASSED."
+  },
+  "interleaved_observer_benchmark": {
+    "discarded_warmup": {
+      "p50_ms": 0.785,
+      "p95_ms": 4.987,
+      "p99_ms": 9.314,
+      "rps": 4743.0
+    },
+    "rounds": [
+      {
+        "p50_ms": 0.247,
+        "p95_ms": 3.302,
+        "p99_ms": 4.928,
+        "rps": 10403.7,
+        "round": "OFF_1"
+      },
+      {
+        "p50_ms": 0.587,
+        "p95_ms": 4.195,
+        "p99_ms": 9.14,
+        "rps": 7617.8,
+        "round": "ON_1"
+      },
+      {
+        "p50_ms": 0.754,
+        "p95_ms": 4.014,
+        "p99_ms": 8.49,
+        "rps": 4496.0,
+        "round": "OFF_2"
+      },
+      {
+        "p50_ms": 0.285,
+        "p95_ms": 4.141,
+        "p99_ms": 9.722,
+        "rps": 6804.5,
+        "round": "ON_2"
+      },
+      {
+        "p50_ms": 0.219,
+        "p95_ms": 3.868,
+        "p99_ms": 12.08,
+        "rps": 4738.1,
+        "round": "OFF_3"
+      },
+      {
+        "p50_ms": 0.504,
+        "p95_ms": 2.953,
+        "p99_ms": 7.153,
+        "rps": 9591.8,
+        "round": "ON_3"
+      }
+    ],
+    "median_off": {
+      "p50_ms": 0.247,
+      "p95_ms": 3.868,
+      "rps": 4738.1
+    },
+    "median_on": {
+      "p50_ms": 0.504,
+      "p95_ms": 4.141,
+      "rps": 7617.8
+    },
+    "delta_p50_ms": 0.257,
+    "delta_p50_pct": 104.05,
+    "delta_rps_pct": 60.78
+  },
+  "cleanup": "PROCS=0\nIPT4=0\nIPT6=0\nMCP_FILES=0",
+  "post_repo_digest": "c1a448f50576227e68e90fb19e9134987e28f3d84f14e40449cf1943282e6ed0",
+  "repo_untouched_bit_exact": true
+}

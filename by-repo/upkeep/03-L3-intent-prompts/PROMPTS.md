@@ -1,7 +1,7 @@
 # 💬 `upkeep` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-09 12:52:40`
-- **총 프롬프트 수**: **40건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-09 16:03:24`
+- **총 프롬프트 수**: **41건** (Append-only 영구 보존)
 
 ---
 
@@ -802,4 +802,11 @@ cd ~/githubs/upkeep && git commit --allow-empty -S -m "Manual-Verified: TASK-11"
 
 ```text
 <bash-input> gh pr merge 10 -R coralstay/dev-toolchain --merge && gh pr merge 10 -R coralstay/claude-code-agile-hooks --merge && gh pr merge 7 -R coralstay/upkeep --merge</bash-input>
+```
+
+### [41] `2026-12-09 13:30:39` · **Claude Code** (`hook-session` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/upkeep`)
+
+```text
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
 ```

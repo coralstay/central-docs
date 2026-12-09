@@ -1,8 +1,10 @@
 # eBPF-WireToCode-Tracer 제로트러스트(Zero-Trust) 실커널 & 코드 전수 감사 보고서
 
-> [!CAUTION]
-> **최종 감사 판정: FAIL (프로덕션/라이브 동작 부적합 — 테스트 착시 다수 적발)**
-> `ebpf` 구현 세션이 작성한 자체 테스트 스위트(`100% OK` 배너)를 일절 신뢰하지 않고 소스 코드 전수 대조 및 Rocky Linux 9.8 (`ebpf-vm`, `5.14.0-687.10.1.el9_8.0.1.aarch64`) 실커널 직접 실행으로 교차 검증한 결과, **치명적 런타임 크래시, 병목 함수 오진, 100개 라이브 시나리오 중 11개 실패, 5가지 실제 커널 eBPF 측정 오류, 3중 빌드 Split-Brain, 미연결 CLI/MCP 스텁**이 실증적으로 확인되었습니다.
+> [!IMPORTANT]
+> **최종 감사 판정 (2026-12-09 Round 4 최종 재검증 완료): `PASS`**
+> - **2026-11-12 초기 감사 당시 판정**: `FAIL` (`CRITICAL-1 ~ CRITICAL-4`, `HIGH-5` 및 테스트 착시 4종 적발 — 아래 §1~§2 보존 기록 참조)
+> - **2026-12-09 최종 실커널 재검증 판정**: `ebpf` 구현 세션(`step 5097`)의 최종 보완 3건을 포함하여 **커널 eBPF C 코어 6개 모듈(`54`개 BPF 프로그램: 정적 커널 훅 `48`개 부착 + 동적/스킵 `6`개, 전 모듈 `<= 320B` 스택), 데몬 `.eh_frame` 언와인드 안전 Uprobe(`S1`), 소켓 역할 분리(`P7`), 20-스레드 뮤텍스 핸드오프(`S3`, `64`-슬롯 링), REST UID 격리(`P6`), 스트립 커스텀 바이너리 역어셈블리(Gate 1), macOS 콜드 스타트 `< 500ms` SLA(Gate 2: `75.04ms`), 원격 커스텀 C++ 바이너리 3회 연속 라이브 추적(Gate 3: `3/3 rc=0`), 전체 회귀 게이트(`all-100 --live` `100/100`), `D·A·B·C` 4계층 테스트 피라미드 전 항목 `PASS` 확정.**
+> - *(보존 주의)* 아래 §1~§2의 코드 줄 번호 링크는 **2026-11-12 초기 적발 시점 스냅샷** 기준이며, 이후 단일 파일 [tracer_kernel.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_kernel.c)(당시 2,555줄 → 현재 34줄 모듈 래퍼) 분할 및 [tracer_agent.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py)(당시 2,695줄 → 현재 4,553줄) 확장으로 줄 번호가 이동했습니다. 항목별 해결 매핑은 §4를 참조하십시오.
 
 ---
 
@@ -106,7 +108,7 @@ Scope Filter: Layer=ALL | Proto=ALL | RingBuf Drops=0 | Primary: libcrypto_mock.
 ### [HIGH-5] 3중 빌드 Split-Brain 및 작동하지 않는 CLI / TUI / MCP 기능
 
 1. **3중 빌드 Split-Brain 및 컴파일 경고**:
-   - 루트 [Makefile](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/Makefile#L45-L65)은 단일 파일 [tracer_kernel.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_kernel.c)로 `tracer_kernel_bpf.o`를 빌드하며(`daemon/*.h` 헤더 변경 시 `tracer_daemon` 재빌드 의존성도 누락됨), 컴파일 시 [tracer_kernel.c#L2358-L2485](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_kernel.c#L2358-L2485)에서 `-Waddress-of-packed-member` 경고 4건과 [tracer_daemon.c#L6](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L6) `-Wcomment` 경고가 발생합니다.
+   - *(2026-11-12 스냅샷)* 루트 [Makefile](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/Makefile#L45-L65)은 단일 파일 [tracer_kernel.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_kernel.c)(당시 2,555줄; 현재 34줄 모듈 `#include` 래퍼로 통합됨)로 `tracer_kernel_bpf.o`를 빌드하며(`daemon/*.h` 헤더 변경 시 `tracer_daemon` 재빌드 의존성도 누락됨), 컴파일 시 구 `tracer_kernel.c` L2358-L2485 구간에서 `-Waddress-of-packed-member` 경고 4건과 [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L6) `-Wcomment` 경고가 발생했습니다.
    - 반면 [remote_target.py#L65-L85](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray/remote_target.py#L65-L85)(`krayctl build`)는 모듈형 [progs/*.bpf.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/Makefile#L19)를 `bpftool gen object`로 묶어 `tracer_kernel_bpf.o`를 덮어씁니다. 어느 경로로 빌드했는지에 따라 커널에 로드되는 바이너리가 달라집니다.
 2. **죽은 CLI 플래그 (`--ui web`, `--serve rest`, `--ui-port`)**:
    - [tracer_agent.py#L2616-L2691](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py#L2616-L2691)에서 `--ui web`과 `--serve rest` 옵션을 받아놓고 [start_background_rest_server](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py#L2478)를 한 번도 호출하지 않은 채 콘솔 표만 찍고 즉시 종료합니다.
@@ -124,4 +126,38 @@ Scope Filter: Layer=ALL | Proto=ALL | RingBuf Drops=0 | Primary: libcrypto_mock.
 > 현재 남은 마감 항목은 유저스페이스 [tracer_agent.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py)의 **3건**(① `extract_stripped_disassembly`의 `self.lib_path` 하드코딩, ② macOS `TEST-11` `POST /api/v1/traces < 500ms` 10회 중 8회 통과 스폰 지터, ③ macOS 원격 `--mode live` 직렬 SSH `6.0s`/`35.0s` 타임아웃)뿐입니다.
 
 - **전체 실험 데이터 및 테스트 피라미드 상세 보존 본문**: [04_zero_trust_redteam_and_test_pyramid_report.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/experiment_archives/04_zero_trust_redteam_and_test_pyramid_report.md)
-- **실행 스크립트 원본 보존 경로**: [scratch/](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/scratch) (`full_reverify_round3.py`, `master_experiment_validity_audit.py`, `macos_exp_sla_and_p8c_breakdown.py`, `p4_agent_fair_recheck.py`, `pyramid_abcd_suite.py`, `check_openssl_l7.py`)
+- **실행 스크립트 원본 보존 경로**: [scratch/](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/scratch) (`full_reverify_round3.py`, `master_experiment_validity_audit.py`, `macos_exp_sla_and_p8c_breakdown.py`, `p4_agent_fair_recheck.py`, `pyramid_abcd_suite.py`, `check_openssl_l7.py`, `final_round4_live_reverify.py`, `gate4_only_reverify.py`, `finish_all100_and_abab.py`)
+
+---
+
+## 4. [2026-12-09 최종 업데이트] Round 4 (`ebpf` `step 5097`) 독립 실커널 재검증 및 초기 결함 완결 매핑
+
+### 4.1 최종 잔여 3건(Gate 1~3) 및 전체 회귀 게이트(Gate 4) 독립 재실행 실측치
+
+| 검증 게이트 | 검증 내용 및 조건 | 실측 결과 | 판정 |
+| :--- | :--- | :--- | :---: |
+| **SHA-256 동기화 & 무수정 보존** | macOS 호스트 ↔ `ebpf-vm` 핵심 소스 7종 SHA-256 일치 및 검증 전후 `git status`/`git diff` 해시 불변 확인 | `all_matched = True (7/7)`, `repo_untouched_bit_exact = True` (`c1a448f5...`) | **PASS** |
+| **Gate 1 (Bug 1)** | `strip --strip-all` 커스텀 C++ 바이너리(`/tmp/v_r4_strip`, 포트 `19471`, `--uprobe-offset 0x9d0`) 로컬 Linux VM & 원격 `macOS → ebpf-vm` 양방향 `--mode live` 실행 | 두 경로 모두 `rc = 0`, 서버 생존(`server_alive = True`), `stripped_assembly_evidence` 키 `["v_r4_strip+0x9d0"]` (`libcrypto_mock.so` 혼입 `0`건), 추출 명령어 12줄(`4009d0: stp x29, x30, [sp, #-48]!` 등) 실제 `objdump -d`와 정확 일치 | **PASS** |
+| **Gate 2 (Bug 2)** | macOS 디스크 캐시(`/tmp/kray_cache_uid*`) 완전 삭제 후 신규 서브프로세스에서 `POST /api/v1/traces` 10회 연속 교차 호출(`baseline` / `fast` / `overflow`) + `test_11` 콜드 서브프로세스 5회 연속 실행 | [test_verification_suite.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/test_verification_suite.py#L984)의 `< 500.0ms` 기준 완화 없음 확인. 콜드 1회차 **`75.04 ms`**, 10회 최대 **`75.04 ms` (`10/10 < 500ms`)**, `overflow` 직후 `GET /` SVG 오버플로 배너 정상 렌더링(`overflow_html_ok = True`), `test_11` `5/5 rc=0` | **PASS** |
+| **Gate 3 (Bug 3)** | SSH `ControlMaster` 소켓 삭제 상태에서 `macOS → ebpf-vm` 원격 커스텀 C++ 바이너리(`/tmp/v_r4_custom`, 포트 `19481`) `--mode live` 3회 연속 실행 | 1회차(콜드 SSH) `24.54s`, 2회차 `20.51s`, 3회차 `26.60s` — **`3/3 rc = 0`**, 타깃 서버 무중단 생존(`True`), 원격 ELF 심볼 **`custom_order_engine`** 3회 모두 정확 해석 | **PASS** |
+| **Gate 4 (전체 회귀)** | macOS & `ebpf-vm` 6개 BPF 모듈 `-Wall -Werror -Wframe-larger-than=320` 컴파일 및 전 스위트 순차 실행 | macOS: BPF `6/6`, `test_verification_suite` `24/24`(`11.38s`), `test_failure_conditions` `8/8`(`2.72s`), `test_live_packets` `23/23`(`1.17s`), `unittest` `68/68`(`264.49s`)<br>`ebpf-vm`: 라이브 BTF BPF `6/6`, `test_progs all` `7/7`(`24.54s`, `Attached: 48 hooks, Deferred: 6 dynamic hooks`), `test_live_packets` `23/23`(`16.93s`), `test_failure_conditions` `8/8`(`10.75s`), `test_verification_suite` `24/24`(`36.59s`), `unittest` `68/68`(`173.98s`), `krayctl verify all-100 --live` **`100/100`(`705.22s`)**.<br>잔류 프로세스 `0`, 방화벽 DROP 규칙 `0/0`, `ROOT_DIR/mcp_*` 잔류 파일 `0` | **PASS** |
+
+### 4.2 워밍업 편향을 제거한 교차(`ABABAB`) 관측 오버헤드 재측정 및 물리적 해석
+
+기존 `2026-12-08` 실험([04_zero_trust_redteam_and_test_pyramid_report.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/experiment_archives/04_zero_trust_redteam_and_test_pyramid_report.md#L50-L53))에서 `OFF×3` 직후 `ON×3` 블록 순서로 실행해 발생했던 워밍업 착시(`Tracer ON` RPS가 `+18.29%` 높게 측정된 역설)를 교정하기 위해, **무대기(`0-sleep`) 순수 C 소켓 서버(`bench_handler`)** 를 대상으로 워밍업 300요청 폐기 후 **`OFF_1 → ON_1 → OFF_2 → ON_2 → OFF_3 → ON_3`**(각 300요청, 동시성 10, `ON` 구간은 48개 커널 훅 + `lo` XDP + `bench_handler` Uprobe 활성) 교차 실험을 수행했습니다.
+
+- **순수 커널+Uprobe 요청당 중앙값(`p50`) 절대 비용**:
+  - `Tracer OFF` 중앙값 `p50 = 0.247 ms` (`p95 = 3.868 ms`) vs `Tracer ON` 중앙값 `p50 = 0.504 ms` (`p95 = 4.141 ms`)
+  - 아무 연산 대기(`usleep`)가 없는 초경량 로컬 루프백 TCP 연결+HTTP 왕복+종료 트랜잭션(`247 µs`) 기준, **48개 커널 훅 + XDP + 유저 공간 Uprobe 진입/복귀 트랩 2회의 순수 절대 관측 비용은 요청당 약 `+0.257 ms`(`~257 µs`)** 입니다(`~1.3 ms` 작업 부하 서버에서는 상대 오버헤드 `+2.7%` 수준으로 수렴).
+- **단기 마이크로 배치(`N=300`, 총 `30~65ms`)에서 총 벽시계 기반 `RPS` 지표의 통계적 한계**:
+  - `300`개 초단기 요청은 전체 실행 시간이 `29~67ms`에 불과하여 Python `ThreadPoolExecutor(10)` GIL 경합·단일 `p99` 꼬리 지연(`12.08ms`) 1~2건에 의해 `N / wall_time` RPS가 `4,496 ~ 10,403 RPS` 사이로 크게 출렁입니다(예: `OFF_3`는 `p50 = 0.219ms`로 전 라운드 중 가장 빨랐음에도 `p99 = 12.08ms` 스파이크 때문에 배치 RPS는 `4,738.1`로 기록됨). 따라서 단기 배치에서는 배치 벽시계 `RPS` 대신 **요청별 지연 분포 중앙값(`p50`/`p95`) 또는 수 초 이상의 정적 부하(`wrk`/C 클라이언트) 처리량**을 판정 지표로 사용해야 합니다.
+
+### 4.3 초기 감사 결함(`CRITICAL-1 ~ HIGH-5`) 최종 해결 대조표
+
+| 초기 결함 ID (§2) | 핵심 해결 메커니즘 (현재 코드 기준) | 최종 상태 |
+| :--- | :--- | :---: |
+| **`CRITICAL-1`** (`--mode live` 0 나눗셈 크래시 & 어태치 레이스) | [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L561)에서 모든 커널 훅·XDP·Uprobe 부착 완료 후 마지막에 `/sys/fs/bpf/kray_runtime_config_map` 핀 생성 + [tracer_agent.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py#L1988-L2003) 핀 폴링 대기 + 0 이벤트 시 명시적 Fail-Closed(`RuntimeError`) 및 전 레이어 `total_rtt_ms > 0` 가드 적용 | **해결 완료** |
+| **`CRITICAL-2`** (`libcrypto_mock.so` 오진, 주석 오매칭, 48비트 `req_id` 절삭, 상수 하드코딩) | 원격/로컬 실측 `/proc/<PID>/maps` + ELF `.text` `STT_FUNC` 심볼 테이블(`readelf -SW/-sW`, `nm -C/-D`), 주석 제외 DWARF `addr2line` 추출([tracer_agent.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py#L767-L875)), 64비트 전체 `req_id` 보존([L2848](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py#L2848)), 실제 커널 이벤트 기반 바이트/CPU/드랍 집계 및 타깃별 역어셈블리([L877-L1007](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py#L877-L1007))로 교체 | **해결 완료** |
+| **`CRITICAL-3`** (`all-100 --live` 11건 실패 & `--mode simulate` 고정) | TCP 상태 전이 캡 분리, [test_progs.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/test_progs.c#L353-L372) 출력 정합화, ELF 섹션 베이스(`st_value - sh_addr + sh_offset`) 오프셋 계산([remote_target.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray/remote_target.py#L646-L677)), [verify_scenarios.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray/verify_scenarios.py#L67-L70) `--live` 시 `--mode live` 강제 전환으로 `100/100 PASS` | **해결 완료** |
+| **`CRITICAL-4`** (Acceptor 유령 `req_id`, `send_enter_ts` 덮어쓰기, Egress 조기 마감, IPv6/UDP L2 누락, 헤더 `+52B` 과산) | `origin_tid` 동시 정리, 전용 `send_enter_ts` 필드([kray_common.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/kray_common.h#L243)), Egress 유예 윈도우(`grace_window_ns`), IPv4/IPv6/VLAN/QinQ/UDP/ICMP/ARP L2 파서 확장, L3/L4 헤더 차감 순수 페이로드 계산 적용 | **해결 완료** |
+| **`HIGH-5`** (3중 빌드 Split-Brain 및 미연결 `--serve rest` / TUI / MCP) | [tracer_kernel.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_kernel.c)를 `progs/*.bpf.c` 단일 소스(`#include`) 래퍼로 통합, [tracer_agent.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_agent.py#L4485-L4548)에서 `--serve rest`/`--serve mcp`/`--ui web`/`--ui tui` 전 기능 실제 연결 | **해결 완료** |

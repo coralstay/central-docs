@@ -1,7 +1,7 @@
 # 💬 `github-gardenning` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-09 12:52:40`
-- **총 프롬프트 수**: **213건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-09 16:03:24`
+- **총 프롬프트 수**: **214건** (Append-only 영구 보존)
 
 ---
 
@@ -1900,4 +1900,11 @@ A 안으로해.
 
 ```text
 어떻게끄니?
+```
+
+### [214] `2026-12-09 12:51:45` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+다시 재검증하고 지금까지 세셔ㅑㄴ들 리포트들 다시 검증해봐 . 수치나 논리구조등등 매번 실험레포트 만들었짜나?
 ```

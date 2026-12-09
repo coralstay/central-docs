@@ -1,11 +1,18 @@
 # 🔎 `coralstay-software-factory/claude-code-agile-hooks` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-09 12:52:40`
+- **추출 일시**: `2026-12-09 16:03:24`
 - **저장소 경로**: `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks`
-- **총 커밋 수**: **147건**
+- **총 커밋 수**: **154건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `bd362f3` | `2026-12-09 14:02` | `human` (G) | coralstay | Plan-Approved: TASK-81 |  |
+| `adc7e43` | `2026-12-09 13:58` | `human` (G) | coralstay | Plan-Approved: TASK-81 |  |
+| `3e46fee` | `2026-12-09 13:57` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-81 에 계획 연결 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `099d78b` | `2026-12-09 13:57` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-15 → TASK-81 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `d7d2273` | `2026-12-09 13:55` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `6fff748` | `2026-12-09 13:50` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-15 계획 · AC · DoD 채움 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `83c1441` | `2026-12-09 13:48` | `ai-claude-code` (G) | coralstay | chore(backlog): 처음 쓰는 사용자 A 초안 — 설치 절 + doctor(DRAFT-14) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `de96ef1` | `2026-12-09 10:03` | `-` (E) | coralstay | Merge pull request #10 from coralstay/task/TASK-80 | TASK-80: 안내문 · README 담당 규칙 — 남의 담당 저장소는 draft 만 · 읽기만 |
 | `ef5a730` | `2026-12-09 09:59` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-80 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `b3abb0b` | `2026-12-09 09:54` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-80 수동 검증 증거 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

@@ -1,5 +1,5 @@
 {
-  "summary": "Complete provenance report of all 3 sessions (Genesis, Terminal ebpf, and Audit session) including session IDs, transcript extraction details, file mapping, and full dialogue preservation.",
-  "updatedAt": "2026-11-11T13:23:08.396652Z",
+  "summary": "Updated session provenance & full experiment evolution archive correcting Nov 11 step/size/truncation inaccuracies and extending timeline through Phase 9 (2026-12-09 step 5097).",
+  "updatedAt": "2026-12-09T05:48:18.050892Z",
   "userFacing": true
 }

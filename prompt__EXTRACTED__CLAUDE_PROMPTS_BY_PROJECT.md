@@ -1,7 +1,7 @@
 # 🤖 Claude Code 프로젝트별 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-09 12:51:44`
-- **총 프롬프트 수**: **3,297건**
+- **추출 일시**: `2026-12-09 16:02:22`
+- **총 프롬프트 수**: **3,301건**
 
 ## 📦 프로젝트별 요약
 
@@ -40,7 +40,7 @@
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator` | **53건** |
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator/design` | **2건** |
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator/references` | **3건** |
-| `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` | **108건** |
+| `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` | **109건** |
 | `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/hooks` | **1건** |
 | `~/githubs/coralstay-software-factory/components/claude-rails` | **4건** |
 | `~/githubs/coralstay-software-factory/components/coding-agent-git-commit-tool` | **14건** |
@@ -66,9 +66,9 @@
 | `~/githubs/langtoolchain` | **304건** |
 | `~/githubs/react-next-spring-postgresql-terraform-aws` | **55건** |
 | `~/githubs/stoneCpp` | **1건** |
-| `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **129건** |
+| `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **131건** |
 | `~/githubs/troubleshooting` | **6건** |
-| `~/githubs/upkeep` | **40건** |
+| `~/githubs/upkeep` | **41건** |
 | `~/githubs/usage` | **21건** |
 | `~/simple_react_spring_web` | **140건** |
 | `~/simple_react_spring_web/.claude/worktrees/implementer-workspace` | **15건** |
@@ -13425,7 +13425,7 @@ ACM 페이퍼에 등재됨.
 15편 기준으로 고쳐. 나머지는 지운다. 드래프트 후 승격
 ```
 
-## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` (108건)
+## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` (109건)
 
 #### [1] `2026-10-05 20:49:07` (세션: `963a795d-e4f` · [원본](file:///Users/coralstay/.claude/hooks-logs/transcript_backups/963a795d-e4f4-45e2-89d8-11817c196929-20261011T085547Z.jsonl))
 
@@ -14073,6 +14073,12 @@ pr 머지해.
 
 ```text
 승격해.
+```
+
+#### [109] `2026-12-09 13:52:50` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+어 승격해.
 ```
 
 ## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/hooks` (1건)
@@ -21033,7 +21039,7 @@ rocky 리눅스 버전몇이냐
 깃허브 레포 이름 바꿔 알고리즘 공부로. 그리고 docs 디렉토리 아래에는 깃 로그들 뒤져보았을때 docs아래폴더 추적이 불가능해야되
 ```
 
-## 📂 `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` (129건)
+## 📂 `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` (131건)
 
 #### [1] `2026-10-28 16:19:29` (세션: `2640a17a-690` · [원본](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/2640a17a-6905-42de-9733-51764d1a79dd.jsonl))
 
@@ -21810,6 +21816,18 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 시작하자.
 ```
 
+#### [130] `2026-12-09 13:30:36` (세션: `3e85207d-c87` · [원본](file:///Users/coralstay/.claude/hooks-logs/sessions/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl))
+
+```text
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+#### [131] `2026-12-09 13:44:28` (세션: `3e85207d-c87` · [원본](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl))
+
+```text
+진행상황 알려줘
+```
+
 ## 📂 `~/githubs/troubleshooting` (6건)
 
 #### [1] `2026-11-06 19:56:16` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
@@ -21848,7 +21866,7 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 CI 카드 먼저 정의하고 같이 진행해. 아그리고 저번에 작업하기로한 퍼블릭에 올리고, 라이센스 거는 작업은 왜 안되니
 ```
 
-## 📂 `~/githubs/upkeep` (40건)
+## 📂 `~/githubs/upkeep` (41건)
 
 #### [1] `2026-11-06 04:59:10` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
 
@@ -22607,6 +22625,12 @@ cd ~/githubs/upkeep && git commit --allow-empty -S -m "Manual-Verified: TASK-11"
 
 ```text
 <bash-input> gh pr merge 10 -R coralstay/dev-toolchain --merge && gh pr merge 10 -R coralstay/claude-code-agile-hooks --merge && gh pr merge 7 -R coralstay/upkeep --merge</bash-input>
+```
+
+#### [41] `2026-12-09 13:30:39` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/hooks-logs/sessions/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
 ```
 
 ## 📂 `~/githubs/usage` (21건)

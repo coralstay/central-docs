@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T12:55:30.998760+09:00",
+  "generated_at": "2026-12-09T16:06:16.360332+09:00",
   "workspace_root": "~/githubs",
   "target_dir": "~/central-docs",
-  "total_count": 9342,
+  "total_count": 9346,
   "decision_digest_count": 406,
-  "extracted_prompt_count": 4946,
+  "extracted_prompt_count": 4990,
   "preserved_prompt_count": 110,
-  "git_commit_count": 1018,
+  "git_commit_count": 1025,
   "redaction_stats": {
-    "LOCAL_HOST_USER": 15800,
+    "LOCAL_HOST_USER": 15844,
     "PII_EMAIL": 1514,
     "PII_CERT_NO": 15,
     "PRIVATE_IPV4": 1124,
@@ -24,12 +24,12 @@
     "LEGACY_ACCOUNT_HANDLE": 92,
     "THIRD_PARTY_REAL_NAME": 36,
     "PROFANITY": 9,
-    "TARGET_OR_PAST_ORG": 81
+    "TARGET_OR_PAST_ORG": 83
   },
   "counts_by_category": {
-    "decision": 980,
+    "decision": 981,
     "prompt": 62,
-    "agent": 274,
+    "agent": 277,
     "skill": 182,
     "design": 7113,
     "ops-sec": 731
@@ -38,7 +38,7 @@
     "L0-system-policy": 710,
     "L1-repo-context": 7434,
     "L2-skills-tools": 182,
-    "L3-intent-prompts": 938,
+    "L3-intent-prompts": 942,
     "L4-execution-trace": 78
   },
   "audit_warnings": [
@@ -2976,6 +2976,20 @@
       "subcategory": "backlog-task",
       "project": "coralstay-software-factory/claude-code-agile-hooks",
       "origin_scope": "workspace",
+      "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-81 - 처음-쓰는-사용자-A-README-설치-절-바로잡기경로-·-전제-조건-doctor-점검-명령.md",
+      "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-81 - 처음-쓰는-사용자-A-README-설치-절-바로잡기경로-·-전제-조건-doctor-점검-명령.md",
+      "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__tasks__task-81_-_처음-쓰는-사용자-A-README-설치-절-바로잡기경로-·-전제-조건-doctor-점검-명령.md",
+      "extension": ".md",
+      "size_bytes": 4511,
+      "modified_at": "2026-12-09 13:57",
+      "sha256": "16e147ff8407df2e",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
+      "subcategory": "backlog-task",
+      "project": "coralstay-software-factory/claude-code-agile-hooks",
+      "origin_scope": "workspace",
       "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-9 - dedup_drift_guard.py-REGISTRY-확장.md",
       "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-9 - dedup_drift_guard.py-REGISTRY-확장.md",
       "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__tasks__task-9_-_dedup_drift_guard.py-REGISTRY-확장.md",
@@ -2994,9 +3008,9 @@
       "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/work-order.md",
       "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__work-order.md",
       "extension": ".md",
-      "size_bytes": 1954,
-      "modified_at": "2026-12-09 10:04",
-      "sha256": "3d8ad5ec797eb74a",
+      "size_bytes": 1816,
+      "modified_at": "2026-12-09 13:52",
+      "sha256": "72933478cedd22a8",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -11745,7 +11759,7 @@
       "flat_filename": "decision__claude__hooks-logs__bounty-board.json",
       "extension": ".json",
       "size_bytes": 206177,
-      "modified_at": "2026-12-09 09:36",
+      "modified_at": "2026-12-09 13:45",
       "sha256": "2872a270e55de7fc",
       "hierarchy_layer": "L4-execution-trace"
     },
@@ -11772,9 +11786,9 @@
       "display_rel_path": "~/.claude/hooks-logs/dead-rules-audit.jsonl",
       "flat_filename": "decision__claude__hooks-logs__dead-rules-audit.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 673689,
-      "modified_at": "2026-12-09 09:36",
-      "sha256": "7a7a71fb7b6ad7ad",
+      "size_bytes": 674422,
+      "modified_at": "2026-12-09 13:45",
+      "sha256": "7fa407b48c18dee1",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -11786,9 +11800,9 @@
       "display_rel_path": "~/.claude/hooks-logs/nerf-receipts.jsonl",
       "flat_filename": "decision__claude__hooks-logs__nerf-receipts.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 9895259,
-      "modified_at": "2026-12-09 10:27",
-      "sha256": "40935afac3a9baee",
+      "size_bytes": 9930623,
+      "modified_at": "2026-12-09 14:53",
+      "sha256": "e1744313c2b6cb10",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -11843,8 +11857,8 @@
       "flat_filename": "decision__EXTRACTED__CODEX_MEMORIES_GOALS.md",
       "extension": ".md",
       "size_bytes": 389,
-      "modified_at": "2026-12-09 12:51",
-      "sha256": "8b5d6a1c230a7fdb",
+      "modified_at": "2026-12-09 16:01",
+      "sha256": "88a08cf1f91756dd",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -13130,9 +13144,9 @@
       "display_rel_path": "toy-project/react-next-spring-postgresql-terraform-aws/backlog/tasks/task-72 - 테스트-백엔드-단위·슬라이스-확대서비스-단위·WebMvcTest·DataJpaTest.md",
       "flat_filename": "decision__toy-project__react-next-spring-postgresql-terraform-aws__backlog__tasks__task-72_-_테스트-백엔드-단위·슬라이스-확대서비스-단위·WebMvcTest·DataJpaTest.md",
       "extension": ".md",
-      "size_bytes": 9293,
-      "modified_at": "2026-12-09 10:10",
-      "sha256": "bae633b38c574f18",
+      "size_bytes": 12526,
+      "modified_at": "2026-12-09 14:52",
+      "sha256": "c3c7140ad47502e3",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13774,9 +13788,9 @@
       "display_rel_path": "~/.claude + ~/.gemini (전수 추출 시계열 통합본)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md",
       "extension": ".md",
-      "size_bytes": 3097445,
-      "modified_at": "2026-12-09 12:51",
-      "sha256": "1eb2769d71974ac3",
+      "size_bytes": 3120090,
+      "modified_at": "2026-12-09 16:02",
+      "sha256": "87dcba5f4350b34c",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13788,9 +13802,9 @@
       "display_rel_path": "~/.claude + ~/.gemini + ~/.codex + ~/.cursor (JSONL 통합 데이터셋)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 3059662,
-      "modified_at": "2026-12-09 12:51",
-      "sha256": "3ea7876f3a8482f4",
+      "size_bytes": 3082061,
+      "modified_at": "2026-12-09 16:02",
+      "sha256": "fac442f15d6a0ac5",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13802,9 +13816,9 @@
       "display_rel_path": "~/.claude/history.jsonl + projects/**/*.jsonl",
       "flat_filename": "prompt__EXTRACTED__CLAUDE_PROMPTS_BY_PROJECT.md",
       "extension": ".md",
-      "size_bytes": 1340873,
-      "modified_at": "2026-12-09 12:51",
-      "sha256": "58e45486ba8b65b7",
+      "size_bytes": 1341977,
+      "modified_at": "2026-12-09 16:02",
+      "sha256": "3ec025df40ab27e6",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13817,8 +13831,8 @@
       "flat_filename": "prompt__EXTRACTED__CODEX_CURSOR_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 92703,
-      "modified_at": "2026-12-09 12:51",
-      "sha256": "65df3334781ab574",
+      "modified_at": "2026-12-09 16:02",
+      "sha256": "391a63b0fdbd6761",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13830,9 +13844,9 @@
       "display_rel_path": "~/.gemini/antigravity*/history.jsonl + brain/**/transcript.jsonl",
       "flat_filename": "prompt__EXTRACTED__ANTIGRAVITY_GEMINI_PROMPTS.md",
       "extension": ".md",
-      "size_bytes": 943771,
-      "modified_at": "2026-12-09 12:51",
-      "sha256": "b95db45af4c141a8",
+      "size_bytes": 959808,
+      "modified_at": "2026-12-09 16:02",
+      "sha256": "41b6750174da5556",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13942,9 +13956,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/history.jsonl",
       "flat_filename": "prompt__gemini__antigravity-cli__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 580318,
-      "modified_at": "2026-12-09 09:43",
-      "sha256": "7797eaf5a8eb9984",
+      "size_bytes": 590575,
+      "modified_at": "2026-12-09 15:54",
+      "sha256": "f23276be46674925",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13956,9 +13970,9 @@
       "display_rel_path": "~/.claude/history.jsonl",
       "flat_filename": "prompt__claude__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 860680,
-      "modified_at": "2026-12-09 11:36",
-      "sha256": "f754664d6c378ee9",
+      "size_bytes": 861057,
+      "modified_at": "2026-12-09 13:52",
+      "sha256": "9156e1b5a0b49349",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -14614,9 +14628,9 @@
       "display_rel_path": "~/.claude/hooks-logs/standup/2026-12-09.md",
       "flat_filename": "prompt__claude__hooks-logs__standup__2026-12-09.md",
       "extension": ".md",
-      "size_bytes": 12200,
-      "modified_at": "2026-12-09 10:25",
-      "sha256": "2074a0d8a0069840",
+      "size_bytes": 17446,
+      "modified_at": "2026-12-09 13:58",
+      "sha256": "d578b3a100838cbe",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -15128,13 +15142,41 @@
       "subcategory": "antigravity-brain-artifact",
       "project": "global-antigravity-cli",
       "origin_scope": "global-antigravity",
+      "source_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_all_session_reports_forensic_cross_audit.md",
+      "display_rel_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_all_session_reports_forensic_cross_audit.md",
+      "flat_filename": "agent__gemini__antigravity-cli__brain__acb4a18e__ebpf_all_session_reports_forensic_cross_audit.md",
+      "extension": ".md",
+      "size_bytes": 15159,
+      "modified_at": "2026-12-09 14:49",
+      "sha256": "7b9841341451cf9f",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "agent",
+      "subcategory": "antigravity-brain-meta",
+      "project": "global-antigravity-cli",
+      "origin_scope": "global-antigravity",
+      "source_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_all_session_reports_forensic_cross_audit.md.metadata.json",
+      "display_rel_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_all_session_reports_forensic_cross_audit.md.metadata.json",
+      "flat_filename": "agent__gemini__antigravity-cli__brain__acb4a18e__ebpf_all_session_reports_forensic_cross_audit.md.metadata.json",
+      "extension": ".json",
+      "size_bytes": 361,
+      "modified_at": "2026-12-09 14:49",
+      "sha256": "4da48e2ad6cc9d48",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "agent",
+      "subcategory": "antigravity-brain-artifact",
+      "project": "global-antigravity-cli",
+      "origin_scope": "global-antigravity",
       "source_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_complete_experiment_and_session_provenance_archive.md",
       "display_rel_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_complete_experiment_and_session_provenance_archive.md",
       "flat_filename": "agent__gemini__antigravity-cli__brain__acb4a18e__ebpf_complete_experiment_and_session_provenance_archive.md",
       "extension": ".md",
-      "size_bytes": 5299,
-      "modified_at": "2026-11-11 22:23",
-      "sha256": "49e861d8c9f96a48",
+      "size_bytes": 8304,
+      "modified_at": "2026-12-09 14:48",
+      "sha256": "6a08c42b476de97e",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -15146,9 +15188,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_complete_experiment_and_session_provenance_archive.md.metadata.json",
       "flat_filename": "agent__gemini__antigravity-cli__brain__acb4a18e__ebpf_complete_experiment_and_session_provenance_archive.md.metadata.json",
       "extension": ".json",
-      "size_bytes": 276,
-      "modified_at": "2026-11-11 22:23",
-      "sha256": "2353dd320221e1f2",
+      "size_bytes": 265,
+      "modified_at": "2026-12-09 14:48",
+      "sha256": "b97c158badbf0e82",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -15160,9 +15202,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_wire_to_code_tracer_full_verification_history.md",
       "flat_filename": "agent__gemini__antigravity-cli__brain__acb4a18e__ebpf_wire_to_code_tracer_full_verification_history.md",
       "extension": ".md",
-      "size_bytes": 26191,
-      "modified_at": "2026-11-06 09:37",
-      "sha256": "6b61cdca8bed6a65",
+      "size_bytes": 27793,
+      "modified_at": "2026-12-09 14:49",
+      "sha256": "57b40cfcf93a43d2",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -15174,9 +15216,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_wire_to_code_tracer_full_verification_history.md.metadata.json",
       "flat_filename": "agent__gemini__antigravity-cli__brain__acb4a18e__ebpf_wire_to_code_tracer_full_verification_history.md.metadata.json",
       "extension": ".json",
-      "size_bytes": 416,
-      "modified_at": "2026-11-06 09:37",
-      "sha256": "c4e78d8f97409d1f",
+      "size_bytes": 179,
+      "modified_at": "2026-12-09 14:49",
+      "sha256": "9f5d2f8d6777cf61",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -15188,9 +15230,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_zero_trust_forensic_audit_report.md",
       "flat_filename": "agent__gemini__antigravity-cli__brain__acb4a18e__ebpf_zero_trust_forensic_audit_report.md",
       "extension": ".md",
-      "size_bytes": 20832,
-      "modified_at": "2026-12-08 17:56",
-      "sha256": "a9f816fd480029ee",
+      "size_bytes": 30027,
+      "modified_at": "2026-12-09 14:47",
+      "sha256": "9a206319345573b7",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -15202,9 +15244,23 @@
       "display_rel_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/ebpf_zero_trust_forensic_audit_report.md.metadata.json",
       "flat_filename": "agent__gemini__antigravity-cli__brain__acb4a18e__ebpf_zero_trust_forensic_audit_report.md.metadata.json",
       "extension": ".json",
-      "size_bytes": 348,
-      "modified_at": "2026-12-08 17:56",
-      "sha256": "e199aa1df1076f3e",
+      "size_bytes": 258,
+      "modified_at": "2026-12-09 14:47",
+      "sha256": "1bac2a6a6280f20c",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "agent",
+      "subcategory": "antigravity-brain-meta",
+      "project": "global-antigravity-cli",
+      "origin_scope": "global-antigravity",
+      "source_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/scratch/all100_and_abab_results.json",
+      "display_rel_path": "~/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/scratch/all100_and_abab_results.json",
+      "flat_filename": "agent__gemini__antigravity-cli__brain__acb4a18e__scratch__all100_and_abab_results.json",
+      "extension": ".json",
+      "size_bytes": 2133,
+      "modified_at": "2026-12-09 14:45",
+      "sha256": "32231a9c42a4af7f",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -16028,9 +16084,9 @@
       "display_rel_path": "~/.claude/plans/happy-honking-bird.md",
       "flat_filename": "agent__claude__plans__happy-honking-bird.md",
       "extension": ".md",
-      "size_bytes": 5554,
-      "modified_at": "2026-11-30 08:54",
-      "sha256": "1d0fb43ec073b431",
+      "size_bytes": 6682,
+      "modified_at": "2026-12-09 13:45",
+      "sha256": "0d7d2767fc60ed2c",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -20159,7 +20215,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__manifest.json",
       "extension": ".json",
       "size_bytes": 10490,
-      "modified_at": "2026-12-09 12:51",
+      "modified_at": "2026-12-09 16:01",
       "sha256": "8eee0b01499ea567",
       "hierarchy_layer": "L2-skills-tools"
     },
@@ -120412,9 +120468,9 @@
       "display_rel_path": "toy-project/react-next-spring-postgresql-terraform-aws/docs/test-boundaries.md",
       "flat_filename": "design__toy-project__react-next-spring-postgresql-terraform-aws__docs__test-boundaries.md",
       "extension": ".md",
-      "size_bytes": 21092,
-      "modified_at": "2026-12-09 10:09",
-      "sha256": "8215c2a5b67cca74",
+      "size_bytes": 21119,
+      "modified_at": "2026-12-09 14:36",
+      "sha256": "754a9dedee9dab3f",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -130269,8 +130325,8 @@
       "flat_filename": "ops-sec__claude__hooks-logs__pipeline__3e85207d-c87c-4c4d-9eab-60db48cfb6f9.json",
       "extension": ".json",
       "size_bytes": 477,
-      "modified_at": "2026-12-09 10:25",
-      "sha256": "ba7fe8383ebc2455",
+      "modified_at": "2026-12-09 13:34",
+      "sha256": "eb0dd373765c817f",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -130339,8 +130395,8 @@
       "flat_filename": "ops-sec__claude__hooks-logs__pipeline__69deb7c6-da2d-47a4-869b-e47cca0c76b5.json",
       "extension": ".json",
       "size_bytes": 482,
-      "modified_at": "2026-12-09 09:59",
-      "sha256": "0cf88587ca116899",
+      "modified_at": "2026-12-09 13:57",
+      "sha256": "a24e113131924035",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
