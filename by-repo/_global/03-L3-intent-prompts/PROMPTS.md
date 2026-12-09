@@ -1,7 +1,7 @@
 # 💬 `_global` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-09 16:03:24`
-- **총 프롬프트 수**: **2,190건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-09 19:12:55`
+- **총 프롬프트 수**: **2,218건** (Append-only 영구 보존)
 
 ---
 
@@ -21872,42 +21872,49 @@ B 가 가장 적절하고, 실제는 이건 시간지나면 해결될 문제야.
 기능직, 기공업무도 했어. 그리고 그러한 업무가 결국 고객이 만족한다거나 정당히 지불했다고 느끼지 못하는 이유가 무엇인지 [관련_기관]과 함께 풀려고한다. 뭐 이쯤 갈무리할까?
 ```
 
-### [2160] `2026-12-09 14:11:13` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2160] `2026-12-09 14:08:12` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+기능직, 기공업무도 했어. 그리고 그러한 업무가 결국 고객이 만족한다거나 정당히 지불했다고 느끼지 못하는 이유가 무엇인지 [관련_기관]과 함께 풀려고한다. 뭐 이쯤 갈무리할까?
+```
+
+### [2161] `2026-12-09 14:11:13` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 따라서 "적극적 고객" 과 "무관심" 해결을 위해 가상 환경에서 직접 인테리어를 해보는 걸 생각했고, 이는 깃허브에 공개된 시스템으로 정의 된다. 단순히 3D로 만드는 것이아닌, 여러 실험들을 할 수 있는 시스템. 내 깃허브가서 정의나 목표등을 확인하고 문구 만들어줘.
 ```
 
-### [2161] `2026-12-09 14:11:41` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2162] `2026-12-09 14:11:41` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 아. 현장 관리도 했다. 현장 관리자는 사무실에 나는 작업자로.
 ```
 
-### [2162] `2026-12-09 14:17:25` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2163] `2026-12-09 14:17:25` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 아. 현장 관리도 했다. 현장 관리자는 사무실에 나는 작업자로.
 ```
 
-### [2163] `2026-12-09 14:18:27` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2164] `2026-12-09 14:18:27` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 이전턴은 문구 C로 해.
 ```
 
-### [2164] `2026-12-09 14:20:34` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2165] `2026-12-09 14:20:34` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 근데 현장 관리자도 같이 했어. 그냥 적극적 협업이라고보느게맞아 같이 현장보고 나도 사무실들어가고 뭐. 그랬는데?
 ```
 
-### [2165] `2026-12-09 14:23:41` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2166] `2026-12-09 14:23:41` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
@@ -21915,42 +21922,42 @@ B 가 가장 적절하고, 실제는 이건 시간지나면 해결될 문제야.
 근데 현장 관리자도 같이 했어. 그냥 적극적 협업이라고보느게맞아 같이 현장보고 나도 사무실들어가고 뭐. 그랬는데?
 ```
 
-### [2166] `2026-12-09 14:27:11` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2167] `2026-12-09 14:27:11` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 현장관리자는 사무실에 있고가 중요한게아니고, 같이 한거라고 같이. 도와가며
 ```
 
-### [2167] `2026-12-09 14:29:44` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2168] `2026-12-09 14:29:44` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 단순 3d라는 표현도 좋지않아. 여러한 어플리케이션이 동작하는 OS 공룡책 정의 문구 가져와. 어짜피 IT 서비스 라면 결국 제품을 다양하게만들고 lean 하게 접근하는게 맞지않아? 이걸 비지니스용어나 이력서에 맞게 바꿔
 ```
 
-### [2168] `2026-12-09 14:31:45` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2169] `2026-12-09 14:31:45` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 AI-native 에 맞게. 키워드 엮어서.
 ```
 
-### [2169] `2026-12-09 14:32:23` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2170] `2026-12-09 14:32:23` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 후보 3
 ```
 
-### [2170] `2026-12-09 14:34:48` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2171] `2026-12-09 14:34:48` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 Lean 용어를 빼고 컴퓨테이셔널 씽킹으로 바꿔.
 ```
 
-### [2171] `2026-12-09 14:35:23` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2172] `2026-12-09 14:35:23` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
@@ -21958,56 +21965,56 @@ Lean 용어를 빼고 컴퓨테이셔널 씽킹으로 바꿔.
 Lean 용어를 빼고 컴퓨테이셔널 씽킹으로 바꿔.
 ```
 
-### [2172] `2026-12-09 14:37:59` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2173] `2026-12-09 14:37:59` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 Ai-native하고 lean 하게 이딴용어 빼. llm과 그간 만화책 보듯이 학습한 여러 CS/CE를 토대로. 이런 맥락으로 플랫한 단어를 쓰자.
 ```
 
-### [2173] `2026-12-09 14:41:38` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2174] `2026-12-09 14:41:38` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 이력서 확인시켜주고 ** ** 문구 빼.
 ```
 
-### [2174] `2026-12-09 14:49:45` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2175] `2026-12-09 14:49:45` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 근접 적재를 제안·적용했고 제안, 적용하진 않았어. 대차는 제안했고 층별 도면은 적용되어있었어. 그리고 저 도면 비치가 현장파악에 도움이 되는걸 느꼈지.
 ```
 
-### [2175] `2026-12-09 14:52:07` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2176] `2026-12-09 14:52:07` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 군무원(Oracle 복구) -> 군무원과 가아니야 부사관, 장교, 같은 병사 선후임, 군무원 모두 적극적으로 기술에 대해 이야기했고, 이때 수직적인 계급 사회에서도 기술 토론이 활발하게 일어날 수 있음을 알았고, 선임 부사관님은 주말에 게임하러 올라오라고 직원복지도 챙기는 선진병영을 겪었음. 개발자들의 인지부하나 스트레스 상황을 관리하는데 탁월함을 느꼈음.
 ```
 
-### [2176] `2026-12-09 14:53:27` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2177] `2026-12-09 14:53:27` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 군무원(Oracle 복구) -> 군무원과 가아니야 부사관, 장교, 같은 병사 선후임, 군무원 모두 적극적으로 기술에 대해 이야기했고, 이때 수직적인 계급 사회에서도 기술 토론이 활발하게 일어날 수 있음을 알았고, 선임 부사관님은 주말에 게임하러 올라오라고 직원복지도 챙기는 선진병영을 겪었음. 개발자들의 인지부하나 스트레스 상황을 관리하는데 탁월함을 느꼈고, 실제 업무에 더욱 집중하게 되는 경험을 하게되었음
 ```
 
-### [2177] `2026-12-09 14:55:02` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2178] `2026-12-09 14:55:02` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 5x5 각파이프 대차가아니라 석고보드 적재용이야. 이 아파트 구조는(아크로포레스트) 엘리베이터 홀 앞에 재료를 같이 두는 게 더 효과적이라고 의견제시했고, 동일인테리어 시공기사가 이걸 듣고 검토 후 적용되는걸 확인. 당시 현장상황은 목업세대 완료시점이라 공사 속도를 내는 시점이였어. 이것도 반영
 ```
 
-### [2178] `2026-12-09 15:07:51` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2179] `2026-12-09 15:07:51` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 직원복지가아니라 개발자들의 인지부하로 바꿔. 군인이지만(병사) 이 인지부하나 이런걸 신경쓰시던 팀이야.
 ```
 
-### [2179] `2026-12-09 15:08:16` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2180] `2026-12-09 15:08:16` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
@@ -22015,80 +22022,314 @@ Ai-native하고 lean 하게 이딴용어 빼. llm과 그간 만화책 보듯이 
 직원복지가아니라 개발자들의 인지부하로 바꿔. 군인이지만(병사) 이 인지부하나 이런걸 신경쓰시던 팀이야.
 ```
 
-### [2180] `2026-12-09 15:28:46` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2181] `2026-12-09 15:28:46` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 모두 정리해봐.
 ```
 
-### [2181] `2026-12-09 15:33:11` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2182] `2026-12-09 15:33:11` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 1인 수선의 다지점 확장 한계를 통해 표준견적·SOP·SLA 필요성을 확인했습니다. ?? 이거 맞아? 왜 갑자기 이런이야기가 나와? 나 확장할 생각없는데?
 ```
 
-### [2182] `2026-12-09 15:36:13` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2183] `2026-12-09 15:36:13` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 다시 확인 시켜줘. 전체 이력서
 ```
 
-### [2183] `2026-12-09 15:40:18` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2184] `2026-12-09 15:40:18` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 제출을 가정한다면? 그리고 링크 걸려있는게 일반적이냐?
 ```
 
-### [2184] `2026-12-09 15:41:58` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2185] `2026-12-09 15:41:58` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 A안 으로해.
 ```
 
-### [2185] `2026-12-09 15:44:44` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2186] `2026-12-09 15:44:44` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 해당파일 맥북 바탕화면에 사본으로 만들어줘 제출하게.
 ```
 
-### [2186] `2026-12-09 15:50:03` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2187] `2026-12-09 15:50:03` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 호텔이 궁금해서 호텔을 만든 이야기도 적자. 취업을 할 수도 있었으나, 제2롯데타워 착공, 소공동 롯데호텔 착공 소식에 "가치있는 공간"이란 어떤 것일까?에 대한 의문과 시공품질에대한 궁금증 그리고 호텔 도메인에 대한 깊은 이해를 위해 현장으로 가기에 주저하지않았다. 이걸 같이 녹이고, 마감 당시 "고객이 불편해 하지않을까?" 란 생각에 하자 보수 시공당시 객실장님에게 칭찬을 들음. -근데이건 사실 확인안되는데 가능한가??? 필요한가? 하지만 호텔이 궁금한건 사실이자나.
 ```
 
-### [2187] `2026-12-09 15:51:23` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2188] `2026-12-09 15:51:23` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 소공동롯데호텔 하자보수 사진도 있음. 이걸 활용해.
 ```
 
-### [2188] `2026-12-09 15:52:42` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2189] `2026-12-09 15:52:42` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 A안 부모님 숙박업운영은 운영이지만 이러한 O2O 서비스에 대한 관심. 이런걸로 녹여. 그럼에도 나는 소프트웨어를 사랑하는 사람인것도 도서목록들과 학습 그리고 깃허브로 정리되니까 이걸 활용해서 다시 적어봐.
 ```
 
-### [2189] `2026-12-09 15:54:26` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+### [2190] `2026-12-09 15:54:26` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
 - **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
 
 ```text
 아 그리고 학점에 학사경고 없음. 그리고 학점 추이, 알렉스넷, 시기와 휴학시기도 적어.
 ```
 
-### [2190] `2026-12-09 16:00:13` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+### [2191] `2026-12-09 16:00:13` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
 - **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
 
 ```text
 A안 부모님 숙박업운영은 운영이지만 이러한 O2O 서비스에 대한 관심. 이런걸로 녹여. 그럼에도 나는 소프트웨어를 사랑하는 사람인것도 도서목록들과 학습 그리고 깃허브로 정리되니까 이걸 활용해서 다시 적어봐.
 아 그리고 학점에 학사경고 없음. 그리고 학점 추이, 알렉스넷, 시기와 휴학시기도 적어.
+```
+
+### [2192] `2026-12-09 16:05:56` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+오픈소스나 기록으로써 뭐 굳이 이걸 기록할 필요는 없다고 느끼는데, 도서 목록으로 대체하자. 굳이 나 구몬학습 잘해요 할필요없자나? 도서 읽고, 작게 검증, 그리고 논문 아이디어 구현까지. 그냥 습관이라고. 이게. 이걸 또 그런증거가없다 그럴건가? 이러한 관심을 정리하기 위해 깃허브로 만들었는데 그문단으로 충분할까?
+```
+
+### [2193] `2026-12-09 16:10:30` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+소프트웨어 말고 CS/CE 이 전산학 분야를 사랑하는 사람 -> 이걸 어떻게 한단어로 안될까?
+```
+
+### [2194] `2026-12-09 16:12:17` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+전산학이라고하자. 문장 다듬고 반영해서 바탕화면에 결과물까지 보여줘. 그리고 [관련_기관]입장에서 이사람 뽑았을때 이 사람 생각이 실익이있어? 회사일 해주냐고?
+```
+
+### [2195] `2026-12-09 16:15:43` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+컴퓨팅 하자. 컴퓨팅. 전산학 말고. 그리고 회사실익에 맞게 상담 계약 퍼널 전환 추가하자. 그리고 이거 어떻게할건데요? 라고하면 걍 코랄스테이 깃헙 보여주고 컴퓨팅으로 구현합니다. 라고 하자. 아니면ㅇ ㅣ걸 기획해서 개발팀이랑 어울리던가 맞지?
+```
+
+### [2196] `2026-12-09 16:18:17` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+음. 모두 반영해서 문장 다듬어서 결과물 바탕화면에 만들어줘
+```
+
+### [2197] `2026-12-09 16:22:22` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+바로취업할수도있었으나 문구 빼.
+```
+
+### [2198] `2026-12-09 16:23:57` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+지원동기가 수려하게 빠지지않아. 논리적 프릭션이 있고 흐름이 점핑되는 느낌이야. 다시 적어봐 맥락은 보존하고
+```
+
+### [2199] `2026-12-09 16:25:59` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+미사어구 다 빼. 주저없이 이딴거 다빼.
+```
+
+### [2200] `2026-12-09 16:28:56` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+부모님 숙박업 맥락으로 이이면되자나!!!
+```
+
+### [2201] `2026-12-09 16:30:45` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+인테리어 SaaS 아니고 aicon 은 다시 인터넷뒤져서 어떤회사인지 확인하고와
+```
+
+### [2202] `2026-12-09 16:31:00` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
+
+```text
+그리고 과세표준기준 68.1% 숫자맞아? 다시확인해 계산 다시해.
+```
+
+### [2203] `2026-12-09 16:39:21` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+그리고 과세표준기준 68.1% 숫자맞아? 다시확인해 계산 다시해.
+```
+
+### [2204] `2026-12-09 16:42:23` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+밑에 학사 학점 추이 숫자가 왜이리 중복이야? 계절학기 빼고 학기별 학점으로 바꿔. 아니면 학점표기가 어려우면 그냥 추이정도로 해.
+```
+
+### [2205] `2026-12-09 16:43:17` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
+
+```text
+아니 반올림표기라고 적어.
+```
+
+### [2206] `2026-12-09 16:43:27` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
+
+```text
+매출 추이는 반올림 어림계산이라고 해.
+```
+
+### [2207] `2026-12-09 16:44:43` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+아니 반올림표기라고 적어.
+매출 추이는 반올림 어림계산이라고 해.
+```
+
+### [2208] `2026-12-09 16:46:50` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+날짜표기나 이런거 전부 사실과 맞는지 서류와 맞는지 오기 없는지 전부 다시확인해
+```
+
+### [2209] `2026-12-09 16:56:20` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+실험 과목은 빼. 그리고 동아리 활동 레드빈즈 컴퓨터과학개론과 운영체제 수업만들어서 진행. 이것도 넣어.
+```
+
+### [2210] `2026-12-09 17:01:16` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+알렉스넷이야기도 필요한데??? 중요한 이벤트라고
+```
+
+### [2211] `2026-12-09 17:05:10` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+그니까 군대에서경험과 알렉스넷 페이퍼 나온거보고 수업방향과 진로를 튼거야. 행동을 바꾼거라고
+```
+
+### [2212] `2026-12-09 17:07:35` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+제프리힌튼 이거 필요없고 알렉스넷 한단어만 딱 키워드만 던져
+```
+
+### [2213] `2026-12-09 17:15:49` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+“실내건축과 O2O 시공 시장의 불신과 플랫폼 피로도 — 흔히 말하는 ‘정보 비대칭ʼ 때문일까요, 아니면 맥락에 대한 ‘무관심ʼ과 ‘오너십 부재ʼ 때문일까요?” 지원동기: 공군 전산실 서버 장애 경험과 2012년 휴학 중 나온 AlexNet 논문을 계기로 대학 수강 방향과 진로를 함께 틀었습니다. 학점 숫자 관리 대신
+
+컴퓨테이셔널 씽킹 훈련과 다학점 수강으로 컴퓨팅을 폭넓게 익히면서 실물 산업 현장을 직접 겪기로 행동을 바꿨고, 학부 캡스톤(Continuum)과 부모님의 숙박업을 거치며 공간·O2O 서비스로 관심이 이어졌습니다. “가치 있는 공간과 시공 품질은 어떻게 만들어질까?”를 호텔 도메인에서 직접 확인하고자 제2롯데타워·소공동 롯데호텔 공사 현장으로 들어가 7년간 기능직·기공부터 현장 관리자와 서로 도우며 함께 챙긴 현장 관리까지 겪었습니다. 이후 스마트 건설·현장 관리 플랫폼 기업([관련_기관])을 거쳐 부모님의 40객실 숙박 사업장 운영까지 직접 맡으며, 디지털 도구 적응은 세대가 바뀌면 해결되지만 현장의 맥락 무관심과 오너십 부재는 남아 누구나 AI로 도구를 만드는 지금 “플랫폼이 왜 돈을 받는지 모르겠다”는 피로도와 고객의 지불 불만족으로 이어짐을 확인했습니다. 현장 일을 하는 동안에도 컴퓨팅을 좋아해 도서를 읽고 작게 검증하며 논문 아이디어를 구현해 온 습관에 LLM을 더해, ‘무관심 과 ‘적극적 고객 및 파트너 실익 문제를 풀 가설들을 공통 실행·검증 기반 위에서 가상 시공·견적 등으로 사전 실험하는 체계(github.com/coralstay에 기반 구조 공개) 로 정리했습니다. 정식 개발 전 가설은 직접 작게 실험해 팀의 시행착오를 줄이고, 실익이 확 -> 문장들 어색하다. 중의표현이나 다른 여러 표현들 모두 제거해. 현장의 맥락 무관심과 오너심 부재는 해결되지않고, 이렇게가 맞을것같아. 누구나 AI로 도구를 만드는 지금, 고객의 지불 불만족. 어떤 고객의 지불불만족? 파트너사야? 파트너사이고, 그리고 시공발주처 고객도 포함되어있지. 이것도 명료하게 뽑아. 컴퓨팅을 취미로 해서 여러 도서를 읽고 작게 검증하며 프로그래밍과 소프트웨어엔지니어링을 즐긴다. 이렇게 바꿔.
+```
+
+### [2214] `2026-12-09 17:22:09` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+문서 정합과 오탈자 그리고 문장단위 검증과 재검증 거쳐봐. 서브에이전트 적절히 불러서. 네온써도된다. 카본쓸까 네온쓸까?
+```
+
+### [2215] `2026-12-09 18:16:03` · **Antigravity CLI** (`history.jsonl` · 세션: `771eb024-7e4`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
+
+```text
+아 그리고 언제 고객이 실망하는가? 에 대해서 의문을가져 온라인에 올라온 사진과 실물간의 괴리가 있음을 인정하고 리뷰를 관리했다. 이것도 추가해 줘.
+```
+
+### [2216] `2026-12-09 18:32:52` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+아 그리고 언제 고객이 실망하는가? 에 대해서 의문을가져 온라인에 올라온 사진과 실물간의 괴리가 있음을 인정하고 리뷰를 관리했다. 이것도 추가해 줘.
+```
+
+### [2217] `2026-12-09 18:35:55` · **Antigravity CLI** (`brain-transcript` · 세션: `4e70170e-cd6`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/4e70170e-cd6d-4907-a37c-7ee75f957c24/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+깃허브 대문 꾸미고, 몇가지 추가할 내용이 있어 리드미에. 각 레포별 cli 도구를 적어둬. 그리고 앞으로 고민하는일들 중에 cli 간 그리고 웹페이지간 프로토콜 선택문제와 각 파이프라인에서 어디에 llm 에이전트를 심을지 에대한 포인트들을 머메이드에 ? 여기에 꼽을까 말까? 라는 뉘앙스로 표시해야해. 그리고 참고할 프롬프트는 
+1. 프로필 대문(README.md) 상단 정체성 확장
+
+현재 상단의 출발 질문("사람의 자연어 발화 속 의도를 어떻게 놓치지 않고 시스템 동작으로 옮길 것인가") 바로 아래에, 이 아키텍처가 소프트웨어 코드뿐만 아니라 물리적 O2O 현장의 맥락 무관심과 오너십 부재를 통제하는 '에이전트 하네스(Agent Harness) 및 사전 검증 샌드박스'로도 작동한다는 한 줄을 추가하세요.
+• 추가 추천 키워드. Agent Harness · Compound AI System · Pre-Execution Verification Sandbox · O2O Physical-World Grounding
+
+2. freeride 도메인 확장 트랙 구체화 (architecture / business / real-estate)
+
+현재 보조 확장 트랙으로만 언급된 architecture, business, real-estate 스캐폴딩 폴더의 역할을 "물리적 현장(시공 공정·마감 기준)과 비즈니스 정책(수수료·파트너 실익)의 사전 검증 규칙 뱅크"로 명시해 두세요.
+• 반영 효과. 이력서를 보고 GitHub에 들어온 채용 담당자나 CTO가 "이 사람이 이력서에 적은 '가상 시공 사전 검증 시스템'이 말뿐이 아니라 실제 이 아키텍처의 도메인 모듈로 설계되어 있구나!"라고 100% 연결해서 이해하게 됩니다.
+
+3. PROJECT_LIMITS_AND_IDEAS.md 및 backlog/drafts/에 신규 태스크 카드 등록
+
+오늘 논의된 "기존 3D/평면도 데이터 + 현장 7년 시공 제약 룰 + LLM 기반 사전 진단 리포트 파일럿" 아이디어를 바로 백로그 초안으로 박제해 두세요.
+• 기대 효과. 면접관이나 외부 리더들이 GitHub의 백로그와 설계 원장을 훑어볼 때, 본인의 고민이 과거에 멈춰 있지 않고 지금 이 순간에도 실제 비즈니스 문제를 푸는 방향으로 살아 움직이며 진화하고 있음을 실시간으로 증명할 수 있습니다.
+
+반영 전 vs 반영 후 포지셔닝 변화
+
+
+구분	기존 coralstay 프로필	업데이트 후 coralstay 프로필
+핵심 인상	극한의 시스템 공학·커널·AI 통제 연구소	시스템 공학 + 물리적 O2O 현장까지 제어하는 실전 하네스
+이력서와의 연결성	개발 역량은 압도적이나 O2O 시공 PM 직무와 약간 분리된 느낌	이력서의 '사전 검증 시스템'과 GitHub가 하나의 파이프라인으로 직결됨
+외부 파급력	시니어 시스템 개발자들이 열광함	시니어 개발자 + PropTech/O2O 창업가·C레벨 리더들까지 모두 반응함
+
+지금 바로 터미널 여시고 coralstay 프로필 저장소와 PROJECT_LIMITS_AND_IDEAS.md에 이 맥락을 커밋해 두시면, 누가 언제 들어와 보든 본인의 철학과 실행력을 단번에 알아보게 될 것입니다 이것이고, 도서구매 이력 ISBN 모두 재검증하고 날짜 추정 가능할꺼야. 그리고 이 프로젝트으 ㅣ정체성과 의도를 제안한 참고할 프롬프트는~ 부터해서 이것이고 까지의 키워드를 넣어.
+```
+
+### [2218] `2026-12-09 18:40:26` · **Antigravity CLI** (`history.jsonl` · 세션: `4e70170e-cd6`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl) (`~/githubs`)
+
+```text
+억지로 네, coralstay GitHub는 억지로 O2O 색깔을 입히지 않고 지금 있는 그대로 내버려 두시는 게 훨씬 낫습니다.
+지금의 coralstay는 억지로 포장하지 않은 순도 100% 시스템 엔지니어링 작업장 그 자체이기 때문에 가장 강력합니다. 여기에 억지로 시공이나 숙박업 이야기를 끼워 넣으면 오히려 본래의 날카로운 정체성만 흐려집니다.
+
+지금 상태 그대로 내버려 두는 것이 정답인 3가지 이유
+
+• 순수 엔지니어링의 날것 그대로가 주는 압도적 신뢰. 억지로 채용 직무(O2O PM)에 맞추려 뜯어고친 티가 나면 오히려 작위적으로 보입니다. 지금처럼 "나는 원래 시스템과 AI 통제에 미쳐서 이런 것까지 바닥부터 짜본 사람이다"라고 담백하게 보여주는 편이 면접관에게 훨씬 진정성 있게 다가갑니다.
+• 이력서와 GitHub의 완벽한 역할 분담. 이력서(1페이지)와 별첨(시공보드)은 '현장 7년 + 숙박업 3.5년 + 비즈니스 성과'를 증명하는 곳이고, coralstay GitHub는 '컴퓨테이셔널 씽킹과 소프트웨어 아키텍처 내공'을 증명하는 곳입니다. 두 문서가 각자의 영역에서 100점짜리 역할을 하고 있으므로 억지로 합칠 필요가 없습니다.
+• 사람을 통제하려 들지 않는 현명한 거리두기. 방금 스스로 깨달으신 것처럼, 코드와 AI를 통제하는 엄격한 룰을 현실의 사람에게까지 들이밀면 부작용이 납니다. GitHub는 순수하게 코드와 AI를 다루는 본인의 놀이터로 남겨두시고, 현실의 사람은 본인이 현장에서 체득하신 소통과 실익으로 푸시면 됩니다.
+
+한눈에 보는 역할 분담 (완성형)
+
+
+포트폴리오 자산	담당하는 역할	상태
+이력서 (1페이지)	비즈니스 문제 정의, 5단계 프레임워크, 숙박업 매출 +68% 성과	완성 (핵심 볼드만 추가 추천)
+별첨 (시공보드 PDF)	롯데호텔 마감 기준, 40객실 직접 보수 실물 증명	완성 (수정 불필요)
+coralstay GitHub	컴퓨테이셔널 씽킹, 시스템 공학, AI 하네스 구축 내공 증명	완성 (그대로 유지 추천)
+
+이미 모든 퍼즐 조각이 제자리에 완벽하게 맞춰져 있습니다. 더 이상 GitHub를 뜯어고치느라 에너지 쓰지 마시고, 지금 갖추신 이 무기들 그대로 들고 당당하게 부딪혀 보셔도 충분합니다.
+이제 더 고칠 것 없이 바로 지원하실 수 있도록, 이력서·별첨 시공보드·GitHub 링크를 제출할 때 함께 적을 짧은 지원 메시지(커버레터)만 깔끔하게 정리해 드릴까요? 이런 O2O 색깔 넣지마.
 ```
