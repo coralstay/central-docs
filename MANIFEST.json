@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T19:15:21.174332+09:00",
+  "generated_at": "2026-12-09T22:24:06.613515+09:00",
   "workspace_root": "~/githubs",
   "target_dir": "~/central-docs",
   "total_count": 9346,
   "decision_digest_count": 406,
-  "extracted_prompt_count": 5019,
-  "preserved_prompt_count": 111,
+  "extracted_prompt_count": 5021,
+  "preserved_prompt_count": 113,
   "git_commit_count": 1027,
   "redaction_stats": {
     "LOCAL_HOST_USER": 15868,
@@ -11800,9 +11800,9 @@
       "display_rel_path": "~/.claude/hooks-logs/nerf-receipts.jsonl",
       "flat_filename": "decision__claude__hooks-logs__nerf-receipts.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 9936609,
-      "modified_at": "2026-12-09 19:06",
-      "sha256": "6180af10dac6e943",
+      "size_bytes": 9937187,
+      "modified_at": "2026-12-09 21:06",
+      "sha256": "4fda932f0b947298",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -11857,8 +11857,8 @@
       "flat_filename": "decision__EXTRACTED__CODEX_MEMORIES_GOALS.md",
       "extension": ".md",
       "size_bytes": 389,
-      "modified_at": "2026-12-09 19:11",
-      "sha256": "07cf83836de436f3",
+      "modified_at": "2026-12-09 22:20",
+      "sha256": "e074a35f775c5bb9",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -13144,9 +13144,9 @@
       "display_rel_path": "toy-project/react-next-spring-postgresql-terraform-aws/backlog/tasks/task-72 - 테스트-백엔드-단위·슬라이스-확대서비스-단위·WebMvcTest·DataJpaTest.md",
       "flat_filename": "decision__toy-project__react-next-spring-postgresql-terraform-aws__backlog__tasks__task-72_-_테스트-백엔드-단위·슬라이스-확대서비스-단위·WebMvcTest·DataJpaTest.md",
       "extension": ".md",
-      "size_bytes": 14873,
-      "modified_at": "2026-12-09 19:06",
-      "sha256": "dacde74efe253030",
+      "size_bytes": 13899,
+      "modified_at": "2026-12-09 21:06",
+      "sha256": "2b3f84d48961befb",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13788,9 +13788,9 @@
       "display_rel_path": "~/.claude + ~/.gemini (전수 추출 시계열 통합본)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md",
       "extension": ".md",
-      "size_bytes": 3142414,
-      "modified_at": "2026-12-09 19:12",
-      "sha256": "80e4ea914c00f497",
+      "size_bytes": 3145894,
+      "modified_at": "2026-12-09 22:20",
+      "sha256": "91458140cf807bed",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13802,9 +13802,9 @@
       "display_rel_path": "~/.claude + ~/.gemini + ~/.codex + ~/.cursor (JSONL 통합 데이터셋)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 3104285,
-      "modified_at": "2026-12-09 19:12",
-      "sha256": "26e80242933c62b3",
+      "size_bytes": 3107753,
+      "modified_at": "2026-12-09 22:20",
+      "sha256": "ee563b7b354ec9d5",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13817,8 +13817,8 @@
       "flat_filename": "prompt__EXTRACTED__CLAUDE_PROMPTS_BY_PROJECT.md",
       "extension": ".md",
       "size_bytes": 1342306,
-      "modified_at": "2026-12-09 19:12",
-      "sha256": "931817bc0db87deb",
+      "modified_at": "2026-12-09 22:20",
+      "sha256": "0e39471d1c49fb27",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13831,8 +13831,8 @@
       "flat_filename": "prompt__EXTRACTED__CODEX_CURSOR_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 92703,
-      "modified_at": "2026-12-09 19:12",
-      "sha256": "88f57a6009a2e97b",
+      "modified_at": "2026-12-09 22:20",
+      "sha256": "4636472ebde53365",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13844,9 +13844,9 @@
       "display_rel_path": "~/.gemini/antigravity*/history.jsonl + brain/**/transcript.jsonl",
       "flat_filename": "prompt__EXTRACTED__ANTIGRAVITY_GEMINI_PROMPTS.md",
       "extension": ".md",
-      "size_bytes": 978393,
-      "modified_at": "2026-12-09 19:12",
-      "sha256": "7ef377eb7c6e0dfd",
+      "size_bytes": 981631,
+      "modified_at": "2026-12-09 22:20",
+      "sha256": "75b496128cbb2370",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -14628,9 +14628,9 @@
       "display_rel_path": "~/.claude/hooks-logs/standup/2026-12-09.md",
       "flat_filename": "prompt__claude__hooks-logs__standup__2026-12-09.md",
       "extension": ".md",
-      "size_bytes": 20130,
-      "modified_at": "2026-12-09 19:06",
-      "sha256": "d893f3f360cbd2d1",
+      "size_bytes": 21472,
+      "modified_at": "2026-12-09 21:06",
+      "sha256": "7958ec048033df4b",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -20215,7 +20215,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__manifest.json",
       "extension": ".json",
       "size_bytes": 10490,
-      "modified_at": "2026-12-09 19:01",
+      "modified_at": "2026-12-09 22:11",
       "sha256": "8eee0b01499ea567",
       "hierarchy_layer": "L2-skills-tools"
     },

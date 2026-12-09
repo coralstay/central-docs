@@ -1,7 +1,7 @@
 # 📂 `_global` 프롬프트 · 컨텍스트 계층 요약 (`L0`~`L4`)
 
-- **갱신 일시**: `2026-12-09 19:12:55`
-- **핵심 결정·메모리·규칙·플랜·마찰**: **64개** | **프롬프트(L3)**: **2,218건** | **Git 커밋(L4)**: **0건**
+- **갱신 일시**: `2026-12-09 22:21:44`
+- **핵심 결정·메모리·규칙·플랜·마찰**: **64개** | **프롬프트(L3)**: **2,220건** | **Git 커밋(L4)**: **0건**
 
 ## 🏛️ 계층별 자산 분포
 
@@ -10,7 +10,7 @@
 | 🛡️ L0 · System / Constitution (최상위 불변 정책 · 전역 규칙) | `00-L0-system-policy/` | 9 |  |
 | 🏛️ L1 · Developer Spec & Long-Term Memory (저장소 규범 · ADR · 장기 메모리) | `01-L1-repo-context/` | 53 |  |
 | 🧩 L2 · Skills · Commands · Hooks (재사용 프롬프트 카탈로그 & 도구 스키마) | `02-L2-skills-tools/` | 127 |  |
-| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 75 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (2,218건) |
+| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 75 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (2,220건) |
 | 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 78 |  |
 
 ## 🧭 핵심 결정 · 메모리 · 규칙 · 플랜 · 마찰
@@ -60,7 +60,7 @@
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/test/memory/MEMORY.md`](file:///Users/coralstay/.claude/projects/test/memory/MEMORY.md) | [`agent__claude__projects__test__memory__MEMORY.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/agent__claude__projects__test__memory__MEMORY.md) | 2026-09-21 07:44 |
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/test/memory/feedback_explore_before_act.md`](file:///Users/coralstay/.claude/projects/test/memory/feedback_explore_before_act.md) | [`agent__claude__projects__test__memory__feedback_explore_before_act.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/agent__claude__projects__test__memory__feedback_explore_before_act.md) | 2026-09-20 19:19 |
 | `L1-repo-context` | `claude-project-memory` | [`~/.claude/projects/test/memory/project_agent_rail_pipeline_rfc.md`](file:///Users/coralstay/.claude/projects/test/memory/project_agent_rail_pipeline_rfc.md) | [`agent__claude__projects__test__memory__project_agent_rail_pipeline_rfc.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/agent__claude__projects__test__memory__project_agent_rail_pipeline_rfc.md) | 2026-09-21 07:44 |
-| `L1-repo-context` | `codex-memory-goal` | [`~/.codex/{memories_1,goals_1}.sqlite`](file:///Users/coralstay/.codex) | [`decision__EXTRACTED__CODEX_MEMORIES_GOALS.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/decision__EXTRACTED__CODEX_MEMORIES_GOALS.md) | 2026-12-09 19:11 |
+| `L1-repo-context` | `codex-memory-goal` | [`~/.codex/{memories_1,goals_1}.sqlite`](file:///Users/coralstay/.codex) | [`decision__EXTRACTED__CODEX_MEMORIES_GOALS.md`](file:///Users/coralstay/central-docs/by-repo/_global/01-L1-repo-context/decisions/decision__EXTRACTED__CODEX_MEMORIES_GOALS.md) | 2026-12-09 22:20 |
 | `L3-intent-prompts` | `claude-plan` | [`~/.claude/plans/agent-orchestrator-min-run.md`](file:///Users/coralstay/.claude/plans/agent-orchestrator-min-run.md) | [`agent__claude__plans__agent-orchestrator-min-run.md`](file:///Users/coralstay/central-docs/by-repo/_global/03-L3-intent-prompts/plans/agent__claude__plans__agent-orchestrator-min-run.md) | 2026-11-17 22:58 |
 | `L3-intent-prompts` | `claude-plan` | [`~/.claude/plans/agent-repo-split-record.md`](file:///Users/coralstay/.claude/plans/agent-repo-split-record.md) | [`agent__claude__plans__agent-repo-split-record.md`](file:///Users/coralstay/central-docs/by-repo/_global/03-L3-intent-prompts/plans/agent__claude__plans__agent-repo-split-record.md) | 2026-11-22 20:20 |
 | `L3-intent-prompts` | `claude-plan` | [`~/.claude/plans/agile-hooks-merge-commit-scope.md`](file:///Users/coralstay/.claude/plans/agile-hooks-merge-commit-scope.md) | [`agent__claude__plans__agile-hooks-merge-commit-scope.md`](file:///Users/coralstay/central-docs/by-repo/_global/03-L3-intent-prompts/plans/agent__claude__plans__agile-hooks-merge-commit-scope.md) | 2026-11-22 20:36 |

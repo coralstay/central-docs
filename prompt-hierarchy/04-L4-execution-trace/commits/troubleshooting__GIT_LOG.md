@@ -1,6 +1,6 @@
 # 🔎 `troubleshooting` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-09 19:12:55`
+- **추출 일시**: `2026-12-09 22:21:44`
 - **저장소 경로**: `~/githubs/troubleshooting`
 - **총 커밋 수**: **32건**
 
