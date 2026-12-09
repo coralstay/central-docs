@@ -3227,3 +3227,10 @@
 {"display": "승격해.", "pastedContents": {}, "timestamp": 1796775137929, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}
 {"display": "시작하자.", "pastedContents": {}, "timestamp": 1796775235512, "project": "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws", "sessionId": "3e85207d-c87c-4c4d-9eab-60db48cfb6f9"}
 {"display": "서명함.", "pastedContents": {}, "timestamp": 1796775580438, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}
+{"display": "! sed -n '/2026-12-08 유저 확정/,$p' ~/githubs/dev-tools/dev-toolchain/backlog/decisions/decision-25*.md", "pastedContents": {}, "timestamp": 1796776761507, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}
+{"display": "! bash ~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/install.sh", "pastedContents": {}, "timestamp": 1796776773136, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}
+{"display": "! sh ~/githubs/upkeep/scripts/install-antigravity-rules.sh --force\ncd ~/githubs/upkeep && git commit --allow-empty -S -m \"Manual-Verified: TASK-11\"", "pastedContents": {}, "timestamp": 1796776785066, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}
+{"display": "컨펌함", "pastedContents": {}, "timestamp": 1796777491839, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}
+{"display": "! gh pr merge 10 -R coralstay/dev-toolchain --merge && gh pr merge 10 -R coralstay/claude-code-agile-hooks --merge && gh pr merge 7 -R coralstay/upkeep --merge", "pastedContents": {}, "timestamp": 1796778225831, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}
+{"display": "! gh pr merge 7 -R coralstay/source-header --merge", "pastedContents": {}, "timestamp": 1796778563937, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}
+{"display": "네 시작하시죠", "pastedContents": {}, "timestamp": 1796783764295, "project": "~/githubs", "sessionId": "69deb7c6-da2d-47a4-869b-e47cca0c76b5"}

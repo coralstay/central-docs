@@ -1,7 +1,7 @@
 # 💬 전체 AI 프롬프트 통합 시계열 아카이브 (Claude · Antigravity · Codex · Cursor)
 
-- **추출 일시**: `2026-12-09 09:39:41`
-- **총 고유 프롬프트 수**: **4,934건** (Claude Code: 3,287건 / Antigravity: 1,614건 / Codex: 29건 / Cursor: 4건)
+- **추출 일시**: `2026-12-09 12:51:44`
+- **총 고유 프롬프트 수**: **4,946건** (Claude Code: 3,297건 / Antigravity: 1,616건 / Codex: 29건 / Cursor: 4건)
 - **추출 출처**: `~/.claude/**`, `~/.gemini/antigravity*/**`, `~/.codex/{thread_history_1.sqlite,sessions/**}`, `~/.cursor/projects/*/agent-transcripts/**`
 
 ---
@@ -43713,4 +43713,90 @@ A안 으로해.
 
 ```text
 <bash-input> sed -n '/2026-12-08 유저 확정/,$p' ~/githubs/dev-tools/dev-toolchain/backlog/decisions/decision-25*.md</bash-input>
+```
+
+### #4935 · `2026-12-09 09:39:33` · **Claude Code** (`~/githubs`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl)
+
+```text
+! bash ~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/install.sh
+```
+
+### #4936 · `2026-12-09 09:39:33` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+<bash-input> bash ~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/install.sh</bash-input>
+```
+
+### #4937 · `2026-12-09 09:39:45` · **Claude Code** (`~/githubs`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl)
+
+```text
+! sh ~/githubs/upkeep/scripts/install-antigravity-rules.sh --force
+cd ~/githubs/upkeep && git commit --allow-empty -S -m "Manual-Verified: TASK-11"
+```
+
+### #4938 · `2026-12-09 09:39:45` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+<bash-input>sh ~/githubs/upkeep/scripts/install-antigravity-rules.sh --force
+cd ~/githubs/upkeep && git commit --allow-empty -S -m "Manual-Verified: TASK-11"</bash-input>
+```
+
+### #4939 · `2026-12-09 09:41:17` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+그리고 예쁜쓰래기란 표현은 별로야. 그사람들도 고민하고 열심히 만들고자한거자나. 그리고 실제로 잘쓰는 사람도 존재해. 문제는 이걸 왜 안쓰냐 라고 파고들면 끝이없다는거지. 적절한 표현없을까?
+```
+
+### #4940 · `2026-12-09 09:43:08` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+1안으로 진행하고 이전턴의 대화에서 2. 는 구매연도를 찾기 어려워 ISBN 으로 알 수있나? 알 수 있으면 내가 찾아오고. 3.은 링크걸어.
+```
+
+### #4941 · `2026-12-09 09:51:32` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+컨펌함
+```
+
+### #4942 · `2026-12-09 10:03:45` · **Claude Code** (`~/githubs`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl)
+
+```text
+! gh pr merge 10 -R coralstay/dev-toolchain --merge && gh pr merge 10 -R coralstay/claude-code-agile-hooks --merge && gh pr merge 7 -R coralstay/upkeep --merge
+```
+
+### #4943 · `2026-12-09 10:03:45` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+<bash-input> gh pr merge 10 -R coralstay/dev-toolchain --merge && gh pr merge 10 -R coralstay/claude-code-agile-hooks --merge && gh pr merge 7 -R coralstay/upkeep --merge</bash-input>
+```
+
+### #4944 · `2026-12-09 10:09:23` · **Claude Code** (`~/githubs`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl)
+
+```text
+! gh pr merge 7 -R coralstay/source-header --merge
+```
+
+### #4945 · `2026-12-09 10:09:23` · **Claude Code** (`~/githubs/dev-tools/source-header`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+<bash-input> gh pr merge 7 -R coralstay/source-header --merge</bash-input>
+```
+
+### #4946 · `2026-12-09 11:36:04` · **Claude Code** (`~/githubs/dev-tools/source-header`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+네 시작하시죠
 ```

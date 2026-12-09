@@ -1,6 +1,6 @@
 # 💬 `toy-project/react-next-spring-postgresql-terraform-aws` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-09 09:41:47`
+- **추출 일시**: `2026-12-09 12:52:40`
 - **총 프롬프트 수**: **184건** (Append-only 영구 보존)
 
 ---

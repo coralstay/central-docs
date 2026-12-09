@@ -1,7 +1,7 @@
 # 💬 `dev-tools/source-header` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-09 09:41:47`
-- **총 프롬프트 수**: **127건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-09 12:52:40`
+- **총 프롬프트 수**: **129건** (Append-only 영구 보존)
 
 ---
 
@@ -985,4 +985,18 @@ TASK-28은 어떤데
 
 ```text
 <bash-input> gh pr merge 6 -R coralstay/source-header --merge</bash-input>
+```
+
+### [128] `2026-12-09 10:09:23` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/dev-tools/source-header`)
+
+```text
+<bash-input> gh pr merge 7 -R coralstay/source-header --merge</bash-input>
+```
+
+### [129] `2026-12-09 11:36:04` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/dev-tools/source-header`)
+
+```text
+네 시작하시죠
 ```

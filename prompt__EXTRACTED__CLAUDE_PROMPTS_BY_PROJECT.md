@@ -1,7 +1,7 @@
 # 🤖 Claude Code 프로젝트별 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-09 09:39:41`
-- **총 프롬프트 수**: **3,287건**
+- **추출 일시**: `2026-12-09 12:51:44`
+- **총 프롬프트 수**: **3,297건**
 
 ## 📦 프로젝트별 요약
 
@@ -27,7 +27,7 @@
 | `~/claude-settings/backlog` | **116건** |
 | `~/git-format` | **41건** |
 | `~/github-gardenning` | **2건** |
-| `~/githubs` | **297건** |
+| `~/githubs` | **301건** |
 | `~/githubs-work/ao-sandbox-wt/SB-1` | **2건** |
 | `~/githubs/.github-profile` | **3건** |
 | `~/githubs/agent-orchestartor` | **28건** |
@@ -49,7 +49,7 @@
 | `~/githubs/dev-tools/dev-toolchain` | **32건** |
 | `~/githubs/dev-tools/ebpf-wire-to-code-tracer` | **9건** |
 | `~/githubs/dev-tools/omnivim` | **4건** |
-| `~/githubs/dev-tools/source-header` | **125건** |
+| `~/githubs/dev-tools/source-header` | **127건** |
 | `~/githubs/dev-tools/source-header/backlog/tasks` | **2건** |
 | `~/githubs/doctree` | **6건** |
 | `~/githubs/freeride` | **29건** |
@@ -68,7 +68,7 @@
 | `~/githubs/stoneCpp` | **1건** |
 | `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **129건** |
 | `~/githubs/troubleshooting` | **6건** |
-| `~/githubs/upkeep` | **36건** |
+| `~/githubs/upkeep` | **40건** |
 | `~/githubs/usage` | **21건** |
 | `~/simple_react_spring_web` | **140건** |
 | `~/simple_react_spring_web/.claude/worktrees/implementer-workspace` | **15건** |
@@ -7575,7 +7575,7 @@ github 아래에 마크다운들 모아두는 파이썬파일 하나있어. 그�
 cd ..
 ```
 
-## 📂 `~/githubs` (297건)
+## 📂 `~/githubs` (301건)
 
 #### [1] `2026-08-30 13:02:36` (세션: `5922701e-02d` · [원본](file:///Users/coralstay/.claude/history.jsonl))
 
@@ -9516,6 +9516,31 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 ! sed -n '/2026-12-08 유저 확정/,$p' ~/githubs/dev-tools/dev-toolchain/backlog/decisions/decision-25*.md
+```
+
+#### [298] `2026-12-09 09:39:33` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/history.jsonl))
+
+```text
+! bash ~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/install.sh
+```
+
+#### [299] `2026-12-09 09:39:45` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/history.jsonl))
+
+```text
+! sh ~/githubs/upkeep/scripts/install-antigravity-rules.sh --force
+cd ~/githubs/upkeep && git commit --allow-empty -S -m "Manual-Verified: TASK-11"
+```
+
+#### [300] `2026-12-09 10:03:45` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/history.jsonl))
+
+```text
+! gh pr merge 10 -R coralstay/dev-toolchain --merge && gh pr merge 10 -R coralstay/claude-code-agile-hooks --merge && gh pr merge 7 -R coralstay/upkeep --merge
+```
+
+#### [301] `2026-12-09 10:09:23` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/history.jsonl))
+
+```text
+! gh pr merge 7 -R coralstay/source-header --merge
 ```
 
 ## 📂 `~/githubs-work/ao-sandbox-wt/SB-1` (2건)
@@ -14474,7 +14499,7 @@ A로 해. 공개하자
 어떤 업무인지 알려줘
 ```
 
-## 📂 `~/githubs/dev-tools/source-header` (125건)
+## 📂 `~/githubs/dev-tools/source-header` (127건)
 
 #### [1] `2026-10-31 04:01:51` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
 
@@ -15317,6 +15342,18 @@ TASK-28은 어떤데
 
 ```text
 <bash-input> gh pr merge 6 -R coralstay/source-header --merge</bash-input>
+```
+
+#### [126] `2026-12-09 10:09:23` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+<bash-input> gh pr merge 7 -R coralstay/source-header --merge</bash-input>
+```
+
+#### [127] `2026-12-09 11:36:04` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+네 시작하시죠
 ```
 
 ## 📂 `~/githubs/dev-tools/source-header/backlog/tasks` (2건)
@@ -21811,7 +21848,7 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 CI 카드 먼저 정의하고 같이 진행해. 아그리고 저번에 작업하기로한 퍼블릭에 올리고, 라이센스 거는 작업은 왜 안되니
 ```
 
-## 📂 `~/githubs/upkeep` (36건)
+## 📂 `~/githubs/upkeep` (40건)
 
 #### [1] `2026-11-06 04:59:10` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
 
@@ -22545,6 +22582,31 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 <bash-input> sed -n '/2026-12-08 유저 확정/,$p' ~/githubs/dev-tools/dev-toolchain/backlog/decisions/decision-25*.md</bash-input>
+```
+
+#### [37] `2026-12-09 09:39:33` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+<bash-input> bash ~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/install.sh</bash-input>
+```
+
+#### [38] `2026-12-09 09:39:45` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+<bash-input>sh ~/githubs/upkeep/scripts/install-antigravity-rules.sh --force
+cd ~/githubs/upkeep && git commit --allow-empty -S -m "Manual-Verified: TASK-11"</bash-input>
+```
+
+#### [39] `2026-12-09 09:51:32` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+컨펌함
+```
+
+#### [40] `2026-12-09 10:03:45` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+<bash-input> gh pr merge 10 -R coralstay/dev-toolchain --merge && gh pr merge 10 -R coralstay/claude-code-agile-hooks --merge && gh pr merge 7 -R coralstay/upkeep --merge</bash-input>
 ```
 
 ## 📂 `~/githubs/usage` (21건)

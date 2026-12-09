@@ -1,7 +1,7 @@
 # 💬 `upkeep` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-09 09:41:47`
-- **총 프롬프트 수**: **36건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-09 12:52:40`
+- **총 프롬프트 수**: **40건** (Append-only 영구 보존)
 
 ---
 
@@ -773,4 +773,33 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 <bash-input> sed -n '/2026-12-08 유저 확정/,$p' ~/githubs/dev-tools/dev-toolchain/backlog/decisions/decision-25*.md</bash-input>
+```
+
+### [37] `2026-12-09 09:39:33` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/upkeep`)
+
+```text
+<bash-input> bash ~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/install.sh</bash-input>
+```
+
+### [38] `2026-12-09 09:39:45` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/upkeep`)
+
+```text
+<bash-input>sh ~/githubs/upkeep/scripts/install-antigravity-rules.sh --force
+cd ~/githubs/upkeep && git commit --allow-empty -S -m "Manual-Verified: TASK-11"</bash-input>
+```
+
+### [39] `2026-12-09 09:51:32` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/upkeep`)
+
+```text
+컨펌함
+```
+
+### [40] `2026-12-09 10:03:45` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/upkeep`)
+
+```text
+<bash-input> gh pr merge 10 -R coralstay/dev-toolchain --merge && gh pr merge 10 -R coralstay/claude-code-agile-hooks --merge && gh pr merge 7 -R coralstay/upkeep --merge</bash-input>
 ```

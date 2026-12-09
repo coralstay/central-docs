@@ -1,12 +1,15 @@
 # 🔎 `upkeep` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-09 09:41:47`
+- **추출 일시**: `2026-12-09 12:52:40`
 - **저장소 경로**: `~/githubs/upkeep`
-- **총 커밋 수**: **130건**
+- **총 커밋 수**: **133건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `d337a30` | `2026-12-09 09:39` | `ai-claude-code` (G) | coralstay | Manual-Verified: TASK-11 |  |
+| `6d9151a` | `2026-12-09 10:03` | `-` (E) | coralstay | Merge pull request #7 from coralstay/task/TASK-11 | TASK-11: Antigravity 전역 규칙 — draft 만 · 읽기만, sh/py 경계, 주석 4절 |
+| `4e8cdd0` | `2026-12-09 09:59` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-11 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `f086d75` | `2026-12-09 09:54` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-11 수동 검증 증거 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `d454ad8` | `2026-12-09 09:50` | `human` (G) | coralstay | Manual-Verified: TASK-11 |  |
 | `685699e` | `2026-12-09 09:38` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-11 AC · DoD#1 체크, 검증 기록 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `4fb142c` | `2026-12-09 09:37` | `ai-claude-code` (G) | coralstay | feat(TASK-11): Antigravity 전역 규칙 — 남의 담당 저장소는 draft 만 · 읽기만, sh/py 경계, 주석 4절 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `750c79f` | `2026-12-09 09:35` | `ai-claude-code` (G) | coralstay | test(TASK-11): Antigravity 규칙 문구 검사 — draft + 읽기만 · sh/py 경계 · 주석 4절 (실패 상태) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

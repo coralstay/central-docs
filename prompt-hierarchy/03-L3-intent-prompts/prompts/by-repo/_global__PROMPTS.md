@@ -1,7 +1,7 @@
 # 💬 `_global` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-09 09:41:47`
-- **총 프롬프트 수**: **2,145건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-09 12:52:40`
+- **총 프롬프트 수**: **2,151건** (Append-only 영구 보존)
 
 ---
 
@@ -21770,4 +21770,47 @@ A안 으로해.
 
 ```text
 ! sed -n '/2026-12-08 유저 확정/,$p' ~/githubs/dev-tools/dev-toolchain/backlog/decisions/decision-25*.md
+```
+
+### [2146] `2026-12-09 09:39:33` · **Claude Code** (`history.jsonl` · 세션: `69deb7c6-da2`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl) (`~/githubs`)
+
+```text
+! bash ~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/install.sh
+```
+
+### [2147] `2026-12-09 09:39:45` · **Claude Code** (`history.jsonl` · 세션: `69deb7c6-da2`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl) (`~/githubs`)
+
+```text
+! sh ~/githubs/upkeep/scripts/install-antigravity-rules.sh --force
+cd ~/githubs/upkeep && git commit --allow-empty -S -m "Manual-Verified: TASK-11"
+```
+
+### [2148] `2026-12-09 09:41:17` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+그리고 예쁜쓰래기란 표현은 별로야. 그사람들도 고민하고 열심히 만들고자한거자나. 그리고 실제로 잘쓰는 사람도 존재해. 문제는 이걸 왜 안쓰냐 라고 파고들면 끝이없다는거지. 적절한 표현없을까?
+```
+
+### [2149] `2026-12-09 09:43:08` · **Antigravity CLI** (`brain-transcript` · 세션: `771eb024-7e4`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+1안으로 진행하고 이전턴의 대화에서 2. 는 구매연도를 찾기 어려워 ISBN 으로 알 수있나? 알 수 있으면 내가 찾아오고. 3.은 링크걸어.
+```
+
+### [2150] `2026-12-09 10:03:45` · **Claude Code** (`history.jsonl` · 세션: `69deb7c6-da2`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl) (`~/githubs`)
+
+```text
+! gh pr merge 10 -R coralstay/dev-toolchain --merge && gh pr merge 10 -R coralstay/claude-code-agile-hooks --merge && gh pr merge 7 -R coralstay/upkeep --merge
+```
+
+### [2151] `2026-12-09 10:09:23` · **Claude Code** (`history.jsonl` · 세션: `69deb7c6-da2`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl) (`~/githubs`)
+
+```text
+! gh pr merge 7 -R coralstay/source-header --merge
 ```

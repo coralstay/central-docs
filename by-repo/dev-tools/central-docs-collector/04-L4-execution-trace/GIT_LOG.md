@@ -1,6 +1,6 @@
 # 🔎 `dev-tools/central-docs-collector` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-09 09:41:47`
+- **추출 일시**: `2026-12-09 12:52:40`
 - **저장소 경로**: `~/githubs/dev-tools/central-docs-collector`
 - **총 커밋 수**: **14건**
 

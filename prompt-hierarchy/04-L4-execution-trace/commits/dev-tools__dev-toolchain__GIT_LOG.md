@@ -1,11 +1,14 @@
 # 🔎 `dev-tools/dev-toolchain` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-09 09:41:47`
+- **추출 일시**: `2026-12-09 12:52:40`
 - **저장소 경로**: `~/githubs/dev-tools/dev-toolchain`
-- **총 커밋 수**: **103건**
+- **총 커밋 수**: **106건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `22ca3c0` | `2026-12-09 10:03` | `-` (E) | coralstay | Merge pull request #10 from coralstay/task/TASK-181 | TASK-181: decision-25 유저 확정 — 남의 담당 저장소는 draft + 읽기만 |
+| `960e5af` | `2026-12-09 09:57` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-181 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `0f9b20e` | `2026-12-09 09:52` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-181 DoD 체크, 유저 확인 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `05290da` | `2026-12-09 09:20` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-181 AC 체크, 구현 기록 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `2b023c2` | `2026-12-09 09:20` | `ai-claude-code` (G) | coralstay | docs(TASK-181): decision-25 에 2026-12-08 유저 확정 절 — 남의 담당 저장소는 draft + 읽기만 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `b2b75e5` | `2026-12-09 09:20` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-181 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

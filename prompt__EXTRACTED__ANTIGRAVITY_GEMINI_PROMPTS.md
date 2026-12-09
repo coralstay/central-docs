@@ -1,7 +1,7 @@
 # 🚀 Antigravity & Gemini 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-09 09:39:41`
-- **총 프롬프트 수**: **1,614건**
+- **추출 일시**: `2026-12-09 12:51:44`
+- **총 프롬프트 수**: **1,616건**
 
 ## 📦 프로젝트별 요약
 
@@ -12,7 +12,7 @@
 | `~/Coding-style-refactoring-principles` | **28건** |
 | `~/DataGripProjects/databases` | **11건** |
 | `~/github-gardenning` | **211건** |
-| `~/githubs` | **510건** |
+| `~/githubs` | **512건** |
 | `~/githubs/Free-Ride` | **49건** |
 | `~/githubs/databases` | **36건** |
 | `~/githubs/ebpf-wire-to-code-tracer` | **155건** |
@@ -11255,7 +11255,7 @@ IEEE 뿐만아니라 여러학회지 모르는 거잇으면뒤져. ICLR CVPR ACM
 그니까 너는 이상한게 자꾸 개발자를 지라티켓던지면구현하는사람으로 정의해. 그것말고 다른이야기하면 안된다는식으로. 그런데 다른이야기하면 안된다는식으로하자나?
 ```
 
-## 🧠 대화 세션 `771eb024-7e40-44d7-8794-57a7079eda4e` · `~/githubs` (213건 · `2026-11-12 10:25:56` ~ `2026-12-09 09:33:38`)
+## 🧠 대화 세션 `771eb024-7e40-44d7-8794-57a7079eda4e` · `~/githubs` (215건 · `2026-11-12 10:25:56` ~ `2026-12-09 09:43:08`)
 
 #### [1] `2026-11-12 10:25:56` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
 
@@ -13133,6 +13133,18 @@ A안 으로해.
 
 ```text
 그리고 예쁜쓰래기란 표현은 별로야. 그사람들도 고민하고 열심히 만들고자한거자나. 그리고 실제로 잘쓰는 사람도 존재해. 문제는 이걸 왜 안쓰냐 라고 파고들면 끝이없다는거지. 적절한 표현없을까?
+```
+
+#### [214] `2026-12-09 09:41:17` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+그리고 예쁜쓰래기란 표현은 별로야. 그사람들도 고민하고 열심히 만들고자한거자나. 그리고 실제로 잘쓰는 사람도 존재해. 문제는 이걸 왜 안쓰냐 라고 파고들면 끝이없다는거지. 적절한 표현없을까?
+```
+
+#### [215] `2026-12-09 09:43:08` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+1안으로 진행하고 이전턴의 대화에서 2. 는 구매연도를 찾기 어려워 ISBN 으로 알 수있나? 알 수 있으면 내가 찾아오고. 3.은 링크걸어.
 ```
 
 ## 🧠 대화 세션 `31d90217-15ee-479a-96e9-2a7162bdc02e` · `~/githubs` (2건 · `2026-11-12 13:39:30` ~ `2026-11-12 13:45:12`)
