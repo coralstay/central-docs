@@ -1,7 +1,7 @@
 # 💬 전체 AI 프롬프트 통합 시계열 아카이브 (Claude · Antigravity · Codex · Cursor)
 
-- **추출 일시**: `2026-12-09 06:23:28`
-- **총 고유 프롬프트 수**: **4,920건** (Claude Code: 3,280건 / Antigravity: 1,607건 / Codex: 29건 / Cursor: 4건)
+- **추출 일시**: `2026-12-09 09:39:41`
+- **총 고유 프롬프트 수**: **4,934건** (Claude Code: 3,287건 / Antigravity: 1,614건 / Codex: 29건 / Cursor: 4건)
 - **추출 출처**: `~/.claude/**`, `~/.gemini/antigravity*/**`, `~/.codex/{thread_history_1.sqlite,sessions/**}`, `~/.cursor/projects/*/agent-transcripts/**`
 
 ---
@@ -43524,4 +43524,193 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+### #4921 · `2026-12-09 08:59:23` · **Antigravity CLI** (`~/githubs/ebpf-wire-to-code-tracer`)
+- **세션 ID**: `146f4985-d8df-4e02-97ec-0ce0d74ab165` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/146f4985-d8df-4e02-97ec-0ce0d74ab165/.system_generated/logs/transcript_full.jsonl)
+
+```text
+### ebpf 구현 세션 전달용 마감 프롬프트
+
+    독립 제로트러스트 감사(BPF_PROG_TEST_RUN 1만 패킷 퍼징, ip netns+veth+tc
+    netem 망 E2E, 무수정 OpenSSL/CPython E2E, 고부하 오버헤드·커널 정답지 대조
+    포함) 결과 커널 eBPF C 코어 6개 모듈과 데몬은 전 계층 통과했으나,
+    유저스페이스 `tracer_agent.py`에서 아래 3건의 실제 결함이 실측 적발되었다.
+    테스트 기준을 완화하거나 하드코딩으로 우회하지 말고 근본 원인을 수정한 뒤
+    실측 검증 결과를 보고하라.
+
+    ### 수정 대상 3건
+
+    1. **[결함 1 — Stripped 메인 바이너리 역어셈블리 대상 모듈 하드코딩
+    버그]**
+       - **현상**: `strip --strip-all` 처리된 메인 실행 바이너리(예: `--binary
+       /tmp/s1m_strip --uprobe-offset 0xe64`)를 `--mode live`로 추적하면
+       `bottleneck_summary.primary_suspect`는 `"s1m_strip+0xe64"`로 정확히
+       잡히지만, `ai_diagnosis.json`의 `stripped_assembly_evidence` 키와
+       역어셈블 내용이 엉뚱한 `"libcrypto_mock.so+0xe64"`로 기록된다.
+       - **원인**: `tracer_agent.py`의
+       `BinarySymbolicator.extract_stripped_disassembly()`(L677~722 부근)가
+       실제 stripped 홉이 속한 모듈(`self.binary_path` vs `self.lib_path` 또는
+       `<module>+0x<offset>`의 실제 파일 경로)을 구분하지 않고 무조건
+       `self.lib_path`(`libcrypto_mock.so`)만 역어셈블한다.
+       - **요구사항**: stripped 홉의 실제 모듈 경로(로컬 Linux 실행 시 해당
+       바이너리/라이브러리 파일, macOS → `ebpf-vm` 원격 `--mode live` 실행 시
+       원격 ELF 대상 `objdump -d --start-address=... --stop-address=...`)에서
+       실제 명령어를 추출해 정확한 `<module_name>+0x<offset>` 키로 기록하라.
+
+    2. **[결함 2 — macOS `TEST-11` (`POST /api/v1/traces < 500ms`) 10회 연속
+    호출 시 20% SLA 위반]**
+       - **현상**: `ebpf-vm`에서는 10회 연속 `71.9~356.8ms`(10/10 통과)이나,
+       macOS에서 `POST /api/v1/traces`(`{"mode": "baseline"}`)를 10회 연속
+       호출하면 콜드 1회차(`1292.6ms`) 및 중간 지터(`757.1ms`)로 `8/10`만
+       통과한다(`test_verification_suite.py` 단독 실행에서도 `531.5ms > 500ms`
+       간헐 실패 재현).
+       - **원인**: `MCPGatewayServer.capture_trace()` →
+       `run_tracer_pipeline()` 호출마다 심볼/DWARF 외부 서브프로세스(~198ms)와
+       Graphviz `dot -Tsvg` 외부 서브프로세스(~135ms) 및 HTML 렌더링을 매번
+       요청 스레드 안에서 동기로 실행해 기본 바닥 비용이 ~334ms에 달한다.
+       - **요구사항 (`test_verification_suite.py`의 `< 500.0` ms 어설션 완화
+       절대 금지)**:
+         - `(파일 경로, mtime, 크기)` 기준으로 프로세스 내 심볼 테이블·DWARF
+         소스·역어셈블리 캐시를 재사용하여 반복 외부 서브프로세스 스폰을
+         제거하라.
+         - Graphviz `.dot` 입력 문자열 해시 기준 인메모리/디스크 SVG 캐시(또는
+         REST `POST /api/v1/traces` 즉시 응답 경로 최적화, 단
+         `mcp_trace_<mode>.dot/.svg` 및 `GET /`, `ebpf_render_topology` 등
+         기존 계약 100% 유지)를 적용해 **새 Python 프로세스 기동 직후 콜드
+         1회차를 포함한 10회 연속 `POST /api/v1/traces`가 macOS에서 전량 `<
+         300ms` (10/10 `< 500ms`)** 이내에 들어오게 하라.
+
+    3. **[결함 3 — `macOS → ebpf-vm` 임의 커스텀 원격 바이너리 `--mode live`
+    직렬 SSH 타임아웃(`6.0s` / `35.0s`) 실패]**
+       - **현상**: `ebpf-vm`에 띄운 임의 커스텀 C++ 서버(예: `--binary
+       /tmp/custom_srv --port 19702`)를 macOS에서 `python3 tracer_agent.py
+       --mode live`로 추적하면 ① 사전 원격 파일/심볼 확인
+       SSH(`ConnectTimeout=3`, `timeout=6.0`)에서 연속 SSH 핸드셰이크 지연 시
+       `TimeoutExpired`(`rc=1`)가 나거나, ② `execute_c_kernel_simulation()`의
+       `krayctl trace` 서브프로세스 `timeout=35.0`(L1744 부근)이 `rsync` +
+       48-훅 attach + 3초 캡처 + 48-훅
+       `bpf_link__destroy()`(`synchronize_rcu()`) 해제 시간(`31.7s ~ 35.5s`)에
+       걸려 `TimeoutExpired`(`rc=1`)로 실패한다.
+       - **요구사항**:
+         - macOS 원격 SSH 호출에 OpenSSH 멀티플렉싱(`-o ControlMaster=auto -o
+         ControlPath=/tmp/kray-ssh-%C -o ControlPersist=60s`)을 적용하고,
+         불필요한 다중 직렬 SSH 왕복을 합치며 개별 원격 메타 조회
+         타임아웃(`6.0s → 20.0s`)과 `krayctl trace` 타임아웃(`35.0s →
+         90.0s`)을 충분히 확보하라.
+         - 가능하면 `tracer_daemon.c`에서 `-L` 계층 필터 등으로 어태치하지
+         않을 BPF 프로그램은 `tracer_kernel_bpf__load()` 전에
+         `bpf_program__set_autoload(prog, false)` 처리해 불필요한 커널
+         로드/해제 비용도 함께 줄여라.
+
+    ### 필수 실측 검증 게이트 (모두 통과 및 수치 보고 필수)
+    1. **결함 1 실측**: `ebpf-vm`에서 `strip --strip-all` 처리된 커스텀 C++
+    바이너리(`/tmp/...`)에 `--uprobe-offset`으로 `--mode live` 실행 시
+    `stripped_assembly_evidence`의 키가 `libcrypto_mock.so+...`가 아닌 실제
+    타깃 바이너리명(`<binary>+0x...`)이고 실제 AArch64 기계어 명령어가 들어
+    있음을 출력으로 증명할 것.
+    2. **결함 2 실측**: macOS에서 **새 프로세스 콜드 기동 직후 첫 요청을
+    포함해 `POST /api/v1/traces` 10회 연속 호출** 시 10회 각각의
+    소요시간(ms)과 `10/10 < 500ms` 통과를 실측 출력할 것.
+    3. **결함 3 실측**: `ebpf-vm`의 `/tmp/`에 새로 컴파일한 커스텀 C++ 서버를
+    띄우고 **macOS 호스트에서 `python3 tracer_agent.py --mode live --binary
+    /tmp/<custom_bin> --port <port>`를 3회 연속 실행**해 `3/3` 모두 `rc=0`,
+    타깃 생존, 커스텀 함수 심볼명 정확 포착을 증명할 것.
+    4. **전체 회귀 및 청결 게이트**: macOS & `ebpf-vm` 클린 빌드(`-Wall
+    -Werror` 및 6개 BPF `-Wframe-larger-than=320` 0 경고), `test_progs
+    all`(7/7), `test_live_packets.py`(23/23),
+    `test_failure_conditions.py`(8/8), `test_verification_suite.py`(24/24),
+    `unittest discover`(68/68), `./krayctl verify all-100 --live`(100/100),
+    그리고 검증 후 잔류 프로세스/방화벽/임시 파일 0건 클린업까지 확인할 것.
+```
+
+### #4922 · `2026-12-09 09:01:25` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+세 장채워서 보여줘
+```
+
+### #4923 · `2026-12-09 09:01:38` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+- **세션 ID**: `3e85207d-c87c-4c4d-9eab-60db48cfb6f9` | **채널**: `project-transcript` | **추출 원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl)
+
+```text
+어떤 작업 남았니?
+```
+
+### #4924 · `2026-12-09 09:11:45` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+이거 너무 길지않아?
+```
+
+### #4925 · `2026-12-09 09:12:18` · **Claude Code** (`~/githubs/coralstay-software-factory/components/claude-code-agile-hooks`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+승격해.
+```
+
+### #4926 · `2026-12-09 09:12:53` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+A안 으로해.
+```
+
+### #4927 · `2026-12-09 09:13:55` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+- **세션 ID**: `3e85207d-c87c-4c4d-9eab-60db48cfb6f9` | **채널**: `project-transcript` | **추출 원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl)
+
+```text
+시작하자.
+```
+
+### #4928 · `2026-12-09 09:18:42` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+현실문제를 입출력과 제약조건으로 바꾸는 컴퓨테이셔널 싱킹이아니라, 그냥 컴퓨테이셔널 싱킹이라고해도되고 불필요한 문장으로 보이면 빼도 되고.
+```
+
+### #4929 · `2026-12-09 09:19:41` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+서명함.
+```
+
+### #4930 · `2026-12-09 09:22:16` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+야놀자 374건 아니야. 숫자 안맞아. 다시확인해
+```
+
+### #4931 · `2026-12-09 09:28:52` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/771eb024-7e40-44d7-8794-57a7079eda4e/.system_generated/logs/transcript_full.jsonl)
+
+```text
+그리고, 수업을 최대한많이듣는 방향으로 학업계획을 바꾸었고, 관심있는 분야에 대해서는 열심히 수강하고 A/A+을 듣고, 관심이 있고 A/A+ 받고싶었지만 그렇지 못한과목 OS,시스템 프로그래밍이 있고, 이러한 주된 관심을 토대로, 시스템프로그래밍부터 객체지향설계와 DB 기초 등을 토대로 깃허브 프로젝트를 연결해게됨. 꾸준히 이러한관심을 놓치않고 학습함.  도서 구매 이력 시간날짜별로.
+```
+
+### #4932 · `2026-12-09 09:33:38` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `771eb024-7e40-44d7-8794-57a7079eda4e` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+
+```text
+그리고 예쁜쓰래기란 표현은 별로야. 그사람들도 고민하고 열심히 만들고자한거자나. 그리고 실제로 잘쓰는 사람도 존재해. 문제는 이걸 왜 안쓰냐 라고 파고들면 끝이없다는거지. 적절한 표현없을까?
+```
+
+### #4933 · `2026-12-09 09:39:21` · **Claude Code** (`~/githubs`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl)
+
+```text
+! sed -n '/2026-12-08 유저 확정/,$p' ~/githubs/dev-tools/dev-toolchain/backlog/decisions/decision-25*.md
+```
+
+### #4934 · `2026-12-09 09:39:21` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+<bash-input> sed -n '/2026-12-08 유저 확정/,$p' ~/githubs/dev-tools/dev-toolchain/backlog/decisions/decision-25*.md</bash-input>
 ```

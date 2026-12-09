@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T06:26:41.261503+09:00",
+  "generated_at": "2026-12-09T09:44:41.331168+09:00",
   "workspace_root": "~/githubs",
   "target_dir": "~/central-docs",
-  "total_count": 9341,
-  "decision_digest_count": 409,
-  "extracted_prompt_count": 4920,
-  "preserved_prompt_count": 110,
-  "git_commit_count": 975,
+  "total_count": 9342,
+  "decision_digest_count": 406,
+  "extracted_prompt_count": 4934,
+  "preserved_prompt_count": 112,
+  "git_commit_count": 622,
   "redaction_stats": {
-    "LOCAL_HOST_USER": 15759,
+    "LOCAL_HOST_USER": 15792,
     "PII_EMAIL": 1514,
     "PII_CERT_NO": 15,
     "PRIVATE_IPV4": 1124,
@@ -28,7 +28,7 @@
   },
   "counts_by_category": {
     "decision": 980,
-    "prompt": 61,
+    "prompt": 62,
     "agent": 274,
     "skill": 182,
     "design": 7113,
@@ -39,7 +39,7 @@
     "L1-repo-context": 7434,
     "L2-skills-tools": 182,
     "L3-intent-prompts": 938,
-    "L4-execution-trace": 77
+    "L4-execution-trace": 78
   },
   "audit_warnings": [
     "미분류 문서 파일 6855건 발견 (확인 필요)"
@@ -1646,20 +1646,6 @@
       "subcategory": "backlog-draft",
       "project": "coralstay-software-factory/claude-code-agile-hooks",
       "origin_scope": "workspace",
-      "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-13 - 안내문-·-README-담당-규칙-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다.md",
-      "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-13 - 안내문-·-README-담당-규칙-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다.md",
-      "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__drafts__draft-13_-_안내문-·-README-담당-규칙-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다.md",
-      "extension": ".md",
-      "size_bytes": 1162,
-      "modified_at": "2026-12-08 18:51",
-      "sha256": "dbbf53b19b0f58e4",
-      "hierarchy_layer": "L3-intent-prompts"
-    },
-    {
-      "category": "decision",
-      "subcategory": "backlog-draft",
-      "project": "coralstay-software-factory/claude-code-agile-hooks",
-      "origin_scope": "workspace",
       "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-14 - 문맥-오염-격리-훅quarantine_bak_guard-.bak-물리-열람-차단-및-열람-금지-발화-시-.bak-격리-유도A안.md",
       "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-14 - 문맥-오염-격리-훅quarantine_bak_guard-.bak-물리-열람-차단-및-열람-금지-발화-시-.bak-격리-유도A안.md",
       "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__drafts__draft-14_-_문맥-오염-격리-훅quarantine_bak_guard-.bak-물리-열람-차단-및-열람-금지-발화-시-.bak-격리-유도A안.md",
@@ -2976,6 +2962,20 @@
       "subcategory": "backlog-task",
       "project": "coralstay-software-factory/claude-code-agile-hooks",
       "origin_scope": "workspace",
+      "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-80 - 안내문-·-README-담당-규칙-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다.md",
+      "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-80 - 안내문-·-README-담당-규칙-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다.md",
+      "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__tasks__task-80_-_안내문-·-README-담당-규칙-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다.md",
+      "extension": ".md",
+      "size_bytes": 4004,
+      "modified_at": "2026-12-09 09:33",
+      "sha256": "ef31286d0038b434",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
+      "subcategory": "backlog-task",
+      "project": "coralstay-software-factory/claude-code-agile-hooks",
+      "origin_scope": "workspace",
       "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-9 - dedup_drift_guard.py-REGISTRY-확장.md",
       "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-9 - dedup_drift_guard.py-REGISTRY-확장.md",
       "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__tasks__task-9_-_dedup_drift_guard.py-REGISTRY-확장.md",
@@ -2994,9 +2994,9 @@
       "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/work-order.md",
       "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__work-order.md",
       "extension": ".md",
-      "size_bytes": 1950,
-      "modified_at": "2026-12-04 08:52",
-      "sha256": "a7904701b3830ac3",
+      "size_bytes": 1954,
+      "modified_at": "2026-12-09 09:20",
+      "sha256": "3d8ad5ec797eb74a",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -6326,9 +6326,9 @@
       "display_rel_path": "dev-tools/dev-toolchain/backlog/decisions/decision-25 - 저장소를-에이전트별로-나눠-갖는다-담당은-workspace-repos.tsv-담당-열이-SSOT.md",
       "flat_filename": "decision__dev-tools__dev-toolchain__backlog__decisions__decision-25_-_저장소를-에이전트별로-나눠-갖는다-담당은-workspace-repos.tsv-담당-열이-SSOT.md",
       "extension": ".md",
-      "size_bytes": 4858,
-      "modified_at": "2026-12-08 11:36",
-      "sha256": "8188f30f376ff74d",
+      "size_bytes": 6497,
+      "modified_at": "2026-12-09 09:20",
+      "sha256": "be30b86c9fc24abf",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -6595,20 +6595,6 @@
       "size_bytes": 372,
       "modified_at": "2026-09-20 20:33",
       "sha256": "1f177af8188939b4",
-      "hierarchy_layer": "L3-intent-prompts"
-    },
-    {
-      "category": "decision",
-      "subcategory": "backlog-draft",
-      "project": "dev-tools/dev-toolchain",
-      "origin_scope": "workspace",
-      "source_path": "~/githubs/dev-tools/dev-toolchain/backlog/drafts/draft-20 - decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md",
-      "display_rel_path": "dev-tools/dev-toolchain/backlog/drafts/draft-20 - decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md",
-      "flat_filename": "decision__dev-tools__dev-toolchain__backlog__drafts__draft-20_-_decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md",
-      "extension": ".md",
-      "size_bytes": 1428,
-      "modified_at": "2026-12-08 18:51",
-      "sha256": "2ec10915ccd23c73",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -9220,6 +9206,20 @@
       "subcategory": "backlog-task",
       "project": "dev-tools/dev-toolchain",
       "origin_scope": "workspace",
+      "source_path": "~/githubs/dev-tools/dev-toolchain/backlog/tasks/task-181 - decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md",
+      "display_rel_path": "dev-tools/dev-toolchain/backlog/tasks/task-181 - decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md",
+      "flat_filename": "decision__dev-tools__dev-toolchain__backlog__tasks__task-181_-_decision-25-개정-남의-담당-저장소에-할-일은-draft-로-남기고-코드는-읽기만-한다2026-12-08-Weak-Code-Ownership-개정을-고침.md",
+      "extension": ".md",
+      "size_bytes": 3583,
+      "modified_at": "2026-12-09 09:20",
+      "sha256": "ed650b7c9dfc66a3",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
+      "subcategory": "backlog-task",
+      "project": "dev-tools/dev-toolchain",
+      "origin_scope": "workspace",
       "source_path": "~/githubs/dev-tools/dev-toolchain/backlog/tasks/task-19 - Homebrew-asdf가-이미-있을-때-부트스트랩-스킵.md",
       "display_rel_path": "dev-tools/dev-toolchain/backlog/tasks/task-19 - Homebrew-asdf가-이미-있을-때-부트스트랩-스킵.md",
       "flat_filename": "decision__dev-tools__dev-toolchain__backlog__tasks__task-19_-_Homebrew-asdf가-이미-있을-때-부트스트랩-스킵.md",
@@ -10680,9 +10680,9 @@
       "display_rel_path": "dev-tools/dev-toolchain/backlog/work-order.md",
       "flat_filename": "decision__dev-tools__dev-toolchain__backlog__work-order.md",
       "extension": ".md",
-      "size_bytes": 595,
-      "modified_at": "2026-12-04 12:51",
-      "sha256": "024ebd7701d7960c",
+      "size_bytes": 633,
+      "modified_at": "2026-12-09 09:20",
+      "sha256": "4105a7ae6a47f566",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -11745,7 +11745,7 @@
       "flat_filename": "decision__claude__hooks-logs__bounty-board.json",
       "extension": ".json",
       "size_bytes": 206177,
-      "modified_at": "2026-12-08 21:39",
+      "modified_at": "2026-12-09 09:36",
       "sha256": "2872a270e55de7fc",
       "hierarchy_layer": "L4-execution-trace"
     },
@@ -11772,9 +11772,9 @@
       "display_rel_path": "~/.claude/hooks-logs/dead-rules-audit.jsonl",
       "flat_filename": "decision__claude__hooks-logs__dead-rules-audit.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 671832,
-      "modified_at": "2026-12-08 21:39",
-      "sha256": "bfce6f5328a10294",
+      "size_bytes": 673689,
+      "modified_at": "2026-12-09 09:36",
+      "sha256": "7a7a71fb7b6ad7ad",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -11786,9 +11786,9 @@
       "display_rel_path": "~/.claude/hooks-logs/nerf-receipts.jsonl",
       "flat_filename": "decision__claude__hooks-logs__nerf-receipts.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 9825494,
-      "modified_at": "2026-12-08 23:10",
-      "sha256": "06addfe52409628f",
+      "size_bytes": 9867693,
+      "modified_at": "2026-12-09 09:37",
+      "sha256": "ed26e24b84142e87",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -11843,8 +11843,8 @@
       "flat_filename": "decision__EXTRACTED__CODEX_MEMORIES_GOALS.md",
       "extension": ".md",
       "size_bytes": 389,
-      "modified_at": "2026-12-09 06:23",
-      "sha256": "27153ed2e297d6be",
+      "modified_at": "2026-12-09 09:39",
+      "sha256": "80cc451c1a87c057",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -13504,20 +13504,6 @@
       "subcategory": "backlog-draft",
       "project": "upkeep",
       "origin_scope": "workspace",
-      "source_path": "~/githubs/upkeep/backlog/drafts/draft-19 - Antigravity-전역-규칙-남의-담당-저장소는-draft-읽기만-·-sh-py-경계-·-주석-4절-형식.md",
-      "display_rel_path": "upkeep/backlog/drafts/draft-19 - Antigravity-전역-규칙-남의-담당-저장소는-draft-읽기만-·-sh-py-경계-·-주석-4절-형식.md",
-      "flat_filename": "decision__upkeep__backlog__drafts__draft-19_-_Antigravity-전역-규칙-남의-담당-저장소는-draft-읽기만-·-sh-py-경계-·-주석-4절-형식.md",
-      "extension": ".md",
-      "size_bytes": 1733,
-      "modified_at": "2026-12-08 18:52",
-      "sha256": "bab0de31245ab3a3",
-      "hierarchy_layer": "L3-intent-prompts"
-    },
-    {
-      "category": "decision",
-      "subcategory": "backlog-draft",
-      "project": "upkeep",
-      "origin_scope": "workspace",
       "source_path": "~/githubs/upkeep/backlog/drafts/draft-2 - 옮긴-저장소의-옛-주소가-보관본으로-자동-연결돼-gh-repo-view가-성공한다.md",
       "display_rel_path": "upkeep/backlog/drafts/draft-2 - 옮긴-저장소의-옛-주소가-보관본으로-자동-연결돼-gh-repo-view가-성공한다.md",
       "flat_filename": "decision__upkeep__backlog__drafts__draft-2_-_옮긴-저장소의-옛-주소가-보관본으로-자동-연결돼-gh-repo-view가-성공한다.md",
@@ -13644,6 +13630,20 @@
       "subcategory": "backlog-task",
       "project": "upkeep",
       "origin_scope": "workspace",
+      "source_path": "~/githubs/upkeep/backlog/tasks/task-11 - Antigravity-전역-규칙-남의-담당-저장소는-draft-읽기만-·-sh-py-경계-·-주석-4절-형식.md",
+      "display_rel_path": "upkeep/backlog/tasks/task-11 - Antigravity-전역-규칙-남의-담당-저장소는-draft-읽기만-·-sh-py-경계-·-주석-4절-형식.md",
+      "flat_filename": "decision__upkeep__backlog__tasks__task-11_-_Antigravity-전역-규칙-남의-담당-저장소는-draft-읽기만-·-sh-py-경계-·-주석-4절-형식.md",
+      "extension": ".md",
+      "size_bytes": 4464,
+      "modified_at": "2026-12-09 09:16",
+      "sha256": "5c260fc417eb2145",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
+      "subcategory": "backlog-task",
+      "project": "upkeep",
+      "origin_scope": "workspace",
       "source_path": "~/githubs/upkeep/backlog/tasks/task-2 - 공개-전-민감정보-정리-Drive-ID·책-데이터·로컬-VM-정보·실명·옛-이메일.md",
       "display_rel_path": "upkeep/backlog/tasks/task-2 - 공개-전-민감정보-정리-Drive-ID·책-데이터·로컬-VM-정보·실명·옛-이메일.md",
       "flat_filename": "decision__upkeep__backlog__tasks__task-2_-_공개-전-민감정보-정리-Drive-ID·책-데이터·로컬-VM-정보·실명·옛-이메일.md",
@@ -13760,9 +13760,9 @@
       "display_rel_path": "upkeep/backlog/work-order.md",
       "flat_filename": "decision__upkeep__backlog__work-order.md",
       "extension": ".md",
-      "size_bytes": 1324,
-      "modified_at": "2026-12-04 15:37",
-      "sha256": "d3de4a36bbc1a098",
+      "size_bytes": 1288,
+      "modified_at": "2026-12-09 09:33",
+      "sha256": "dd67d694a8d6f5e2",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13774,9 +13774,9 @@
       "display_rel_path": "~/.claude + ~/.gemini (전수 추출 시계열 통합본)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md",
       "extension": ".md",
-      "size_bytes": 3079109,
-      "modified_at": "2026-12-09 06:23",
-      "sha256": "d4567190580c2b37",
+      "size_bytes": 3092165,
+      "modified_at": "2026-12-09 09:39",
+      "sha256": "8bd863ab1b07ee40",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13788,9 +13788,9 @@
       "display_rel_path": "~/.claude + ~/.gemini + ~/.codex + ~/.cursor (JSONL 통합 데이터셋)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 3041573,
-      "modified_at": "2026-12-09 06:23",
-      "sha256": "66100c21fbdbfc07",
+      "size_bytes": 3054535,
+      "modified_at": "2026-12-09 09:39",
+      "sha256": "b73d62028776431d",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13802,9 +13802,9 @@
       "display_rel_path": "~/.claude/history.jsonl + projects/**/*.jsonl",
       "flat_filename": "prompt__EXTRACTED__CLAUDE_PROMPTS_BY_PROJECT.md",
       "extension": ".md",
-      "size_bytes": 1336638,
-      "modified_at": "2026-12-09 06:23",
-      "sha256": "a5a5201666170733",
+      "size_bytes": 1338268,
+      "modified_at": "2026-12-09 09:39",
+      "sha256": "cc81826969dfadc9",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13817,8 +13817,8 @@
       "flat_filename": "prompt__EXTRACTED__CODEX_CURSOR_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 92703,
-      "modified_at": "2026-12-09 06:23",
-      "sha256": "735c140f12b45f1e",
+      "modified_at": "2026-12-09 09:39",
+      "sha256": "7f0df1bff947d18b",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13830,9 +13830,9 @@
       "display_rel_path": "~/.gemini/antigravity*/history.jsonl + brain/**/transcript.jsonl",
       "flat_filename": "prompt__EXTRACTED__ANTIGRAVITY_GEMINI_PROMPTS.md",
       "extension": ".md",
-      "size_bytes": 933524,
-      "modified_at": "2026-12-09 06:23",
-      "sha256": "d093b114383f1dd7",
+      "size_bytes": 942852,
+      "modified_at": "2026-12-09 09:39",
+      "sha256": "031c4473c1395069",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13942,9 +13942,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/history.jsonl",
       "flat_filename": "prompt__gemini__antigravity-cli__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 571290,
-      "modified_at": "2026-12-08 19:18",
-      "sha256": "d60ed60d6b3d7ed1",
+      "size_bytes": 580015,
+      "modified_at": "2026-12-09 09:33",
+      "sha256": "d4db9a26a4fd43a6",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13956,9 +13956,9 @@
       "display_rel_path": "~/.claude/history.jsonl",
       "flat_filename": "prompt__claude__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 858187,
-      "modified_at": "2026-12-08 23:10",
-      "sha256": "76e99ade17363fa6",
+      "size_bytes": 859095,
+      "modified_at": "2026-12-09 09:19",
+      "sha256": "750fa1b1a1e03713",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -14600,9 +14600,23 @@
       "display_rel_path": "~/.claude/hooks-logs/standup/2026-12-08.md",
       "flat_filename": "prompt__claude__hooks-logs__standup__2026-12-08.md",
       "extension": ".md",
-      "size_bytes": 26768,
-      "modified_at": "2026-12-08 23:08",
-      "sha256": "8db70458aa9fb149",
+      "size_bytes": 28110,
+      "modified_at": "2026-12-09 08:32",
+      "sha256": "83a3404ec97ab8a8",
+      "hierarchy_layer": "L4-execution-trace"
+    },
+    {
+      "category": "prompt",
+      "subcategory": "daily-standup-log",
+      "project": "global-claude",
+      "origin_scope": "global-claude",
+      "source_path": "~/.claude/hooks-logs/standup/2026-12-09.md",
+      "display_rel_path": "~/.claude/hooks-logs/standup/2026-12-09.md",
+      "flat_filename": "prompt__claude__hooks-logs__standup__2026-12-09.md",
+      "extension": ".md",
+      "size_bytes": 5856,
+      "modified_at": "2026-12-09 09:38",
+      "sha256": "886d2f139ec28da2",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -17876,9 +17890,9 @@
       "display_rel_path": "~/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/memory/session-handoff.md",
       "flat_filename": "agent__claude__projects__githubs-toy-project-react-next-spring-postgresql-terraform-aws__memory__session-handoff.md",
       "extension": ".md",
-      "size_bytes": 5583,
-      "modified_at": "2026-12-04 14:02",
-      "sha256": "20e1ec84732a4afa",
+      "size_bytes": 6643,
+      "modified_at": "2026-12-09 08:32",
+      "sha256": "6a1972431c5db185",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -19024,9 +19038,9 @@
       "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/hooks/workflow_guide.md",
       "flat_filename": "skill__coralstay-software-factory__components__claude-code-agile-hooks__hooks__workflow_guide.md",
       "extension": ".md",
-      "size_bytes": 2465,
-      "modified_at": "2026-12-08 11:36",
-      "sha256": "3597371acb83dfa4",
+      "size_bytes": 2339,
+      "modified_at": "2026-12-09 09:24",
+      "sha256": "df9e9858cb7a7b68",
       "hierarchy_layer": "L2-skills-tools"
     },
     {
@@ -20145,7 +20159,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__manifest.json",
       "extension": ".json",
       "size_bytes": 10490,
-      "modified_at": "2026-12-09 06:20",
+      "modified_at": "2026-12-09 09:30",
       "sha256": "8eee0b01499ea567",
       "hierarchy_layer": "L2-skills-tools"
     },
@@ -21936,9 +21950,9 @@
       "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/README.md",
       "flat_filename": "design__coralstay-software-factory__components__claude-code-agile-hooks__README.md",
       "extension": ".md",
-      "size_bytes": 49980,
-      "modified_at": "2026-12-08 11:36",
-      "sha256": "908f799d876b2d1e",
+      "size_bytes": 49938,
+      "modified_at": "2026-12-09 09:24",
+      "sha256": "7def54030d33e9f3",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -130170,9 +130184,9 @@
       "display_rel_path": "~/.claude/hooks-logs/context-hogs.jsonl",
       "flat_filename": "ops-sec__claude__hooks-logs__context-hogs.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 373709,
-      "modified_at": "2026-12-08 18:40",
-      "sha256": "91ba609e9ad640c0",
+      "size_bytes": 374222,
+      "modified_at": "2026-12-09 09:36",
+      "sha256": "ac4373975404507d",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -130255,8 +130269,8 @@
       "flat_filename": "ops-sec__claude__hooks-logs__pipeline__3e85207d-c87c-4c4d-9eab-60db48cfb6f9.json",
       "extension": ".json",
       "size_bytes": 477,
-      "modified_at": "2026-12-08 21:39",
-      "sha256": "50bbfa7bd57adc3b",
+      "modified_at": "2026-12-09 09:34",
+      "sha256": "f6fcdf437f56f947",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -130325,8 +130339,8 @@
       "flat_filename": "ops-sec__claude__hooks-logs__pipeline__69deb7c6-da2d-47a4-869b-e47cca0c76b5.json",
       "extension": ".json",
       "size_bytes": 482,
-      "modified_at": "2026-12-08 18:52",
-      "sha256": "2c2fbaf5a421af5c",
+      "modified_at": "2026-12-09 09:38",
+      "sha256": "443cc39f38a85515",
       "hierarchy_layer": "L4-execution-trace"
     },
     {

@@ -1,7 +1,7 @@
 # 💬 `coralstay-software-factory/claude-code-agile-hooks` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-09 06:24:16`
-- **총 프롬프트 수**: **206건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-09 09:41:47`
+- **총 프롬프트 수**: **207건** (Append-only 영구 보존)
 
 ---
 
@@ -1445,4 +1445,11 @@ pr 머지해.
 
 ```text
 적용해.
+```
+
+### [207] `2026-12-09 09:12:18` · **Claude Code** (`project-transcript` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/coralstay-software-factory/components/claude-code-agile-hooks`)
+
+```text
+승격해.
 ```

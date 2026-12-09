@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 3e85207d-c87c-4c4d-9eab-60db48cfb6f9
-  modified: 2026-12-04T05:02:59.536Z
+  modified: 2026-12-08T23:32:47.270Z
 ---
 
 **재개 트리거:** "다음 할 일", "어디까지 했니", "이어서 해" → 이 메모를 읽고 `backlog task list --plain`·`git log --oneline -10`·`git status`로 사실 재확인 후 재개. 방침은 [[run-all-todos-local-first]] (2026-11-17 유저 재확인: "모두 이어가고, 배포는 제일 마지막").
@@ -23,6 +23,8 @@ metadata:
 - 승격·의존 변경 뒤 work-order 재생성은 유저가 `! python3 ~/.claude/hooks/claude-code-agile-hooks/work_order.py`(config_guard 가 나를 막음).
 
 **진행:** TASK-69 Done(11-21), TASK-68 Done(11-26), TASK-70 Done(11-30, task/TASK-70 3da8a8d — task/TASK-36 에서 갈라져 TASK-36 1단계 5f19701 포함). TASK-36 In Progress: 1단계 커밋됨, 2단계(AC#9·#10)는 stash 에 보관. 모두 로컬 브랜치, push·병합은 유저 몫. 2026-11-29 TASK-68 code-unchanged 검사를 0257997→d922b28 고정 구간으로 고침(99d5192).
+
+**2026-12-09 갱신(재개 시 먼저):** DRAFT-24~31 → TASK-71~78 승격, 유저가 TASK-37·71~78 Plan-Approved 서명(사람 키 coW0…). TASK-71 Done(0e7bcb5, 경계 지도·계층 타깃 make test-unit/slice/integration/coverage·커버리지 하한 분기 백 0.82·프 91). TASK-72 In Progress(브랜치 task/TASK-72, 9a8d9b7): stash@{0} 에 테스트 45파일 — 게시판(단위 8·슬라이스 4·@DataJpaTest 3, VM 미실행), 첨부·관리자(단위 6클래스 82개 VM 통과, 슬라이스 2·JPA 2·common 단위 1 미실행), 인증(일부, 에이전트 한도로 중단 — OAuth2LoginSuccessHandlerUnitTest 는 slice 태그 누락으로 층 가드 위반). 다음: pop → 인증 마저 → 계층별 VM 실행·컴파일 수정(Boot 4 test autoconfigure 패키지 경로 미확인) → AC#4(단위+슬라이스 > 통합 696) 개수·분기 커버리지 → 독립 리뷰 → 커밋. 카드 Done 때마다 work-order 재생성은 유저 `!` 필요. 맥 잠금이면 Secretive 서명 거절로 VM·커밋 모두 멈춘다(반복 발생).
 
 **2026-12-04 갱신:** TASK-36 Done(80d4a45). DRAFT-24~31 모두 단독 커밋(ee8a973, 브랜치 task/TASK-36, 작업 트리 깨끗, stash 없음). 그다음은 유저가 draft 검토·승인 + Plan-Approved 서명해야 진행(TASK-37 포함). 맥 잠금이 반복되면 커밋 서명(git commit.gpgsign, Secretive)도 실패한다.
 

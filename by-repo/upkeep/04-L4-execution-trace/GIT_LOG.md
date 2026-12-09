@@ -1,11 +1,23 @@
 # 🔎 `upkeep` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-09 06:24:16`
+- **추출 일시**: `2026-12-09 09:41:47`
 - **저장소 경로**: `~/githubs/upkeep`
-- **총 커밋 수**: **118건**
+- **총 커밋 수**: **130건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `d337a30` | `2026-12-09 09:39` | `ai-claude-code` (G) | coralstay | Manual-Verified: TASK-11 |  |
+| `685699e` | `2026-12-09 09:38` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-11 AC · DoD#1 체크, 검증 기록 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `4fb142c` | `2026-12-09 09:37` | `ai-claude-code` (G) | coralstay | feat(TASK-11): Antigravity 전역 규칙 — 남의 담당 저장소는 draft 만 · 읽기만, sh/py 경계, 주석 4절 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `750c79f` | `2026-12-09 09:35` | `ai-claude-code` (G) | coralstay | test(TASK-11): Antigravity 규칙 문구 검사 — draft + 읽기만 · sh/py 경계 · 주석 4절 (실패 상태) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `8a9fc47` | `2026-12-09 09:34` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-11 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `4b14431` | `2026-12-09 09:33` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신(TASK-11) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `f8dce0c` | `2026-12-09 09:19` | `human` (G) | coralstay | Plan-Approved: TASK-11 |  |
+| `517e9f6` | `2026-12-09 09:16` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-11 에 decision-25 · 26 · source-header README 연결 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `150ba35` | `2026-12-09 09:15` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-19 → TASK-11 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `daa64f0` | `2026-12-09 09:13` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `387da9c` | `2026-12-09 09:03` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-19 계획 · AC · DoD 채움 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `ebfc9b3` | `2026-12-09 09:01` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-19 범위 확장 — 남의 담당 저장소 draft + 읽기만 · sh/py 경계 · 주석 4절 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `d2469d1` | `2026-12-08 11:45` | `ai-antigravity` (G) | coralstay | feat(rules): switch Antigravity ownership rule to Weak Code Ownership (decision-25) |  |
 | `d79c2fb` | `2026-12-04 15:36` | `-` (E) | coralstay | Merge pull request #6 from coralstay/task/TASK-10 | TASK-10: scripts · runbook 소스 · 테스트에 주석 4절, tests/ lint 포함 |
 | `ec5a782` | `2026-12-04 15:35` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-10 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

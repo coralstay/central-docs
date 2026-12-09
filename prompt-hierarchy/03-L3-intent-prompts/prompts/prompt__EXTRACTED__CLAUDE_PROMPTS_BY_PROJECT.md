@@ -1,7 +1,7 @@
 # 🤖 Claude Code 프로젝트별 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-09 06:23:28`
-- **총 프롬프트 수**: **3,280건**
+- **추출 일시**: `2026-12-09 09:39:41`
+- **총 프롬프트 수**: **3,287건**
 
 ## 📦 프로젝트별 요약
 
@@ -27,7 +27,7 @@
 | `~/claude-settings/backlog` | **116건** |
 | `~/git-format` | **41건** |
 | `~/github-gardenning` | **2건** |
-| `~/githubs` | **296건** |
+| `~/githubs` | **297건** |
 | `~/githubs-work/ao-sandbox-wt/SB-1` | **2건** |
 | `~/githubs/.github-profile` | **3건** |
 | `~/githubs/agent-orchestartor` | **28건** |
@@ -40,7 +40,7 @@
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator` | **53건** |
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator/design` | **2건** |
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator/references` | **3건** |
-| `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` | **107건** |
+| `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` | **108건** |
 | `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/hooks` | **1건** |
 | `~/githubs/coralstay-software-factory/components/claude-rails` | **4건** |
 | `~/githubs/coralstay-software-factory/components/coding-agent-git-commit-tool` | **14건** |
@@ -66,9 +66,9 @@
 | `~/githubs/langtoolchain` | **304건** |
 | `~/githubs/react-next-spring-postgresql-terraform-aws` | **55건** |
 | `~/githubs/stoneCpp` | **1건** |
-| `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **127건** |
+| `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **129건** |
 | `~/githubs/troubleshooting` | **6건** |
-| `~/githubs/upkeep` | **33건** |
+| `~/githubs/upkeep` | **36건** |
 | `~/githubs/usage` | **21건** |
 | `~/simple_react_spring_web` | **140건** |
 | `~/simple_react_spring_web/.claude/worktrees/implementer-workspace` | **15건** |
@@ -7575,7 +7575,7 @@ github 아래에 마크다운들 모아두는 파이썬파일 하나있어. 그�
 cd ..
 ```
 
-## 📂 `~/githubs` (296건)
+## 📂 `~/githubs` (297건)
 
 #### [1] `2026-08-30 13:02:36` (세션: `5922701e-02d` · [원본](file:///Users/coralstay/.claude/history.jsonl))
 
@@ -9510,6 +9510,12 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 이어서 하자.
+```
+
+#### [297] `2026-12-09 09:39:21` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/history.jsonl))
+
+```text
+! sed -n '/2026-12-08 유저 확정/,$p' ~/githubs/dev-tools/dev-toolchain/backlog/decisions/decision-25*.md
 ```
 
 ## 📂 `~/githubs-work/ao-sandbox-wt/SB-1` (2건)
@@ -13394,7 +13400,7 @@ ACM 페이퍼에 등재됨.
 15편 기준으로 고쳐. 나머지는 지운다. 드래프트 후 승격
 ```
 
-## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` (107건)
+## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` (108건)
 
 #### [1] `2026-10-05 20:49:07` (세션: `963a795d-e4f` · [원본](file:///Users/coralstay/.claude/hooks-logs/transcript_backups/963a795d-e4f4-45e2-89d8-11817c196929-20261011T085547Z.jsonl))
 
@@ -14036,6 +14042,12 @@ pr 머지해.
 
 ```text
 적용해.
+```
+
+#### [108] `2026-12-09 09:12:18` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+승격해.
 ```
 
 ## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/hooks` (1건)
@@ -20984,7 +20996,7 @@ rocky 리눅스 버전몇이냐
 깃허브 레포 이름 바꿔 알고리즘 공부로. 그리고 docs 디렉토리 아래에는 깃 로그들 뒤져보았을때 docs아래폴더 추적이 불가능해야되
 ```
 
-## 📂 `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` (127건)
+## 📂 `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` (129건)
 
 #### [1] `2026-10-28 16:19:29` (세션: `2640a17a-690` · [원본](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/2640a17a-6905-42de-9733-51764d1a79dd.jsonl))
 
@@ -21749,6 +21761,18 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
 ```
 
+#### [128] `2026-12-09 09:01:38` (세션: `3e85207d-c87` · [원본](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl))
+
+```text
+어떤 작업 남았니?
+```
+
+#### [129] `2026-12-09 09:13:55` (세션: `3e85207d-c87` · [원본](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl))
+
+```text
+시작하자.
+```
+
 ## 📂 `~/githubs/troubleshooting` (6건)
 
 #### [1] `2026-11-06 19:56:16` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
@@ -21787,7 +21811,7 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 CI 카드 먼저 정의하고 같이 진행해. 아그리고 저번에 작업하기로한 퍼블릭에 올리고, 라이센스 거는 작업은 왜 안되니
 ```
 
-## 📂 `~/githubs/upkeep` (33건)
+## 📂 `~/githubs/upkeep` (36건)
 
 #### [1] `2026-11-06 04:59:10` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
 
@@ -22503,6 +22527,24 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+#### [34] `2026-12-09 09:01:25` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+세 장채워서 보여줘
+```
+
+#### [35] `2026-12-09 09:19:41` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+서명함.
+```
+
+#### [36] `2026-12-09 09:39:21` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+<bash-input> sed -n '/2026-12-08 유저 확정/,$p' ~/githubs/dev-tools/dev-toolchain/backlog/decisions/decision-25*.md</bash-input>
 ```
 
 ## 📂 `~/githubs/usage` (21건)

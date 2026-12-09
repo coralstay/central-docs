@@ -1,6 +1,6 @@
 # 🔎 `freeride/handcrafted-cpp` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-09 06:24:16`
+- **추출 일시**: `2026-12-09 09:41:47`
 - **저장소 경로**: `~/githubs/freeride/handcrafted-cpp`
 - **총 커밋 수**: **11건**
 

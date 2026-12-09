@@ -1,11 +1,20 @@
 # 🔎 `dev-tools/dev-toolchain` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-09 06:24:16`
+- **추출 일시**: `2026-12-09 09:41:47`
 - **저장소 경로**: `~/githubs/dev-tools/dev-toolchain`
-- **총 커밋 수**: **94건**
+- **총 커밋 수**: **103건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `05290da` | `2026-12-09 09:20` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-181 AC 체크, 구현 기록 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `2b023c2` | `2026-12-09 09:20` | `ai-claude-code` (G) | coralstay | docs(TASK-181): decision-25 에 2026-12-08 유저 확정 절 — 남의 담당 저장소는 draft + 읽기만 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `b2b75e5` | `2026-12-09 09:20` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-181 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `286ba1c` | `2026-12-09 09:20` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신(TASK-181) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `4aebdb4` | `2026-12-09 09:18` | `human` (G) | coralstay | Plan-Approved: TASK-181 |  |
+| `3dffd60` | `2026-12-09 09:16` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-181 에 decision-25 연결 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `ca0a7a2` | `2026-12-09 09:14` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-20 → TASK-181 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `c6dd877` | `2026-12-09 09:12` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `af93cfb` | `2026-12-09 09:02` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-20 계획 · AC · DoD 채움 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `b5bd007` | `2026-12-08 18:51` | `ai-claude-code` (G) | coralstay | chore(backlog): decision-25 개정 초안 — 남의 담당 저장소는 draft + 읽기만 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `9adbe06` | `2026-12-08 11:45` | `ai-antigravity` (G) | coralstay | docs(decision-25): adopt global de facto Weak Code Ownership (Steward + isolated cross-agent edits) |  |
 | `3a1cfe4` | `2026-12-04 12:50` | `-` (E) | coralstay | Merge pull request #9 from coralstay/task/TASK-180 | TASK-180: 소스 · 테스트 42개 파일에 주석 4절 [왜] [동작] [확인] [한계] |
