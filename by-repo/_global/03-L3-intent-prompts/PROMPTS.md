@@ -1,7 +1,7 @@
 # 💬 `_global` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-10 14:11:32`
-- **총 프롬프트 수**: **2,273건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-10 14:36:25`
+- **총 프롬프트 수**: **2,274건** (Append-only 영구 보존)
 
 ---
 
@@ -23857,4 +23857,11 @@ A+B 안으로해.
 
 ```text
 또한 githubs 아래에 있는 레포중에 깃으로 관리안되는 레포있으면 찾아오고 모두 레포에 올려서 공유하자. bin 빠져있더라.
+```
+
+### [2274] `2026-12-10 14:30:36` · **Antigravity CLI** (`brain-transcript` · 세션: `4e70170e-cd6`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/4e70170e-cd6d-4907-a37c-7ee75f957c24/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+깃허브 리드미 내용은 보존하되 가독성을 올려줘. 옆으로 너무 좁아서 읽기 불편해. 그리고 프롬프트도 공유해. 알림은 끄고. 그리고 3시간마다 로그수집하는게아니라 내가원할때 수집하는걸로 하자
 ```

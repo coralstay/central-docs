@@ -1,22 +1,22 @@
 # 📑 `04-L4-execution-trace` 전 저장소 통합 자산 인덱스
 
-- **갱신 일시**: `2026-12-10 14:12:50`
+- **갱신 일시**: `2026-12-10 14:36:38`
 - **규약 및 템플릿**: [`LAYER_SPEC.md`](./LAYER_SPEC.md)
 - **배치된 실물 파일**: **79개**
 
 ## 🔎 저장소별 Git 커밋 이력 (`commits/`) & 완전성 감사 (`logs/`)
 
 - 🛡️ **[완전성 · 누락 감사 리포트 (`logs/COVERAGE_AUDIT.md`)](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/logs/COVERAGE_AUDIT.md)**
-- **총 추출 커밋**: **1,060건** (**24개** Git 저장소)
+- **총 추출 커밋**: **1,063건** (**24개** Git 저장소)
 
 | 저장소 | 커밋 수 | 레이어 내 `GIT_LOG.md` |
 | :--- | ---: | :--- |
-| `.github-profile` | 25 | [`.github-profile__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/.github-profile__GIT_LOG.md) |
+| `.github-profile` | 26 | [`.github-profile__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/.github-profile__GIT_LOG.md) |
 | `coralstay-software-factory` | 48 | [`coralstay-software-factory__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/coralstay-software-factory__GIT_LOG.md) |
 | `coralstay-software-factory/agent-orchestrator` | 58 | [`coralstay-software-factory__agent-orchestrator__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/coralstay-software-factory__agent-orchestrator__GIT_LOG.md) |
 | `coralstay-software-factory/claude-code-agile-hooks` | 165 | [`coralstay-software-factory__claude-code-agile-hooks__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/coralstay-software-factory__claude-code-agile-hooks__GIT_LOG.md) |
 | `coralstay-software-factory/coding-agent-git-commit-tool` | 36 | [`coralstay-software-factory__coding-agent-git-commit-tool__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/coralstay-software-factory__coding-agent-git-commit-tool__GIT_LOG.md) |
-| `dev-tools/central-docs-collector` | 15 | [`dev-tools__central-docs-collector__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/dev-tools__central-docs-collector__GIT_LOG.md) |
+| `dev-tools/central-docs-collector` | 16 | [`dev-tools__central-docs-collector__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/dev-tools__central-docs-collector__GIT_LOG.md) |
 | `dev-tools/dev-toolchain` | 109 | [`dev-tools__dev-toolchain__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/dev-tools__dev-toolchain__GIT_LOG.md) |
 | `dev-tools/ebpf-wire-to-code-tracer` | 8 | [`dev-tools__ebpf-wire-to-code-tracer__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/dev-tools__ebpf-wire-to-code-tracer__GIT_LOG.md) |
 | `dev-tools/omnivim` | 12 | [`dev-tools__omnivim__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/dev-tools__omnivim__GIT_LOG.md) |
@@ -30,7 +30,7 @@
 | `freeride/handcrafted-cpp` | 11 | [`freeride__handcrafted-cpp__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/freeride__handcrafted-cpp__GIT_LOG.md) |
 | `freeride/handcrafted-java` | 5 | [`freeride__handcrafted-java__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/freeride__handcrafted-java__GIT_LOG.md) |
 | `freeride/handcrafted-python` | 12 | [`freeride__handcrafted-python__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/freeride__handcrafted-python__GIT_LOG.md) |
-| `github-gardenning` | 24 | [`github-gardenning__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/github-gardenning__GIT_LOG.md) |
+| `github-gardenning` | 25 | [`github-gardenning__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/github-gardenning__GIT_LOG.md) |
 | `media-orchestrator` | 2 | [`media-orchestrator__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/media-orchestrator__GIT_LOG.md) |
 | `toy-project/react-next-spring-postgresql-terraform-aws` | 72 | [`toy-project__react-next-spring-postgresql-terraform-aws__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/toy-project__react-next-spring-postgresql-terraform-aws__GIT_LOG.md) |
 | `troubleshooting` | 32 | [`troubleshooting__GIT_LOG.md`](file:///Users/coralstay/central-docs/prompt-hierarchy/04-L4-execution-trace/commits/troubleshooting__GIT_LOG.md) |

@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T14:14:34.761273+09:00",
+  "generated_at": "2026-12-10T14:36:43.057904+09:00",
   "workspace_root": "~/githubs",
   "target_dir": "~/central-docs",
   "total_count": 9374,
   "decision_digest_count": 414,
-  "extracted_prompt_count": 5089,
-  "preserved_prompt_count": 119,
-  "git_commit_count": 1060,
+  "extracted_prompt_count": 5091,
+  "preserved_prompt_count": 120,
+  "git_commit_count": 1063,
   "redaction_stats": {
-    "LOCAL_HOST_USER": 16259,
+    "LOCAL_HOST_USER": 16260,
     "PII_EMAIL": 1518,
     "PII_CERT_NO": 17,
     "PRIVATE_IPV4": 1124,
@@ -11983,8 +11983,8 @@
       "flat_filename": "decision__EXTRACTED__CODEX_MEMORIES_GOALS.md",
       "extension": ".md",
       "size_bytes": 389,
-      "modified_at": "2026-12-10 14:10",
-      "sha256": "23018b377a6fce2e",
+      "modified_at": "2026-12-10 14:35",
+      "sha256": "c7fbfc0a5fa52df6",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -13928,9 +13928,9 @@
       "display_rel_path": "~/.claude + ~/.gemini (전수 추출 시계열 통합본)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md",
       "extension": ".md",
-      "size_bytes": 3271429,
-      "modified_at": "2026-12-10 14:10",
-      "sha256": "421205beaa7416d2",
+      "size_bytes": 3278445,
+      "modified_at": "2026-12-10 14:36",
+      "sha256": "6f8123d95034e56f",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13942,9 +13942,9 @@
       "display_rel_path": "~/.claude + ~/.gemini + ~/.codex + ~/.cursor (JSONL 통합 데이터셋)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 3234342,
-      "modified_at": "2026-12-10 14:10",
-      "sha256": "b6c8fd77560d1bd1",
+      "size_bytes": 3241434,
+      "modified_at": "2026-12-10 14:36",
+      "sha256": "c764c6fead6ec9d2",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13957,8 +13957,8 @@
       "flat_filename": "prompt__EXTRACTED__CLAUDE_PROMPTS_BY_PROJECT.md",
       "extension": ".md",
       "size_bytes": 1344134,
-      "modified_at": "2026-12-10 14:10",
-      "sha256": "7a5d11f86d811bc5",
+      "modified_at": "2026-12-10 14:36",
+      "sha256": "e913a65fb498a84c",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13971,8 +13971,8 @@
       "flat_filename": "prompt__EXTRACTED__CODEX_CURSOR_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 92703,
-      "modified_at": "2026-12-10 14:10",
-      "sha256": "62c9bb3170ba3057",
+      "modified_at": "2026-12-10 14:36",
+      "sha256": "6e355b167b824af6",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13984,9 +13984,9 @@
       "display_rel_path": "~/.gemini/antigravity*/history.jsonl + brain/**/transcript.jsonl",
       "flat_filename": "prompt__EXTRACTED__ANTIGRAVITY_GEMINI_PROMPTS.md",
       "extension": ".md",
-      "size_bytes": 1096675,
-      "modified_at": "2026-12-10 14:10",
-      "sha256": "922eaf3eb9920cbe",
+      "size_bytes": 1103448,
+      "modified_at": "2026-12-10 14:36",
+      "sha256": "b90e9191169b6c16",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -14096,9 +14096,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/history.jsonl",
       "flat_filename": "prompt__gemini__antigravity-cli__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 647382,
-      "modified_at": "2026-12-10 13:50",
-      "sha256": "aa6049937bed3fd9",
+      "size_bytes": 647773,
+      "modified_at": "2026-12-10 14:30",
+      "sha256": "5577ad921f691702",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -20481,7 +20481,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__manifest.json",
       "extension": ".json",
       "size_bytes": 10490,
-      "modified_at": "2026-12-10 14:04",
+      "modified_at": "2026-12-10 14:34",
       "sha256": "cc59dbaa7733a844",
       "hierarchy_layer": "L2-skills-tools"
     },
@@ -21348,9 +21348,9 @@
       "display_rel_path": ".github-profile/README.md",
       "flat_filename": "design__.github-profile__README.md",
       "extension": ".md",
-      "size_bytes": 33948,
-      "modified_at": "2026-12-10 14:02",
-      "sha256": "71d6f270692e3bc4",
+      "size_bytes": 41450,
+      "modified_at": "2026-12-10 14:34",
+      "sha256": "43904a25a49ccd16",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -23406,9 +23406,9 @@
       "display_rel_path": "dev-tools/central-docs-collector/README.md",
       "flat_filename": "design__dev-tools__central-docs-collector__README.md",
       "extension": ".md",
-      "size_bytes": 4346,
-      "modified_at": "2026-12-04 14:09",
-      "sha256": "7b9dbf5a29905634",
+      "size_bytes": 4342,
+      "modified_at": "2026-12-10 14:32",
+      "sha256": "3ba8ac49589cec48",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -120300,9 +120300,9 @@
       "display_rel_path": "github-gardenning/GITHUB_PROFILE_README.md",
       "flat_filename": "design__github-gardenning__GITHUB_PROFILE_README.md",
       "extension": ".md",
-      "size_bytes": 33948,
-      "modified_at": "2026-12-10 14:00",
-      "sha256": "71d6f270692e3bc4",
+      "size_bytes": 41450,
+      "modified_at": "2026-12-10 14:34",
+      "sha256": "43904a25a49ccd16",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -121126,9 +121126,9 @@
       "display_rel_path": "dev-tools/central-docs-collector/central-docs-collector.py",
       "flat_filename": "ops-sec__dev-tools__central-docs-collector__central-docs-collector.py",
       "extension": ".py",
-      "size_bytes": 249298,
-      "modified_at": "2026-12-10 11:24",
-      "sha256": "075aff4f33232e5b",
+      "size_bytes": 249551,
+      "modified_at": "2026-12-10 14:32",
+      "sha256": "2e7a975dcd2357a0",
       "hierarchy_layer": "L0-system-policy"
     },
     {
@@ -121140,9 +121140,9 @@
       "display_rel_path": "dev-tools/central-docs-collector/test_central_docs_collector.py",
       "flat_filename": "ops-sec__dev-tools__central-docs-collector__test_central_docs_collector.py",
       "extension": ".py",
-      "size_bytes": 72066,
-      "modified_at": "2026-12-04 13:44",
-      "sha256": "08a64534493e22d6",
+      "size_bytes": 72362,
+      "modified_at": "2026-12-10 14:32",
+      "sha256": "1218aa4fa1aa39eb",
       "hierarchy_layer": "L0-system-policy"
     },
     {

@@ -1,11 +1,12 @@
 # 🔎 `.github-profile` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 14:11:32`
+- **추출 일시**: `2026-12-10 14:36:25`
 - **저장소 경로**: `~/githubs/.github-profile`
-- **총 커밋 수**: **25건**
+- **총 커밋 수**: **26건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `b4c11ee` | `2026-12-10 14:34` | `ai-antigravity` (G) | coralstay | docs(profile): 전체 폭 카드 레이아웃으로 가독성 개선 및 공개 프롬프트 아카이브 바로가기 추가 |  |
 | `4eb4d17` | `2026-12-10 14:02` | `ai-antigravity` (G) | coralstay | docs(profile): 26개 공개 저장소 배지 및 bin·requirements-engineering·media-orchestrator 카탈로그 반영 |  |
 | `30f7d60` | `2026-12-10 13:24` | `ai-antigravity` (G) | coralstay | docs(profile): Agent OS 파이프라인·저장소별 CLI·Apache Lucene 선별 및 프로토콜·LLM 배치 분기점 반영 |  |
 | `9407955` | `2026-12-08 18:32` | `ai-antigravity` (G) | coralstay | docs(profile): refine intro definition to honest engineering workbench tone (Option A) |  |

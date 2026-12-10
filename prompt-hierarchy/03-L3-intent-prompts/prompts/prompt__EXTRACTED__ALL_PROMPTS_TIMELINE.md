@@ -1,7 +1,7 @@
 # 💬 전체 AI 프롬프트 통합 시계열 아카이브 (Claude · Antigravity · Codex · Cursor)
 
-- **추출 일시**: `2026-12-10 14:10:27`
-- **총 고유 프롬프트 수**: **5,089건** (Claude Code: 3,310건 / Antigravity: 1,746건 / Codex: 29건 / Cursor: 4건)
+- **추출 일시**: `2026-12-10 14:36:03`
+- **총 고유 프롬프트 수**: **5,091건** (Claude Code: 3,310건 / Antigravity: 1,748건 / Codex: 29건 / Cursor: 4건)
 - **추출 출처**: `~/.claude/**`, `~/.gemini/antigravity*/**`, `~/.codex/{thread_history_1.sqlite,sessions/**}`, `~/.cursor/projects/*/agent-transcripts/**`
 
 ---
@@ -46243,37 +46243,133 @@ A+B 안으로해.
    파일                   │                         │ 파일 0 이렇게 리포트가 오고 이프로젝트의 목적으로본다면 어떤걸 고려해야할까? 다른 지표나 성능들 등등을 확인하기위한 가이드라인이나 표준 이 있을까? 찾아와봐
 ```
 
-### #5085 · `2026-12-10 13:44:18` · **Antigravity CLI** (`~/githubs`)
+### #5085 · `2026-12-10 13:35:25` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+### 1. 적용된 정정 내역 요약
+
+  1. C 헤더 미존재 링크 1건 & 심볼릭 링크 경로 56건 정규화:
+      • tracer_l4_tcp.bpf.c:7: 미존재 tcpretrans.bpf.c 링크를 실존하는
+      references/bcc-libbpf-tools/libbpf-tools/tcpstates.bpf.c로 교체.
+      • krayctl(5), progs/*.h/*.bpf.c(21), test_*.py/.c(14), tracer_daemon.
+      c(4), tracer_kernel.c(7), README.md(5) 등 총 15개 파일 56건의 구 심볼릭
+      경로를 정규 경로(~/githubs/dev-tools/ebpf-wire-to-
+      code-tracer)로 통일(0건 잔존).
+  2. 구버전 시나리오 수(105/110) · 8-slot · 실험 JSON 산출물 정정:
+      • README.md: Book I~V L19, L284, L640, L784, L791, L951, L1795, L1799,
+      L1802를 현행 실측값(59개 unittest 메서드 / 111개 CLI 시나리오)으로 통일.
+      • test_failure_conditions.py:366-390 주석 명확화 및 python3
+      test_failure_conditions.py --iterations 20 실측 재실행(160/160 PASS)으로
+      failure_conditions_20_iterations_report.json 갱신("64-slot ring" 20회 /
+      "8-slot" 0회).
+  3. README.md Book I~IX 시맨틱 #L 앵커 18+곳 · 라벨 불일치 14곳 · 깨진 상대
+  링크 및 스펙 정합화:
+      • sched_switch, skb_copy_datagram_iter, tcp_retransmit_skb, sched_wakeup,
+      resolve_elf_symbol_offset, SCENARIOS_100, remote_verify_batch,
+      bpf_program__attach*, tcp_v4_rcv/tcp_recvmsg, remote_trace,
+      remote_verify_claims(6대 Claim 내용 일치 포함), XDP Generic 폴백,
+      s_cgroup_low_headroom, daemon_formatter.h 배리어/드롭 배너 줄 범위를
+      실선언 위치로 재매핑.
+      • URL이 daemon/daemon_preflight.h·daemon_formatter.h·daemon_sweeper.h(및
+      Book X skbuff.h)인데 표시 텍스트가 [tracer_daemon.c]로 남아 있던 14곳
+      일치화.
+      • 깨진 상대 링크 3건(L3834 datagram.c, L3964 libbpf/index.md, L3965
+      verifier.md) 복구, 구버전 46개/10개/0x2fc0/0x6e8/18 BPF 맵/링버퍼 256 MB
+      매크로 전개/ARM64 .eh_frame RET uprobe 반영,
+      02_telemetry_contracts_and_w3c.md의 64B struct kray_event_t·enum
+      kray_flags_e·W3C traceparent 범위 정합화.
+  4. README.md Book X & 04_...md 심볼 앵커 43곳 재매핑:
+      • Book X 내 tracer_agent.py, vmlinux.h, test_verification_suite.py, dev.
+      c, progs/tracer_l2_xdp.bpf.c 등 드리프트된 41곳 재매핑.
+      • 04_zero_trust_redteam_and_test_pyramid_report.md L22, L70의
+      run_c_harness_wire_to_code_pipeline 앵커를 #L1695-L2115로 갱신.
+  5. kray/help_docs.py CLI 도움말 정합화:
+      • help_docs.py:46: verify [1..100|list|all-100|incidents] [--live] 반영
+      및 help_trace에 -v, --verbose 추가.
+  6. test_scen_105 영구 회귀 방어 강화 (+ 원격 데몬 어태치 대기 레이스 보완):
+      • test_scen_105_documentation_consistency_and_clickable_links가 활성
+      마크다운 + 루트/progs/daemon/kray 소스·테스트 전체(macOS 53개 파일, 1,
+      258 링크, 164 시맨틱 심볼 앵커, 506 파일명 라벨 / ebpf-vm 60개 파일)에
+      대해 ① 파일 존재, ② 구 심볼릭 경로 0건, ③ 실줄 수 범위(1 <= start <= end
+      <= total_lines), ④ [start-25..end+25] 시맨틱 심볼 일치 및 파일명 라벨
+      일치를 영구 검증하도록 강화.
+      • 전체 게이트 실행 중 드러난 remote_target.py
+      remote_test_json_purity/remote_test_verdict_and_max_events의 48-훅
+      어태치 고정 슬립 레이스에 _wait_for_daemon_ready() 폴링을 추가해 안정화.
+
+  ──────
+  ### 2. 최종 검증 게이트 실측 결과
+
+   환경                   │ 검증 명령               │ 실측 결과
+  ────────────────────────┼─────────────────────────┼─────────────────────────
+   macOS 호스트           │ make clean && make all  │ PASS (0 경고)
+                          │ (-Wall -Werror)         │
+   macOS 호스트           │ test_verification_suite │ 24/24, 8/8 (--
+                          │ .py -v /                │ iterations 20:
+                          │ test_failure_conditions │ 160/160), 23/23 PASS
+                          │ .py /                   │
+                          │ test_live_packets.py    │
+   macOS 호스트           │ python3 -m unittest     │ 68/68 OK (225.54s; 단독
+                          │ discover -s . -p        │ test_scen_105 재확인
+                          │ "test_*.py" -v (강화    │ 6.065s OK)
+                          │ test_scen_105 포함)     │
+   ebpf-vm 실커널         │ ./krayctl sync +        │ PASS (0 경고)
+                          │ references/ 동기화 +    │
+                          │ ./krayctl build         │
+   ebpf-vm 실커널         │ sudo ./test_progs all   │ 7/7 PASSED (48
+                          │                         │ attached, 6 deferred)
+   ebpf-vm 실커널         │ test_verification_suite │ 24/24, 8/8, 23/23 PASS
+                          │ .py -v / sudo           │
+                          │ test_failure_conditions │
+                          │ .py / sudo              │
+                          │ test_live_packets.py    │
+   ebpf-vm 실커널         │ python3 -m unittest     │ 68/68 OK (327.48s)
+                          │ discover -s . -p        │
+                          │ "test_*.py" -v (강화    │
+                          │ test_scen_105 포함)     │
+   잔류 프로세스·임시     │ macOS & ebpf-vm         │ 잔류 프로세스 0, 임시
+   파일                   │                         │ 파일 0 이렇게 리포트가 오고 이프로젝트의 목적으로본다면 어떤걸 고려해야할까? 다른 지표나 성능들 등등을 확인하기위한 가이드라인이나 표준 이 있을까? 찾아와봐
+```
+
+### #5086 · `2026-12-10 13:44:18` · **Antigravity CLI** (`~/githubs`)
 - **세션 ID**: `4e70170e-cd6d-4907-a37c-7ee75f957c24` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/4e70170e-cd6d-4907-a37c-7ee75f957c24/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 또한 githubs 아래에 있는 레포중에 깃으로 관리안되는 레포있으면 찾아오고 모두 레포에 올려서 공유하자. bin 빠져있더라.
 ```
 
-### #5086 · `2026-12-10 13:45:07` · **Antigravity CLI** (`~/github-gardenning`)
+### #5087 · `2026-12-10 13:45:07` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 으.. 고민이야.. 왜 추천 트랙 A 니? 장단점이있는데?
 ```
 
-### #5087 · `2026-12-10 13:47:34` · **Antigravity CLI** (`~/github-gardenning`)
+### #5088 · `2026-12-10 13:47:34` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 C 안이 좀 더 현실적이야. 이거는 중요한결정이고 프로젝트 방향성에도 영향을 끼치는군. 이거 프로젝트 아젠다라던가 남겨둘 수 있나?
 ```
 
-### #5088 · `2026-12-10 13:50:54` · **Antigravity CLI** (`~/github-gardenning`)
+### #5089 · `2026-12-10 13:50:54` · **Antigravity CLI** (`~/github-gardenning`)
 - **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
 
 ```text
 이 저장소의 오너는 안티그래비티야.
 ```
 
-### #5089 · `2026-12-10 13:53:21` · **Claude Code** (`~/githubs/coralstay-software-factory/components/claude-code-agile-hooks`)
+### #5090 · `2026-12-10 13:53:21` · **Claude Code** (`~/githubs/coralstay-software-factory/components/claude-code-agile-hooks`)
 - **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `project-transcript` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
 
 ```text
 네. 적용하시죠
+```
+
+### #5091 · `2026-12-10 14:30:36` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `4e70170e-cd6d-4907-a37c-7ee75f957c24` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/4e70170e-cd6d-4907-a37c-7ee75f957c24/.system_generated/logs/transcript_full.jsonl)
+
+```text
+깃허브 리드미 내용은 보존하되 가독성을 올려줘. 옆으로 너무 좁아서 읽기 불편해. 그리고 프롬프트도 공유해. 알림은 끄고. 그리고 3시간마다 로그수집하는게아니라 내가원할때 수집하는걸로 하자
 ```

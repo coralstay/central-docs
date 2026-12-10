@@ -1,11 +1,12 @@
 # 🔎 `github-gardenning` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 14:11:32`
+- **추출 일시**: `2026-12-10 14:36:25`
 - **저장소 경로**: `~/github-gardenning`
-- **총 커밋 수**: **24건**
+- **총 커밋 수**: **25건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2e7f465` | `2026-12-10 14:34` | `ai-antigravity` (G) | coralstay | docs(profile): 좁은 6열 표를 전체 폭 카드·분기 섹션으로 개편하고 공유 프롬프트 바로가기 추가 |  |
 | `0455276` | `2026-12-10 14:02` | `ai-antigravity` (G) | coralstay | docs(profile): 신규 공유 저장소 3종(bin·requirements-engineering·media-orchestrator) 및 26개 카탈로그 반영 |  |
 | `5e16c7f` | `2026-12-10 13:24` | `ai-antigravity` (G) | coralstay | docs(handoff): 대문·공통 규칙 4개 저장소 antigravity 담당 이관 및 .github-profile 직접 동기화 완료 기록 |  |
 | `6becf75` | `2026-12-10 11:52` | `ai-antigravity` (G) | coralstay | docs(profile): Agent OS 파이프라인·저장소별 CLI·Apache Lucene 선별 및 프로토콜·LLM 배치 분기점 반영 |  |

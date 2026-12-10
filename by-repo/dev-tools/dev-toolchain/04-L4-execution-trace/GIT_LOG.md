@@ -1,12 +1,12 @@
 # 🔎 `dev-tools/dev-toolchain` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 14:11:32`
+- **추출 일시**: `2026-12-10 14:36:25`
 - **저장소 경로**: `~/githubs/dev-tools/dev-toolchain`
 - **총 커밋 수**: **109건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `775daae` | `2026-12-10 14:02` | `ai-antigravity` (G) | coralstay | feat(workspace): bin·media-orchestrator 저장소 등록 및 tools capture 비심링크 메타파일 제외 |  |
+| `199d197` | `2026-12-10 14:02` | `ai-antigravity` (G) | coralstay | feat(workspace): bin·media-orchestrator 저장소 등록 및 tools capture 비심링크 메타파일 제외 |  |
 | `4ba5ef4` | `2026-12-10 13:43` | `ai-antigravity` (G) | coralstay | feat(workspace): dev-tools/requirements-engineering 저장소 및 req-lint CLI 심링크 등록 |  |
 | `70a8c6e` | `2026-12-10 13:24` | `ai-antigravity` (G) | coralstay | chore(workspace): 프로필 대문·공통 규칙 4개 저장소(.github-profile·upkeep·dev-toolchain·source-header) 담당을 antigravity로 이관 |  |
 | `22ca3c0` | `2026-12-09 10:03` | `-` (E) | coralstay | Merge pull request #10 from coralstay/task/TASK-181 | TASK-181: decision-25 유저 확정 — 남의 담당 저장소는 draft + 읽기만 |

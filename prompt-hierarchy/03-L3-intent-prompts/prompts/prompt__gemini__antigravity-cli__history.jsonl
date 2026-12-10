@@ -1728,3 +1728,4 @@
 {"display": "C 안이 좀 더 현실적이야. 이거는 중요한결정이고 프로젝트 방향성에도 영향을 끼치는군. 이거 프로젝트 아젠다라던가 남겨둘 수 있나?", "timestamp": 1796878054235, "workspace": "~/github-gardenning", "conversationId": "acb4a18e-9233-4ccc-8397-1d48a31f7df9"}
 {"display": "/model", "timestamp": 1796878151681, "workspace": "~/githubs", "conversationId": "4e70170e-cd6d-4907-a37c-7ee75f957c24", "type": "slash_command"}
 {"display": "이 저장소의 오너는 안티그래비티야.", "timestamp": 1796878254706, "workspace": "~/github-gardenning", "conversationId": "acb4a18e-9233-4ccc-8397-1d48a31f7df9"}
+{"display": "깃허브 리드미 내용은 보존하되 가독성을 올려줘. 옆으로 너무 좁아서 읽기 불편해. 그리고 프롬프트도 공유해. 알림은 끄고. 그리고 3시간마다 로그수집하는게아니라 내가원할때 수집하는걸로 하자", "timestamp": 1796880636396, "workspace": "~/githubs", "conversationId": "4e70170e-cd6d-4907-a37c-7ee75f957c24"}
