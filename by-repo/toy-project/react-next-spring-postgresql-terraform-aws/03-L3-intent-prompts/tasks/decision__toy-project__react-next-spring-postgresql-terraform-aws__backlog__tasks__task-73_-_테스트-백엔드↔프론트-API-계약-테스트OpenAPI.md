@@ -4,7 +4,7 @@ title: '[테스트] 백엔드↔프론트 API 계약 테스트(OpenAPI)'
 status: In Progress
 assignee: []
 created_date: '2026-11-30T04:54:00Z'
-updated_date: '2026-12-10T04:17:00Z'
+updated_date: '2026-12-10T07:11:00Z'
 labels:
   - test
   - contract
@@ -115,4 +115,8 @@ AssertionError: src/lib/api-schema.gen.ts 가 contract/openapi.json 과 다르�
 - `make test-contract` = gradle `-PtestLayer=contract` + vitest 전체(MSW 검사가 unit·slice 안에 있어서). `make contract-update` = `scripts/contract.sh update`(맥이면 VM 에서 만든 두 파일을 ssh cat 으로 가져온다 — vm_ssh 를 조건문 밖에서 부르면 set -e 로 멈추던 것 고침).
 - 생성 파일 `contract/openapi.json`·`frontend/src/lib/api-schema.gen.ts` 는 `.source-header.json` exclude — JSON 은 주석을 못 담고, 생성 타입은 다시 만들 때 덮인다(docs/test-boundaries.md B6 에도 기록). eslint 도 생성 타입 제외.
 - 남은 것: DoD #3 독립 리뷰(서브에이전트 금지 지시로 이 실행에서는 하지 않음), 커밋.
+
+### DoD #2 make test(VM) 녹색 요약 (2026-12-10)
+셸 스위트(repo·source-header·deploy·tools·k8s·vm·platform·cost·sonar·test-layers 66) 모두 0 failed, Terraform test 전부 Success, 백엔드 ./gradlew test BUILD SUCCESSFUL, 프론트 vitest 44파일 591 passed, 끝 줄 `==> all tests passed`.
+make test(VM) all tests passed
 <!-- SECTION:NOTES:END -->

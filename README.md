@@ -4,9 +4,9 @@
 
 `coralstay` 워크스페이스의 전 저장소 아키텍처·의사결정(ADR/Task/Dead-end)·에이전트 규칙·스킬과 멀티 에이전트(Claude Code · Antigravity · Codex · Cursor) 실행 중 축적된 프롬프트 코퍼스, 그리고 보유 도서·논문 234건의 공인 서지(`ISBN-13` · `DOI` · `arXiv`) 검증 대장을 단일 계층 구조(`L0`~`L4`)로 통합 보존하는 공개 아카이브입니다. ([`central-docs-collector`](https://github.com/coralstay/central-docs-collector)가 자동 생성·정화)
 
-- **최종 스냅샷**: `2026-12-10 14:52:45`
+- **최종 스냅샷**: `2026-12-10 16:30:29`
 - **수집 자산 수**: **9,374개** (마크다운 `8,397개` / 설정·스크립트·데이터셋 `977개`)
-- **영구 보존 프롬프트**: **5,095건** (원본 30일 TTL 만료분 Append-only 승계 포함)
+- **영구 보존 프롬프트**: **5,107건** (원본 30일 TTL 만료분 Append-only 승계 포함)
 
 ## 🧭 핵심 진입점 (GitHub 상대 경로 바로가기)
 
@@ -18,6 +18,7 @@
 | **보유 서재 234권 대장** | [`references/verified-library-catalog.md`](./references/verified-library-catalog.md) | 보유 도서 211권(`ISBN-13` 체크섬 100% 검증 + 판권지 실물 Vision OCR 206권) · 논문 13편(`DOI`/`arXiv`) · 전자책 10종 구매·소장 추정 대장 |
 | **핵심 문헌 읽기 노트** | [`references/README.md`](./references/README.md) | Chip Huyen *AI Engineering*(2025) 및 프롬프트 계층 설계 논문 9편 한국어 읽기 노트 (원문 PDF 미포함) |
 | **완전성 · 정화 감사** | [`COVERAGE_AUDIT.md`](./COVERAGE_AUDIT.md) | 워크스페이스 전수 분류 누락 `0건` 검증 및 다계층 민감정보·개인정보 정화(Redaction) 통계 |
+| **L4 세션 실행 궤적** | [`trajectories/README.md`](./trajectories/README.md) · [`trajectories/data/`](./trajectories/data/) | **Antigravity · Claude Code 주 세션 61개** (57,890 스텝) — 사용자 입력 · 에이전트 응답/생성 프롬프트 전문 · 도구 실행 기록 (400 KB 분할 MD + JSONL) |
 | **프롬프트 공개 쇼케이스** | [`prompts/README.md`](./prompts/README.md) · [`prompts/data/claude-and-antigravity.jsonl`](./prompts/data/claude-and-antigravity.jsonl) | **Claude Code · Antigravity 전체 프롬프트** — GitHub 웹 즉시 렌더링용 400 KB 이하 월별 분할 마크다운 + 정화 Raw JSONL |
 | **프롬프트 시계열 원장** | [`prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md`](./prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md) | 도구·프로젝트 횡단 전체 사용자 프롬프트 단일 통합본 |
 | **정규화 데이터셋** | [`prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl`](./prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl) | 정화 완료된 전체 프롬프트 정규화 JSONL 데이터셋 |

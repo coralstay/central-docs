@@ -104,6 +104,23 @@ doctree status              # 드라이브 계정 및 스토리지 사용량 확
 doctree update --strict     # 원격 조회 -> 분류·린팅·VT 해시 점검 -> snapshots/YYYY-MM-DD.json 저장
 ```
 
+### G. doctree SSOT 포인터 연계 공식문서 · 표준 · 업스트림 최신 릴리즈 소스 허브 (`oss`)
+```bash
+# 키워드로 공식문서 URL · 표준 URL · 로컬 .opensource/<slug>/current · Drive/로컬 코퍼스 1초 검색 (에이전트는 --json)
+doctree oss find postgres
+doctree oss find KCS --json
+
+# doctree 라이브 포인터(category_tree·content_category_map·local_corpus_map·snapshots) 기준 공개 인덱스 재생성 및 검증
+doctree oss render --strict
+
+# 업스트림 최신 안정 릴리즈 확인 (--write 시 registry.yaml과 공개 인덱스 자동 갱신)
+GH_TOKEN="$(gh auth token)" doctree oss check --slug postgres --write
+
+# 최신 안정 릴리즈 로컬 동기화 (기본 dry-run, 실제 다운로드·SHA-256 검증·current 교체는 --apply)
+doctree oss sync --slug postgres
+doctree oss sync --slug postgres --apply
+```
+
 ---
 
 ## 2. 필수 안전 수칙 및 자기 탐색(Self-Discovery)

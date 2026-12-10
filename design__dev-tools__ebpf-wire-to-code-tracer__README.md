@@ -307,7 +307,7 @@ ssh ebpf-vm "sudo cat /sys/kernel/debug/tracing/trace_pipe"
 1. **쿠버네티스(K8s) 컨테이너 CFS CPU 스로틀링(`cpu.max`)으로 인한 ‘가짜 네트워크 지연’ 규명**:
    * 패킷은 이미 커널에 도착해 `epoll`이 워커 스레드를 깨웠으나([`sched_wakeup`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/tracer_l6_sched.bpf.c#L260-L267)), 컨테이너 CPU 쿼터 제한에 걸려 스레드가 런큐에서 수백 ms 동안 잠든 현상을 `L5:SOCKET_RECV` + `L6:PRE_COMPUTE` 결합으로 즉시 입증합니다.
 2. **AI 추론 서버(Python ↔ C++/CUDA/ONNX) 및 JNI/FFI 암호화 경계 병목 진단**:
-   * 파이썬/자바 앱이 호출하는 스트립된 네이티브 공유 라이브러리(`.so`)의 함수를 [daemon/daemon_preflight.h (`resolve_elf_symbol_offset`)](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L211-L310)의 `-b <.so> -s <함수명>`으로 자동 추적하여, 특정 HTTP 요청(`req_id`)의 네이티브 연산 시간(On-CPU)과 스케줄러 선점 시간(Off-CPU)을 분리합니다.
+   * 파이썬/자바 앱이 호출하는 스트립된 네이티브 공유 라이브러리(`.so`)의 함수를 [daemon/daemon_preflight.h (`resolve_elf_symbol_offset`)](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L267-L366)의 `-b <.so> -s <함수명>`으로 자동 추적하여, 특정 HTTP 요청(`req_id`)의 네이티브 연산 시간(On-CPU)과 스케줄러 선점 시간(Off-CPU)을 분리합니다.
 3. **데이터베이스 & 인메모리 캐시(Redis / PostgreSQL / MySQL / Kafka) 스파이크 해부**:
    * [kray_proto_dissector.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray_proto_dissector.py)의 DB 와이어 프로토콜 파서와 [progs/tracer_l5_syscall.bpf.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/tracer_l5_syscall.bpf.c)의 블록 I/O(`block_rq_issue`→`complete`) 및 페이지 폴트(`handle_mm_fault`) 훅을 결합하여, DB 응답 지연이 네트워크 드롭 때문인지 디스크 플러시/스왑 스톨 때문인지 DB 재시작 없이 밝혀냅니다.
 4. **외주 솔루션·레거시 블랙박스 바이너리 무수정 감사 (Zero-Code Blackbox Audit)**:
@@ -765,7 +765,7 @@ flowchart TD
   3. 검증을 통과한 바이트코드는 **ARM64 BPF JIT 컴파일러 ([`arch/arm64/net/bpf_jit_comp.c`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/rocky9.8-kernel-5.14.0-687.10.1.el9_8.0.1/linux-5.14.0-687.10.1.el9_8/arch/arm64/net/bpf_jit_comp.c))**에 의해 네이티브 ARM64 기계어로 변환됩니다. 커널 구조체 필드나 함수 시그니처가 하나라도 실제 커널과 다르면 이 단계에서 커널이 로드를 즉시 거부(`-EINVAL` / `-EACCES`)하므로 거짓 통과가 원천 불가능합니다.
 
 ### ② 2단계: 실제 커널 함수(Kprobe/Tracepoint/XDP) 및 ELF 오프셋(Uprobe) 실장착
-* **실행 주체**: [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L404-L557) 및 [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L211-L310)
+* **실행 주체**: [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L470-L623) 및 [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L267-L366)
 * **커널 내부 동작**:
   1. `bpf_program__attach()`(`perf_event_open` 및 `BPF_LINK_CREATE`)를 호출하여 실제 커널 심볼([`ip_rcv`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/rocky9.8-kernel-5.14.0-687.10.1.el9_8.0.1/linux-5.14.0-687.10.1.el9_8/net/ipv4/ip_input.c#L549-L569), [`tcp_v4_rcv`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/rocky9.8-kernel-5.14.0-687.10.1.el9_8.0.1/linux-5.14.0-687.10.1.el9_8/net/ipv4/tcp_ipv4.c#L1945-L2150), [`tcp_recvmsg`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/rocky9.8-kernel-5.14.0-687.10.1.el9_8.0.1/linux-5.14.0-687.10.1.el9_8/net/ipv4/tcp.c#L2742-L2772), `handle_mm_fault`)과 커널 트레이스포인트(`netif_receive_skb`, `kfree_skb`, `sched_wakeup`, `sched_switch`), 그리고 루프백 인터페이스(`lo`)의 XDP 훅(`bpf_xdp_attach`)에 프로브를 직접 장착합니다.
   2. `-L <2..7>` 선택적 계층 격리 지정 시에는 불필요한 고빈도 L6 스케줄러/Futex 커널 훅 6개의 장착을 건너뛰어(`Selective Layer Isolation`) 프로덕션 커널 오버헤드를 차단합니다.
@@ -1240,7 +1240,7 @@ Operating high-velocity eBPF tracing on Rocky Linux 9.8 aarch64 introduces speci
 * **Root Cause 2: Single-Buffer MTU Truncation in Kernel 5.14**:
   - Rocky Linux 9.8 (Kernel 5.14) lacks multi-buffer XDP (`XDP_FLAGS_FRAGS`, upstream in 5.18+). Packets exceeding a single 4KB page (minus 256B headroom) cause driver drops or pointer truncation.
 * **Tracer Hardening**:
-  - [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L441-L468): Inspects XDP attachment return codes. When `-EOPNOTSUPP` is returned, logs an explicit operator advisory before transitioning to `XDP_FLAGS_SKB_MODE`.
+  - [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L507-L534): Inspects XDP attachment return codes. When `-EOPNOTSUPP` is returned, logs an explicit operator advisory before transitioning to `XDP_FLAGS_SKB_MODE`.
   - Clean detachment logic handles both native links and generic SKB modes.
   - Boundary guards reject packets exceeding 3,500 bytes before attempting protocol parsing.
 
@@ -1280,8 +1280,8 @@ Operating high-velocity eBPF tracing on Rocky Linux 9.8 aarch64 introduces speci
   - Large flow maps and ring buffers allocate over 120MB of unevictable kernel slab memory.
   - Under microburst traffic, container memory usage hits `memory.max`, triggering the cgroup OOM-killer.
 * **Tracer Hardening**:
-  - [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L118-L165): Inspects `/sys/fs/cgroup/memory.max` and `memory.current`.
-  - If headroom is under 64MB, [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L330-L340) dynamically scales 7 LRU maps to 2,048 entries before calling `bpf_prog_load()`.
+  - [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L71-L221): Walks the active `/proc/self/cgroup` v2 ancestor hierarchy to inspect `memory.max` and `memory.current` (with fallback to `/sys/fs/cgroup/memory.max`).
+  - Default BPF RingBuf size is rationalized to `4 MiB` (`BPF_RINGBUF_OUTPUT(events, 1 << 10)`, overridable via `--ringbuf-mb <1..256 power of 2>`). If headroom is under 64MB or `memory.max <= 128MB`, [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L366-L407) dynamically scales 7 LRU maps to 2,048 entries and clamps `skel->maps.__bpf_rb_events` to `<= 2 MB` (`1 MB` default) via `bpf_map__set_max_entries()` before calling `tracer_kernel_bpf__load()`.
 
 #### 6. TCP RST Abrupt Teardown Leaking Unclosed Connection State
 * **Incident Scope**: High-frequency microservices showing artificially inflated latencies (jumping from 50µs to 4 hours).
@@ -1313,12 +1313,12 @@ The table of code implementations across the repository:
 * **Kernel & Handoff**: [`tracer_kernel.c`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_kernel.c) and [`progs/kray_common.h`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/kray_common.h#L560-L567) enforce `asm volatile("dmb ish" ::: "memory")` on aarch64 and `barrier()` in BPF bytecode prior to updating `ring->write_idx`.
 
 #### 2. XDP Driver Fallback to Generic SKB Mode
-* **Implementation**: [`tracer_daemon.c`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L441-L468).
+* **Implementation**: [`tracer_daemon.c`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L507-L534).
 * **Behavior**: Detects `-EOPNOTSUPP` / `-EINVAL` on `bpf_program__attach_xdp()`, logs an advisory banner to `stderr`, and calls `bpf_xdp_attach(ifindex, prog_fd, XDP_FLAGS_SKB_MODE, NULL)`. Clean detachment executes `bpf_xdp_detach()`.
 
-#### 3. Cgroups v2 Memory Headroom Guard
-* **Implementation**: [`daemon/daemon_preflight.h`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L118-L165) and [`tracer_daemon.c`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L330-L340).
-* **Behavior**: Evaluates available headroom (`memory.max - memory.current`). If < 64MB, scales high-memory LRU maps down to 2,048 entries before calling `bpf_prog_load()`.
+#### 3. Cgroups v2 Memory Headroom Guard & `--ringbuf-mb` RingBuf Sizing
+* **Implementation**: [`daemon/daemon_preflight.h`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L71-L221) and [`tracer_daemon.c`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L366-L407).
+* **Behavior**: Evaluates effective cgroup v2 memory limits across `/proc/self/cgroup` ancestors (`memory.max - memory.current` and total `memory.max`). Default `__bpf_rb_events` is `4 MiB` (`1 << 10` 4 KiB pages, tunable via `--ringbuf-mb <MB>`). If headroom `< 64MB` or `memory.max <= 128MB`, scales 7 high-memory LRU maps down to 2,048 entries and clamps `skel->maps.__bpf_rb_events` to `<= 2 MB` (`1 MB` default) before calling `tracer_kernel_bpf__load()`.
 
 #### 4. Adaptive Uprobe Rate-Limiting Guard
 * **Implementation**: [`tracer_kernel.c`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_kernel.c) and [`progs/tracer_l7_uprobe.bpf.c`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/tracer_l7_uprobe.bpf.c#L103-L125).
@@ -1462,8 +1462,8 @@ Every module, header, algorithm, and defense mechanism in this codebase is direc
     * Source Mapping: [progs/kray_common.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/kray_common.h#L67-L89), [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L1-L35)
   - Chapter 63 (Alternative I/O Models & Epoll): Event-loop architecture, epoll edge/level trigger mechanics, worker thread pool dispatching, and inter-thread context handoff.
     * Source Mapping: [progs/tracer_l6_sched.bpf.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/tracer_l6_sched.bpf.c#L13-L50), [mock_server.cpp](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/mock_server.cpp)
-  - Appendix B (Command-Line Options & `getopt_long(3)`): Strict option parsing conventions, option string leading-colon (`":p:t:L:i:b:o:jvVh"`) for error code discrimination, and end-of-options delimiter (`--`).
-    * Source Mapping: [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L60-L165), [daemon/daemon_types.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_types.h)
+  - Appendix B (Command-Line Options & `getopt_long(3)`): Strict option parsing conventions, option string leading-colon (`":p:t:L:i:b:s:o:m:d:c:jvVh"` + `--ringbuf-mb`) for error code discrimination, and end-of-options delimiter (`--`).
+    * Source Mapping: [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L54-L249), [daemon/daemon_types.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_types.h)
   - Local Specification Document: [cli-argument-standards-and-conventions.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/README.md)
 * **POSIX IEEE Std 1003.1-2017 & BSD `<sysexits.h>`**:
   - Utility Syntax Guidelines 1 through 13: Option argument separation, single-letter clustering, long options, unbuffered diagnostic stream separation.
@@ -1477,7 +1477,7 @@ Every module, header, algorithm, and defense mechanism in this codebase is direc
   - XDP Parsing & VLAN Unrolling: [test_xdp_vlan.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/upstream-kernel-bpf-docs/selftests/) informs the dual-tag unrolling in [progs/tracer_l2_xdp.bpf.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/tracer_l2_xdp.bpf.c#L26-L36).
   - VM Automated Control & Sync Modules: [kray/host_ops.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray/host_ops.py) and [kray/remote_target.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray/remote_target.py) replace legacy shell scripts with `shell=False` remote compilation, artifact syncing, and headless verification.
 * **Modern BPF CO-RE & Libbpf-Bootstrap**:
-  - Ring Buffer Consumer & Skeleton Lifecycle: [bootstrap.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/libbpf-bootstrap/examples/c/bootstrap.c#L115-L165) provides the basis for `ring_buffer__new` and `ring_buffer__poll` in [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L298-L325) and [daemon/daemon_formatter.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_formatter.h).
+  - Ring Buffer Consumer & Skeleton Lifecycle: [bootstrap.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/libbpf-bootstrap/examples/c/bootstrap.c#L115-L165) provides the basis for `ring_buffer__new` and `ring_buffer__poll` in [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L630-L669) and [daemon/daemon_formatter.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_formatter.h).
   - Uprobe Attachment & Binary Offset: [uprobe.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/libbpf-bootstrap/examples/c/uprobe.c) provides the basis for userspace symbol probing in [progs/tracer_l7_uprobe.bpf.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/tracer_l7_uprobe.bpf.c).
 
 #### 3. Target Host Kernel Release & BTF Types (Rocky Linux 9.8 aarch64)
@@ -1491,8 +1491,8 @@ Every module, header, algorithm, and defense mechanism in this codebase is direc
 * **Reference Document**: [ebpf-production-postmortems-and-arm64-limits.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/README.md)
   - CrowdStrike 2024 Null Pointer & RingBuffer Boundary: Interception of null map pointers and ring buffer drop alert banner in [daemon/daemon_formatter.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_formatter.h#L286-L299).
   - Datadog / Meta Verifier Limits & LRU Cache Churn: BPF zero-template allocation and periodic TTL sweep in [daemon/daemon_sweeper.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_sweeper.h#L25-L60).
-  - Cloudflare / Cilium XDP Driver Fallback: Automatic fallback from Native Driver Mode to Generic SKB Mode (`XDP_FLAGS_SKB_MODE`) in [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L441-L468).
-  - Container Cgroups v2 Memory Headroom Guard: Detection of memory headroom `< 64MB` to dynamically scale map entries and prevent container OOM in [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L118-L165).
+  - Cloudflare / Cilium XDP Driver Fallback: Automatic fallback from Native Driver Mode to Generic SKB Mode (`XDP_FLAGS_SKB_MODE`) in [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L507-L534).
+  - Container Cgroups v2 Memory Headroom Guard: Detection of memory headroom `< 64MB` or `memory.max <= 128MB` to dynamically scale 7 LRU maps (`2048`) and `__bpf_rb_events` (`<= 2 MB`, default `1 MB`) and prevent container OOM in [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L71-L221) and [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L366-L407).
   - ARM64 Weakly Ordered Memory Barrier: Hardware memory fence `__atomic_thread_fence(__ATOMIC_ACQUIRE)` in [daemon/daemon_formatter.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_formatter.h#L179-L200) and ARM64 `BRK #0x004` software breakpoint trapping awareness.
 
 #### 5. RFC & IEEE Communication Protocols Specifications
@@ -3423,7 +3423,7 @@ To ensure complete resilience against system failure, the tracer has been analyz
 * **Degradation / Failure Impact**:
   - Operators receive cryptic error lines without actionable steps, halting troubleshooting.
 * **Implemented Hardening & Remediation**:
-  - Implemented `check_system_prerequisites()` in [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L73-L168).
+  - Implemented `check_system_prerequisites()` in [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L150-L224).
   - Traps missing root permissions before invoking libbpf and outputs clear commands:
     * `sudo krayctl trace`
     * `sudo setcap cap_bpf,cap_net_admin,cap_sys_admin+ep /usr/local/bin/tracer_daemon`
@@ -3488,7 +3488,7 @@ To ensure complete resilience against system failure, the tracer has been analyz
 * **Degradation / Failure Impact**:
   - L7 function duration tracking fails silently or aborts the daemon.
 * **Implemented Hardening & Remediation**:
-  - Integrated `check_elf_stripped()` in [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L170-L203) using Linux `libelf` and `gelf`.
+  - Integrated `check_elf_stripped()` in [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L226-L259) using Linux `libelf` and `gelf`.
   - When `--binary <path>` is supplied without `--offset`:
     * Inspects ELF section headers (`SHT_SYMTAB`).
     * Detects stripped status and emits an immediate actionable warning:
@@ -3624,7 +3624,7 @@ Production eBPF tracing at high packet velocities on ARM64 enterprise Linux dist
   * On virtualized NICs (VirtIO-Net, AWS ENA), native driver XDP can fail with `-EOPNOTSUPP` or `-EINVAL`. Silent fallback to Generic SKB mode allocates full `sk_buff` structures, causing kernel slab exhaustion (`kmem_cache_alloc`) and 100% `ksoftirqd` CPU saturation under high load.
   * Additionally, Rocky Linux 9.8 (Kernel 5.14) lacks multi-buffer XDP (`XDP_FLAGS_FRAGS`), so packets exceeding a single 4KB page cause driver drops or pointer truncation.
 * **Defensive Implementation**:
-  * [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L441-L468): During XDP attachment, driver support is checked. If `-EOPNOTSUPP` is returned, the daemon logs an operator advisory explaining the hardware constraint and explicitly switches to `XDP_FLAGS_SKB_MODE`.
+  * [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L507-L534): During XDP attachment, driver support is checked. If `-EOPNOTSUPP` is returned, the daemon logs an operator advisory explaining the hardware constraint and explicitly switches to `XDP_FLAGS_SKB_MODE`.
   * Safe clean-up ensures detachment handles both native and SKB modes via `bpf_xdp_detach(ifindex, XDP_FLAGS_SKB_MODE, NULL)`.
   * Packet boundary guards in [progs/tracer_l2_xdp.bpf.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/tracer_l2_xdp.bpf.c#L152-L163) reject fragmented and oversized payloads before memory access.
 
@@ -3643,8 +3643,8 @@ Production eBPF tracing at high packet velocities on ARM64 enterprise Linux dist
   * An eBPF daemon allocating large flow maps, context maps, and ring buffers consumes over 120MB of unevictable kernel slab memory.
   * When deployed inside a container with a 256MB memory limit, unexpected traffic microbursts push `memory.current` past `memory.max`, triggering the cgroup OOM-killer to SIGKILL the tracing daemon.
 * **Defensive Implementation**:
-  * [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L118-L165): Added pre-flight cgroup inspection in `check_system_prerequisites()`. It inspects `/sys/fs/cgroup/memory.max` and `memory.current`.
-  * If available headroom is under 64MB, `s_cgroup_low_headroom` is set, a warning is logged, and [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L330-L340) dynamically downscales 7 LRU maps (`ingress_flow_map`, `active_ctx_map`, `egress_flow_map`, `skb_egress_map`, `ipv6_addr_map`, `req_meta_map`, `flow_meta_map`) to 2,048 entries before calling `bpf_prog_load()`.
+  * [daemon/daemon_preflight.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_preflight.h#L71-L221): Added pre-flight cgroup inspection in `check_system_prerequisites()` via `inspect_cgroup_v2_memory_limit()`. It walks `/proc/self/cgroup` v2 ancestors (with fallback to `/sys/fs/cgroup`) to evaluate `memory.max` and `memory.current`.
+  * Default BPF RingBuf size is `4 MiB` (`BPF_RINGBUF_OUTPUT(events, 1 << 10)`, tunable via `--ringbuf-mb <1..256 power of 2>`). If available headroom is under 64MB or `memory.max <= 128MB`, `s_cgroup_low_headroom` is set, a warning is logged, and [tracer_daemon.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L366-L407) dynamically downscales 7 LRU maps (`ingress_flow_map`, `active_ctx_map`, `egress_flow_map`, `skb_egress_map`, `ipv6_addr_map`, `req_meta_map`, `flow_meta_map`) to 2,048 entries AND clamps `skel->maps.__bpf_rb_events` to `<= 2 MB` (`1 MB` default) via `bpf_map__set_max_entries()` before calling `tracer_kernel_bpf__load()`.
 
 #### 6. TCP RST Abrupt Teardown Leaking Unclosed Connection State
 * **Failure Mechanism**:
@@ -4105,7 +4105,7 @@ Provide an absolute production-ready, highly commented, and clean codebase compr
 #### 3. 다중 코어 이벤트 순서 역전 및 해시맵 고갈
 - **초기 프롬프트의 한계점**: 일반 해시맵(`BPF_HASH`) 사용 시 비정상 연결 종료 시 엔트리가 영구 잔류하여 맵이 고갈됩니다.
 - **레퍼런스 근거**: `BPF_MAP_TYPE_RINGBUF.md` (전 CPU 공유 MPSC 링버퍼만이 전역 시간 순서를 보장) 및 `BPF_MAP_TYPE_LRU_HASH.md`.
-- **고도화된 아키텍처 해법**: [progs/kray_common.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/kray_common.h#L337-L364)의 총 18개 BPF 맵 중 11종 상태 맵(`ingress_flow_map`, `active_ctx_map`, `pending_handoff_map`, `egress_flow_map`, `skb_egress_map`, `inflight_bio_map`, `ipv6_addr_map`, `req_meta_map`, `flow_meta_map`, `sock_req_map`, `sock_role_map`)을 모두 `BPF_LRU_HASH`로 선언하고, 이벤트 스트리밍은 `BPF_RINGBUF_OUTPUT(events, 1 << 16)`(`kray_bpf_core_compat.h`에서 `(1 << 16) * 4096 = 256 MB`로 전개)을 사용하며 `ringbuf_reserve()` 실패 시 `drop_cnt_map`을 원자적으로 증가시킵니다.
+- **고도화된 아키텍처 해법**: [progs/kray_common.h](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/kray_common.h#L337-L364)의 총 18개 BPF 맵 중 11종 상태 맵(`ingress_flow_map`, `active_ctx_map`, `pending_handoff_map`, `egress_flow_map`, `skb_egress_map`, `inflight_bio_map`, `ipv6_addr_map`, `req_meta_map`, `flow_meta_map`, `sock_req_map`, `sock_role_map`)을 모두 `BPF_LRU_HASH`로 선언하고, 이벤트 스트리밍은 `BPF_RINGBUF_OUTPUT(events, 1 << 10)`(`kray_bpf_core_compat.h`에서 `(1 << 10) * 4096 = 4 MiB` 기본값으로 전개, `--ringbuf-mb` 옵션 제어 및 `s_cgroup_low_headroom` 시 `<= 2 MiB` 자동 축소)을 사용하며 `ringbuf_reserve()` 실패 시 `drop_cnt_map`을 원자적으로 증가시킵니다.
 
 #### 4. C 구조체 암묵적 패딩 및 512B 스택 한계
 - **초기 프롬프트의 한계점**: 초기 `struct kray_event_t`가 42바이트로 끝나 컴파일러가 암묵적 패딩을 삽입하여 `ctypes` 매핑 시 오프셋 불일치가 발생하며, `tid_ctx_t`(`>400B`)를 BPF 스택에 선언하면 512바이트 한계를 초과합니다.
@@ -4552,8 +4552,8 @@ BPF_LRU_HASH(skb_egress_map, u64, struct flow_key_t, 8192);
 // 4. Async Block I/O Correlation Map: Bridges User Thread Issue -> Block IRQ/SoftIRQ Completion
 BPF_LRU_HASH(inflight_bio_map, struct bio_key_t, struct bio_state_t, 4096);
 
-// 5. Lockless MPSC Ring Buffer (kray_bpf_core_compat.h: (1 << 16) * 4096 = 256 MB) & Overflow Drop Counter
-BPF_RINGBUF_OUTPUT(events, 1 << 16);
+// 5. Lockless MPSC Ring Buffer (kray_bpf_core_compat.h: (1 << 10) * 4096 = 4 MiB default; tunable via --ringbuf-mb) & Overflow Drop Counter
+BPF_RINGBUF_OUTPUT(events, 1 << 10);
 BPF_ARRAY(drop_cnt_map, u64, 1);
 ```
 
@@ -5015,7 +5015,7 @@ Maps in `tracer_kernel.c`:
 - `BPF_LRU_HASH(egress_flow_map, struct flow_key_t, struct flow_state_t, 8192);`
 - `BPF_LRU_HASH(skb_egress_map, u64, struct flow_key_t, 8192);`
 - `BPF_LRU_HASH(inflight_bio_map, struct bio_key_t, struct bio_state_t, 4096);`
-- `BPF_RINGBUF_OUTPUT(events, 1 << 16);`
+- `BPF_RINGBUF_OUTPUT(events, 1 << 10);` /* 4 MiB default (1024 * 4096 B), dynamically resizable via `--ringbuf-mb` and clamped to <= 2 MiB under `s_cgroup_low_headroom` */
 - `BPF_ARRAY(drop_cnt_map, u64, 1);`
 
 ---

@@ -1,11 +1,12 @@
 # 🔎 `toy-project/react-next-spring-postgresql-terraform-aws` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 14:52:28`
+- **추출 일시**: `2026-12-10 16:30:07`
 - **저장소 경로**: `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`
-- **총 커밋 수**: **72건**
+- **총 커밋 수**: **73건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `fafc9eb` | `2026-12-10 16:23` | `ai-claude-code` (G) | coralstay | feat: TASK-73 백엔드↔프론트 API 계약 테스트(OpenAPI) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `ef1c2d6` | `2026-12-10 12:03` | `ai-claude-code` (G) | coralstay | chore: TASK-73 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `9d9dca9` | `2026-12-10 11:55` | `ai-claude-code` (G) | coralstay | chore: work-order 재생성(TASK-72 Done 반영) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `1be2bb9` | `2026-12-10 11:34` | `ai-claude-code` (G) | coralstay | chore: TASK-72 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

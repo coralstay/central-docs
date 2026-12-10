@@ -1,11 +1,14 @@
 # 🔎 `.github-profile` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 14:52:28`
+- **추출 일시**: `2026-12-10 16:30:07`
 - **저장소 경로**: `~/githubs/.github-profile`
-- **총 커밋 수**: **26건**
+- **총 커밋 수**: **29건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `71ede63` | `2026-12-10 16:21` | `ai-antigravity` (G) | coralstay | docs(profile): 234권 고정 표기를 doctree 라이브 SSOT 포인터(81개 정준 ID·Drive+로컬 코퍼스 동적 연동)로 정정 |  |
+| `876dada` | `2026-12-10 16:11` | `ai-antigravity` (G) | coralstay | docs(profile): 대문 상단에 234권 공식문서·표준·최신 소스 허브(freeride/references) 및 doctree oss 반영 |  |
+| `46f86bc` | `2026-12-10 14:56` | `ai-antigravity` (G) | coralstay | docs(profile): 대문 상단에 Claude·Antigravity 5,062건 prompts/ 쇼케이스 및 Raw JSONL 바로가기 반영 |  |
 | `b4c11ee` | `2026-12-10 14:34` | `ai-antigravity` (G) | coralstay | docs(profile): 전체 폭 카드 레이아웃으로 가독성 개선 및 공개 프롬프트 아카이브 바로가기 추가 |  |
 | `4eb4d17` | `2026-12-10 14:02` | `ai-antigravity` (G) | coralstay | docs(profile): 26개 공개 저장소 배지 및 bin·requirements-engineering·media-orchestrator 카탈로그 반영 |  |
 | `30f7d60` | `2026-12-10 13:24` | `ai-antigravity` (G) | coralstay | docs(profile): Agent OS 파이프라인·저장소별 CLI·Apache Lucene 선별 및 프로토콜·LLM 배치 분기점 반영 |  |

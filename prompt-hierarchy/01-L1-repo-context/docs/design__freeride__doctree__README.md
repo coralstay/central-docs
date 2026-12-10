@@ -196,8 +196,13 @@ doctree/
 │   │   ├── verify_rules.py                              # 전사 품질 게이트(코드 구문, 수식 LaTeX, 표 구조, 앵커 읽기 순서, 반복 루프) 검증기
 │   │   ├── section_ir.py                                # 통합 섹션형 .txt IR 파서·검증기 및 레거시 .py 데이터 모듈 마이그레이터
 │   │   └── book_structurer.py                           # 정제된 페이지 마크다운을 장·절 단위 섹션 IR로 병합·구조화하는 빌더
-│   └── doctree_cli/                                     # [도메인 6] CLI 명령 디스패처(18개 서브커맨드) 및 Rich 터미널 렌더러
-│       ├── command_dispatcher.py                        # argparse 서브커맨드(help/auth/status/classify/update/audit/layout/sync/pull/organize/ocr/vlm/validate/migrate/scaffold/parse/practice/snippet)
+│   ├── reference_hub/                                   # [도메인 6] 234권 연계 공식문서·국제/국가 표준·업스트림 최신 릴리즈 허브
+│   │   ├── registry_models.py                           # freeride/references/registry.yaml SSOT 모델·234권 파서·결합기
+│   │   ├── release_manager.py                           # GitHub Releases/Tags·kernel.org 최신 안정 릴리즈 조회·안전 tar 전개·원자적 current 교체
+│   │   └── index_renderer.py                            # 공개 OFFICIAL_DOCS_AND_SOURCES.md·index.json 생성기 및 키워드 통합 검색기
+│   └── doctree_cli/                                     # [도메인 7] CLI 명령 디스패처(19개 서브커맨드) 및 Rich 터미널 렌더러
+│       ├── command_dispatcher.py                        # argparse 서브커맨드(help/auth/status/classify/update/audit/layout/sync/pull/organize/ocr/vlm/validate/migrate/scaffold/parse/practice/snippet/oss)
+│       ├── oss_cli_handlers.py                          # doctree oss (find/render/check/sync) 서브커맨드 파서 및 사람/JSON 핸들러
 │       └── terminal_tree_renderer.py                    # 고정 분류 트리 포매터 및 드라이브 스토리지 대시보드 렌더러
 │
 └── tests/                                               # src/doctree/ 와 1:1 대칭되는 테스트 모듈 + 선언형 명세(.feature/.yaml)
@@ -233,10 +238,15 @@ doctree/
     │   ├── test_verify_rules.py                         # 전사 품질 규칙(수식·표·코드·앵커 순서·반복 루프) 검증
     │   ├── test_section_ir.py                           # 통합 섹션 .txt IR 파싱·검증·마이그레이션 검증
     │   └── test_book_structurer.py                      # 페이지 마크다운 장·절 병합 및 포함율 검증
+    ├── reference_hub/
+    │   ├── test_registry_models.py                      # registry.yaml 로드·234권 전수 매핑·심볼릭 링크 진단 검증
+    │   ├── test_release_manager.py                      # 최신 릴리즈 조회·프리릴리즈 필터·tar 경로 이탈 차단·원자적 동기화 검증
+    │   └── test_index_renderer.py                       # 공개 마크다운·JSON 인덱스 생성·상태 분류·키워드 검색 검증
     └── doctree_cli/
         ├── doctree_workflows.feature                    # [선언형 명세] pytest-bdd 한글 Gherkin 실행 가능한 워크플로 시나리오 5종
         ├── cli_golden_transcripts.yaml                  # [선언형 명세] 실제 .venv/bin/doctree 바이너리 E2E 골든 트랜스크립트 14종
         ├── test_command_dispatcher.py                   # 전 CLI 서브커맨드 단위·통합·BDD·서브프로세스 E2E 검증
+        ├── test_oss_cli_handlers.py                     # doctree oss (find/render/check/sync) CLI 통합 검증
         └── test_terminal_tree_renderer.py               # 터미널 분류 트리 및 계정 대시보드 렌더링 검증
 ```
 
@@ -578,6 +588,7 @@ doctree validate <PROJECT> [BOOK] [--lang LANG]            # [Step 3] content_da
 doctree parse <TARGET> [--book BOOK] [--verify] [--strict] # [Step 3] 페이지별 PDF 파싱·섹션 IR 구조화 및 원본 PDF 5대 동일성 기계 검증
 doctree practice <TARGET> [--lang py|cpp|java|sql]         # [Step 4] content_data/ 중간 결과물을 장·절별로 묶어 practice/ 실습 프레임워크 생성
 doctree snippet [QUERY] [--path DIR] [--list|--status|--verify SYMBOL|--export|--export-blog] # [Step 4] 스니펫 추출·검증·내보내기
+doctree oss <find|render|check|sync> [OPTIONS]               # 234권 연계 공식문서·국제/국가 표준·업스트림 최신 릴리즈 소스 조회·동기화
 ```
 
 ---

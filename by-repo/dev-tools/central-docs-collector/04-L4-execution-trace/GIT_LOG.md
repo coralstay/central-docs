@@ -1,11 +1,13 @@
 # 🔎 `dev-tools/central-docs-collector` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 14:52:28`
+- **추출 일시**: `2026-12-10 16:30:07`
 - **저장소 경로**: `~/githubs/dev-tools/central-docs-collector`
-- **총 커밋 수**: **16건**
+- **총 커밋 수**: **18건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `5102c50` | `2026-12-10 16:26` | `ai-antigravity` (G) | coralstay | feat(trajectories): L4 AI 세션 응답·생성 프롬프트·실행 궤적 Append-only 자동 수집 및 통합 검색 추가 |  |
+| `ef5f820` | `2026-12-10 14:56` | `ai-antigravity` (G) | coralstay | feat(prompts): GitHub 즉시 열람용 400KB 분할 prompts/ 쇼케이스 및 도구별 Raw JSONL 자동 생성 추가 |  |
 | `55e1d29` | `2026-12-10 14:33` | `ai-antigravity` (G) | coralstay | chore(launchd): 수동 온디맨드 수집 기본화 및 --notify 알림 기본 비활성화 |  |
 | `73e42ea` | `2026-12-10 11:28` | `ai-antigravity` (G) | coralstay | docs(references): 234권 서재 대장 판권지 Vision OCR 전수 재검증 및 구매·소장 추정 현황 동기화 |  |
 | `667c97f` | `2026-12-04 14:21` | `ai-antigravity` (G) | coralstay | docs: remove residual local file:// host URI in README |  |

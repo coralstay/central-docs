@@ -1,11 +1,13 @@
 # 🔎 `freeride/doctree` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 14:52:28`
+- **추출 일시**: `2026-12-10 16:30:07`
 - **저장소 경로**: `~/githubs/freeride/doctree`
-- **총 커밋 수**: **12건**
+- **총 커밋 수**: **14건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `fdcac5f` | `2026-12-10 16:21` | `ai-antigravity` (G) | coralstay | refactor(oss): 고정 권수 하드코딩 제거 — doctree 라이브 SSOT 포인터(category_tree·content_category_map·local_corpus_map·snapshots) 동적 연동 |  |
+| `d626b1a` | `2026-12-10 16:11` | `ai-antigravity` (G) | coralstay | feat(oss): 234권 공식문서·국제/국가 표준·최신 릴리즈 소스 허브(reference_hub) 및 doctree oss CLI 추가 |  |
 | `11b9d05` | `2026-12-10 11:52` | `ai-antigravity` (G) | coralstay | docs(catalog): 로컬 234권 전수 판권지 Vision OCR 기반 ISBN-13 재검증 및 구매·소장 시점 추정 대장 수록 |  |
 | `b867fc7` | `2026-11-29 19:06` | `ai-antigravity` (G) | coralstay | chore(doctree): pipeline 테스트 패키지 초기화 및 CLI 지연 노출 5종 보완 |  |
 | `74407e7` | `2026-11-26 16:29` | `ai-antigravity` (G) | coralstay | feat(pipeline): integrate Stage 0-3 unified pipeline, track manifest, and multi-lang IR CLI |  |

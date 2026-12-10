@@ -1,7 +1,7 @@
 # 💬 전체 AI 프롬프트 통합 시계열 아카이브 (Claude · Antigravity · Codex · Cursor)
 
-- **추출 일시**: `2026-12-10 14:52:04`
-- **총 고유 프롬프트 수**: **5,095건** (Claude Code: 3,310건 / Antigravity: 1,752건 / Codex: 29건 / Cursor: 4건)
+- **추출 일시**: `2026-12-10 16:29:29`
+- **총 고유 프롬프트 수**: **5,107건** (Claude Code: 3,312건 / Antigravity: 1,762건 / Codex: 29건 / Cursor: 4건)
 - **추출 출처**: `~/.claude/**`, `~/.gemini/antigravity*/**`, `~/.codex/{thread_history_1.sqlite,sessions/**}`, `~/.cursor/projects/*/agent-transcripts/**`
 
 ---
@@ -46400,4 +46400,89 @@ C 안이 좀 더 현실적이야. 이거는 중요한결정이고 프로젝트 �
 
 ```text
 또한, 234권의 도서와 관련된 공식문서 그리고 소스코드들을 모두 모아. 이런거 만들어서 모아둔 곳이 어디야? 해당 기술이라면 그 기슬과 관련된 소스코드도 함께 관리하고싶은데. 최신 릴리즈 버전으로 항상. 공식문서도 포함하고, 표준이라고 불릴만한 문서들도 가져오고. 링크로 남겨도되. 바로 즉각적으로 찾아볼 수 있게 하면되. agent 든 사람이든. 그리
+```
+
+### #5096 · `2026-12-10 14:56:15` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+푸쉬까지해
+```
+
+### #5097 · `2026-12-10 14:59:04` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `4e70170e-cd6d-4907-a37c-7ee75f957c24` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+
+```text
+234권인지 아닌지모르겠어 doctree에 서지정보들 정리되어있을꺼야. 그걸 포인터삼아서 만들어
+```
+
+### #5098 · `2026-12-10 14:59:18` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `4e70170e-cd6d-4907-a37c-7ee75f957c24` | **채널**: `history.jsonl` | **추출 원본**: [`history.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+
+```text
+독트리 스킬을 쓰렴
+```
+
+### #5099 · `2026-12-10 15:04:19` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+드래프트 뭐냐 카드 줘봐 남은거
+```
+
+### #5100 · `2026-12-10 15:05:26` · **Antigravity CLI** (`~/githubs/ebpf-wire-to-code-tracer`)
+- **세션 ID**: `146f4985-d8df-4e02-97ec-0ce0d74ab165` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/146f4985-d8df-4e02-97ec-0ce0d74ab165/.system_generated/logs/transcript_full.jsonl)
+
+```text
+남은 드래프트 뭐야? 찾아봐
+```
+
+### #5101 · `2026-12-10 15:06:09` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+아니 그럴필요는 없고. 음. 이 세션에서 네가 프롬프트로 출력한거랑 내답변 모든 실행 기록들 저장해서 관리할필요가있어. 어떻게할까?
+```
+
+### #5102 · `2026-12-10 15:07:40` · **Antigravity CLI** (`~/githubs/ebpf-wire-to-code-tracer`)
+- **세션 ID**: `146f4985-d8df-4e02-97ec-0ce0d74ab165` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/146f4985-d8df-4e02-97ec-0ce0d74ab165/.system_generated/logs/transcript_full.jsonl)
+
+```text
+의존성 순서대로 진행해. 서브에이전트 돌려도 될거같은데? 그리고 항상 구현할때 정의한 지표들 기준으로 구현해
+```
+
+### #5103 · `2026-12-10 15:21:30` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+B안으로해.
+```
+
+### #5104 · `2026-12-10 16:10:41` · **Claude Code** (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+- **세션 ID**: `3e85207d-c87c-4c4d-9eab-60db48cfb6f9` | **채널**: `hook-session` | **추출 원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl)
+
+```text
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+### #5105 · `2026-12-10 16:10:58` · **Claude Code** (`~/githubs/upkeep`)
+- **세션 ID**: `69deb7c6-da2d-47a4-869b-e47cca0c76b5` | **채널**: `hook-session` | **추출 원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl)
+
+```text
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+### #5106 · `2026-12-10 16:13:06` · **Antigravity CLI** (`~/githubs`)
+- **세션 ID**: `4e70170e-cd6d-4907-a37c-7ee75f957c24` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/4e70170e-cd6d-4907-a37c-7ee75f957c24/.system_generated/logs/transcript_full.jsonl)
+
+```text
+234권인지 아닌지모르겠어 doctree에 서지정보들 정리되어있을꺼야. 그걸 포인터삼아서 만들어
+독트리 스킬을 쓰렴
+```
+
+### #5107 · `2026-12-10 16:22:15` · **Antigravity CLI** (`~/github-gardenning`)
+- **세션 ID**: `acb4a18e-9233-4ccc-8397-1d48a31f7df9` | **채널**: `brain-transcript` | **추출 원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+네.
 ```

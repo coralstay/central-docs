@@ -1,7 +1,7 @@
 # 💬 `github-gardenning` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-10 14:52:28`
-- **총 프롬프트 수**: **224건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-10 16:30:07`
+- **총 프롬프트 수**: **229건** (Append-only 영구 보존)
 
 ---
 
@@ -2345,4 +2345,39 @@ C 안이 좀 더 현실적이야. 이거는 중요한결정이고 프로젝트 �
 
 ```text
 일단 커밋하자
+```
+
+### [225] `2026-12-10 14:56:15` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+푸쉬까지해
+```
+
+### [226] `2026-12-10 15:04:19` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+드래프트 뭐냐 카드 줘봐 남은거
+```
+
+### [227] `2026-12-10 15:06:09` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+아니 그럴필요는 없고. 음. 이 세션에서 네가 프롬프트로 출력한거랑 내답변 모든 실행 기록들 저장해서 관리할필요가있어. 어떻게할까?
+```
+
+### [228] `2026-12-10 15:21:30` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+B안으로해.
+```
+
+### [229] `2026-12-10 16:22:15` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+네.
 ```

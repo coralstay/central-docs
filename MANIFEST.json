@@ -1,30 +1,32 @@
 {
-  "generated_at": "2026-12-10T14:52:46.198566+09:00",
+  "generated_at": "2026-12-10T16:30:29.835187+09:00",
   "workspace_root": "~/githubs",
   "target_dir": "~/central-docs",
   "total_count": 9374,
-  "decision_digest_count": 414,
-  "extracted_prompt_count": 5095,
+  "decision_digest_count": 413,
+  "extracted_prompt_count": 5107,
   "preserved_prompt_count": 120,
-  "git_commit_count": 1063,
+  "trajectory_session_count": 61,
+  "trajectory_event_count": 57890,
+  "git_commit_count": 1085,
   "redaction_stats": {
-    "LOCAL_HOST_USER": 16264,
-    "PII_EMAIL": 1518,
-    "PII_CERT_NO": 17,
-    "PRIVATE_IPV4": 1124,
+    "LOCAL_HOST_USER": 45369,
+    "PII_EMAIL": 1969,
+    "PII_CERT_NO": 29,
+    "PRIVATE_IPV4": 1299,
     "URL_BASIC_AUTH": 8,
-    "HARDWARE_MAC": 40,
+    "HARDWARE_MAC": 122,
     "GENERIC_KEY_ASSIGN": 37,
-    "PII_PHONE": 1,
-    "LOCAL_VM_UUID": 6,
+    "PII_PHONE": 2,
+    "LOCAL_VM_UUID": 45,
     "PRIVATE_KEY": 3,
     "BEARER_JWT": 1,
     "API_SECRET": 7,
-    "GDRIVE_PRIVATE_URL": 1,
-    "LEGACY_ACCOUNT_HANDLE": 92,
-    "THIRD_PARTY_REAL_NAME": 36,
-    "PROFANITY": 9,
-    "TARGET_OR_PAST_ORG": 91
+    "GDRIVE_PRIVATE_URL": 15,
+    "LEGACY_ACCOUNT_HANDLE": 722,
+    "THIRD_PARTY_REAL_NAME": 61,
+    "PROFANITY": 27,
+    "TARGET_OR_PAST_ORG": 441
   },
   "counts_by_category": {
     "decision": 990,
@@ -1688,20 +1690,6 @@
       "subcategory": "backlog-draft",
       "project": "coralstay-software-factory/claude-code-agile-hooks",
       "origin_scope": "workspace",
-      "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-15 - 처음-쓰는-사용자-B-설치-프로필safety-·-backlog-·-personal-개인-훅-분리.md",
-      "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-15 - 처음-쓰는-사용자-B-설치-프로필safety-·-backlog-·-personal-개인-훅-분리.md",
-      "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__drafts__draft-15_-_처음-쓰는-사용자-B-설치-프로필safety-·-backlog-·-personal-개인-훅-분리.md",
-      "extension": ".md",
-      "size_bytes": 5321,
-      "modified_at": "2026-12-10 12:16",
-      "sha256": "d634b455e42a387d",
-      "hierarchy_layer": "L3-intent-prompts"
-    },
-    {
-      "category": "decision",
-      "subcategory": "backlog-draft",
-      "project": "coralstay-software-factory/claude-code-agile-hooks",
-      "origin_scope": "workspace",
       "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-2 - 커맨드-문자열-매칭의-구조적-한계를-보완할-syscall-레벨-샌드박스-레이어-검토.md",
       "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/drafts/draft-2 - 커맨드-문자열-매칭의-구조적-한계를-보완할-syscall-레벨-샌드박스-레이어-검토.md",
       "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__drafts__draft-2_-_커맨드-문자열-매칭의-구조적-한계를-보완할-syscall-레벨-샌드박스-레이어-검토.md",
@@ -3032,6 +3020,20 @@
       "subcategory": "backlog-task",
       "project": "coralstay-software-factory/claude-code-agile-hooks",
       "origin_scope": "workspace",
+      "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-82 - 처음-쓰는-사용자-B-설치-프로필safety-·-backlog-·-personal-개인-훅-분리.md",
+      "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-82 - 처음-쓰는-사용자-B-설치-프로필safety-·-backlog-·-personal-개인-훅-분리.md",
+      "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__tasks__task-82_-_처음-쓰는-사용자-B-설치-프로필safety-·-backlog-·-personal-개인-훅-분리.md",
+      "extension": ".md",
+      "size_bytes": 5377,
+      "modified_at": "2026-12-10 16:15",
+      "sha256": "39003d1ffa732699",
+      "hierarchy_layer": "L3-intent-prompts"
+    },
+    {
+      "category": "decision",
+      "subcategory": "backlog-task",
+      "project": "coralstay-software-factory/claude-code-agile-hooks",
+      "origin_scope": "workspace",
       "source_path": "~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-9 - dedup_drift_guard.py-REGISTRY-확장.md",
       "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/tasks/task-9 - dedup_drift_guard.py-REGISTRY-확장.md",
       "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__tasks__task-9_-_dedup_drift_guard.py-REGISTRY-확장.md",
@@ -3050,9 +3052,9 @@
       "display_rel_path": "coralstay-software-factory/components/claude-code-agile-hooks/backlog/work-order.md",
       "flat_filename": "decision__coralstay-software-factory__components__claude-code-agile-hooks__backlog__work-order.md",
       "extension": ".md",
-      "size_bytes": 1940,
-      "modified_at": "2026-12-10 12:13",
-      "sha256": "5e8fc1febc3c2b57",
+      "size_bytes": 1816,
+      "modified_at": "2026-12-10 16:11",
+      "sha256": "72933478cedd22a8",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -10779,8 +10781,8 @@
       "flat_filename": "decision__dev-tools__ebpf-wire-to-code-tracer__backlog__drafts__draft-1_-_256MB-고정-RingBuf-cgroup-저메모리-동적-축소-및-ringbuf-mb-옵션-추가.md",
       "extension": ".md",
       "size_bytes": 2368,
-      "modified_at": "2026-12-10 14:03",
-      "sha256": "326060c2a039b4dd",
+      "modified_at": "2026-12-10 16:04",
+      "sha256": "5f592a1c957da046",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -11926,9 +11928,9 @@
       "display_rel_path": "~/.claude/hooks-logs/nerf-receipts.jsonl",
       "flat_filename": "decision__claude__hooks-logs__nerf-receipts.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 10007781,
-      "modified_at": "2026-12-10 13:28",
-      "sha256": "2c7c0e54866a979c",
+      "size_bytes": 10019175,
+      "modified_at": "2026-12-10 16:28",
+      "sha256": "dabd4f221f654447",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -11983,8 +11985,8 @@
       "flat_filename": "decision__EXTRACTED__CODEX_MEMORIES_GOALS.md",
       "extension": ".md",
       "size_bytes": 389,
-      "modified_at": "2026-12-10 14:51",
-      "sha256": "479152ecfafa328e",
+      "modified_at": "2026-12-10 16:29",
+      "sha256": "bb4334bfc3d928ab",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -13284,9 +13286,9 @@
       "display_rel_path": "toy-project/react-next-spring-postgresql-terraform-aws/backlog/tasks/task-73 - 테스트-백엔드↔프론트-API-계약-테스트OpenAPI.md",
       "flat_filename": "decision__toy-project__react-next-spring-postgresql-terraform-aws__backlog__tasks__task-73_-_테스트-백엔드↔프론트-API-계약-테스트OpenAPI.md",
       "extension": ".md",
-      "size_bytes": 10942,
-      "modified_at": "2026-12-10 13:17",
-      "sha256": "14fc05132ecf1f90",
+      "size_bytes": 11285,
+      "modified_at": "2026-12-10 16:11",
+      "sha256": "d98ebe3f9c8aaf1b",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13928,9 +13930,9 @@
       "display_rel_path": "~/.claude + ~/.gemini (전수 추출 시계열 통합본)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md",
       "extension": ".md",
-      "size_bytes": 3280584,
-      "modified_at": "2026-12-10 14:52",
-      "sha256": "f4d8a09775b27d94",
+      "size_bytes": 3285881,
+      "modified_at": "2026-12-10 16:29",
+      "sha256": "f96477afd37b9770",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13942,9 +13944,9 @@
       "display_rel_path": "~/.claude + ~/.gemini + ~/.codex + ~/.cursor (JSONL 통합 데이터셋)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 3243545,
-      "modified_at": "2026-12-10 14:52",
-      "sha256": "780f5d512ca951de",
+      "size_bytes": 3248747,
+      "modified_at": "2026-12-10 16:29",
+      "sha256": "137e58adb1dd4572",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13956,9 +13958,9 @@
       "display_rel_path": "~/.claude/history.jsonl + projects/**/*.jsonl",
       "flat_filename": "prompt__EXTRACTED__CLAUDE_PROMPTS_BY_PROJECT.md",
       "extension": ".md",
-      "size_bytes": 1344134,
-      "modified_at": "2026-12-10 14:52",
-      "sha256": "fd4b4d8c01024a2e",
+      "size_bytes": 1344791,
+      "modified_at": "2026-12-10 16:29",
+      "sha256": "ee83468749427b84",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13971,8 +13973,8 @@
       "flat_filename": "prompt__EXTRACTED__CODEX_CURSOR_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 92703,
-      "modified_at": "2026-12-10 14:52",
-      "sha256": "7baf2b4e1981ad4c",
+      "modified_at": "2026-12-10 16:29",
+      "sha256": "a1baa0d4cbdea8ef",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13984,9 +13986,9 @@
       "display_rel_path": "~/.gemini/antigravity*/history.jsonl + brain/**/transcript.jsonl",
       "flat_filename": "prompt__EXTRACTED__ANTIGRAVITY_GEMINI_PROMPTS.md",
       "extension": ".md",
-      "size_bytes": 1105100,
-      "modified_at": "2026-12-10 14:52",
-      "sha256": "9e124571eb7c31cb",
+      "size_bytes": 1108182,
+      "modified_at": "2026-12-10 16:29",
+      "sha256": "e9496c12236e20d6",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -14096,9 +14098,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/history.jsonl",
       "flat_filename": "prompt__gemini__antigravity-cli__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 648984,
-      "modified_at": "2026-12-10 14:50",
-      "sha256": "bb9f640eb7a4d156",
+      "size_bytes": 651000,
+      "modified_at": "2026-12-10 16:22",
+      "sha256": "05e34e96c21bd71a",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -14782,9 +14784,9 @@
       "display_rel_path": "~/.claude/hooks-logs/standup/2026-12-10.md",
       "flat_filename": "prompt__claude__hooks-logs__standup__2026-12-10.md",
       "extension": ".md",
-      "size_bytes": 4514,
-      "modified_at": "2026-12-10 12:16",
-      "sha256": "c4b89c7cec30c231",
+      "size_bytes": 10496,
+      "modified_at": "2026-12-10 16:27",
+      "sha256": "ee473ebb518ea5d7",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -15973,7 +15975,7 @@
       "flat_filename": "agent__gemini__antigravity-cli__settings.json",
       "extension": ".json",
       "size_bytes": 781,
-      "modified_at": "2026-12-10 13:49",
+      "modified_at": "2026-12-10 15:06",
       "sha256": "4b4bc1f0770b6897",
       "hierarchy_layer": "L0-system-policy"
     },
@@ -19542,9 +19544,9 @@
       "display_rel_path": "freeride/doctree/.agents/skills/doctree/SKILL.md",
       "flat_filename": "skill__freeride__doctree__.agents__skills__doctree__SKILL.md",
       "extension": ".md",
-      "size_bytes": 6169,
-      "modified_at": "2026-12-08 17:51",
-      "sha256": "c4b5d20e0417759d",
+      "size_bytes": 7045,
+      "modified_at": "2026-12-10 16:18",
+      "sha256": "7c1cfc474b275e2f",
       "hierarchy_layer": "L2-skills-tools"
     },
     {
@@ -20481,7 +20483,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__manifest.json",
       "extension": ".json",
       "size_bytes": 10490,
-      "modified_at": "2026-12-10 14:44",
+      "modified_at": "2026-12-10 16:24",
       "sha256": "cc59dbaa7733a844",
       "hierarchy_layer": "L2-skills-tools"
     },
@@ -21348,9 +21350,9 @@
       "display_rel_path": ".github-profile/README.md",
       "flat_filename": "design__.github-profile__README.md",
       "extension": ".md",
-      "size_bytes": 41450,
-      "modified_at": "2026-12-10 14:34",
-      "sha256": "43904a25a49ccd16",
+      "size_bytes": 42733,
+      "modified_at": "2026-12-10 16:21",
+      "sha256": "eb6e32df18c75073",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -23406,9 +23408,9 @@
       "display_rel_path": "dev-tools/central-docs-collector/README.md",
       "flat_filename": "design__dev-tools__central-docs-collector__README.md",
       "extension": ".md",
-      "size_bytes": 4657,
-      "modified_at": "2026-12-10 14:49",
-      "sha256": "a0abc464fa693713",
+      "size_bytes": 4969,
+      "modified_at": "2026-12-10 16:04",
+      "sha256": "bcaf42f2d90eaeb8",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -23574,9 +23576,9 @@
       "display_rel_path": "dev-tools/ebpf-wire-to-code-tracer/README.md",
       "flat_filename": "design__dev-tools__ebpf-wire-to-code-tracer__README.md",
       "extension": ".md",
-      "size_bytes": 1169082,
-      "modified_at": "2026-12-10 12:10",
-      "sha256": "d79001f55a4983cc",
+      "size_bytes": 1170628,
+      "modified_at": "2026-12-10 15:20",
+      "sha256": "106f41e084946bd4",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -23770,9 +23772,9 @@
       "display_rel_path": "freeride/README.md",
       "flat_filename": "design__freeride__README.md",
       "extension": ".md",
-      "size_bytes": 24774,
-      "modified_at": "2026-12-10 11:51",
-      "sha256": "981fc3e02a17c3ae",
+      "size_bytes": 25264,
+      "modified_at": "2026-12-10 16:18",
+      "sha256": "59be98a0b1227e04",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -119292,9 +119294,9 @@
       "display_rel_path": "freeride/doctree/README.md",
       "flat_filename": "design__freeride__doctree__README.md",
       "extension": ".md",
-      "size_bytes": 60322,
-      "modified_at": "2026-12-08 17:55",
-      "sha256": "5625e58de2fa3b02",
+      "size_bytes": 61902,
+      "modified_at": "2026-12-10 16:09",
+      "sha256": "382ab04506109bb6",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -120300,9 +120302,9 @@
       "display_rel_path": "github-gardenning/GITHUB_PROFILE_README.md",
       "flat_filename": "design__github-gardenning__GITHUB_PROFILE_README.md",
       "extension": ".md",
-      "size_bytes": 41450,
-      "modified_at": "2026-12-10 14:34",
-      "sha256": "43904a25a49ccd16",
+      "size_bytes": 42733,
+      "modified_at": "2026-12-10 16:18",
+      "sha256": "eb6e32df18c75073",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -121126,9 +121128,9 @@
       "display_rel_path": "dev-tools/central-docs-collector/central-docs-collector.py",
       "flat_filename": "ops-sec__dev-tools__central-docs-collector__central-docs-collector.py",
       "extension": ".py",
-      "size_bytes": 263943,
-      "modified_at": "2026-12-10 14:49",
-      "sha256": "6539f35963bb228d",
+      "size_bytes": 313281,
+      "modified_at": "2026-12-10 16:20",
+      "sha256": "18e5f4bc118cdee7",
       "hierarchy_layer": "L0-system-policy"
     },
     {
@@ -121140,9 +121142,9 @@
       "display_rel_path": "dev-tools/central-docs-collector/test_central_docs_collector.py",
       "flat_filename": "ops-sec__dev-tools__central-docs-collector__test_central_docs_collector.py",
       "extension": ".py",
-      "size_bytes": 76047,
-      "modified_at": "2026-12-10 14:48",
-      "sha256": "3a16c5d2bdcb9e7f",
+      "size_bytes": 86773,
+      "modified_at": "2026-12-10 16:05",
+      "sha256": "8fcb0881bfcc6fab",
       "hierarchy_layer": "L0-system-policy"
     },
     {
@@ -121322,9 +121324,9 @@
       "display_rel_path": "freeride/layout.yaml",
       "flat_filename": "ops-sec__freeride__layout.yaml",
       "extension": ".yaml",
-      "size_bytes": 7328,
-      "modified_at": "2026-12-10 11:30",
-      "sha256": "587122f37cba2f9d",
+      "size_bytes": 7439,
+      "modified_at": "2026-12-10 15:05",
+      "sha256": "13b23957490bc8aa",
       "hierarchy_layer": "L0-system-policy"
     },
     {
@@ -130703,8 +130705,8 @@
       "flat_filename": "ops-sec__claude__hooks-logs__pipeline__3e85207d-c87c-4c4d-9eab-60db48cfb6f9.json",
       "extension": ".json",
       "size_bytes": 477,
-      "modified_at": "2026-12-10 12:41",
-      "sha256": "3b0adc09d83afcf2",
+      "modified_at": "2026-12-10 16:23",
+      "sha256": "07b082aa616b7dff",
       "hierarchy_layer": "L4-execution-trace"
     },
     {
@@ -130773,8 +130775,8 @@
       "flat_filename": "ops-sec__claude__hooks-logs__pipeline__69deb7c6-da2d-47a4-869b-e47cca0c76b5.json",
       "extension": ".json",
       "size_bytes": 482,
-      "modified_at": "2026-12-10 12:16",
-      "sha256": "a01e20ddf9f31da1",
+      "modified_at": "2026-12-10 16:15",
+      "sha256": "bcfc4165e2b9fc3d",
       "hierarchy_layer": "L4-execution-trace"
     },
     {

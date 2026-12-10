@@ -1,7 +1,7 @@
 # 🤖 Claude Code 프로젝트별 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-10 14:52:04`
-- **총 프롬프트 수**: **3,310건**
+- **추출 일시**: `2026-12-10 16:29:29`
+- **총 프롬프트 수**: **3,312건**
 
 ## 📦 프로젝트별 요약
 
@@ -66,9 +66,9 @@
 | `~/githubs/langtoolchain` | **304건** |
 | `~/githubs/react-next-spring-postgresql-terraform-aws` | **55건** |
 | `~/githubs/stoneCpp` | **1건** |
-| `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **135건** |
+| `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **136건** |
 | `~/githubs/troubleshooting` | **6건** |
-| `~/githubs/upkeep` | **41건** |
+| `~/githubs/upkeep` | **42건** |
 | `~/githubs/usage` | **21건** |
 | `~/simple_react_spring_web` | **140건** |
 | `~/simple_react_spring_web/.claude/worktrees/implementer-workspace` | **15건** |
@@ -21069,7 +21069,7 @@ rocky 리눅스 버전몇이냐
 깃허브 레포 이름 바꿔 알고리즘 공부로. 그리고 docs 디렉토리 아래에는 깃 로그들 뒤져보았을때 docs아래폴더 추적이 불가능해야되
 ```
 
-## 📂 `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` (135건)
+## 📂 `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` (136건)
 
 #### [1] `2026-10-28 16:19:29` (세션: `2640a17a-690` · [원본](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/2640a17a-6905-42de-9733-51764d1a79dd.jsonl))
 
@@ -21882,6 +21882,12 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 <bash-input> python3 ~/.claude/hooks/claude-code-agile-hooks/work_order.py</bash-input>
 ```
 
+#### [136] `2026-12-10 16:10:41` (세션: `3e85207d-c87` · [원본](file:///Users/coralstay/.claude/hooks-logs/sessions/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl))
+
+```text
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
 ## 📂 `~/githubs/troubleshooting` (6건)
 
 #### [1] `2026-11-06 19:56:16` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
@@ -21920,7 +21926,7 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 CI 카드 먼저 정의하고 같이 진행해. 아그리고 저번에 작업하기로한 퍼블릭에 올리고, 라이센스 거는 작업은 왜 안되니
 ```
 
-## 📂 `~/githubs/upkeep` (41건)
+## 📂 `~/githubs/upkeep` (42건)
 
 #### [1] `2026-11-06 04:59:10` (세션: `f8a26667-53d` · [원본](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl))
 
@@ -22682,6 +22688,12 @@ cd ~/githubs/upkeep && git commit --allow-empty -S -m "Manual-Verified: TASK-11"
 ```
 
 #### [41] `2026-12-09 13:30:39` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/hooks-logs/sessions/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+#### [42] `2026-12-10 16:10:58` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/hooks-logs/sessions/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
 
 ```text
 Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.

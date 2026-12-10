@@ -1,11 +1,14 @@
 # 🔎 `coralstay-software-factory/claude-code-agile-hooks` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 14:52:28`
+- **추출 일시**: `2026-12-10 16:30:07`
 - **저장소 경로**: `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks`
-- **총 커밋 수**: **165건**
+- **총 커밋 수**: **168건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `768250f` | `2026-12-10 16:15` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-82 에 계획 연결 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `f425a30` | `2026-12-10 16:15` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-15 → TASK-82 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `7fb1ad3` | `2026-12-10 16:12` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `0d7b32a` | `2026-12-10 12:16` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-15 계획 · AC · DoD 채움 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `6e5c38e` | `2026-12-10 12:15` | `ai-claude-code` (G) | coralstay | chore(backlog): 처음 쓰는 사용자 B 초안 — 설치 프로필 + 개인 훅 분리 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `3789884` | `2026-12-10 12:13` | `-` (E) | coralstay | Merge pull request #11 from coralstay/task/TASK-81 | TASK-81: README 설치 절 바로잡기 + doctor 점검 명령(install.sh --doctor) |

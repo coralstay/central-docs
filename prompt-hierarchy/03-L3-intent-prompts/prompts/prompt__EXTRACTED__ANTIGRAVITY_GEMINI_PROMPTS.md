@@ -1,7 +1,7 @@
 # 🚀 Antigravity & Gemini 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-10 14:52:04`
-- **총 프롬프트 수**: **1,752건**
+- **추출 일시**: `2026-12-10 16:29:29`
+- **총 프롬프트 수**: **1,762건**
 
 ## 📦 프로젝트별 요약
 
@@ -11,11 +11,11 @@
 | `~/.gemini/antigravity-cli/brain/b22846a6` | **1건** |
 | `~/Coding-style-refactoring-principles` | **28건** |
 | `~/DataGripProjects/databases` | **11건** |
-| `~/github-gardenning` | **222건** |
-| `~/githubs` | **620건** |
+| `~/github-gardenning` | **227건** |
+| `~/githubs` | **623건** |
 | `~/githubs/Free-Ride` | **49건** |
 | `~/githubs/databases` | **36건** |
-| `~/githubs/ebpf-wire-to-code-tracer` | **165건** |
+| `~/githubs/ebpf-wire-to-code-tracer` | **167건** |
 | `~/githubs/freeride` | **113건** |
 | `~/githubs/freeride/doctree` | **87건** |
 | `~/githubs/freeride/handcrafted-python` | **251건** |
@@ -6399,7 +6399,7 @@ md.bak 으로 바꾸고 남겨둬. 그리고 이거 어떠한 파일이나 문�
 토큰너무많이먹는다 껏다가 킬까?
 ```
 
-## 🧠 대화 세션 `146f4985-d8df-4e02-97ec-0ce0d74ab165` · `~/githubs/ebpf-wire-to-code-tracer` (79건 · `2026-11-04 12:42:13` ~ `2026-12-10 11:14:47`)
+## 🧠 대화 세션 `146f4985-d8df-4e02-97ec-0ce0d74ab165` · `~/githubs/ebpf-wire-to-code-tracer` (81건 · `2026-11-04 12:42:13` ~ `2026-12-10 15:07:40`)
 
 #### [1] `2026-11-04 12:42:13` · `Antigravity CLI` (`~/githubs/ebpf-wire-to-code-tracer`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/146f4985-d8df-4e02-97ec-0ce0d74ab165/.system_generated/logs/transcript_full.jsonl)
 
@@ -10884,7 +10884,19 @@ ebpf-wire-to-code-tracer 프로젝트의 모든 C/C++/eBPF 커널 코드, 데몬
     all` (`7/7`), 잔류 임시 파일/프로세스 `0`개를 실측 확인하여 보고하라. 이건 서브에이전트로 돌려
 ```
 
-## 🧠 대화 세션 `acb4a18e-9233-4ccc-8397-1d48a31f7df9` · `~/github-gardenning` (112건 · `2026-11-05 23:14:07` ~ `2026-12-10 14:50:05`)
+#### [80] `2026-12-10 15:05:26` · `Antigravity CLI` (`~/githubs/ebpf-wire-to-code-tracer`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/146f4985-d8df-4e02-97ec-0ce0d74ab165/.system_generated/logs/transcript_full.jsonl)
+
+```text
+남은 드래프트 뭐야? 찾아봐
+```
+
+#### [81] `2026-12-10 15:07:40` · `Antigravity CLI` (`~/githubs/ebpf-wire-to-code-tracer`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/146f4985-d8df-4e02-97ec-0ce0d74ab165/.system_generated/logs/transcript_full.jsonl)
+
+```text
+의존성 순서대로 진행해. 서브에이전트 돌려도 될거같은데? 그리고 항상 구현할때 정의한 지표들 기준으로 구현해
+```
+
+## 🧠 대화 세션 `acb4a18e-9233-4ccc-8397-1d48a31f7df9` · `~/github-gardenning` (117건 · `2026-11-05 23:14:07` ~ `2026-12-10 16:22:15`)
 
 #### [1] `2026-11-05 23:14:07` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
 
@@ -12167,6 +12179,36 @@ C 안이 좀 더 현실적이야. 이거는 중요한결정이고 프로젝트 �
 
 ```text
 일단 커밋하자
+```
+
+#### [113] `2026-12-10 14:56:15` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+푸쉬까지해
+```
+
+#### [114] `2026-12-10 15:04:19` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+드래프트 뭐냐 카드 줘봐 남은거
+```
+
+#### [115] `2026-12-10 15:06:09` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+아니 그럴필요는 없고. 음. 이 세션에서 네가 프롬프트로 출력한거랑 내답변 모든 실행 기록들 저장해서 관리할필요가있어. 어떻게할까?
+```
+
+#### [116] `2026-12-10 15:21:30` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+B안으로해.
+```
+
+#### [117] `2026-12-10 16:22:15` · `Antigravity CLI` (`~/github-gardenning`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl)
+
+```text
+네.
 ```
 
 ## 🧠 대화 세션 `67f8c3b7-91e2-47c9-888a-9f619592dd91` · `~/githubs` (102건 · `2026-11-06 08:26:14` ~ `2026-11-12 01:11:34`)
@@ -16129,7 +16171,7 @@ A 안으로해.
 어떻게끄니?
 ```
 
-## 🧠 대화 세션 `4e70170e-cd6d-4907-a37c-7ee75f957c24` · `~/githubs` (24건 · `2026-12-09 18:35:55` ~ `2026-12-10 14:51:02`)
+## 🧠 대화 세션 `4e70170e-cd6d-4907-a37c-7ee75f957c24` · `~/githubs` (27건 · `2026-12-09 18:35:55` ~ `2026-12-10 16:13:06`)
 
 #### [1] `2026-12-09 18:35:55` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/4e70170e-cd6d-4907-a37c-7ee75f957c24/.system_generated/logs/transcript_full.jsonl)
 
@@ -16335,6 +16377,25 @@ heredoc 빠짐. 다시 . 싱글 cli 프롬프트로
 
 ```text
 또한, 234권의 도서와 관련된 공식문서 그리고 소스코드들을 모두 모아. 이런거 만들어서 모아둔 곳이 어디야? 해당 기술이라면 그 기슬과 관련된 소스코드도 함께 관리하고싶은데. 최신 릴리즈 버전으로 항상. 공식문서도 포함하고, 표준이라고 불릴만한 문서들도 가져오고. 링크로 남겨도되. 바로 즉각적으로 찾아볼 수 있게 하면되. agent 든 사람이든. 그리
+```
+
+#### [25] `2026-12-10 14:59:04` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+
+```text
+234권인지 아닌지모르겠어 doctree에 서지정보들 정리되어있을꺼야. 그걸 포인터삼아서 만들어
+```
+
+#### [26] `2026-12-10 14:59:18` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/history.jsonl)
+
+```text
+독트리 스킬을 쓰렴
+```
+
+#### [27] `2026-12-10 16:13:06` · `Antigravity CLI` (`~/githubs`) · [원본 로그](file:///Users/coralstay/.gemini/antigravity-cli/brain/4e70170e-cd6d-4907-a37c-7ee75f957c24/.system_generated/logs/transcript_full.jsonl)
+
+```text
+234권인지 아닌지모르겠어 doctree에 서지정보들 정리되어있을꺼야. 그걸 포인터삼아서 만들어
+독트리 스킬을 쓰렴
 ```
 
 ## 🧠 대화 세션 `4568bb90-6018-46ac-93a8-e6acbc1e0dd3` · `~/resume` (7건 · `2026-12-10 11:59:52` ~ `2026-12-10 13:29:40`)
