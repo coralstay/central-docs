@@ -1729,3 +1729,7 @@
 {"display": "/model", "timestamp": 1796878151681, "workspace": "~/githubs", "conversationId": "4e70170e-cd6d-4907-a37c-7ee75f957c24", "type": "slash_command"}
 {"display": "이 저장소의 오너는 안티그래비티야.", "timestamp": 1796878254706, "workspace": "~/github-gardenning", "conversationId": "acb4a18e-9233-4ccc-8397-1d48a31f7df9"}
 {"display": "깃허브 리드미 내용은 보존하되 가독성을 올려줘. 옆으로 너무 좁아서 읽기 불편해. 그리고 프롬프트도 공유해. 알림은 끄고. 그리고 3시간마다 로그수집하는게아니라 내가원할때 수집하는걸로 하자", "timestamp": 1796880636396, "workspace": "~/githubs", "conversationId": "4e70170e-cd6d-4907-a37c-7ee75f957c24"}
+{"display": "내가쓴 모든 프롬프트는 어디에 어떻게 모으나? 그리고 그결과물 raw data?", "timestamp": 1796881349816, "workspace": "~/githubs", "conversationId": "4e70170e-cd6d-4907-a37c-7ee75f957c24"}
+{"display": "그래.. 지금까지 만든 모든 클로드랑 안티그래비티 프롬프트 모아서 공개해..", "timestamp": 1796881489254, "workspace": "~/githubs", "conversationId": "4e70170e-cd6d-4907-a37c-7ee75f957c24"}
+{"display": "또한, 234권의 도서와 관련된 공식문서 그리고 소스코드들을 모두 모아. 이런거 만들어서 모아둔 곳이 어디야? 해당 기술이라면 그 기슬과 관련된 소스코드도 함께 관리하고싶은데. 최신 릴리즈 버전으로 항상. 공식문서도 포함하고, 표준이라고 불릴만한 문서들도 가져오고. 링크로 남겨도되. 바로 즉각적으로 찾아볼 수 있게 하면되. agent 든 사람이든. 그리", "timestamp": 1796881617952, "workspace": "~/githubs", "conversationId": "4e70170e-cd6d-4907-a37c-7ee75f957c24"}
+{"display": "일단 커밋하자", "timestamp": 1796881805357, "workspace": "~/github-gardenning", "conversationId": "acb4a18e-9233-4ccc-8397-1d48a31f7df9"}

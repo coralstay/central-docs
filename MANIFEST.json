@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T14:36:43.057904+09:00",
+  "generated_at": "2026-12-10T14:52:46.198566+09:00",
   "workspace_root": "~/githubs",
   "target_dir": "~/central-docs",
   "total_count": 9374,
   "decision_digest_count": 414,
-  "extracted_prompt_count": 5091,
+  "extracted_prompt_count": 5095,
   "preserved_prompt_count": 120,
   "git_commit_count": 1063,
   "redaction_stats": {
-    "LOCAL_HOST_USER": 16260,
+    "LOCAL_HOST_USER": 16264,
     "PII_EMAIL": 1518,
     "PII_CERT_NO": 17,
     "PRIVATE_IPV4": 1124,
@@ -11983,8 +11983,8 @@
       "flat_filename": "decision__EXTRACTED__CODEX_MEMORIES_GOALS.md",
       "extension": ".md",
       "size_bytes": 389,
-      "modified_at": "2026-12-10 14:35",
-      "sha256": "c7fbfc0a5fa52df6",
+      "modified_at": "2026-12-10 14:51",
+      "sha256": "479152ecfafa328e",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -13928,9 +13928,9 @@
       "display_rel_path": "~/.claude + ~/.gemini (전수 추출 시계열 통합본)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md",
       "extension": ".md",
-      "size_bytes": 3278445,
-      "modified_at": "2026-12-10 14:36",
-      "sha256": "6f8123d95034e56f",
+      "size_bytes": 3280584,
+      "modified_at": "2026-12-10 14:52",
+      "sha256": "f4d8a09775b27d94",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13942,9 +13942,9 @@
       "display_rel_path": "~/.claude + ~/.gemini + ~/.codex + ~/.cursor (JSONL 통합 데이터셋)",
       "flat_filename": "prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 3241434,
-      "modified_at": "2026-12-10 14:36",
-      "sha256": "c764c6fead6ec9d2",
+      "size_bytes": 3243545,
+      "modified_at": "2026-12-10 14:52",
+      "sha256": "780f5d512ca951de",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13957,8 +13957,8 @@
       "flat_filename": "prompt__EXTRACTED__CLAUDE_PROMPTS_BY_PROJECT.md",
       "extension": ".md",
       "size_bytes": 1344134,
-      "modified_at": "2026-12-10 14:36",
-      "sha256": "e913a65fb498a84c",
+      "modified_at": "2026-12-10 14:52",
+      "sha256": "fd4b4d8c01024a2e",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13971,8 +13971,8 @@
       "flat_filename": "prompt__EXTRACTED__CODEX_CURSOR_PROMPTS.md",
       "extension": ".md",
       "size_bytes": 92703,
-      "modified_at": "2026-12-10 14:36",
-      "sha256": "6e355b167b824af6",
+      "modified_at": "2026-12-10 14:52",
+      "sha256": "7baf2b4e1981ad4c",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -13984,9 +13984,9 @@
       "display_rel_path": "~/.gemini/antigravity*/history.jsonl + brain/**/transcript.jsonl",
       "flat_filename": "prompt__EXTRACTED__ANTIGRAVITY_GEMINI_PROMPTS.md",
       "extension": ".md",
-      "size_bytes": 1103448,
-      "modified_at": "2026-12-10 14:36",
-      "sha256": "b90e9191169b6c16",
+      "size_bytes": 1105100,
+      "modified_at": "2026-12-10 14:52",
+      "sha256": "9e124571eb7c31cb",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -14096,9 +14096,9 @@
       "display_rel_path": "~/.gemini/antigravity-cli/history.jsonl",
       "flat_filename": "prompt__gemini__antigravity-cli__history.jsonl",
       "extension": ".jsonl",
-      "size_bytes": 647773,
-      "modified_at": "2026-12-10 14:30",
-      "sha256": "5577ad921f691702",
+      "size_bytes": 648984,
+      "modified_at": "2026-12-10 14:50",
+      "sha256": "bb9f640eb7a4d156",
       "hierarchy_layer": "L3-intent-prompts"
     },
     {
@@ -20481,7 +20481,7 @@
       "flat_filename": "skill__claude__skills__synced__43068cff__manifest.json",
       "extension": ".json",
       "size_bytes": 10490,
-      "modified_at": "2026-12-10 14:34",
+      "modified_at": "2026-12-10 14:44",
       "sha256": "cc59dbaa7733a844",
       "hierarchy_layer": "L2-skills-tools"
     },
@@ -23406,9 +23406,9 @@
       "display_rel_path": "dev-tools/central-docs-collector/README.md",
       "flat_filename": "design__dev-tools__central-docs-collector__README.md",
       "extension": ".md",
-      "size_bytes": 4342,
-      "modified_at": "2026-12-10 14:32",
-      "sha256": "3ba8ac49589cec48",
+      "size_bytes": 4657,
+      "modified_at": "2026-12-10 14:49",
+      "sha256": "a0abc464fa693713",
       "hierarchy_layer": "L1-repo-context"
     },
     {
@@ -121126,9 +121126,9 @@
       "display_rel_path": "dev-tools/central-docs-collector/central-docs-collector.py",
       "flat_filename": "ops-sec__dev-tools__central-docs-collector__central-docs-collector.py",
       "extension": ".py",
-      "size_bytes": 249551,
-      "modified_at": "2026-12-10 14:32",
-      "sha256": "2e7a975dcd2357a0",
+      "size_bytes": 263943,
+      "modified_at": "2026-12-10 14:49",
+      "sha256": "6539f35963bb228d",
       "hierarchy_layer": "L0-system-policy"
     },
     {
@@ -121140,9 +121140,9 @@
       "display_rel_path": "dev-tools/central-docs-collector/test_central_docs_collector.py",
       "flat_filename": "ops-sec__dev-tools__central-docs-collector__test_central_docs_collector.py",
       "extension": ".py",
-      "size_bytes": 72362,
-      "modified_at": "2026-12-10 14:32",
-      "sha256": "1218aa4fa1aa39eb",
+      "size_bytes": 76047,
+      "modified_at": "2026-12-10 14:48",
+      "sha256": "3a16c5d2bdcb9e7f",
       "hierarchy_layer": "L0-system-policy"
     },
     {

@@ -1,7 +1,7 @@
 # 💬 `_global` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-10 14:36:25`
-- **총 프롬프트 수**: **2,274건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-10 14:52:28`
+- **총 프롬프트 수**: **2,277건** (Append-only 영구 보존)
 
 ---
 
@@ -23864,4 +23864,25 @@ A+B 안으로해.
 
 ```text
 깃허브 리드미 내용은 보존하되 가독성을 올려줘. 옆으로 너무 좁아서 읽기 불편해. 그리고 프롬프트도 공유해. 알림은 끄고. 그리고 3시간마다 로그수집하는게아니라 내가원할때 수집하는걸로 하자
+```
+
+### [2275] `2026-12-10 14:42:29` · **Antigravity CLI** (`brain-transcript` · 세션: `4e70170e-cd6`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/4e70170e-cd6d-4907-a37c-7ee75f957c24/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+내가쓴 모든 프롬프트는 어디에 어떻게 모으나? 그리고 그결과물 raw data?
+```
+
+### [2276] `2026-12-10 14:44:49` · **Antigravity CLI** (`brain-transcript` · 세션: `4e70170e-cd6`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/4e70170e-cd6d-4907-a37c-7ee75f957c24/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+그래.. 지금까지 만든 모든 클로드랑 안티그래비티 프롬프트 모아서 공개해..
+```
+
+### [2277] `2026-12-10 14:51:02` · **Antigravity CLI** (`brain-transcript` · 세션: `4e70170e-cd6`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/4e70170e-cd6d-4907-a37c-7ee75f957c24/.system_generated/logs/transcript_full.jsonl) (`~/githubs`)
+
+```text
+또한, 234권의 도서와 관련된 공식문서 그리고 소스코드들을 모두 모아. 이런거 만들어서 모아둔 곳이 어디야? 해당 기술이라면 그 기슬과 관련된 소스코드도 함께 관리하고싶은데. 최신 릴리즈 버전으로 항상. 공식문서도 포함하고, 표준이라고 불릴만한 문서들도 가져오고. 링크로 남겨도되. 바로 즉각적으로 찾아볼 수 있게 하면되. agent 든 사람이든. 그리
 ```
