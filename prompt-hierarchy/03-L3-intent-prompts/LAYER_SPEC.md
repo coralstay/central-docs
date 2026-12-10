@@ -7,7 +7,7 @@
 - **컨텍스트 배치 원칙**: Chip Huyen Ch.5 Prompt Anatomy(Task Description → Canonical Examples → Task Input) 및 구조화 노트/플랜 형식으로 명확히 기술한다 (Schulhoff et al. 2024).
 - **표준 저장 경로**: `by-repo/<repo>/03-L3-intent-prompts/PROMPTS.md`, `~/.claude/plans/`, `<repo>/backlog/{tasks,drafts,milestones}/`
 - **문헌 근거**: Wallace et al. (2024) User Message Tier; Schulhoff et al. (2024, arXiv:2406.06608) Prompt Taxonomy; Anthropic (2025)
-- **배치된 실물 파일 목록**: [`LAYER_INDEX.md`](./LAYER_INDEX.md) (942개)
+- **배치된 실물 파일 목록**: [`LAYER_INDEX.md`](./LAYER_INDEX.md) (950개)
 
 ---
 

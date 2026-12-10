@@ -48,3 +48,48 @@
   - [01_genesis_book_reading_and_spec_design_log.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/experiment_archives/01_genesis_book_reading_and_spec_design_log.md): `README.md`로 흡수되어 단독 파일이 사라진 `PROMPT_SPEC.md` 링크 **`3`곳**
   - [04_zero_trust_redteam_and_test_pyramid_report.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/experiment_archives/04_zero_trust_redteam_and_test_pyramid_report.md): 파일 범위 내이나 `step 5097`의 `+667`줄 수정으로 함수 위치가 이동한 앵커 **`3`곳** (`_resolve_writable_work_dir` `#L3352-L3390` → `#L3890-L3929`, `extract_stripped_disassembly` `#L677-L722` → `#L877-L1007`, `run_c_harness_wire_to_code_pipeline` `#L1695-L2203`)
   - 본 세션 브레인 아티팩트 3종: **전수 수정 완료 (`missing_files = 0`, `oob_line_anchors = 0`)**.
+
+---
+
+## 3. [2026-12-10 업데이트] 구현 세션(`ebpf`) A안 이행 결과 독립 재검증 판정
+
+### 3.1 핵심 A안 검증 게이트 실측 결과 — **`PASS`**
+1. **`test_scen_105` 우회 코드(`max(total_lines, 3200)`) 완전 제거 확인**: [test_all_command_scenarios.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/test_all_command_scenarios.py#L596-L605)에서 `tracer_kernel.c` 예외 블록이 삭제되었으며, 엄격한 `strict_test_scen_105`가 macOS(`0.481s`) 및 `ebpf-vm`(`1.217s`) 양쪽에서 모두 `OK`(`rc=0`) 통과.
+2. **전체 마크다운 문서 20종 (`1,061`개 `file://` 링크)**: `missing_files = 0`, `oob_line_anchors = 0`(기존 265건 → 0건), `inverted_ranges = 0`, `symlink_paths = 0`(기존 1,003건 → 0건).
+3. **`references/` 실험·감사 리포트 5종 및 카탈로그/도움말 정정 확인**: `64-Slot`(`HANDOFF_RING_SIZE=64`), `54` BPF 프로그램(`48` 실부착 + `4` 동적 + `2` 폴백), `304` 실행 체크 / `59` `unittest` 메서드(`111` 시나리오), `TCP_CLOSE=7` vs `TCP_LISTEN=10` 열거값, `transcript.jsonl` 2026-11-11 요약 스냅샷 안내, `Phase 1~9` 연대기 및 교차 `ABABAB` 관측 오버헤드(`+0.257ms` / `+2.7%`) 전수 반영 확인.
+4. **macOS ↔ `ebpf-vm` 14개 수정 파일 SHA-256 일치(`14/14`) 및 라이브 회귀 통과**: macOS(`9/9`, `8/8`, `23/23`, `24/24`) 및 `ebpf-vm`(`test_progs` `7/7`, `8/8`, `23/23`), 잔류 프로세스·방화벽·임시 파일 `0`, 본 감사 전후 저장소 해시(`f8160249...`) 무변경 확인.
+
+### 3.2 심층 시맨틱 앵커·소스 주석·JSON 산출물 전수 스캔(`exhaustive_deep_hunt.py`) 추가 적발 9대 항목
+단순 `oob_line_anchors == 0` 검사를 넘어 **"`#Lstart-Lend`가 실제로 본문이 설명하는 함수·심볼 선언부에 착지하는가?"**, **"`[링크 라벨]`과 대상 파일명이 일치하는가?"**, **"저장소 내 JSON 리포트·C/Python 주석·CLI 도움말까지 일치하는가?"** 를 1,329개 텍스트 파일 전체(`*.bak` 제외)에 대해 전수 검사한 결과 아래 9대 잔여 불일치를 포착했습니다.
+
+1. **C 헤더 주석 내 미존재 파일 링크 1건 (`MISSING_FILE`)**:
+   - [tracer_l4_tcp.bpf.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/tracer_l4_tcp.bpf.c#L7) 주석의 `references/bcc-libbpf-tools/libbpf-tools/tcpretrans.bpf.c` 미존재 (`tcpstates.bpf.c`, `tcptracer.bpf.c`, `tcprtt.bpf.c` 등은 존재).
+2. **C/Python 소스·테스트 헤더 주석 내 구 심볼릭 링크 경로 51건 (14개 파일)**:
+   - `krayctl`(5), `test_all_command_scenarios.py`(1), `test_cli_standards.py`(1), `test_failure_conditions.py`(4), `test_live_packets.py`(1), `test_progs.c`(2), `test_verification_suite.py`(5), `tracer_daemon.c`(4), `tracer_kernel.c`(7), `progs/kray_common.h`(6), `progs/tracer_l2_xdp.bpf.c`(4), `progs/tracer_l4_tcp.bpf.c`(4), `progs/tracer_l6_sched.bpf.c`(4), `progs/tracer_l7_uprobe.bpf.c`(3) — 모두 `/githubs/dev-tools/ebpf-wire-to-code-tracer/` 대신 구 `/githubs/ebpf-wire-to-code-tracer/` 사용 중.
+3. **[README.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/README.md) Book I~V 내 한글·영문 구버전 시나리오 수(`105` / `110`) 7곳**:
+   - `L19`(`105개 전수 CLI`), `L284`, `L640`(`105개 시나리오`), `L784`(`110개 시나리오`), `L791`(`110개 CLI 시나리오`), `L951`(`105개 CLI 시나리오`), `L1802`(`110 / 110 Scenarios`) → 실제 `59개 unittest 메서드 / 111개 CLI 시나리오`.
+4. **`8-slot` 구버전 잔존 2곳 (테스트 주석 & JSON 리포트 산출물)**:
+   - [test_failure_conditions.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/test_failure_conditions.py#L383): `# Simulate 16 rapid worker thread handoffs (overflowing 8 slots)` 주석 잔존.
+   - [failure_conditions_20_iterations_report.json](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/failure_conditions_20_iterations_report.json): 구버전 `"C atomic 8-slot ring verified"` 문자열 **20회** 잔존(현행 `test_failure_conditions.py` 재실행 산출물로 갱신 필요).
+5. **[README.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/README.md) Book I~VIII에서 파일 줄 수 이내이나 엉뚱한 함수/코드를 가리키는 시맨틱 `#L...` 밀림 18곳**:
+   - `L83`: `sched_switch` 설명 → `tracer_l6_sched.bpf.c#L205-L222`(`sched_waking` 내부) → 실제 **`#L269-L310`**.
+   - `L93`, `L994`: `skb_copy_datagram_iovec`/`iter` + `handle_mm_fault` 설명 → `tracer_l5_syscall.bpf.c#L143-L224` / `#L157-L224`(`udp_recvmsg` 내부!) → 실제 **`#L271-L385`**.
+   - `L103`, `L995`: `tcp_retransmit_skb` + `kfree_skb` + `__tcp_transmit_skb` 설명 → `tracer_l4_tcp.bpf.c#L220-L374` → 실제 **`#L394-L700`**.
+   - `L308`: `[sched_wakeup]` → `tracer_l6_sched.bpf.c#L120-L155`(`sched_process_fork`) → 실제 **`#L260-L267`**.
+   - `L310`, `L768`: `resolve_elf_symbol_offset` → `daemon_preflight.h#L155-L246`(cgroup OOM 경고문) → 실제 **`#L211-L320`**.
+   - `L367`: `[kray/catalog_100.py (SCENARIOS_100)]` → `#L85-L245` → 실제 `SCENARIOS_100` 선언은 **`#L10`** (Top 20 장애 `12..31`은 `#L119-L302`).
+   - `L405`: `[kray/remote_target.py (remote_verify_batch)]` → `#L440-L610` → 실제 **`#L680-L885`**.
+   - `L768`: 프로브 장착(`bpf_program__attach*`) → `tracer_daemon.c#L285-L368`(옵션/autoload 구간) → 실제 **`#L404-L557`**.
+   - `L770`: 커널 원본 `[tcp_v4_rcv]`(`tcp_ipv4.c#L2040-L2150` → 실제 시작 **`#L1945-L2150`**) 및 `[tcp_recvmsg]`(`tcp.c#L2513-L2547` → 다른 함수의 `goto out;`! 실제 시작 **`#L2742-L2810`**).
+   - `L775`: `remote_trace` → `remote_target.py#L146-L204` → 실제 **`#L151-L260`**; `L790`: `./krayctl claims` → `remote_target.py#L214-L300` → 실제 `remote_verify_claims`는 **`#L414-L490`**.
+   - `L1243`, `L1316`, `L1494`, `L3625`: XDP Native → Generic SKB 폴백 → `tracer_daemon.c#L252-L279`(`getopt` 파싱 구간!) → 실제 **`#L441-L468`**.
+   - `L1284`, `L1320`, `L3645`: `s_cgroup_low_headroom` 동적 맵 축소(`2048`) → `tracer_daemon.c#L201-L209`(`print_usage`!) → 실제 **`#L330-L340`**.
+   - `L1312`, `L1496`, `L3606`: 유저 공간 ARM64 배리어 / 이벤트 소비 및 `L1492`, `L3438` 링버퍼 드롭 처리 → `daemon_formatter.h#L65-L80`(`resolve_flow_meta`) 및 `#L127-L140`(빈 줄) → 실제 `handle_event`(`#L179-L417`) / 요약(`#L419-L465`).
+6. **[README.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/README.md) Book VI~VIII 링크 라벨(`tracer_daemon.c`) vs 실제 URL 파일(`daemon/*.h`) 불일치 13곳**:
+   - `L1283`, `L1312`, `L1320`, `L1492`, `L1493`, `L1495`, `L1496`, `L3424`, `L3438`, `L3461`, `L3489`, `L3606`, `L3644`에서 URL은 `daemon/daemon_preflight.h`·`daemon_formatter.h`·`daemon_sweeper.h`로 바뀌었으나 마크다운 표시 텍스트가 여전히 `[tracer_daemon.c]`로 남아 있음.
+7. **[README.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/README.md) Book X (`L5071..L11137`) 내 심볼 앵커 드리프트 40곳**:
+   - `tracer_kernel.c` 앵커는 `progs/*`로 재매핑되었으나, `tracer_agent.py`(예: `run_tracer_pipeline` `#L1059-L1415` → 실제 `#L2780-L3656`, `RequestCorrelator.ingest` `#L323-L341` → 실제 `#L436-L469`, `start_background_rest_server` `#L1653-L1776` → 실제 `#L4163-L4300` 등 34건), `test_verification_suite.py`(`test_adv_12_...` `#L2035-L2096` → 실제 `#L2269-L2345` 3건), `tracer_l2_xdp.bpf.c`(구 함수명 `tp_netif_receive_skb`/`tp_net_dev_queue`/`tp_net_dev_xmit` → 현행 `TRACEPOINT_PROBE(net, ...)` 3건) 합계 40곳의 줄 번호·심볼명이 구버전 상태임.
+8. **[04_zero_trust_redteam_and_test_pyramid_report.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/experiment_archives/04_zero_trust_redteam_and_test_pyramid_report.md#L22) (`L22`, `L70`) 함수 선언 시작점 일치**:
+   - `[run_c_harness_wire_to_code_pipeline]` 링크가 함수 내부 `subprocess.run` 블록(`#L2103-L2114`)만 가리키고 있어, 심볼 근접성 검사 통과를 위해 `#L1695-L2115`(또는 라벨 병기)로 맞추면 정확함.
+9. **CLI `--help` 출력과 실제 파서 옵션 정합 ([help_docs.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray/help_docs.py))**:
+   - `help_docs.py:46` 메인 요약이 `verify [1..5|list]`만 표기(`1..100|all-100|incidents|--live` 누락), `help_trace()`(`L111-129`)에 `host_ops.py:190` 및 `tracer_daemon.c:60`이 지원하는 `-v, --verbose` 옵션 설명이 누락됨.

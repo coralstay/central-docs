@@ -1,11 +1,12 @@
 # 🔎 `freeride/doctree` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 07:49:33`
+- **추출 일시**: `2026-12-10 11:56:00`
 - **저장소 경로**: `~/githubs/freeride/doctree`
-- **총 커밋 수**: **11건**
+- **총 커밋 수**: **12건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `11b9d05` | `2026-12-10 11:52` | `ai-antigravity` (G) | coralstay | docs(catalog): 로컬 234권 전수 판권지 Vision OCR 기반 ISBN-13 재검증 및 구매·소장 시점 추정 대장 수록 |  |
 | `b867fc7` | `2026-11-29 19:06` | `ai-antigravity` (G) | coralstay | chore(doctree): pipeline 테스트 패키지 초기화 및 CLI 지연 노출 5종 보완 |  |
 | `74407e7` | `2026-11-26 16:29` | `ai-antigravity` (G) | coralstay | feat(pipeline): integrate Stage 0-3 unified pipeline, track manifest, and multi-lang IR CLI |  |
 | `2e6cc6b` | `2026-11-17 23:34` | `ai-antigravity` (G) | coralstay | refactor(pipeline): convert intermediate page artifacts to .txt and support .ocr.txt/.vlm.txt caches |  |

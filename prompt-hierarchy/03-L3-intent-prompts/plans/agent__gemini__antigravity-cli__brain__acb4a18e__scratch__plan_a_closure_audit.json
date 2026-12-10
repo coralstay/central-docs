@@ -1,0 +1,125 @@
+{
+  "pre_repo_digest": "f816024998b500607b6bff196521ca3a42be486eb02c833d3cbba0c409c59b6d",
+  "links_and_symbols": {
+    "docs": {
+      "files_checked": 20,
+      "total_links": 1061,
+      "missing_files_count": 0,
+      "missing_files": [],
+      "oob_line_anchors_count": 0,
+      "oob_line_anchors": [],
+      "inverted_ranges_count": 0,
+      "symlink_paths_count": 0,
+      "symlink_paths_sample": [],
+      "symbol_proximity_mismatches_count": 35,
+      "symbol_proximity_mismatches_sample": [
+        "README.md:308 [`sched_wakeup`] -> tracer_l6_sched.bpf.c#L120-L155",
+        "README.md:770 [`tcp_v4_rcv`] -> tcp_ipv4.c#L2040-L2150",
+        "README.md:6892 [`RequestCorrelator.ingest`] -> tracer_agent.py#L323-L341",
+        "README.md:6897 [`RequestCorrelator.ingest`] -> tracer_agent.py#L340-L350",
+        "README.md:6899 [`test_adv_12_target_kernel_live_verifier_and_loopback_readiness`] -> test_verification_suite.py#L2035-L2096",
+        "README.md:7031 [`RequestCorrelator.ingest` and `RequestCorrelator._finalize_request`] -> tracer_agent.py#L323-L370",
+        "README.md:7063 [`test_adv_12_target_kernel_live_verifier_and_loopback_readiness`] -> test_verification_suite.py#L2035-L2096",
+        "README.md:7759 [`run_tracer_pipeline()`] -> tracer_agent.py#L1059-L1415",
+        "README.md:7761 [`run_tracer_pipeline()`] -> tracer_agent.py#L1059-L1415",
+        "README.md:7762 [`RequestCorrelator._finalize_request()`] -> tracer_agent.py#L347",
+        "README.md:7764 [`render_interactive_dashboard_html()`] -> tracer_agent.py#L1020-L1048",
+        "README.md:7765 [`render_flamegraph_folded()`] -> tracer_agent.py#L1445-L1458",
+        "README.md:7765 [`run_interactive_tui()`] -> tracer_agent.py#L1802-L1838",
+        "README.md:7805 [`RequestCorrelator._finalize_request()`] -> tracer_agent.py#L347",
+        "README.md:7806 [`run_tracer_pipeline()`] -> tracer_agent.py#L1059-L1415"
+      ]
+    },
+    "code_docstrings": {
+      "files_checked": 33,
+      "total_links": 51,
+      "missing_files_count": 1,
+      "missing_files": [
+        "progs/tracer_l4_tcp.bpf.c:7 -> file:///Users/coralstay/githubs/ebpf-wire-to-code-tracer/references/bcc-libbpf-tools/libbpf-tools/tcpretrans.bpf.c"
+      ],
+      "oob_line_anchors_count": 0,
+      "oob_line_anchors": [],
+      "inverted_ranges_count": 0,
+      "symlink_paths_count": 51,
+      "symlink_paths_sample": [
+        "krayctl:7 -> file:///Users/coralstay/githubs/ebpf-wire-to-code-tracer/kray/__init__.py",
+        "krayctl:8 -> file:///Users/coralstay/githubs/ebpf-wire-to-code-tracer/kray/help_docs.py",
+        "krayctl:9 -> file:///Users/coralstay/githubs/ebpf-wire-to-code-tracer/kray/verify_scenarios.py",
+        "krayctl:10 -> file:///Users/coralstay/githubs/ebpf-wire-to-code-tracer/kray/host_ops.py",
+        "krayctl:11 -> file:///Users/coralstay/githubs/ebpf-wire-to-code-tracer/kray/remote_target.py",
+        "test_all_command_scenarios.py:10 -> file:///Users/coralstay/githubs/ebpf-wire-to-code-tracer/README.md",
+        "test_cli_standards.py:10 -> file:///Users/coralstay/githubs/ebpf-wire-to-code-tracer/README.md",
+        "test_failure_conditions.py:8 -> file:///Users/coralstay/githubs/ebpf-wire-to-code-tracer/README.md",
+        "test_failure_conditions.py:9 -> file:///Users/coralstay/githubs/ebpf-wire-to-code-tracer/README.md",
+        "test_failure_conditions.py:10 -> file:///Users/coralstay/githubs/ebpf-wire-to-code-tracer/references/failure_conditions_20_iterations_report.json"
+      ],
+      "symbol_proximity_mismatches_count": 0,
+      "symbol_proximity_mismatches_sample": []
+    }
+  },
+  "stale_metrics": {
+    "book_x_starts_at_line": 5071,
+    "hits": {
+      "8_slot": [
+        "references/ebpf_internals/03_rhel9_multi_attach_rcu_and_lockless_handoff.md:44: - **Failure Mode 2 (8-Slot Burst Overflow)**: Under a 20–32 concurrent request microburst (`Barrier(20)`), `write_idx` a"
+      ],
+      "41_hook": [],
+      "350_or_105_or_110": [],
+      "raw_bit_exact": [
+        "README.md(Book_I..IX):4261: - `parent_tid`는 전 계층에서 오직 `waker_tid` 보존에만 사용합니다. 유저 함수 실행 도중(`call_depth > 0`) 발생하는 모든 Off-CPU 구간(`sched_switch`에서 `arg"
+      ]
+    }
+  },
+  "parity_and_live_tests": {
+    "sha256_checked": 14,
+    "sha256_mismatches": {},
+    "test_scen_105_bypass_present": false,
+    "macos_runs": {
+      "strict_test_scen_105": {
+        "rc": 0,
+        "tail": "Ran 1 test in 0.481s\n\nOK"
+      },
+      "test_cli_standards": {
+        "rc": 0,
+        "tail": "Ran 9 tests in 29.286s\n\nOK"
+      },
+      "test_failure_conditions": {
+        "rc": 0,
+        "tail": "================================================================================\n Summary: 8/8 FAILURE CONDITIONS VERIFIED & MITIGATED (100% PASS)\n================================================================================"
+      },
+      "test_live_packets": {
+        "rc": 0,
+        "tail": "================================================================================\n Summary: 23/23 REAL PACKET TESTS PASSED (100% VERIFIED)\n================================================================================"
+      },
+      "test_verification_suite": {
+        "rc": 0,
+        "tail": "[PASS] ADV-TEST-12: test_adv_12_target_kernel_live_verifier_and_loopback_readiness\n----------------------------------------------------------------------\nSummary: 24/24 PASSED, 0/24 FAILED"
+      },
+      "krayctl_verify_spot": {
+        "rc": 0,
+        "tail": "           krayctl — eBPF-WireToCode-Tracer Command-Line Control\n  Target: Rocky Linux 9.8 aarch64 (ebpf-vm -> ebpf-wire-to-code-tracer)\n================================================================================"
+      }
+    },
+    "vm_runs": {
+      "strict_test_scen_105": {
+        "rc": 0,
+        "tail": "Ran 1 test in 1.217s\n\nOK"
+      },
+      "test_progs_all": {
+        "rc": 0,
+        "tail": "[test_progs] Summary: 7/7 PASSED, 0/7 FAILED (100% VERIFIED)\n[test_progs] ALL KERNEL BPF SELFTESTS PASSED\n================================================================================"
+      },
+      "test_failure_conditions": {
+        "rc": 0,
+        "tail": "================================================================================\n Summary: 8/8 FAILURE CONDITIONS VERIFIED & MITIGATED (100% PASS)\n================================================================================"
+      },
+      "test_live_packets": {
+        "rc": 0,
+        "tail": "================================================================================\n Summary: 23/23 REAL PACKET TESTS PASSED (100% VERIFIED)\n================================================================================"
+      }
+    },
+    "vm_hygiene": "VM_PROCS=0\nIPT4=0\nIPT6=0\nMCP_FILES=0"
+  },
+  "post_repo_digest": "f816024998b500607b6bff196521ca3a42be486eb02c833d3cbba0c409c59b6d",
+  "repo_untouched_bit_exact": true
+}

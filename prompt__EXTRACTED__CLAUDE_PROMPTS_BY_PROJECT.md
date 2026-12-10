@@ -1,7 +1,7 @@
 # 🤖 Claude Code 프로젝트별 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-10 07:48:41`
-- **총 프롬프트 수**: **3,302건**
+- **추출 일시**: `2026-12-10 11:55:33`
+- **총 프롬프트 수**: **3,307건**
 
 ## 📦 프로젝트별 요약
 
@@ -40,7 +40,7 @@
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator` | **53건** |
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator/design` | **2건** |
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator/references` | **3건** |
-| `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` | **109건** |
+| `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` | **111건** |
 | `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/hooks` | **1건** |
 | `~/githubs/coralstay-software-factory/components/claude-rails` | **4건** |
 | `~/githubs/coralstay-software-factory/components/coding-agent-git-commit-tool` | **14건** |
@@ -66,7 +66,7 @@
 | `~/githubs/langtoolchain` | **304건** |
 | `~/githubs/react-next-spring-postgresql-terraform-aws` | **55건** |
 | `~/githubs/stoneCpp` | **1건** |
-| `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **132건** |
+| `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` | **135건** |
 | `~/githubs/troubleshooting` | **6건** |
 | `~/githubs/upkeep` | **41건** |
 | `~/githubs/usage` | **21건** |
@@ -13425,7 +13425,7 @@ ACM 페이퍼에 등재됨.
 15편 기준으로 고쳐. 나머지는 지운다. 드래프트 후 승격
 ```
 
-## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` (109건)
+## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` (111건)
 
 #### [1] `2026-10-05 20:49:07` (세션: `963a795d-e4f` · [원본](file:///Users/coralstay/.claude/hooks-logs/transcript_backups/963a795d-e4f4-45e2-89d8-11817c196929-20261011T085547Z.jsonl))
 
@@ -14079,6 +14079,18 @@ pr 머지해.
 
 ```text
 어 승격해.
+```
+
+#### [110] `2026-12-10 11:14:47` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+서명함.
+```
+
+#### [111] `2026-12-10 11:44:43` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+확인해봐.
 ```
 
 ## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/hooks` (1건)
@@ -21039,7 +21051,7 @@ rocky 리눅스 버전몇이냐
 깃허브 레포 이름 바꿔 알고리즘 공부로. 그리고 docs 디렉토리 아래에는 깃 로그들 뒤져보았을때 docs아래폴더 추적이 불가능해야되
 ```
 
-## 📂 `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` (132건)
+## 📂 `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws` (135건)
 
 #### [1] `2026-10-28 16:19:29` (세션: `2640a17a-690` · [원본](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/2640a17a-6905-42de-9733-51764d1a79dd.jsonl))
 
@@ -21832,6 +21844,24 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+#### [133] `2026-12-10 11:13:59` (세션: `3e85207d-c87` · [원본](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl))
+
+```text
+아니. 그대로둘꺼야. 계속진행해봐.
+```
+
+#### [134] `2026-12-10 11:45:01` (세션: `3e85207d-c87` · [원본](file:///Users/coralstay/.claude/history.jsonl))
+
+```text
+! python3 ~/.claude/hooks/claude-code-agile-hooks/work_order.py
+```
+
+#### [135] `2026-12-10 11:45:01` (세션: `3e85207d-c87` · [원본](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl))
+
+```text
+<bash-input> python3 ~/.claude/hooks/claude-code-agile-hooks/work_order.py</bash-input>
 ```
 
 ## 📂 `~/githubs/troubleshooting` (6건)

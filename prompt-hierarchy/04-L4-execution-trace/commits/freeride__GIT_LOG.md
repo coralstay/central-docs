@@ -1,11 +1,12 @@
 # 🔎 `freeride` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 07:49:33`
+- **추출 일시**: `2026-12-10 11:56:00`
 - **저장소 경로**: `~/githubs/freeride`
-- **총 커밋 수**: **8건**
+- **총 커밋 수**: **9건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2b1006e` | `2026-12-10 11:52` | `ai-antigravity` (G) | coralstay | docs(tracks): 17개 하위 컴포넌트 토폴로지 최신화 및 확장 스캐폴딩 트랙 실행 코드화 규격 정리 |  |
 | `605a781` | `2026-11-29 19:04` | `ai-antigravity` (G) | coralstay | docs(readme): layout.yaml 15개 컴포넌트 및 doctree 6대 도메인 구조 반영 |  |
 | `0f0c3d0` | `2026-11-29 18:56` | `ai-antigravity` (G) | coralstay | feat(layout): add law and it-certifications tracks and align flat contents layout |  |
 | `d6c82fc` | `2026-11-29 08:53` | `ai-antigravity` (G) | coralstay | docs(layout): handcrafted-python 저장소 주소 및 도서 수 실측 반영 |  |

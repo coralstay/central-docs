@@ -1,7 +1,7 @@
 # 📂 `coralstay-software-factory/agent-orchestrator` 프롬프트 · 컨텍스트 계층 요약 (`L0`~`L4`)
 
-- **갱신 일시**: `2026-12-10 07:49:33`
-- **핵심 결정·메모리·규칙·플랜·마찰**: **30개** | **프롬프트(L3)**: **58건** | **Git 커밋(L4)**: **57건**
+- **갱신 일시**: `2026-12-10 11:56:00`
+- **핵심 결정·메모리·규칙·플랜·마찰**: **31개** | **프롬프트(L3)**: **58건** | **Git 커밋(L4)**: **58건**
 
 ## 🏛️ 계층별 자산 분포
 
@@ -10,8 +10,8 @@
 | 🛡️ L0 · System / Constitution (최상위 불변 정책 · 전역 규칙) | `00-L0-system-policy/` | 1 |  |
 | 🏛️ L1 · Developer Spec & Long-Term Memory (저장소 규범 · ADR · 장기 메모리) | `01-L1-repo-context/` | 51 |  |
 | 🧩 L2 · Skills · Commands · Hooks (재사용 프롬프트 카탈로그 & 도구 스키마) | `02-L2-skills-tools/` | 0 |  |
-| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 48 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (58건) |
-| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (57커밋) |
+| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 49 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (58건) |
+| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (58커밋) |
 
 ## 🧭 핵심 결정 · 메모리 · 규칙 · 플랜 · 마찰
 
@@ -47,3 +47,4 @@
 | `L3-intent-prompts` | `backlog-draft` | [`coralstay-software-factory/components/agent-orchestrator/backlog/drafts/draft-6 - 어느-도구로-만든-카드든-Token-Budget을-강제한다.md`](file:///Users/coralstay/githubs/coralstay-software-factory/components/agent-orchestrator/backlog/drafts/draft-6%20-%20어느-도구로-만든-카드든-Token-Budget을-강제한다.md) | [`decision__coralstay-software-factory__components__agent-orchestrator__backlog__drafts__draft-6_-_어느-도구로-만든-카드든-Token-Budget을-강제한다.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/agent-orchestrator/03-L3-intent-prompts/plans/decision__coralstay-software-factory__components__agent-orchestrator__backlog__drafts__draft-6_-_어느-도구로-만든-카드든-Token-Budget을-강제한다.md) | 2026-10-04 10:22 |
 | `L3-intent-prompts` | `backlog-draft` | [`coralstay-software-factory/components/agent-orchestrator/backlog/drafts/draft-7 - 예상·실제-기록으로-예상치와-정책-구간을-보정한다.md`](file:///Users/coralstay/githubs/coralstay-software-factory/components/agent-orchestrator/backlog/drafts/draft-7%20-%20예상·실제-기록으로-예상치와-정책-구간을-보정한다.md) | [`decision__coralstay-software-factory__components__agent-orchestrator__backlog__drafts__draft-7_-_예상·실제-기록으로-예상치와-정책-구간을-보정한다.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/agent-orchestrator/03-L3-intent-prompts/plans/decision__coralstay-software-factory__components__agent-orchestrator__backlog__drafts__draft-7_-_예상·실제-기록으로-예상치와-정책-구간을-보정한다.md) | 2026-10-04 10:22 |
 | `L3-intent-prompts` | `backlog-draft` | [`coralstay-software-factory/components/agent-orchestrator/backlog/drafts/draft-8 - 실행-중-토큰-예산을-감시해-넘으면-멈춘다.md`](file:///Users/coralstay/githubs/coralstay-software-factory/components/agent-orchestrator/backlog/drafts/draft-8%20-%20실행-중-토큰-예산을-감시해-넘으면-멈춘다.md) | [`decision__coralstay-software-factory__components__agent-orchestrator__backlog__drafts__draft-8_-_실행-중-토큰-예산을-감시해-넘으면-멈춘다.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/agent-orchestrator/03-L3-intent-prompts/plans/decision__coralstay-software-factory__components__agent-orchestrator__backlog__drafts__draft-8_-_실행-중-토큰-예산을-감시해-넘으면-멈춘다.md) | 2026-10-29 11:45 |
+| `L3-intent-prompts` | `backlog-draft` | [`coralstay-software-factory/components/agent-orchestrator/backlog/drafts/draft-9 - 축적된-코드-중-태스크에-주입할-참고-코드를-Apache-Lucene-역색인-검색으로-선별한다.md`](file:///Users/coralstay/githubs/coralstay-software-factory/components/agent-orchestrator/backlog/drafts/draft-9%20-%20축적된-코드-중-태스크에-주입할-참고-코드를-Apache-Lucene-역색인-검색으로-선별한다.md) | [`decision__coralstay-software-factory__components__agent-orchestrator__backlog__drafts__draft-9_-_축적된-코드-중-태스크에-주입할-참고-코드를-Apache-Lucene-역색인-검색으로-선별한다.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/agent-orchestrator/03-L3-intent-prompts/plans/decision__coralstay-software-factory__components__agent-orchestrator__backlog__drafts__draft-9_-_축적된-코드-중-태스크에-주입할-참고-코드를-Apache-Lucene-역색인-검색으로-선별한다.md) | 2026-12-10 11:39 |

@@ -1,11 +1,12 @@
 # 🔎 `dev-tools/central-docs-collector` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 07:49:33`
+- **추출 일시**: `2026-12-10 11:56:00`
 - **저장소 경로**: `~/githubs/dev-tools/central-docs-collector`
-- **총 커밋 수**: **14건**
+- **총 커밋 수**: **15건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `73e42ea` | `2026-12-10 11:28` | `ai-antigravity` (G) | coralstay | docs(references): 234권 서재 대장 판권지 Vision OCR 전수 재검증 및 구매·소장 추정 현황 동기화 |  |
 | `667c97f` | `2026-12-04 14:21` | `ai-antigravity` (G) | coralstay | docs: remove residual local file:// host URI in README |  |
 | `96892ae` | `2026-12-04 13:51` | `ai-antigravity` (G) | coralstay | feat: add MAC/VM-UUID redaction, root README/LICENSE generation, and scanner-safe test fixtures |  |
 | `017c90c` | `2026-12-04 13:21` | `ai-antigravity` (G) | coralstay | feat: 공개 대비 다계층 민감정보·법적위험 정화 필터 및 234권 도서 대장 연동 |  |

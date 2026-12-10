@@ -1,11 +1,14 @@
 # 🔎 `toy-project/react-next-spring-postgresql-terraform-aws` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 07:49:33`
+- **추출 일시**: `2026-12-10 11:56:00`
 - **저장소 경로**: `~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`
-- **총 커밋 수**: **68건**
+- **총 커밋 수**: **71건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `9d9dca9` | `2026-12-10 11:55` | `ai-claude-code` (G) | coralstay | chore: work-order 재생성(TASK-72 Done 반영) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `1be2bb9` | `2026-12-10 11:34` | `ai-claude-code` (G) | coralstay | chore: TASK-72 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `04245be` | `2026-12-10 11:24` | `ai-claude-code` (G) | coralstay | chore: TASK-72 AC·DoD 체크, 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `7afca41` | `2026-12-09 18:59` | `ai-claude-code` (G) | coralstay | test: TASK-72 DoD 표식(D1·D2) + 리뷰 반영 노트 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `fd4d4b2` | `2026-12-09 18:52` | `ai-claude-code` (G) | coralstay | fix: TASK-72 리뷰 반영 — 슬라이스는 실제 SecurityConfig, 하한 검사 강화, AuthRateLimitTest 흔들림 제거 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `38018f8` | `2026-12-09 10:25` | `ai-claude-code` (G) | coralstay | test: TASK-72 백엔드 단위·슬라이스 확대 — 피라미드 바닥(단위 639·슬라이스 162 > 통합 739) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

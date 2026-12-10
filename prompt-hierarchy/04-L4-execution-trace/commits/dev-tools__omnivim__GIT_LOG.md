@@ -1,11 +1,12 @@
 # 🔎 `dev-tools/omnivim` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 07:49:33`
+- **추출 일시**: `2026-12-10 11:56:00`
 - **저장소 경로**: `~/githubs/dev-tools/omnivim`
-- **총 커밋 수**: **11건**
+- **총 커밋 수**: **12건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `05bdbf5` | `2026-12-10 11:52` | `ai-antigravity` (G) | coralstay | docs(practice): 키맵 시나리오 안내 문구 다듬기 |  |
 | `521d6c7` | `2026-11-17 20:41` | `-` (E) | coralstay | Merge pull request #2 from coralstay/task/SH-41 | docs: PRACTICAL_VIM_MAP.md 공개 + 깨진 링크 6곳 복원 + 근거 없는 기업 나열 문구 제거 (TASK-41) |
 | `10715a1` | `2026-11-12 21:36` | `ai-claude-code` (G) | coralstay | docs: JETBRAINS_VIM_KEYMAP_PRACTICE.md 의 근거 없는 기업 나열 문구 제거 (TASK-41) | Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com> |
 | `7d160ca` | `2026-11-12 21:36` | `ai-claude-code` (G) | coralstay | docs: AI_AGENT_INTERFACE.md 의 근거 없는 기업 나열 문구 제거 (TASK-41) | Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com> |

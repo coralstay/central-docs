@@ -1,7 +1,7 @@
 # 💬 `github-gardenning` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-10 07:49:33`
-- **총 프롬프트 수**: **214건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-10 11:56:00`
+- **총 프롬프트 수**: **218건** (Append-only 영구 보존)
 
 ---
 
@@ -1907,4 +1907,236 @@ A 안으로해.
 
 ```text
 다시 재검증하고 지금까지 세셔ㅑㄴ들 리포트들 다시 검증해봐 . 수치나 논리구조등등 매번 실험레포트 만들었짜나?
+```
+
+### [215] `2026-12-10 09:13:28` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+A안으로 진행.
+```
+
+### [216] `2026-12-10 10:32:50` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+### 1. 코드·주석·카탈로그·도움말 수치 정합화
+
+  • 커널 링 크기(64-Slot, HANDOFF_RING_SIZE = 64) 반영:
+      • kray_common.h:26, tracer_l6_sched.bpf.c:10 상단 주석 정정
+      • test_failure_conditions.py:20 (L20, L364, L398, L409) 및
+      test_verification_suite.py:1864-1907 주석·검증 문구를 64-slot
+      (HANDOFF_RING_SIZE=64) 및 3×8=24 배치 기준으로 정정
+  • 카탈로그 및 CLI 도움말 Ground Truth 통일:
+      • catalog_100.py: #2, #25, #51(64-slot), #53, #59, #60, #98, #100(실부착
+      48개 커널 훅 + 동적 XDP/Uprobe, 총 54 BPF 프로그램 / -L 4 선택 격리 시
+      L6 6개 훅 우회), #96(원격 커널/ARM64 5건 + 호스트 CLAIM 6 설명 보강,
+      expect_stdout 호환성 유지) 정정
+      • host_ops.py:291-336, help_docs.py:54,
+      test_all_command_scenarios.py:12: 7 master suites / 304 executed checks
+      및 59 unittest methods covering 111 CLI scenarios로 통일
+
+  ──────
+  ### 2. references/ 실험·감사 문서 정정
+
+  • README.md:39-46: Pillar 6에 04_zero_trust_redteam_and_test_pyramid_report.
+  md 추가, 02_...md에 (2026-11-11 Phase 1–4 snapshot; full session reached 5,
+  097+ steps through Phase 9) 명시, raw_transcripts/의 "Raw bit-exact" 표현
+  제거
+  • 01_live_ebpf_vs_harness_audit.md:12-43: Linux include/net/tcp_states.h
+  기준으로 Event 1(7->2 CLOSE -> SYN_SENT, client socket connect), Event 24(5-
+  >7 FIN_WAIT_2 -> CLOSE via tcp_time_wait sub-socket handoff), Event 25(9->7
+  LAST_ACK -> CLOSE) 정정 및 Event 17 order_dispatch에 실제 타깃 심볼
+  execute_storage_query 병기
+  • 02_verification_history_and_postmortem.md:8-18: 본 문서의 Round 1~4가
+  2026-11-06 초기 하네스·포매터 검증(Phase 3–4)이며 68 tests가 CLI/명령 래퍼
+  스위트(9 + 59) 범위임을 명시
+  • 00_EXPERIMENT_AND_INTERACTION_MASTER_ARCHIVE.md: §1/§3 표에서 transcript.
+  jsonl 2026-11-11 요약 스냅샷(truncated_fields 포함, 원본은 transcript_full.
+  jsonl) 및 정확한 줄/턴 수(genesis 438 lines / 57 turns (26+31), ebpf 2,534 -
+  > 5,094+ / step 5097+, auditor 1,117 -> 2,580+) 정정, §2 Phase 4 제목 정정
+  및 Phase 5 ~ Phase 9 요약과 04_...md 링크 연결
+  • 01_genesis_book_reading_and_spec_design_log.md:9,
+  02_ebpf_implementation_and_debugging_history.md:13,
+  03_audit_session_full_dialogue_transcript.md:11: 과거 대화 본문 보존
+  상태에서 최상단 Snapshot Notice (2026-11-11) 추가
+  • 04_zero_trust_redteam_and_test_pyramid_report.md: Phase 5–9 (Round 1~4) 및
+  2026-12-10 갱신, Gate 1~3(tracer_agent.py 3건) 전량 PASS 실측 반영, §2.4
+  OFF×3/ON×3 워밍업 편향 설명 및 6라운드 교차(ABABAB) 실측(0-sleep 0.247ms →
+  0.504ms / 순수 절대 비용 +0.257ms (~257µs), ~1.3ms 서버 +2.7%) 수록,
+  tracer_agent.py 링크 3건 현행 줄 번호(#L877-L1009, #L2103-L2114, #L3890-
+  L3928)로 갱신
+  ──────
+  ### 3. README.md 링크·줄 번호 무결성 복구 및 test_scen_105 우회 삭제
+
+  • README.md:
+      • 심볼릭 링크 경로 1,003건 전량을 정규
+      경로(file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-
+      tracer/...)로 일괄 정규화
+      • Out-of-Bounds tracer_kernel.c#L... 앵커 265건 전수 교정(Book I~IX 11건 +
+      드리프트된 progs/* 심볼 앵커 교정, Book X 심볼 명시 82건 progs/* 실줄
+      번호 재매핑 + 일반 이력 인용 174건 래퍼 파일 링크 정리)
+      • Book I~IX(L1..L5070)의 8-슬롯/8-Slot/slots[8]/& 7, 41개/41-hook/41 ->
+      35, 350 / 350, 105-CLI/105 CLI 전수 정정
+  • test_all_command_scenarios.py:596-605:
+  test_scen_105_documentation_consistency_and_clickable_links에서 if
+  target_file.name == "tracer_kernel.c": ... total_lines = max(total_lines,
+  3200) 우회 블록 완전 삭제
+  ──────
+  ### 4. 필수 검증 게이트 실측 결과
+
+   검증 게이트            │ 대상                    │ 실측 결과
+  ────────────────────────┼─────────────────────────┼─────────────────────────
+   Gate 1 (링크·실줄 수   │ README.md + references/ │ missing_files=0,
+   검증, 우회 0)          │ 5개 문서 (1,061개       │ out_of_bounds_line_anch
+                          │ file:// 링크)           │ ors=0, symlink_paths=0
+   Gate 2 (구버전 오기    │ progs/, kray/,          │ STALE_HITS=0
+   잔존 검사, *.bak 제외) │ test_*.py, references/, │
+                          │ README.md(Book I~IX)    │
+   Gate 3 — macOS 호스트  │ make clean && make all  │ 0 경고 PASS
+                          │ (-Wall -Werror)         │
+   Gate 3 — macOS 호스트  │ test_verification_suite │ 24/24, 8/8, 23/23 PASS
+                          │ .py -v /                │
+                          │ test_failure_conditions │
+                          │ .py /                   │
+                          │ test_live_packets.py    │
+   Gate 3 — macOS 호스트  │ python3 -m unittest     │ 68/68 OK (198.518s)
+                          │ discover -s . -p        │
+                          │ "test_*.py" -v (엄격    │
+                          │ test_scen_105 포함)     │
+   Gate 3 — ebpf-vm       │ ./krayctl sync &&       │ 0 경고 PASS
+   실커널                 │ ./krayctl build +       │
+                          │ references/ 동기화      │
+   Gate 3 — ebpf-vm       │ sudo ./test_progs all   │ 7/7 PASSED ([Attached:
+   실커널                 │                         │ 48 hooks, Deferred: 6
+                          │                         │ dynamic hooks])
+   Gate 3 — ebpf-vm       │ test_verification_suite │ 24/24, 8/8, 23/23 PASS
+   실커널                 │ .py -v / sudo           │
+                          │ test_failure_conditions │
+                          │ .py / sudo              │
+                          │ test_live_packets.py    │
+   Gate 3 — ebpf-vm       │ python3 -m unittest     │ 68/68 OK (131.601s)
+   실커널                 │ discover -s . -p        │
+                          │ "test_*.py" -v (엄격    │
+                          │ test_scen_105 포함)     │
+   잔류 프로세스 · 임시   │ macOS & ebpf-vm         │ mac_stray_procs=0,
+   파일 점검              │                         │ mac_stray_tmp=0,
+                          │                         │ vm_stray_procs=0,
+                          │                         │ vm_stray_tmp=0 구현 세션은 문서정합 따지고있어. 결과 프롬프트는 이것이고 다시 확인해봐. 재검증
+```
+
+### [217] `2026-12-10 10:32:50` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+### 1. 코드·주석·카탈로그·도움말 수치 정합화
+
+  • 커널 링 크기(64-Slot, HANDOFF_RING_SIZE = 64) 반영:
+      • kray_common.h:26, tracer_l6_sched.bpf.c:10 상단 주석 정정
+      • test_failure_conditions.py:20 (L20, L364, L398, L409) 및
+      test_verification_suite.py:1864-1907 주석·검증 문구를 64-slot
+      (HANDOFF_RING_SIZE=64) 및 3×8=24 배치 기준으로 정정
+  • 카탈로그 및 CLI 도움말 Ground Truth 통일:
+      • catalog_100.py: #2, #25, #51(64-slot), #53, #59, #60, #98, #100(실부착
+      48개 커널 훅 + 동적 XDP/Uprobe, 총 54 BPF 프로그램 / -L 4 선택 격리 시
+      L6 6개 훅 우회), #96(원격 커널/ARM64 5건 + 호스트 CLAIM 6 설명 보강,
+      expect_stdout 호환성 유지) 정정
+      • host_ops.py:291-336, help_docs.py:54,
+      test_all_command_scenarios.py:12: 7 master suites / 304 executed checks
+      및 59 unittest methods covering 111 CLI scenarios로 통일
+
+  ──────
+  ### 2. references/ 실험·감사 문서 정정
+
+  • README.md:39-46: Pillar 6에 04_zero_trust_redteam_and_test_pyramid_report.
+  md 추가, 02_...md에 (2026-11-11 Phase 1–4 snapshot; full session reached 5,
+  097+ steps through Phase 9) 명시, raw_transcripts/의 "Raw bit-exact" 표현
+  제거
+  • 01_live_ebpf_vs_harness_audit.md:12-43: Linux include/net/tcp_states.h
+  기준으로 Event 1(7->2 CLOSE -> SYN_SENT, client socket connect), Event 24(5-
+  >7 FIN_WAIT_2 -> CLOSE via tcp_time_wait sub-socket handoff), Event 25(9->7
+  LAST_ACK -> CLOSE) 정정 및 Event 17 order_dispatch에 실제 타깃 심볼
+  execute_storage_query 병기
+  • 02_verification_history_and_postmortem.md:8-18: 본 문서의 Round 1~4가
+  2026-11-06 초기 하네스·포매터 검증(Phase 3–4)이며 68 tests가 CLI/명령 래퍼
+  스위트(9 + 59) 범위임을 명시
+  • 00_EXPERIMENT_AND_INTERACTION_MASTER_ARCHIVE.md: §1/§3 표에서 transcript.
+  jsonl 2026-11-11 요약 스냅샷(truncated_fields 포함, 원본은 transcript_full.
+  jsonl) 및 정확한 줄/턴 수(genesis 438 lines / 57 turns (26+31), ebpf 2,534 -
+  > 5,094+ / step 5097+, auditor 1,117 -> 2,580+) 정정, §2 Phase 4 제목 정정
+  및 Phase 5 ~ Phase 9 요약과 04_...md 링크 연결
+  • 01_genesis_book_reading_and_spec_design_log.md:9,
+  02_ebpf_implementation_and_debugging_history.md:13,
+  03_audit_session_full_dialogue_transcript.md:11: 과거 대화 본문 보존
+  상태에서 최상단 Snapshot Notice (2026-11-11) 추가
+  • 04_zero_trust_redteam_and_test_pyramid_report.md: Phase 5–9 (Round 1~4) 및
+  2026-12-10 갱신, Gate 1~3(tracer_agent.py 3건) 전량 PASS 실측 반영, §2.4
+  OFF×3/ON×3 워밍업 편향 설명 및 6라운드 교차(ABABAB) 실측(0-sleep 0.247ms →
+  0.504ms / 순수 절대 비용 +0.257ms (~257µs), ~1.3ms 서버 +2.7%) 수록,
+  tracer_agent.py 링크 3건 현행 줄 번호(#L877-L1009, #L2103-L2114, #L3890-
+  L3928)로 갱신
+  ──────
+  ### 3. README.md 링크·줄 번호 무결성 복구 및 test_scen_105 우회 삭제
+
+  • README.md:
+      • 심볼릭 링크 경로 1,003건 전량을 정규
+      경로(file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-
+      tracer/...)로 일괄 정규화
+      • Out-of-Bounds tracer_kernel.c#L... 앵커 265건 전수 교정(Book I~IX 11건 +
+      드리프트된 progs/* 심볼 앵커 교정, Book X 심볼 명시 82건 progs/* 실줄
+      번호 재매핑 + 일반 이력 인용 174건 래퍼 파일 링크 정리)
+      • Book I~IX(L1..L5070)의 8-슬롯/8-Slot/slots[8]/& 7, 41개/41-hook/41 ->
+      35, 350 / 350, 105-CLI/105 CLI 전수 정정
+  • test_all_command_scenarios.py:596-605:
+  test_scen_105_documentation_consistency_and_clickable_links에서 if
+  target_file.name == "tracer_kernel.c": ... total_lines = max(total_lines,
+  3200) 우회 블록 완전 삭제
+  ──────
+  ### 4. 필수 검증 게이트 실측 결과
+
+   검증 게이트            │ 대상                    │ 실측 결과
+  ────────────────────────┼─────────────────────────┼─────────────────────────
+   Gate 1 (링크·실줄 수   │ README.md + references/ │ missing_files=0,
+   검증, 우회 0)          │ 5개 문서 (1,061개       │ out_of_bounds_line_anch
+                          │ file:// 링크)           │ ors=0, symlink_paths=0
+   Gate 2 (구버전 오기    │ progs/, kray/,          │ STALE_HITS=0
+   잔존 검사, *.bak 제외) │ test_*.py, references/, │
+                          │ README.md(Book I~IX)    │
+   Gate 3 — macOS 호스트  │ make clean && make all  │ 0 경고 PASS
+                          │ (-Wall -Werror)         │
+   Gate 3 — macOS 호스트  │ test_verification_suite │ 24/24, 8/8, 23/23 PASS
+                          │ .py -v /                │
+                          │ test_failure_conditions │
+                          │ .py /                   │
+                          │ test_live_packets.py    │
+   Gate 3 — macOS 호스트  │ python3 -m unittest     │ 68/68 OK (198.518s)
+                          │ discover -s . -p        │
+                          │ "test_*.py" -v (엄격    │
+                          │ test_scen_105 포함)     │
+   Gate 3 — ebpf-vm       │ ./krayctl sync &&       │ 0 경고 PASS
+   실커널                 │ ./krayctl build +       │
+                          │ references/ 동기화      │
+   Gate 3 — ebpf-vm       │ sudo ./test_progs all   │ 7/7 PASSED ([Attached:
+   실커널                 │                         │ 48 hooks, Deferred: 6
+                          │                         │ dynamic hooks])
+   Gate 3 — ebpf-vm       │ test_verification_suite │ 24/24, 8/8, 23/23 PASS
+   실커널                 │ .py -v / sudo           │
+                          │ test_failure_conditions │
+                          │ .py / sudo              │
+                          │ test_live_packets.py    │
+   Gate 3 — ebpf-vm       │ python3 -m unittest     │ 68/68 OK (131.601s)
+   실커널                 │ discover -s . -p        │
+                          │ "test_*.py" -v (엄격    │
+                          │ test_scen_105 포함)     │
+   잔류 프로세스 · 임시   │ macOS & ebpf-vm         │ mac_stray_procs=0,
+   파일 점검              │                         │ mac_stray_tmp=0,
+                          │                         │ vm_stray_procs=0,
+                          │                         │ vm_stray_tmp=0 구현 세션은 문서정합 따지고있어. 결과 프롬프트는 이것이고 다시 확인해봐. 재검증
+```
+
+### [218] `2026-12-10 10:44:53` · **Antigravity CLI** (`brain-transcript` · 세션: `acb4a18e-923`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/acb4a18e-9233-4ccc-8397-1d48a31f7df9/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+4건 미세 마감까지 반영해야지. 마지막일지 아닐지는 몰라 더찾을꺼야
 ```

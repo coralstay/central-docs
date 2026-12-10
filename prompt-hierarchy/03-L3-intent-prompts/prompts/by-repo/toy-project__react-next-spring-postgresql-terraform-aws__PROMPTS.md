@@ -1,7 +1,7 @@
 # 💬 `toy-project/react-next-spring-postgresql-terraform-aws` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-10 07:49:33`
-- **총 프롬프트 수**: **187건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-10 11:56:00`
+- **총 프롬프트 수**: **190건** (Append-only 영구 보존)
 
 ---
 
@@ -1313,4 +1313,25 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 
 ```text
 Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+### [188] `2026-12-10 11:13:59` · **Claude Code** (`project-transcript` · 세션: `3e85207d-c87`)
+- **원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl) (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+
+```text
+아니. 그대로둘꺼야. 계속진행해봐.
+```
+
+### [189] `2026-12-10 11:45:01` · **Claude Code** (`history.jsonl` · 세션: `3e85207d-c87`)
+- **원본**: [`history.jsonl`](file:///Users/coralstay/.claude/history.jsonl) (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+
+```text
+! python3 ~/.claude/hooks/claude-code-agile-hooks/work_order.py
+```
+
+### [190] `2026-12-10 11:45:01` · **Claude Code** (`project-transcript` · 세션: `3e85207d-c87`)
+- **원본**: [`3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl`](file:///Users/coralstay/.claude/projects/githubs-toy-project-react-next-spring-postgresql-terraform-aws/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl) (`~/githubs/toy-project/react-next-spring-postgresql-terraform-aws`)
+
+```text
+<bash-input> python3 ~/.claude/hooks/claude-code-agile-hooks/work_order.py</bash-input>
 ```

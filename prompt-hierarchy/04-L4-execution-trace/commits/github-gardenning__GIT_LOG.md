@@ -1,11 +1,13 @@
 # 🔎 `github-gardenning` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 07:49:33`
+- **추출 일시**: `2026-12-10 11:56:00`
 - **저장소 경로**: `~/github-gardenning`
-- **총 커밋 수**: **20건**
+- **총 커밋 수**: **22건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `e5fa745` | `2026-12-10 11:52` | `ai-antigravity` (G) | coralstay | docs(profile): Agent OS 파이프라인·저장소별 CLI·Apache Lucene 선별 및 프로토콜·LLM 배치 분기점 반영 |  |
+| `57f3b85` | `2026-12-10 11:52` | `ai-antigravity` (G) | coralstay | docs(library): 234권 전수 판권지 Vision OCR 기반 ISBN-13 재검증 및 구매·소장 추정 구간 반영 |  |
 | `188b69b` | `2026-12-08 18:32` | `ai-antigravity` (G) | coralstay | docs(profile): refine intro definition to honest engineering workbench tone (Option A) |  |
 | `d4c5c98` | `2026-12-08 18:16` | `ai-antigravity` (G) | coralstay | docs(profile): retract flawed EAR 0% claim and log experiment redesign TODO |  |
 | `9b53290` | `2026-12-08 18:13` | `ai-antigravity` (G) | coralstay | docs(profile): polish intro definition, compact diagram boxes, and decode internal symbols |  |

@@ -1,0 +1,172 @@
+[
+  {
+    "index": 2,
+    "title": "SICP",
+    "pdf_path": "~/githubs/freeride/handcrafted-cpp/contents/SICP/SICP.pdf"
+  },
+  {
+    "index": 9,
+    "title": "Operating Systems Three Easy Pieces",
+    "pdf_path": "~/githubs/freeride/handcrafted-cpp/contents/Operating-Systems-Three-Easy-Pieces/Operating-Systems-Three-Easy-Pieces.pdf"
+  },
+  {
+    "index": 49,
+    "title": "패턴을 활용한 리팩토링",
+    "pdf_path": "~/githubs/freeride/coding-style-refactoring-principles/contents/패턴을-활용한-리팩토링/패턴을-활용한-리팩토링.pdf"
+  },
+  {
+    "index": 50,
+    "title": "Design Patterns in Java",
+    "pdf_path": "~/githubs/freeride/coding-style-refactoring-principles/contents/Design-Patterns-in-Java/Design-Patterns-in-Java.pdf"
+  },
+  {
+    "index": 60,
+    "title": "The Art Of Scalability",
+    "pdf_path": "~/githubs/freeride/devOps-LifeCycle/contents/The-Art-Of-Scalability/The-Art-Of-Scalability.pdf"
+  },
+  {
+    "index": 71,
+    "title": "테스트 주도 개발",
+    "pdf_path": "~/githubs/freeride/coding-style-refactoring-principles/contents/테스트-주도-개발/테스트-주도-개발.pdf"
+  },
+  {
+    "index": 73,
+    "title": "맨먼스미신",
+    "pdf_path": "~/githubs/freeride/learning/contents/맨먼스미신/맨먼스미신.pdf"
+  },
+  {
+    "index": 87,
+    "title": "sql안티패턴",
+    "pdf_path": "~/githubs/freeride/databases/contents/SQL-안티패턴/SQL-안티패턴.pdf"
+  },
+  {
+    "index": 92,
+    "title": "오라클 성능 고도화 원리와 해법 1 1",
+    "pdf_path": "~/githubs/freeride/databases/contents/오라클-성능-고도화-데이터베이스-3대-튜닝요소/오라클-성능-고도화-데이터베이스-3대-튜닝요소.pdf"
+  },
+  {
+    "index": 94,
+    "title": "오라클 성능 고도화 원리와 해법 2 1",
+    "pdf_path": "~/githubs/freeride/databases/contents/오라클-성능-고도화-원리와-해법-옵티마이저와-쿼리변환/오라클-성능-고도화-원리와-해법-옵티마이저와-쿼리변환.pdf"
+  },
+  {
+    "index": 95,
+    "title": "오라클 성능 고도화 원리와 해법 2 2",
+    "pdf_path": "~/githubs/freeride/databases/contents/오라클-성능-고도화-원리와-해법-소트튜닝과-파티션-병렬처리/오라클-성능-고도화-원리와-해법-소트튜닝과-파티션-병렬처리.pdf"
+  },
+  {
+    "index": 96,
+    "title": "친절한 SQL 튜닝",
+    "pdf_path": "~/githubs/freeride/databases/contents/친절한-SQL-튜닝/친절한-SQL-튜닝.pdf"
+  },
+  {
+    "index": 105,
+    "title": "Docker Deep Dive",
+    "pdf_path": "~/githubs/freeride/devOps-LifeCycle/contents/Docker-Deep-Dive/Docker-Deep-Dive.pdf"
+  },
+  {
+    "index": 106,
+    "title": "The Kubernetes book 2023 Edition",
+    "pdf_path": "~/githubs/freeride/devOps-LifeCycle/contents/The-Kubernetes-book-2023-Edition/The-Kubernetes-book-2023-Edition.pdf"
+  },
+  {
+    "index": 113,
+    "title": "Adventures with the Linux Command Line",
+    "pdf_path": "~/githubs/freeride/handcrafted-cpp/contents/Adventures-with-the-Linux-Command-Line/Adventures-with-the-Linux-Command-Line.pdf"
+  },
+  {
+    "index": 116,
+    "title": "Practical Vim Second Edition",
+    "pdf_path": "~/githubs/freeride/handcrafted-cpp/contents/Practical-Vim-Second-Edition/Practical-Vim-Second-Edition.pdf"
+  },
+  {
+    "index": 120,
+    "title": "기계 학습을 다시 묻다",
+    "pdf_path": "~/githubs/freeride/handcrafted-python/contents/기계-학습을-다시-묻다/기계-학습을-다시-묻다.pdf"
+  },
+  {
+    "index": 126,
+    "title": "LLM을 활용한 실전 AI 애플리케이션 개발",
+    "pdf_path": "~/githubs/freeride/handcrafted-python/contents/LLM을-활용한-실전-AI-애플리케이션-개발/LLM을-활용한-실전-AI-애플리케이션-개발.pdf"
+  },
+  {
+    "index": 130,
+    "title": "An Introduction to Information Retrieval",
+    "pdf_path": "~/githubs/freeride/handcrafted-python/contents/An-Introduction-to-Information-Retrieval/An-Introduction-to-Information-Retrieval.pdf"
+  },
+  {
+    "index": 135,
+    "title": "ADP 필기 데이터 분석 전문가",
+    "pdf_path": "~/githubs/freeride/handcrafted-python/contents/ADP-필기-데이터-분석-전문가/ADP-필기-데이터-분석-전문가.pdf"
+  },
+  {
+    "index": 137,
+    "title": "파이썬 한권으로 끝내기 ADP 빅분기 실기대비",
+    "pdf_path": "~/githubs/freeride/handcrafted-python/contents/파이썬-한권으로-끝내기-ADP-빅분기-실기대비/파이썬-한권으로-끝내기-ADP-빅분기-실기대비.pdf"
+  },
+  {
+    "index": 139,
+    "title": "Proof",
+    "pdf_path": "~/githubs/freeride/math/contents/Proof/Proof.pdf"
+  },
+  {
+    "index": 143,
+    "title": "real analysis",
+    "pdf_path": "~/githubs/freeride/math/contents/real-analysis/real-analysis.pdf"
+  },
+  {
+    "index": 149,
+    "title": "수치해석",
+    "pdf_path": "~/githubs/freeride/math/contents/수치해석/수치해석.pdf"
+  },
+  {
+    "index": 157,
+    "title": "System Design Interview",
+    "pdf_path": "~/githubs/freeride/devOps-LifeCycle/contents/System-Design-Interview/System-Design-Interview.pdf"
+  },
+  {
+    "index": 160,
+    "title": "Ace the Coding Interview",
+    "pdf_path": "~/githubs/freeride/coding-style-refactoring-principles/contents/Ace-the-Coding-Interview/Ace-the-Coding-Interview.pdf"
+  },
+  {
+    "index": 166,
+    "title": "정보 보안 기사 필기 이론편 02",
+    "pdf_path": "~/githubs/freeride/it-certifications/contents/정보-보안-기사-필기-이론편-02/정보-보안-기사-필기-이론편-02.pdf"
+  },
+  {
+    "index": 168,
+    "title": "리눅스마스터1급2권문제집",
+    "pdf_path": "~/githubs/freeride/it-certifications/contents/리눅스마스터1급2권문제집/리눅스마스터1급2권문제집.pdf"
+  },
+  {
+    "index": 169,
+    "title": "리마1급기본서이론서",
+    "pdf_path": "~/githubs/freeride/it-certifications/contents/리마1급기본서이론서/리마1급기본서이론서.pdf"
+  },
+  {
+    "index": 170,
+    "title": "박미진 컴퓨터 일반",
+    "pdf_path": "~/githubs/freeride/it-certifications/contents/박미진-컴퓨터-일반/박미진-컴퓨터-일반.pdf"
+  },
+  {
+    "index": 171,
+    "title": "컴퓨터 활용 능력 1급",
+    "pdf_path": "~/githubs/freeride/it-certifications/contents/컴퓨터-활용-능력-1급/컴퓨터-활용-능력-1급.pdf"
+  },
+  {
+    "index": 185,
+    "title": "환지수용보상도시개발법해설",
+    "pdf_path": "~/githubs/freeride/real-estate/contents/환지수용보상도시개발법해설/환지수용보상도시개발법해설.pdf"
+  },
+  {
+    "index": 200,
+    "title": "보험계리사1차한권으로끝내기 1",
+    "pdf_path": "~/githubs/freeride/business/contents/보험계리사1차한권으로끝내기-1/보험계리사1차한권으로끝내기-1.pdf"
+  },
+  {
+    "index": 218,
+    "title": "클래식 파인만",
+    "pdf_path": "~/githubs/freeride/learning/contents/클래식-파인만/클래식-파인만.pdf"
+  }
+]
