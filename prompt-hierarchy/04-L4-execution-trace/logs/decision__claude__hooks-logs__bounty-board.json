@@ -1962,5 +1962,21 @@
   "/private/tmp/claude-501/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5/scratchpad/b1.json::\"TODO/FIXME/HACK 부채가 쌓여도 눈에 띄지 않았다. karanb192/claude-code-hooks 의 bounty-board(MIT)를 옮겨 왔다.\",": {
     "first_seen": "2026-12-03T23:37:22.972353+00:00",
     "file": "/private/tmp/claude-501/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5/scratchpad/b1.json"
+  },
+  "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws/backend/src/test/java/com/example/board/contract/OpenApiContract.java::collectRefs(schemas.path(todo.pop()), found);": {
+    "first_seen": "2026-12-10T03:17:32.827253+00:00",
+    "file": "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws/backend/src/test/java/com/example/board/contract/OpenApiContract.java"
+  },
+  "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws/backend/src/test/java/com/example/board/contract/OpenApiContract.java::Deque<String> todo = new ArrayDeque<>(names);": {
+    "first_seen": "2026-12-10T03:17:32.827253+00:00",
+    "file": "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws/backend/src/test/java/com/example/board/contract/OpenApiContract.java"
+  },
+  "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws/backend/src/test/java/com/example/board/contract/OpenApiContract.java::while (!todo.isEmpty()) {": {
+    "first_seen": "2026-12-10T03:17:32.827253+00:00",
+    "file": "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws/backend/src/test/java/com/example/board/contract/OpenApiContract.java"
+  },
+  "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws/backend/src/test/java/com/example/board/contract/OpenApiContract.java::todo.push(name);": {
+    "first_seen": "2026-12-10T03:17:32.827253+00:00",
+    "file": "~/githubs/toy-project/react-next-spring-postgresql-terraform-aws/backend/src/test/java/com/example/board/contract/OpenApiContract.java"
   }
 }

@@ -1,11 +1,13 @@
 # 🔎 `.github-profile` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 11:56:00`
+- **추출 일시**: `2026-12-10 14:11:32`
 - **저장소 경로**: `~/githubs/.github-profile`
-- **총 커밋 수**: **23건**
+- **총 커밋 수**: **25건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `4eb4d17` | `2026-12-10 14:02` | `ai-antigravity` (G) | coralstay | docs(profile): 26개 공개 저장소 배지 및 bin·requirements-engineering·media-orchestrator 카탈로그 반영 |  |
+| `30f7d60` | `2026-12-10 13:24` | `ai-antigravity` (G) | coralstay | docs(profile): Agent OS 파이프라인·저장소별 CLI·Apache Lucene 선별 및 프로토콜·LLM 배치 분기점 반영 |  |
 | `9407955` | `2026-12-08 18:32` | `ai-antigravity` (G) | coralstay | docs(profile): refine intro definition to honest engineering workbench tone (Option A) |  |
 | `cc4eecd` | `2026-12-08 18:16` | `ai-antigravity` (G) | coralstay | docs(profile): retract flawed EAR 0% claim and log experiment redesign TODO |  |
 | `c029dd9` | `2026-12-08 18:13` | `ai-antigravity` (G) | coralstay | docs(profile): polish intro definition, compact diagram boxes, and decode internal symbols |  |

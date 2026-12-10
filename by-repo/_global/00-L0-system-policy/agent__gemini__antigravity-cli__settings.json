@@ -1,7 +1,7 @@
 {
   "allowNonWorkspaceAccess": true,
   "colorScheme": "colorblind-friendly dark",
-  "model": "Gemini 4 Carbon (High)",
+  "model": "Gemini 4 Neon (XHigh)",
   "permissions": {
     "allow": [
       "command(git show)"
@@ -27,6 +27,7 @@
     "~/githubs/freeride/doctree",
     "~/githubs/ebpf-wire-to-code-tracer",
     "~/githubs/freeride/handcrafted-python",
-    "~/github-gardenning"
+    "~/github-gardenning",
+    "~/resume"
   ]
 }

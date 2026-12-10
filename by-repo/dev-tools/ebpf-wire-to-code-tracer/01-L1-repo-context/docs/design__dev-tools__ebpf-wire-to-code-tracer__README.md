@@ -402,7 +402,7 @@ ssh ebpf-vm "sudo cat /sys/kernel/debug/tracing/trace_pipe"
 
 ### 5) 실무 프로덕션 100대 핸즈온 랩 마스터 카탈로그 및 단계별 실행 매뉴얼 (`1..100`)
 
-위 **11대 핵심 활용 시나리오(`Lab 1`~`Lab 11`)**와 **실무 장애 20선(`Lab 12`~`Lab 31` / `inc1`~`inc20`)**에 더해, **69개의 심화 프로덕션 시나리오(`Lab 32`~`Lab 100`)**를 추가하여 총 **10개 도메인 · 100가지 실무 핸즈온 랩(`1..100`)**을 [kray/catalog_100.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray/catalog_100.py#L1-L953) 및 [kray/remote_target.py (`remote_verify_batch`)](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray/remote_target.py#L680-L854)에 구축했습니다.
+위 **11대 핵심 활용 시나리오(`Lab 1`~`Lab 11`)**와 **실무 장애 20선(`Lab 12`~`Lab 31` / `inc1`~`inc20`)**에 더해, **69개의 심화 프로덕션 시나리오(`Lab 32`~`Lab 100`)**를 추가하여 총 **10개 도메인 · 100가지 실무 핸즈온 랩(`1..100`)**을 [kray/catalog_100.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray/catalog_100.py#L1-L953) 및 [kray/remote_target.py (`remote_verify_batch`)](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray/remote_target.py#L703-L877)에 구축했습니다.
 
 #### A. 사용자가 그대로 따라 할 수 있는 시나리오별 3단계 표준 실행 순서 (Step-by-Step Execution Procedure)
 

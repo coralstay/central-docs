@@ -1,0 +1,5 @@
+{
+  "summary": "Comprehensive engineering guide and gap analysis mapping ebpf-wire-to-code-tracer's core purpose (7-Layer Wire-to-PreCompute-to-ALU nanosecond observability) against external industry standards (Linux veristat/bpftool prog profile/bpf_stats_enabled, IETF RFC 8239/5481/6349, IEEE 1588 PTP/bpf_xdp_metadata, Coordinated Omission/HdrHistogram, W3C Trace Context/OpenTelemetry OBI/Profiles, and Production eBPF DaemonSet SLAs).",
+  "updatedAt": "2026-12-10T04:42:19.650245Z",
+  "userFacing": true
+}

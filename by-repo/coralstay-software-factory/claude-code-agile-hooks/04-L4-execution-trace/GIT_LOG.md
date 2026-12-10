@@ -1,11 +1,14 @@
 # 🔎 `coralstay-software-factory/claude-code-agile-hooks` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 11:56:00`
+- **추출 일시**: `2026-12-10 14:11:32`
 - **저장소 경로**: `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks`
-- **총 커밋 수**: **162건**
+- **총 커밋 수**: **165건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `0d7b32a` | `2026-12-10 12:16` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-15 계획 · AC · DoD 채움 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `6e5c38e` | `2026-12-10 12:15` | `ai-claude-code` (G) | coralstay | chore(backlog): 처음 쓰는 사용자 B 초안 — 설치 프로필 + 개인 훅 분리 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `3789884` | `2026-12-10 12:13` | `-` (E) | coralstay | Merge pull request #11 from coralstay/task/TASK-81 | TASK-81: README 설치 절 바로잡기 + doctor 점검 명령(install.sh --doctor) |
 | `6a52521` | `2026-12-10 11:52` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-81 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `2f6911a` | `2026-12-10 11:47` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-81 수동 검증 증거 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `a31b8bb` | `2026-12-10 11:30` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-81 AC · DoD#1 체크 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

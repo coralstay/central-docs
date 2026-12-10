@@ -1,7 +1,7 @@
 # 🤖 Claude Code 프로젝트별 프롬프트 아카이브
 
-- **추출 일시**: `2026-12-10 11:55:33`
-- **총 프롬프트 수**: **3,307건**
+- **추출 일시**: `2026-12-10 14:10:27`
+- **총 프롬프트 수**: **3,310건**
 
 ## 📦 프로젝트별 요약
 
@@ -27,7 +27,7 @@
 | `~/claude-settings/backlog` | **116건** |
 | `~/git-format` | **41건** |
 | `~/github-gardenning` | **2건** |
-| `~/githubs` | **301건** |
+| `~/githubs` | **302건** |
 | `~/githubs-work/ao-sandbox-wt/SB-1` | **2건** |
 | `~/githubs/.github-profile` | **3건** |
 | `~/githubs/agent-orchestartor` | **28건** |
@@ -40,7 +40,7 @@
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator` | **53건** |
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator/design` | **2건** |
 | `~/githubs/coralstay-software-factory/components/agent-orchestrator/references` | **3건** |
-| `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` | **111건** |
+| `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` | **113건** |
 | `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/hooks` | **1건** |
 | `~/githubs/coralstay-software-factory/components/claude-rails` | **4건** |
 | `~/githubs/coralstay-software-factory/components/coding-agent-git-commit-tool` | **14건** |
@@ -7575,7 +7575,7 @@ github 아래에 마크다운들 모아두는 파이썬파일 하나있어. 그�
 cd ..
 ```
 
-## 📂 `~/githubs` (301건)
+## 📂 `~/githubs` (302건)
 
 #### [1] `2026-08-30 13:02:36` (세션: `5922701e-02d` · [원본](file:///Users/coralstay/.claude/history.jsonl))
 
@@ -9541,6 +9541,12 @@ cd ~/githubs/upkeep && git commit --allow-empty -S -m "Manual-Verified: TASK-11"
 
 ```text
 ! gh pr merge 7 -R coralstay/source-header --merge
+```
+
+#### [302] `2026-12-10 12:13:21` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/history.jsonl))
+
+```text
+! gh pr merge 11 -R coralstay/claude-code-agile-hooks --merge
 ```
 
 ## 📂 `~/githubs-work/ao-sandbox-wt/SB-1` (2건)
@@ -13425,7 +13431,7 @@ ACM 페이퍼에 등재됨.
 15편 기준으로 고쳐. 나머지는 지운다. 드래프트 후 승격
 ```
 
-## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` (111건)
+## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks` (113건)
 
 #### [1] `2026-10-05 20:49:07` (세션: `963a795d-e4f` · [원본](file:///Users/coralstay/.claude/hooks-logs/transcript_backups/963a795d-e4f4-45e2-89d8-11817c196929-20261011T085547Z.jsonl))
 
@@ -14091,6 +14097,18 @@ pr 머지해.
 
 ```text
 확인해봐.
+```
+
+#### [112] `2026-12-10 12:13:21` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+<bash-input> gh pr merge 11 -R coralstay/claude-code-agile-hooks --merge</bash-input>
+```
+
+#### [113] `2026-12-10 13:53:21` (세션: `69deb7c6-da2` · [원본](file:///Users/coralstay/.claude/projects/githubs/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl))
+
+```text
+네. 적용하시죠
 ```
 
 ## 📂 `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks/hooks` (1건)

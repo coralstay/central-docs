@@ -93,3 +93,13 @@
    - `[run_c_harness_wire_to_code_pipeline]` 링크가 함수 내부 `subprocess.run` 블록(`#L2103-L2114`)만 가리키고 있어, 심볼 근접성 검사 통과를 위해 `#L1695-L2115`(또는 라벨 병기)로 맞추면 정확함.
 9. **CLI `--help` 출력과 실제 파서 옵션 정합 ([help_docs.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray/help_docs.py))**:
    - `help_docs.py:46` 메인 요약이 `verify [1..5|list]`만 표기(`1..100|all-100|incidents|--live` 누락), `help_trace()`(`L111-129`)에 `host_ops.py:190` 및 `tracer_daemon.c:60`이 지원하는 `-v, --verbose` 옵션 설명이 누락됨.
+
+### 3.3 [2026-12-10 2차 마감 재검증] 9대 심층 문서·시맨틱 앵커 정정 독립 검증 판정 — **`PASS`**
+- **전수 스캔(1,329개 텍스트 파일, `*.bak` 제외) 실측 결과**:
+  - `missing_links = 0` ([tracer_l4_tcp.bpf.c](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/tracer_l4_tcp.bpf.c#L7) `tcpstates.bpf.c` 교체 완료)
+  - `symlink_links = 0` (문서 20종 `1,068`개 + 소스·테스트 33종 `51`개 합계 `1,119`개 링크 전량 정규 경로화 완료)
+  - `oob_links = 0`, 활성 문서(`README.md` Book I~IX + `references/**` + 소스 전체) **`active_symbol_drifts = 0`**
+  - 구버전 수치(`105`/`110`/`350`, `41-hook`, `8-slot`) 활성 코드·문서·[failure_conditions_20_iterations_report.json](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/failure_conditions_20_iterations_report.json)(`64-slot` 20회 / `8-slot` 0회) **잔존 `0`건** *(참고: Book X 과거 감사 아카이브 내 산문형 복합 라벨 8건만 역사 원문 형태로 유지됨)*
+- **영구 회귀 게이트([test_all_command_scenarios.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/test_all_command_scenarios.py#L563-L771) `test_scen_105`) 및 실커널 스위트**:
+  - macOS(`5.227s`) 및 `ebpf-vm`(`43.037s`) 양쪽에서 시맨틱 앵커·파일명 라벨·소스 주석 링크 검사를 포함한 `strict_test_scen_105` `OK` 통과.
+  - macOS(`9/9`, `8/8`, `23/23`, `24/24`) & `ebpf-vm`(`test_progs` `7/7`, `8/8`, `23/23`), SHA-256 `14/14` 일치, 잔류 프로세스/임시 파일 `0`, 감사 전후 저장소 해시(`3aeb0710...`) 불변 확인.
