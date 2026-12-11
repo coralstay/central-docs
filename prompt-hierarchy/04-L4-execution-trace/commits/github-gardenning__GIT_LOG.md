@@ -1,11 +1,27 @@
 # 🔎 `github-gardenning` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/github-gardenning`
-- **총 커밋 수**: **29건**
+- **총 커밋 수**: **45건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `e035f93` | `2026-12-11 15:55` | `ai-antigravity` (G) | coralstay | feat(garden): central-docs·metrics 입력 바인딩 결정론적 sync/check 파이프라인 구축 |  |
+| `b0a79e2` | `2026-12-11 15:30` | `ai-antigravity` (G) | coralstay | chore(runtime): Python 버전을 3.14.11로 고정 |  |
+| `b9af30c` | `2026-12-11 01:04` | `ai-antigravity` (G) | coralstay | docs: 프로필 README 서문 미러 동기화 |  |
+| `ce01cd9` | `2026-12-11 01:01` | `ai-antigravity` (G) | coralstay | feat(metrics): 3×3 매트릭스·3대 관측 지표 컴포넌트 패키지 및 토큰 효율 미확정 후보 수록 |  |
+| `cd0302f` | `2026-12-11 00:51` | `ai-antigravity` (G) | coralstay | docs: 전 문서 '원장' 용어를 단일 표준어 'Record'로 교체 및 미러 동기화 |  |
+| `ee1ee17` | `2026-12-11 00:43` | `ai-antigravity` (G) | coralstay | docs: agile-hooks DRAFT-15 · ebpf DRAFT-4 추적 링크를 통합 원장에 반영 |  |
+| `01fbfac` | `2026-12-11 00:34` | `ai-antigravity` (G) | coralstay | docs: 3×3 학술 근거(ref/ 6종) · 11개 지표 계산식 · Q_fix/O_proc/Claude훅/eBPF 미연결 실측 반영 |  |
+| `9cc14d5` | `2026-12-11 00:21` | `ai-antigravity` (G) | coralstay | docs: 3×3 운영 매트릭스 · git log 변경 빈도 실측 · 횡단/종단 관심사 및 P0/P1/P2 개편 |  |
+| `63829c6` | `2026-12-11 00:08` | `ai-antigravity` (G) | coralstay | docs: 3대 공학 표준 심화 로드맵을 PROJECT_LIMITS_AND_IDEAS.md §1 단일 정본으로 통합 및 미러 동기화 |  |
+| `7a2cdc8` | `2026-12-10 23:47` | `ai-antigravity` (G) | coralstay | docs: 프로필 README 미러 동기화 및 1~4계층 접이식(<details open>) 적용 |  |
+| `3031b58` | `2026-12-10 23:31` | `ai-antigravity` (G) | coralstay | docs: unify 1-based layers, normalize repo anchors for 19 non-backlog repos, and sync profile mirror |  |
+| `cd1b63a` | `2026-12-10 23:19` | `ai-antigravity` (G) | coralstay | docs: move section 2 roadmap/dilemmas into PROJECT_LIMITS_AND_IDEAS (30 repos) and sync profile mirror |  |
+| `f35ba04` | `2026-12-10 21:34` | `ai-antigravity` (G) | coralstay | docs: sync Neal Ford & Martin Fowler architecture stance to GITHUB_PROFILE_README |  |
+| `53a0604` | `2026-12-10 21:32` | `ai-antigravity` (G) | coralstay | docs: sync GITHUB_PROFILE_README with engineering-standards (28 public repos) |  |
+| `1bb35ae` | `2026-12-10 17:15` | `ai-antigravity` (G) | coralstay | docs: sync GITHUB_PROFILE_README with engineering-baselines (27 public repos) |  |
+| `495689e` | `2026-12-10 16:59` | `ai-antigravity` (G) | coralstay | docs(profile): 프롬프트 스냅샷 고정 건수 하드코딩을 드리프트 방지 표기(prompts/README.md 참조)로 교정 |  |
 | `bcb4947` | `2026-12-10 16:21` | `ai-antigravity` (G) | coralstay | docs(profile): 234권 고정 표기를 doctree 라이브 SSOT 포인터(81개 정준 ID·Drive+로컬 코퍼스 동적 연동)로 정정 |  |
 | `482f77f` | `2026-12-10 16:11` | `ai-antigravity` (G) | coralstay | docs(profile): 대문 상단에 234권 공식문서·표준·최신 소스 허브(freeride/references) 및 doctree oss 반영 |  |
 | `8b154c6` | `2026-12-10 14:56` | `ai-antigravity` (G) | coralstay | docs(profile): 대문 상단에 Claude·Antigravity 5,062건 prompts/ 쇼케이스 및 Raw JSONL 바로가기 연결 |  |

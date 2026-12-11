@@ -1,11 +1,12 @@
 # 🔎 `dev-tools/source-header` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/dev-tools/source-header`
-- **총 커밋 수**: **242건**
+- **총 커밋 수**: **243건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `9eed936` | `2026-12-11 15:30` | `ai-antigravity` (G) | coralstay | chore(runtime): Python 버전을 3.14.11로 고정 |  |
 | `bbdc05c` | `2026-12-09 10:09` | `-` (E) | coralstay | Merge pull request #7 from coralstay/chore/archive-draft-11 |  |
 | `aa0ecee` | `2026-12-08 18:40` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-11 보관 — upkeep TASK-10 이 runbook 헤더 · 4절을 대신함 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `027f2ac` | `2026-12-04 12:54` | `-` (E) | coralstay | Merge pull request #6 from coralstay/chore/archive-task-26-27 |  |

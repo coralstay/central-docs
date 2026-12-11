@@ -3,7 +3,7 @@
 > freeride — F.R.E.E.-R.I.D.E.
 > Federated Repositories for Extracting Every Reference Into Developer-Executed Katas
 > *(모든 레퍼런스 도서를 추출하여 개발자가 직접 손으로 쳐서 실행하는 수련 과제(Kata)로 바꾸는 연합 저장소)*
-> *"이름은 무임승차(freeride)지만, 실체는 234권의 원서를 페이지마다 해부해 직접 손으로 코딩하고 테스트를 통과해야만 내릴 수 있는 수련 열차다."*
+> *"이름은 무임승차(freeride)지만, 실체는 보유 원서와 표준 코퍼스를 페이지마다 해부해 직접 손으로 코딩하고 테스트를 통과해야만 내릴 수 있는 수련 열차다."*
 
 > 3대 핵심 원칙
 > 1. doctree 자기 자신(Step 0)부터 먼저 개선·완성한 뒤 한 단계씩 결과를 눈으로 확인하며 진행한다.
@@ -105,7 +105,7 @@
 모든 로컬 프로젝트가 일관된 폴더 구조를 갖도록 템플릿(`config/project_layout_profiles.yaml`)으로 강제하며, 다른 컴포넌트들은 `doctree layout get|set|add|remove` CLI 명령으로 규격 데이터를 입출력합니다. 또한 `doctree scaffold <프로필> <경로> --reset [--apply] [--lang <언어>]` 명령으로 비표준 항목·파생 산출물을 모두 비우고 `contents/` 원본(raw) 데이터와 순수 뼈대만 남도록 언제든 초기화할 수 있습니다.
 * `controller` 프로필 (`doctree`):
   * `config/`, `snapshots/`, `src/`, `tests/`
-* `handcrafted` 프로필 (총 15개 트랙 — 독립 저장소 6종: `handcrafted-cpp`, `handcrafted-java`, `handcrafted-python`, `databases`, `coding-style-refactoring-principles`, `devOps-LifeCycle` + 스캐폴딩 트랙 9종: `handcrafted-ts`, `math`, `it-certifications`, `real-estate`, `law`, `architecture`, `business`, `learning`, `research`):
+* `handcrafted` 프로필 (총 17개 트랙 — 독립 저장소 8종: `handcrafted-cpp`, `handcrafted-java`, `handcrafted-python`, `databases`, `coding-style-refactoring-principles`, `cloud-devops`, `software-architecture`, `networking` + 스캐폴딩 트랙 9종: `handcrafted-ts`, `math`, `it-certifications`, `real-estate`, `law`, `architecture`, `business`, `learning`, `research`):
   * `contents/` (원문 PDF·법령·데이터), `content_data/` (중간 결과물), `practice/` (최종 실습 코드), `scripts/` (`run.sh`, `test.sh`, `reset.sh`, `locate.sh`, `snippets.sh`, `help.sh`), `tips/`, `.opensource/`
   * **확장 스캐폴딩 트랙 (`handcrafted-ts` · `math` · `it-certifications` · `law` · `business` · `real-estate` · `architecture` · `learning` · `research`)**: 분야와 무관하게 텍스트로 이루어진 모든 원문 파일을 CS 트랙과 동일한 카타(`main.*` + `test.*`) 규격의 결정론적 실행·단위 테스트 코드로 변환해 하류 Agent OS 파이프라인에 공급합니다.
 * `toolchain` 프로필 (`dev-toolchain` → `../dev-tools/dev-toolchain` 심볼릭 링크):

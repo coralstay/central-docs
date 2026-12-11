@@ -6,7 +6,7 @@
 # license: AGPL-3.0-only
 # status: draft
 # created_date: '2026-11-06'
-# updated_date: '2026-12-10'
+# updated_date: '2026-12-11'
 # ---
 # [설계 메모]
 # 기존 배너 정보: File Name = central-docs-collector.py, Author = coralstay, Updated At = 2026-10-29.
@@ -434,9 +434,9 @@ EXCLUDED_DIR_NAMES: set[str] = {
     "presence", "crashes", "log", "updater", "builtin", "lib", "bin",
 }
 
-# 외부 서적 샘플 코드·외부 오픈소스 클론(fzf)·벤더 레퍼런스 등 엔지니어링 의사결정과 무관한 폴더명
+# 외부 서적 샘플 코드·외부 오픈소스 클론(fzf)·벤더 레퍼런스·.opensource 링크 등 엔지니어링 의사결정과 무관한 폴더명
 EXTERNAL_NOISE_DIRS: set[str] = {
-    "references", "practice", "tlpi-dist", "official_sources", "contents", "fzf", "opensource",
+    "references", "practice", "tlpi-dist", "official_sources", "contents", "fzf", "opensource", ".opensource",
 }
 
 # 1-5. 보안 차단 규칙 (절대 수집하지 않는 실제 환경변수·토큰·인증서·DB 캐시)
@@ -2902,7 +2902,7 @@ def write_public_prompts_showcase(
         "",
         "## 🛡️ 수집 · 중복 제거 · 공개 정화 원칙",
         "",
-        "- **전문 우선 + Append-only 보존**: `history.jsonl` 축약본보다 원본 세션 트랜스크립트를 우선 스캔하고, 직전 JSONL 원장을 승계 병합해 30일 TTL 삭제분도 영구 보존합니다.",
+        "- **전문 우선 + Append-only 보존**: `history.jsonl` 축약본보다 원본 세션 트랜스크립트를 우선 스캔하고, 직전 JSONL Record를 승계 병합해 30일 TTL 삭제분도 영구 보존합니다.",
         "- **서브에이전트·시스템 노이즈 배제**: 서브에이전트 위임 로그(`subagents/agent-*.jsonl`), 중단 마커, 단순 제어어(`clear`/`exit` 등)는 제외하고 사람이 직접 입력한 프롬프트만 추출합니다.",
         "- **공개 안전 정화(Redaction)**: 로컬 원본 파일은 일절 수정하지 않으며, 공개 저장소 기록 시 개인키·API 시크릿·JWT·이메일·전화번호·사설 IP·로컬 계정명·제3자 실명을 자동 마스킹합니다.",
         "- **수동 갱신 명령**: `central-docs --git-snapshot --git-push`",
@@ -5162,7 +5162,7 @@ def generate_index_markdown(
         readme_lines.extend([
             f"| **L4 세션 실행 궤적** | [`trajectories/README.md`](./trajectories/README.md) · [`trajectories/data/`](./trajectories/data/) | **Antigravity · Claude Code 주 세션 {trajectory_stats[0]:,}개** ({trajectory_stats[1]:,} 스텝) — 사용자 입력 · 에이전트 응답/생성 프롬프트 전문 · 도구 실행 기록 (400 KB 분할 MD + JSONL) |",
             "| **프롬프트 공개 쇼케이스** | [`prompts/README.md`](./prompts/README.md) · [`prompts/data/claude-and-antigravity.jsonl`](./prompts/data/claude-and-antigravity.jsonl) | **Claude Code · Antigravity 전체 프롬프트** — GitHub 웹 즉시 렌더링용 400 KB 이하 월별 분할 마크다운 + 정화 Raw JSONL |",
-            "| **프롬프트 시계열 원장** | [`prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md`](./prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md) | 도구·프로젝트 횡단 전체 사용자 프롬프트 단일 통합본 |",
+            "| **프롬프트 시계열 Record** | [`prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md`](./prompt__EXTRACTED__ALL_PROMPTS_TIMELINE.md) | 도구·프로젝트 횡단 전체 사용자 프롬프트 단일 통합본 |",
             "| **정규화 데이터셋** | [`prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl`](./prompt__EXTRACTED__ALL_PROMPTS_DATASET.jsonl) | 정화 완료된 전체 프롬프트 정규화 JSONL 데이터셋 |",
         ])
     readme_lines.extend([

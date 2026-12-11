@@ -1,11 +1,13 @@
 # 🔎 `dev-tools/central-docs-collector` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/dev-tools/central-docs-collector`
-- **총 커밋 수**: **18건**
+- **총 커밋 수**: **20건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `41bbd73` | `2026-12-11 15:30` | `ai-antigravity` (G) | coralstay | chore(runtime): Python 버전을 3.14.11로 고정 |  |
+| `d0e04ae` | `2026-12-11 00:50` | `ai-antigravity` (G) | coralstay | docs: 생성 문서 문구의 '원장' 용어를 단일 표준어 'Record'로 교체 |  |
 | `5102c50` | `2026-12-10 16:26` | `ai-antigravity` (G) | coralstay | feat(trajectories): L4 AI 세션 응답·생성 프롬프트·실행 궤적 Append-only 자동 수집 및 통합 검색 추가 |  |
 | `ef5f820` | `2026-12-10 14:56` | `ai-antigravity` (G) | coralstay | feat(prompts): GitHub 즉시 열람용 400KB 분할 prompts/ 쇼케이스 및 도구별 Raw JSONL 자동 생성 추가 |  |
 | `55e1d29` | `2026-12-10 14:33` | `ai-antigravity` (G) | coralstay | chore(launchd): 수동 온디맨드 수집 기본화 및 --notify 알림 기본 비활성화 |  |

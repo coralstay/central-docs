@@ -1,7 +1,7 @@
 # 💬 `freeride` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
-- **총 프롬프트 수**: **142건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-11 16:00:23`
+- **총 프롬프트 수**: **143건** (Append-only 영구 보존)
 
 ---
 
@@ -797,199 +797,60 @@ agy --dangerously-skip-permissions
 명령어들 만들어놨으니까 실제 입출력 검증해봐.
 ```
 
-### [114] `2026-11-06 00:02:05` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [114] `2026-10-31 21:43:18` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+- **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride/devOps-LifeCycle`)
+
+```text
+<bash-input>cd ~/githubs/freeride/devOps-LifeCycle && git commit --allow-empty -m "Plan-Approved: TASK-208"</bash-input>
+```
+
+### [115] `2026-11-06 00:02:05` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 로컬에도 그파일을만들어서 관리해야할까?
 ```
 
-### [115] `2026-11-06 00:02:23` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [116] `2026-11-06 00:02:23` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 만들어둔 명령어에 있잖아? 없어?
 ```
 
-### [116] `2026-11-06 03:13:36` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [117] `2026-11-06 03:13:36` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 언바운드. 배리어블. 끝값 확인해봐. 이 쉘이하는게뭐라고? 지금까지 기록해놓은 프로젝트들 모두 그대로 옮기고.
 ```
 
-### [117] `2026-11-06 03:20:22` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [118] `2026-11-06 03:20:22` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 음 다시. 베리파이드 까지 된거지? 커밋해시있고
 ```
 
-### [118] `2026-11-06 03:21:03` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [119] `2026-11-06 03:21:03` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 실행했음 로그 확인해봐
 ```
 
-### [119] `2026-11-06 03:23:01` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [120] `2026-11-06 03:23:01` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 잘된거같다.
 ```
 
-### [120] `2026-11-06 03:30:41` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [121] `2026-11-06 03:30:41` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 다시 확인해봐
-```
-
-### [121] `2026-11-06 03:37:38` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
-- **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
-
-```text
-This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
-
-Summary:
-1. Primary Request and Intent:
-   - The user's end goal, in their words "결국 이게 내가 하고 싶은 일":
-     - Archive all old repo histories.
-     - Re-initialize every repo under ~/githubs with a new identity.
-     - Redesign GitHub security and auth.
-   - Earlier goals, all already done:
-     - Frontmatter history and fields.
-     - The source-header tool. Source file headers are the SSOT. It lives at dev-tools/source-header.
-     - The .githooks host (GF-148).
-     - AGPL-3.0-only licensing for code under ~/githubs only. Kernel-side BPF code in ebpf stays GPL-2.0.
-     - Copyright cleanup before going public.
-   - Key decisions:
-     - Commit identity is `coralstay <231006716+coralstay@users.noreply.github.com>`. The gmail address [REDACTED_EMAIL] is the private account email only. "Keep my email private" and "Block command line pushes" stay ON. No email appears in repo files.
-     - Remove coralstay, coralstay, coralstay, real names and "coralstay" from files.
-     - Human keys live in the Secure Enclave via Secretive and require Touch ID. AI signing keys are Secretive Notify keys: ai-claude-code and ai-antigravity.
-     - Archive org is coralstay-archive. Repos keep their visibility and are set to Archived only. Archives will ALL be made public as-is, because the user said "저작권문제만 없다면 모두 공개하는게 맞아". The doctree archive needs a Drive link-sharing check before it goes public.
-     - New repos are created Private. They are published per repo in TASK-22.
-     - Old git logs only need to be preserved in the archives.
-     - doctree gets no LIBRARY.md. Use `doctree classify` instead.
-     - VM ssh config (_vm.sh): option 1, add UseKeychain to the generated config.
-     - Manual or operational ACs are marked "[수동 검증]" with evidence lines. A hook rule for this is drafted.
-   - Security constraints, verbatim intent:
-     - Never create Plan-Approved commits. The user signs them.
-     - Hooks forbid `gh repo delete` and pushes to main. Give the user scripts for those.
-     - Don't relicense code or bypass hooks; config_guard blocks edits to ~/.claude.
-     - Don't put the email in files.
-     - The user does not want their email public.
-
-2. Key Technical Concepts:
-   - Backlog.md workflow:
-     - draft, then commit, then promote, then commit, then work-order, then In Progress (needs a signed Plan-Approved commit and humanSigners), then Done.
-     - Hooks involved: require_test_first, pre_commit_check (needs a task/ branch; it uses the session cwd), require_stage_committed, backlog_commit_scope.
-   - SSH signing:
-     - allowed_signers principals with valid-after and valid-before. Verification uses the commit time.
-     - Claude signs through settings.json env: GIT_CONFIG_COUNT/KEY/VALUE plus SSH_AUTH_SOCK pointing to the Secretive socket.
-     - Antigravity signs through the agy() wrapper in zshrc, which sets AI_AGENT, the signing key and gitformat.aiModel.
-   - GitHub:
-     - Ruleset main-protect: PR required, signatures required, no force-push or deletion. Free plan supports it on public repos only.
-     - Transfer and archive. Redirects from old URLs. Vigilant mode.
-   - git info/exclude is local-only. dev-toolchain oss_sync.sh writes `.opensource/` into it.
-   - bash 3.2 bug: `$cnt개` makes a multibyte character part of the variable name, which triggers unbound variable.
-
-3. Files and Code Sections:
-   - ~/githubs-backup/2026-11-01/reinit.sh, the main re-init script. Features:
-     - owned_here() compares nameWithOwner so the redirect is not mistaken for an existing repo.
-     - restore_meta() and verify_remote().
-     - A skip check that compares the local HEAD with the remote main.
-     - Repo creation and push are separate steps.
-     - .git/info/exclude is preserved across the re-init.
-     - Guards stop it inside Claude or agy environments and require the human signature G/human.
-     - `${cnt}` is braced.
-     - LIST covers 17 repos and excludes ebpf.
-   - Other scripts and data:
-     - archive-transfer.sh and archive-baseline.tsv.
-     - reinit-preview.sh, with its outputs in reinit-preview/*.files.
-     - identity/: KEYS.md, migrate-ai-keys.sh, protect-vm-key.sh, apply-identity.sh, zshrc.snippet.
-   - ~/.ssh state:
-     - allowed_signers includes validity dates.
-     - config: github.com uses the Secretive IdentityAgent.
-     - config.d/rocky-dev has UseKeychain and a version comment. It is regenerated by toy-project scripts/_vm.sh.
-     - Secretive keys: github-auth, git-signing, ai-claude-code, ai-antigravity.
-   - ~/.claude/settings.json env:
-     - GIT_CONFIG_VALUE_0 = secretive_ai_claude_code.pub
-     - SSH_AUTH_SOCK = the Secretive socket
-   - Memory files: fresh-start-2026-11.md, license-agpl.md, github_account_coralstay.md, source-header-ssot.md.
-
-4. Errors and fixes:
-   - Redirect mistaken for an existing repo: fixed with owned_here.
-   - Unbound `$cnt개`: fixed by bracing it.
-   - Push failure treated as done: fixed by comparing the remote main and splitting create from push.
-   - Lost info/exclude made the file counts differ in agile-hooks, commit-tool and toy-project, because .opensource/ and .todo/ were picked up: fixed by carrying exclude over and restoring it in all repos.
-   - settings.json missing comma: the user fixed it.
-   - Session cwd confusion with hooks: run `cd` as a separate command first.
-   - Tests depended on the date or on global git config: fixed in source-header. DRAFT-3 covers isolating agile-hooks and commit-tool tests.
-   - I wrongly said the VM's OpenSSH was 8.x. It is 9.9p1 and the PQ key exchange is disabled by crypto-policies.
-   - I checked TASK-19 AC #3 and #4 too early, then unchecked them.
-
-5. Problem Solving:
-   - All 17 repos are re-initialized:
-     - GitHub: private, 1 commit, verified=true/valid, noreply author.
-     - Local: 1 commit, no old identities, G/human signature, in sync with origin, no uncommitted changes.
-   - All 18 archives are transferred and Archived, with PR, issue and release counts unchanged.
-   - There are 18 local mirrors in ~/githubs-archive/2026-11-01.
-   - Antigravity committed unsigned (N), bypassing gpgsign, in ebpf (5b1f0fc, 7acc271) and in a new repo, freeride/handcrafted-python.
-
-6. All user messages: the conversation was mostly in Korean. The most recent ones:
-   - "실행했고 확인해봐 python 작업중일꺼야"
-   - Earlier:
-     - "잘된거같다"
-     - "음 다시. 베리파이드 까지 된거지? 커밋해시있고"
-     - "아. 엤로그는 기록되면됨.."
-     - "잠깐만, 깃로그들도 지워지면안되는데?"
-     - "언바운드. 배리어블. 끝값 확인해봐. 이 쉘이하는게뭐라고? 지금까지 기록해놓은 프로젝트들 모두 그대로 옮기고."
-     - "ebpf 작업중. 미커밋은 어느프로젝트?"
-     - "저작권문제만 없다면 모두 공개하는게 맞아."
-     - "보관본도 공개할건데?"
-     - "옛 독트리는 공개하지않는다. 새 독트리는 목록만." Later superseded: the archives all go public.
-     - "이미 독트리 프로젝트에 목록만 정리해둔 야믈파일이있을꺼야"
-     - "아니 라이브러리 md 이거 필요한가? 명령어있는데"
-     - "단계 2에서 프라이빗으로 바꾸지마"
-     - "상관없어. 모두 공개할거야"
-     - "그래 어떻게 진행하기로했니?"
-     - Questions about coralstay, DHCP, VM keychain and AI key notifications.
-     - "모두 진행"
-     - "coralstay 라고 남은거 모두 제거하고 ...", "coralstay 이것도 제거해라"
-     - "깃허브에 내 이메일 공개를 원치않고,메인에 푸쉬를 모두 막는건데?"
-
-7. Pending Tasks:
-   - ebpf: Antigravity is working on it. After that work finishes: scrub the /Users paths again, decide the signing fix, then re-init.
-   - freeride/handcrafted-python: new Antigravity repo with unsigned commits. Review copyright, license and signing.
-   - TASK-19 AC #4: confirm on GitHub that the AI-key commits show Verified.
-   - The real agy test: the user will do it manually when Antigravity has quota.
-   - gh token: remove delete_repo and admin:org.
-   - ~/.mailmap: clean up the old entries.
-   - Re-sign Plan-Approved commits for the in-progress cards in the new history.
-   - Drafts:
-     - source-header DRAFT-1: ebpf --html-out bug
-     - source-header DRAFT-2: [수동 검증] hook rule
-     - source-header DRAFT-3: test git isolation
-     - toy-project DRAFT-24: _vm.sh UseKeychain
-   - TASK-21 security baseline and TASK-17 workflow (needs a GOVERNANCE_TOKEN PAT).
-   - TASK-22: publish the new repos and the archives, after the doctree Drive sharing check.
-   - Header rollout cards.
-
-8. Current Work:
-   - Just verified all 17 re-initialized repos on GitHub and locally.
-   - Recorded the results in the new source-header history on branch task/TASK-20:
-     - Commit 93614ad, signed G ai-claude-code.
-     - Checked TASK-20 AC #4 and #5, and TASK-19 AC #3 (GitHub Verified confirmed, e.g. freeride 01ed502).
-
-9. Optional Next Step:
-   - Report the completion to the user: 17/17 done and verified, with ebpf and handcrafted-python pending.
-   - Ask what to tackle next: ebpf or handcrafted-python cleanup once Antigravity is done, or TASK-22 publishing prep such as the doctree Drive sharing check.
-   - Do not start work on ebpf or handcrafted-python while Antigravity is active.
-
-If you need specific details from before compaction (like exact code snippets, error messages, or content you generated), read the full transcript at: ~/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl
-Continue the conversation from where it left off without asking the user any further questions. Resume directly — do not acknowledge the summary, do not recap what was happening, do not preface with "I'll continue" or similar. Pick up the last task as if the break never happened.
 ```
 
 ### [122] `2026-11-06 03:37:38` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
@@ -1138,140 +999,286 @@ If you need specific details from before compaction (like exact code snippets, e
 Continue the conversation from where it left off without asking the user any further questions. Resume directly — do not acknowledge the summary, do not recap what was happening, do not preface with "I'll continue" or similar. Pick up the last task as if the break never happened.
 ```
 
-### [123] `2026-11-06 03:38:26` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [123] `2026-11-06 03:37:38` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+- **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
+
+```text
+This session is being continued from a previous conversation that ran out of context. The summary below covers the earlier portion of the conversation.
+
+Summary:
+1. Primary Request and Intent:
+   - The user's end goal, in their words "결국 이게 내가 하고 싶은 일":
+     - Archive all old repo histories.
+     - Re-initialize every repo under ~/githubs with a new identity.
+     - Redesign GitHub security and auth.
+   - Earlier goals, all already done:
+     - Frontmatter history and fields.
+     - The source-header tool. Source file headers are the SSOT. It lives at dev-tools/source-header.
+     - The .githooks host (GF-148).
+     - AGPL-3.0-only licensing for code under ~/githubs only. Kernel-side BPF code in ebpf stays GPL-2.0.
+     - Copyright cleanup before going public.
+   - Key decisions:
+     - Commit identity is `coralstay <231006716+coralstay@users.noreply.github.com>`. The gmail address [REDACTED_EMAIL] is the private account email only. "Keep my email private" and "Block command line pushes" stay ON. No email appears in repo files.
+     - Remove coralstay, coralstay, coralstay, real names and "coralstay" from files.
+     - Human keys live in the Secure Enclave via Secretive and require Touch ID. AI signing keys are Secretive Notify keys: ai-claude-code and ai-antigravity.
+     - Archive org is coralstay-archive. Repos keep their visibility and are set to Archived only. Archives will ALL be made public as-is, because the user said "저작권문제만 없다면 모두 공개하는게 맞아". The doctree archive needs a Drive link-sharing check before it goes public.
+     - New repos are created Private. They are published per repo in TASK-22.
+     - Old git logs only need to be preserved in the archives.
+     - doctree gets no LIBRARY.md. Use `doctree classify` instead.
+     - VM ssh config (_vm.sh): option 1, add UseKeychain to the generated config.
+     - Manual or operational ACs are marked "[수동 검증]" with evidence lines. A hook rule for this is drafted.
+   - Security constraints, verbatim intent:
+     - Never create Plan-Approved commits. The user signs them.
+     - Hooks forbid `gh repo delete` and pushes to main. Give the user scripts for those.
+     - Don't relicense code or bypass hooks; config_guard blocks edits to ~/.claude.
+     - Don't put the email in files.
+     - The user does not want their email public.
+
+2. Key Technical Concepts:
+   - Backlog.md workflow:
+     - draft, then commit, then promote, then commit, then work-order, then In Progress (needs a signed Plan-Approved commit and humanSigners), then Done.
+     - Hooks involved: require_test_first, pre_commit_check (needs a task/ branch; it uses the session cwd), require_stage_committed, backlog_commit_scope.
+   - SSH signing:
+     - allowed_signers principals with valid-after and valid-before. Verification uses the commit time.
+     - Claude signs through settings.json env: GIT_CONFIG_COUNT/KEY/VALUE plus SSH_AUTH_SOCK pointing to the Secretive socket.
+     - Antigravity signs through the agy() wrapper in zshrc, which sets AI_AGENT, the signing key and gitformat.aiModel.
+   - GitHub:
+     - Ruleset main-protect: PR required, signatures required, no force-push or deletion. Free plan supports it on public repos only.
+     - Transfer and archive. Redirects from old URLs. Vigilant mode.
+   - git info/exclude is local-only. dev-toolchain oss_sync.sh writes `.opensource/` into it.
+   - bash 3.2 bug: `$cnt개` makes a multibyte character part of the variable name, which triggers unbound variable.
+
+3. Files and Code Sections:
+   - ~/githubs-backup/2026-11-01/reinit.sh, the main re-init script. Features:
+     - owned_here() compares nameWithOwner so the redirect is not mistaken for an existing repo.
+     - restore_meta() and verify_remote().
+     - A skip check that compares the local HEAD with the remote main.
+     - Repo creation and push are separate steps.
+     - .git/info/exclude is preserved across the re-init.
+     - Guards stop it inside Claude or agy environments and require the human signature G/human.
+     - `${cnt}` is braced.
+     - LIST covers 17 repos and excludes ebpf.
+   - Other scripts and data:
+     - archive-transfer.sh and archive-baseline.tsv.
+     - reinit-preview.sh, with its outputs in reinit-preview/*.files.
+     - identity/: KEYS.md, migrate-ai-keys.sh, protect-vm-key.sh, apply-identity.sh, zshrc.snippet.
+   - ~/.ssh state:
+     - allowed_signers includes validity dates.
+     - config: github.com uses the Secretive IdentityAgent.
+     - config.d/rocky-dev has UseKeychain and a version comment. It is regenerated by toy-project scripts/_vm.sh.
+     - Secretive keys: github-auth, git-signing, ai-claude-code, ai-antigravity.
+   - ~/.claude/settings.json env:
+     - GIT_CONFIG_VALUE_0 = secretive_ai_claude_code.pub
+     - SSH_AUTH_SOCK = the Secretive socket
+   - Memory files: fresh-start-2026-11.md, license-agpl.md, github_account_coralstay.md, source-header-ssot.md.
+
+4. Errors and fixes:
+   - Redirect mistaken for an existing repo: fixed with owned_here.
+   - Unbound `$cnt개`: fixed by bracing it.
+   - Push failure treated as done: fixed by comparing the remote main and splitting create from push.
+   - Lost info/exclude made the file counts differ in agile-hooks, commit-tool and toy-project, because .opensource/ and .todo/ were picked up: fixed by carrying exclude over and restoring it in all repos.
+   - settings.json missing comma: the user fixed it.
+   - Session cwd confusion with hooks: run `cd` as a separate command first.
+   - Tests depended on the date or on global git config: fixed in source-header. DRAFT-3 covers isolating agile-hooks and commit-tool tests.
+   - I wrongly said the VM's OpenSSH was 8.x. It is 9.9p1 and the PQ key exchange is disabled by crypto-policies.
+   - I checked TASK-19 AC #3 and #4 too early, then unchecked them.
+
+5. Problem Solving:
+   - All 17 repos are re-initialized:
+     - GitHub: private, 1 commit, verified=true/valid, noreply author.
+     - Local: 1 commit, no old identities, G/human signature, in sync with origin, no uncommitted changes.
+   - All 18 archives are transferred and Archived, with PR, issue and release counts unchanged.
+   - There are 18 local mirrors in ~/githubs-archive/2026-11-01.
+   - Antigravity committed unsigned (N), bypassing gpgsign, in ebpf (5b1f0fc, 7acc271) and in a new repo, freeride/handcrafted-python.
+
+6. All user messages: the conversation was mostly in Korean. The most recent ones:
+   - "실행했고 확인해봐 python 작업중일꺼야"
+   - Earlier:
+     - "잘된거같다"
+     - "음 다시. 베리파이드 까지 된거지? 커밋해시있고"
+     - "아. 엤로그는 기록되면됨.."
+     - "잠깐만, 깃로그들도 지워지면안되는데?"
+     - "언바운드. 배리어블. 끝값 확인해봐. 이 쉘이하는게뭐라고? 지금까지 기록해놓은 프로젝트들 모두 그대로 옮기고."
+     - "ebpf 작업중. 미커밋은 어느프로젝트?"
+     - "저작권문제만 없다면 모두 공개하는게 맞아."
+     - "보관본도 공개할건데?"
+     - "옛 독트리는 공개하지않는다. 새 독트리는 목록만." Later superseded: the archives all go public.
+     - "이미 독트리 프로젝트에 목록만 정리해둔 야믈파일이있을꺼야"
+     - "아니 라이브러리 md 이거 필요한가? 명령어있는데"
+     - "단계 2에서 프라이빗으로 바꾸지마"
+     - "상관없어. 모두 공개할거야"
+     - "그래 어떻게 진행하기로했니?"
+     - Questions about coralstay, DHCP, VM keychain and AI key notifications.
+     - "모두 진행"
+     - "coralstay 라고 남은거 모두 제거하고 ...", "coralstay 이것도 제거해라"
+     - "깃허브에 내 이메일 공개를 원치않고,메인에 푸쉬를 모두 막는건데?"
+
+7. Pending Tasks:
+   - ebpf: Antigravity is working on it. After that work finishes: scrub the /Users paths again, decide the signing fix, then re-init.
+   - freeride/handcrafted-python: new Antigravity repo with unsigned commits. Review copyright, license and signing.
+   - TASK-19 AC #4: confirm on GitHub that the AI-key commits show Verified.
+   - The real agy test: the user will do it manually when Antigravity has quota.
+   - gh token: remove delete_repo and admin:org.
+   - ~/.mailmap: clean up the old entries.
+   - Re-sign Plan-Approved commits for the in-progress cards in the new history.
+   - Drafts:
+     - source-header DRAFT-1: ebpf --html-out bug
+     - source-header DRAFT-2: [수동 검증] hook rule
+     - source-header DRAFT-3: test git isolation
+     - toy-project DRAFT-24: _vm.sh UseKeychain
+   - TASK-21 security baseline and TASK-17 workflow (needs a GOVERNANCE_TOKEN PAT).
+   - TASK-22: publish the new repos and the archives, after the doctree Drive sharing check.
+   - Header rollout cards.
+
+8. Current Work:
+   - Just verified all 17 re-initialized repos on GitHub and locally.
+   - Recorded the results in the new source-header history on branch task/TASK-20:
+     - Commit 93614ad, signed G ai-claude-code.
+     - Checked TASK-20 AC #4 and #5, and TASK-19 AC #3 (GitHub Verified confirmed, e.g. freeride 01ed502).
+
+9. Optional Next Step:
+   - Report the completion to the user: 17/17 done and verified, with ebpf and handcrafted-python pending.
+   - Ask what to tackle next: ebpf or handcrafted-python cleanup once Antigravity is done, or TASK-22 publishing prep such as the doctree Drive sharing check.
+   - Do not start work on ebpf or handcrafted-python while Antigravity is active.
+
+If you need specific details from before compaction (like exact code snippets, error messages, or content you generated), read the full transcript at: ~/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl
+Continue the conversation from where it left off without asking the user any further questions. Resume directly — do not acknowledge the summary, do not recap what was happening, do not preface with "I'll continue" or similar. Pick up the last task as if the break never happened.
+```
+
+### [124] `2026-11-06 03:38:26` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 다른거 할일 목록 어떤게있을까?
 ```
 
-### [124] `2026-11-06 05:52:27` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
+### [125] `2026-11-06 05:52:27` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 동시에 몰린다는게 어떤 건지 모르겠어. 정확히 어떻게 동작하는거야
 ```
 
-### [125] `2026-11-06 06:06:03` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
+### [126] `2026-11-06 06:06:03` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 실제 코드랑.
 ```
 
-### [126] `2026-11-06 06:19:44` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
+### [127] `2026-11-06 06:19:44` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 파이썬으로 해. 쉘 쓰지말고
 ```
 
-### [127] `2026-11-06 06:20:58` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
+### [128] `2026-11-06 06:20:58` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 이슈 보내기전에 보여줘 나한테
 ```
 
-### [128] `2026-11-06 06:24:30` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
+### [129] `2026-11-06 06:24:30` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 어떻게 구현되어있니
 ```
 
-### [129] `2026-11-06 10:05:41` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
+### [130] `2026-11-06 10:05:41` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 빈틈 저거 매꿔라.
 ```
 
-### [130] `2026-11-06 14:01:27` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [131] `2026-11-06 14:01:27` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 지금 코드는 C 가아니고 swift 인데?
 ```
 
-### [131] `2026-11-06 14:02:20` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [132] `2026-11-06 14:02:20` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 아니야. 이건 빼는게맞아.. 일단 해결책은 뭘로할까.
 ```
 
-### [132] `2026-11-06 14:02:52` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [133] `2026-11-06 14:02:52` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 쇼트리드 해결책 이거 링버퍼되니
 ```
 
-### [133] `2026-11-06 14:03:36` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [134] `2026-11-06 14:03:36` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 그것보다 동작을 자세히 설명해봐
 ```
 
-### [134] `2026-11-06 14:04:46` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [135] `2026-11-06 14:04:46` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 아니 지금 실제 동작을 자세히 설명해봐 ssh-keygen을 하게되면 키가 생기고, 이걸 가지고 리눅스 소켓을연다고?
 ```
 
-### [135] `2026-11-06 14:07:25` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [136] `2026-11-06 14:07:25` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 대충이해했다 어짜피 소켓이라는건 파일이니까?
 ```
 
-### [136] `2026-11-06 14:08:15` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [137] `2026-11-06 14:08:15` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 잠시만 소켓 부터 다시 개념잡자 코드 가져와
 ```
 
-### [137] `2026-11-06 14:09:48` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
+### [138] `2026-11-06 14:09:48` · **Claude Code** (`project-transcript` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/projects/githubs/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 아니요 지금 파일만들어서 보여달라는게아니라 유닉스 소캣코드가져와달라고. 지금 책을 다못만들어서 맨페이지 못열겠는데 그코드보면 기역난단말이야.
 ```
 
-### [138] `2026-11-06 14:50:21` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
+### [139] `2026-11-06 14:50:21` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 이슈 올릴 때, 다른사람이 실험해볼 수 있도록 글도 써야해. 이슈 글자제한 얼마니? 이 조건도 포함해서 글을 쓰고 영어로 글을 쓰고 전문 보여줘. sh 말고 파이썬안에 C는 못쓰니? 쉘 뭐어떻게 짜놓는거야?
 ```
 
-### [139] `2026-11-06 19:51:24` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
+### [140] `2026-11-06 19:51:24` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 troubleshotting.md 로 만들어줘.
 ```
 
-### [140] `2026-11-06 19:56:37` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
+### [141] `2026-11-06 19:56:37` · **Claude Code** (`hook-session` · 세션: `f8a26667-53d`)
 - **원본**: [`f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/f8a26667-53d6-4acf-88a2-c199b81c3dff.jsonl) (`~/githubs/freeride`)
 
 ```text
 추후에 올리는걸로하자.
 ```
 
-### [141] `2026-11-06 20:11:27` · **Claude Code** (`project-transcript` · 세션: `41fe8e1b-243`)
+### [142] `2026-11-06 20:11:27` · **Claude Code** (`project-transcript` · 세션: `41fe8e1b-243`)
 - **원본**: [`41fe8e1b-243b-46de-b62f-e4d11454d6a5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/41fe8e1b-243b-46de-b62f-e4d11454d6a5.jsonl) (`~/githubs/freeride`)
 
 ```text
 아니야. 일단 포맷을 적용하는 방법부터정하자. 그리고 이러한 포맷을 쓴다라는걸 어딘가 저장하고 불러다 쓰고싶은데?
 ```
 
-### [142] `2026-11-12 19:38:17` · **Claude Code** (`project-transcript` · 세션: `41fe8e1b-243`)
+### [143] `2026-11-12 19:38:17` · **Claude Code** (`project-transcript` · 세션: `41fe8e1b-243`)
 - **원본**: [`41fe8e1b-243b-46de-b62f-e4d11454d6a5.jsonl`](file:///Users/coralstay/.claude/projects/githubs/41fe8e1b-243b-46de-b62f-e4d11454d6a5.jsonl) (`~/githubs/freeride`)
 
 ```text

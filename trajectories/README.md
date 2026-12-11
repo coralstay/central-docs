@@ -3,9 +3,9 @@
 Antigravity 및 Claude Code 주 세션의 **사용자 입력 · 에이전트가 출력한 프롬프트/응답 전문 · 도구 호출 및 실행 결과**를
 시간순으로 영구 보존(Append-only)하고 공개 안전 정화(Redaction)하여 제공하는 `L4 · Execution Trace` 아카이브입니다.
 
-- **최종 갱신**: `2026-12-10 16:30:06`
-- **총 보존 세션 수**: **61개** (Antigravity: `43개` / Claude Code: `18개`)
-- **총 기록 스텝**: **57,890건** (에이전트 응답·생성 프롬프트 `4,118건` / 도구 호출 `25,273회`)
+- **최종 갱신**: `2026-12-11 16:00:22`
+- **총 보존 세션 수**: **63개** (Antigravity: `45개` / Claude Code: `18개`)
+- **총 기록 스텝**: **62,297건** (에이전트 응답·생성 프롬프트 `5,158건` / 도구 호출 `26,897회`)
 - **상위 아카이브**: [`central-docs` 루트](../README.md) · [`PROMPT_HIERARCHY.md`](../PROMPT_HIERARCHY.md) · [`prompts/README.md`](../prompts/README.md)
 
 ---
@@ -14,10 +14,12 @@ Antigravity 및 Claude Code 주 세션의 **사용자 입력 · 에이전트가 
 
 | 최근 시각 | 도구 | 저장소 버킷 | 세션 ID | 사용자 | 응답·프롬프트 | 도구 호출 | 대본 (400KB 분할) | JSONL |
 | :--- | :--- | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
-| `2026-12-10 16:28` | `Antigravity CLI` | `github-gardenning` | `acb4a18e` | 110 | **163** | 1,589 | [열기 (Part 1/6)](./sessions/antigravity/2026-11-05_acb4a18e-part1.md) | [JSONL](./data/acb4a18e-9233-4ccc-8397-1d48a31f7df9.jsonl) (3.2 MB) |
-| `2026-12-10 16:27` | `Claude Code` | `toy-project/react-next-spring-postgresql-terraform-aws` | `3e85207d` | 57 | **315** | 513 | [열기 (Part 1/3)](./sessions/claude/2026-11-17_3e85207d-part1.md) | [JSONL](./data/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl) (1.3 MB) |
-| `2026-12-10 16:22` | `Antigravity CLI` | `_global` | `4e70170e` | 21 | **46** | 645 | [열기 (Part 1/3)](./sessions/antigravity/2026-12-09_4e70170e-part1.md) | [JSONL](./data/4e70170e-cd6d-4907-a37c-7ee75f957c24.jsonl) (1.2 MB) |
-| `2026-12-10 16:15` | `Claude Code` | `coralstay-software-factory/claude-code-agile-hooks` | `69deb7c6` | 171 | **532** | 1,408 | [열기 (Part 1/6)](./sessions/claude/2026-11-17_69deb7c6-part1.md) | [JSONL](./data/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (3.2 MB) |
+| `2026-12-11 15:59` | `Antigravity CLI` | `_global` | `3e8b2b09` | 56 | **112** | 843 | [열기 (Part 1/3)](./sessions/antigravity/2026-12-10_3e8b2b09-part1.md) | [JSONL](./data/3e8b2b09-36cc-443c-93b1-4c9e5a82ffa8.jsonl) (1.5 MB) |
+| `2026-12-11 15:59` | `Antigravity CLI` | `github-gardenning` | `43a08e20` | 7 | **7** | 146 | [열기 (단일)](./sessions/antigravity/2026-12-11_43a08e20.md) | [JSONL](./data/43a08e20-ecb6-4972-88c8-ee9498e78cc2.jsonl) (218.7 KB) |
+| `2026-12-11 15:26` | `Claude Code` | `coralstay-software-factory/claude-code-agile-hooks` | `69deb7c6` | 180 | **1,397** | 1,813 | [열기 (Part 1/9)](./sessions/claude/2026-11-17_69deb7c6-part1.md) | [JSONL](./data/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (4.7 MB) |
+| `2026-12-11 15:26` | `Claude Code` | `toy-project/react-next-spring-postgresql-terraform-aws` | `3e85207d` | 58 | **327** | 531 | [열기 (Part 1/3)](./sessions/claude/2026-11-17_3e85207d-part1.md) | [JSONL](./data/3e85207d-c87c-4c4d-9eab-60db48cfb6f9.jsonl) (1.4 MB) |
+| `2026-12-10 21:34` | `Antigravity CLI` | `_global` | `4e70170e` | 28 | **89** | 857 | [열기 (Part 1/4)](./sessions/antigravity/2026-12-09_4e70170e-part1.md) | [JSONL](./data/4e70170e-cd6d-4907-a37c-7ee75f957c24.jsonl) (1.6 MB) |
+| `2026-12-10 16:31` | `Antigravity CLI` | `github-gardenning` | `acb4a18e` | 110 | **164** | 1,589 | [열기 (Part 1/6)](./sessions/antigravity/2026-11-05_acb4a18e-part1.md) | [JSONL](./data/acb4a18e-9233-4ccc-8397-1d48a31f7df9.jsonl) (3.2 MB) |
 | `2026-12-10 16:09` | `Antigravity CLI` | `dev-tools/ebpf-wire-to-code-tracer` | `146f4985` | 66 | **265** | 2,919 | [열기 (Part 1/8)](./sessions/antigravity/2026-11-04_146f4985-part1.md) | [JSONL](./data/146f4985-d8df-4e02-97ec-0ce0d74ab165.jsonl) (4.7 MB) |
 | `2026-12-10 13:32` | `Antigravity CLI` | `_global` | `4568bb90` | 7 | **11** | 128 | [열기 (단일)](./sessions/antigravity/2026-12-10_4568bb90.md) | [JSONL](./data/4568bb90-6018-46ac-93a8-e6acbc1e0dd3.jsonl) (176.3 KB) |
 | `2026-12-08 19:08` | `Antigravity CLI` | `freeride/handcrafted-python` | `d7d7085d` | 231 | **370** | 4,260 | [열기 (Part 1/14)](./sessions/antigravity/2026-10-30_d7d7085d-part1.md) | [JSONL](./data/d7d7085d-2361-43d5-be03-2844675c99ac.jsonl) (7.8 MB) |

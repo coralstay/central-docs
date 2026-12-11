@@ -68,6 +68,21 @@ dev-toolchain workspace bootstrap
 # 지금 머신 상태를 목록 파일로 다시 기록
 dev-toolchain workspace capture
 
+# 전체 저장소 × asdf 런타임 매트릭스 조회 (workspace/repos.tsv 단일 SSOT 기준)
+dev-toolchain runtime matrix
+dev-toolchain runtime matrix --format markdown
+
+# 특정 저장소 1곳의 런타임 상속 경로·감지 파일 상세 진단
+dev-toolchain runtime inspect freeride/databases
+
+# 런타임 핀 누락·전역 SSOT 불일치 게이트 검사 (어긋나면 종료 코드 1)
+dev-toolchain runtime check --runtime python
+
+# 패치 버전 지정 (기본 dry-run 미리보기; 실제 수정은 --apply, # @oss 주석 보존 + decision-25 담당 경계 적용)
+dev-toolchain runtime patch python 3.14.11
+dev-toolchain runtime patch python 3.14.11 --apply --actor antigravity
+dev-toolchain runtime patch python 3.14.x --update-global --apply
+
 # 전체 명령어 및 옵션 도움말 출력
 dev-toolchain --help
 ```
@@ -104,7 +119,7 @@ nodejs lts
 pnpm 10.33.0
 java temurin-25.0.2+10.0.LTS
 gradle 9.4.1
-python 3.12.13
+python 3.14.11
 uv 0.12.9
 rust 1.94.0
 golang 1.26.1
@@ -122,7 +137,7 @@ golang 1.26.1
 ### 2계층: 프로젝트별 로컬 오버라이드 (`<project>/.tool-versions`)
 ```text
 # 예: freeride/doctree/.tool-versions
-python 3.12.13
+python 3.14.11
 uv 0.12.9
 # @oss python  ruff             0.16.5
 # @oss python  vulture          v2.16
@@ -259,7 +274,7 @@ git clone https://github.com/coralstay/dev-toolchain.git && cd dev-toolchain
 == Install list ==
   nodejs  lts
   pnpm    10.33.0
-  python  3.12.13
+  python  3.14.11
   rust    1.94.0
   golang  1.26.1
 
@@ -314,7 +329,7 @@ git clone https://github.com/coralstay/dev-toolchain.git && cd dev-toolchain
 | &nbsp;&nbsp;└ pnpm (동반)   | `10.33.0`                 |
 | ☕ Java (Temurin)           | `temurin-25.0.2+10.0.LTS` |
 | &nbsp;&nbsp;└ gradle (동반) | `9.4.1`                   |
-| 🐍 Python                   | `3.12.13`                 |
+| 🐍 Python                   | `3.14.11`                 |
 | 🦀 Rust                     | `1.94.0`                  |
 | 🐹 Go                       | `1.26.1`                  |
 

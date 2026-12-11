@@ -305,9 +305,9 @@ corpora:
   track: business
   slug: 한국회계기준원-K-IFRS-제1107호-금융상품-공시
   category_id: business.accounting
-- id: contents:devOps-LifeCycle/docs-podman-io-en-stable
+- id: contents:cloud-devops/docs-podman-io-en-stable
   kind: contents
-  track: devOps-LifeCycle
+  track: cloud-devops
   slug: docs-podman-io-en-stable
   category_id: infrastructure.containers-cloud
 - id: contents:handcrafted-cpp/01_알고리즘교안
@@ -3245,6 +3245,89 @@ corpora:
   track: research
   slug: Using-LLMs-for-Interpretation-of-Building-Regulations-2024
   category_id: papers.ai-ml
+- id: oss:containerd@v2.0.2
+  kind: opensource
+  track: cloud-devops
+  slug: containerd
+  category_id: opensource.devops-cloud
+  version: v2.0.2
+  linked_tracks:
+  - cloud-devops
+- id: oss:docker-docs@main-5d9e0a17ab35
+  kind: opensource
+  track: cloud-devops
+  slug: docker-docs
+  category_id: opensource.devops-cloud
+  version: main-5d9e0a17ab35
+  linked_tracks:
+  - cloud-devops
+  - software-architecture
+- id: oss:graphql-spec@October2021
+  kind: opensource
+  track: cloud-devops
+  slug: graphql-spec
+  category_id: opensource.devops-cloud
+  version: October2021
+  linked_tracks:
+  - cloud-devops
+  - software-architecture
+- id: oss:kubernetes@v1.32.0
+  kind: opensource
+  track: cloud-devops
+  slug: kubernetes
+  category_id: opensource.devops-cloud
+  version: v1.32.0
+  linked_tracks:
+  - cloud-devops
+  - research
+  - networking
+  - software-architecture
+- id: oss:kubernetes-website@release-1.32-a6b9d383dfe5
+  kind: opensource
+  track: cloud-devops
+  slug: kubernetes-website
+  category_id: opensource.devops-cloud
+  version: release-1.32-a6b9d383dfe5
+  linked_tracks:
+  - cloud-devops
+  - software-architecture
+- id: oss:moby@v27.5.0
+  kind: opensource
+  track: cloud-devops
+  slug: moby
+  category_id: opensource.devops-cloud
+  version: v27.5.0
+  linked_tracks:
+  - cloud-devops
+- id: oss:opentelemetry-specification@v1.40.0
+  kind: opensource
+  track: cloud-devops
+  slug: opentelemetry-specification
+  category_id: opensource.devops-cloud
+  version: v1.40.0
+  linked_tracks:
+  - cloud-devops
+  - handcrafted-python
+  - networking
+  - software-architecture
+- id: oss:prometheus@v3.1.0
+  kind: opensource
+  track: cloud-devops
+  slug: prometheus
+  category_id: opensource.devops-cloud
+  version: v3.1.0
+  linked_tracks:
+  - cloud-devops
+  - handcrafted-python
+  - software-architecture
+- id: oss:terraform@v1.10.3
+  kind: opensource
+  track: cloud-devops
+  slug: terraform
+  category_id: opensource.devops-cloud
+  version: v1.10.3
+  linked_tracks:
+  - cloud-devops
 - id: oss:jmeter@v5.6.3
   kind: opensource
   track: coding-style-refactoring-principles
@@ -3278,8 +3361,8 @@ corpora:
   version: REL_17_2
   linked_tracks:
   - databases
-  - devOps-LifeCycle
   - research
+  - software-architecture
 - id: oss:sqlfluff@3.3.0
   kind: opensource
   track: databases
@@ -3304,79 +3387,6 @@ corpora:
   version: 3.48.0
   linked_tracks:
   - databases
-- id: oss:containerd@v2.0.2
-  kind: opensource
-  track: devOps-LifeCycle
-  slug: containerd
-  category_id: opensource.devops-cloud
-  version: v2.0.2
-  linked_tracks:
-  - devOps-LifeCycle
-- id: oss:docker-docs@main-5d9e0a17ab35
-  kind: opensource
-  track: devOps-LifeCycle
-  slug: docker-docs
-  category_id: opensource.devops-cloud
-  version: main-5d9e0a17ab35
-  linked_tracks:
-  - devOps-LifeCycle
-- id: oss:graphql-spec@October2021
-  kind: opensource
-  track: devOps-LifeCycle
-  slug: graphql-spec
-  category_id: opensource.devops-cloud
-  version: October2021
-  linked_tracks:
-  - devOps-LifeCycle
-- id: oss:kubernetes@v1.32.0
-  kind: opensource
-  track: devOps-LifeCycle
-  slug: kubernetes
-  category_id: opensource.devops-cloud
-  version: v1.32.0
-  linked_tracks:
-  - devOps-LifeCycle
-  - research
-- id: oss:kubernetes-website@release-1.32-a6b9d383dfe5
-  kind: opensource
-  track: devOps-LifeCycle
-  slug: kubernetes-website
-  category_id: opensource.devops-cloud
-  version: release-1.32-a6b9d383dfe5
-  linked_tracks:
-  - devOps-LifeCycle
-- id: oss:moby@v27.5.0
-  kind: opensource
-  track: devOps-LifeCycle
-  slug: moby
-  category_id: opensource.devops-cloud
-  version: v27.5.0
-  linked_tracks:
-  - devOps-LifeCycle
-- id: oss:opentelemetry-specification@v1.40.0
-  kind: opensource
-  track: devOps-LifeCycle
-  slug: opentelemetry-specification
-  category_id: opensource.devops-cloud
-  version: v1.40.0
-  linked_tracks:
-  - devOps-LifeCycle
-- id: oss:prometheus@v3.1.0
-  kind: opensource
-  track: devOps-LifeCycle
-  slug: prometheus
-  category_id: opensource.devops-cloud
-  version: v3.1.0
-  linked_tracks:
-  - devOps-LifeCycle
-- id: oss:terraform@v1.10.3
-  kind: opensource
-  track: devOps-LifeCycle
-  slug: terraform
-  category_id: opensource.devops-cloud
-  version: v1.10.3
-  linked_tracks:
-  - devOps-LifeCycle
 - id: oss:bcc@v0.31.0
   kind: opensource
   track: handcrafted-cpp
@@ -3426,9 +3436,10 @@ corpora:
   version: v6.12.6
   linked_tracks:
   - handcrafted-cpp
-  - devOps-LifeCycle
   - it-certifications
   - research
+  - networking
+  - software-architecture
 - id: oss:man-pages@man-pages-6.9.1
   kind: opensource
   track: handcrafted-cpp

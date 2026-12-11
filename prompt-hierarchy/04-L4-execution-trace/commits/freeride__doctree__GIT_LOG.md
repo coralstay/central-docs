@@ -1,11 +1,15 @@
 # 🔎 `freeride/doctree` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/freeride/doctree`
-- **총 커밋 수**: **14건**
+- **총 커밋 수**: **18건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `e1cd7ff` | `2026-12-11 15:30` | `ai-antigravity` (G) | coralstay | chore(runtime): Python 버전을 3.14.11로 고정 |  |
+| `8ea4126` | `2026-12-11 00:50` | `ai-antigravity` (G) | coralstay | docs: README '원장' 용어를 단일 표준어 'Record'로 교체 |  |
+| `f28470c` | `2026-12-10 22:57` | `ai-antigravity` (G) | coralstay | feat: add tree/corpus auditors, skeleton resetter, and 17-track split (cloud-devops, software-architecture, networking) |  |
+| `4df6a70` | `2026-12-10 16:59` | `ai-antigravity` (G) | coralstay | docs(readme): 7개 패키지·349개 테스트·6,352 Stmts / 1,896 Branches 실측 수치로 드리프트 교정 |  |
 | `fdcac5f` | `2026-12-10 16:21` | `ai-antigravity` (G) | coralstay | refactor(oss): 고정 권수 하드코딩 제거 — doctree 라이브 SSOT 포인터(category_tree·content_category_map·local_corpus_map·snapshots) 동적 연동 |  |
 | `d626b1a` | `2026-12-10 16:11` | `ai-antigravity` (G) | coralstay | feat(oss): 234권 공식문서·국제/국가 표준·최신 릴리즈 소스 허브(reference_hub) 및 doctree oss CLI 추가 |  |
 | `11b9d05` | `2026-12-10 11:52` | `ai-antigravity` (G) | coralstay | docs(catalog): 로컬 234권 전수 판권지 Vision OCR 기반 ISBN-13 재검증 및 구매·소장 시점 추정 대장 수록 |  |

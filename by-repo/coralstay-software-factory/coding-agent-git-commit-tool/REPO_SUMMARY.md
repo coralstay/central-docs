@@ -1,7 +1,7 @@
 # 📂 `coralstay-software-factory/coding-agent-git-commit-tool` 프롬프트 · 컨텍스트 계층 요약 (`L0`~`L4`)
 
-- **갱신 일시**: `2026-12-10 16:30:07`
-- **핵심 결정·메모리·규칙·플랜·마찰**: **97개** | **프롬프트(L3)**: **382건** | **Git 커밋(L4)**: **36건** | **세션 궤적(L4)**: **0개**
+- **갱신 일시**: `2026-12-11 16:00:23`
+- **핵심 결정·메모리·규칙·플랜·마찰**: **98개** | **프롬프트(L3)**: **382건** | **Git 커밋(L4)**: **37건** | **세션 궤적(L4)**: **0개**
 
 ## 🏛️ 계층별 자산 분포
 
@@ -10,8 +10,8 @@
 | 🛡️ L0 · System / Constitution (최상위 불변 정책 · 전역 규칙) | `00-L0-system-policy/` | 2 |  |
 | 🏛️ L1 · Developer Spec & Long-Term Memory (저장소 규범 · ADR · 장기 메모리) | `01-L1-repo-context/` | 136 |  |
 | 🧩 L2 · Skills · Commands · Hooks (재사용 프롬프트 카탈로그 & 도구 스키마) | `02-L2-skills-tools/` | 3 |  |
-| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 180 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (382건) |
-| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (36커밋) |
+| 💬 L3 · User Intent & Working Plans (사용자 프롬프트 · 실행 계획 · 태스크) | `03-L3-intent-prompts/` | 181 | [`PROMPTS.md`](./03-L3-intent-prompts/PROMPTS.md) (382건) |
+| 🔎 L4 · Execution Trace & Evidence (Git 커밋 · 실행 궤적 · 시행착오 · 감사 로그) | `04-L4-execution-trace/` | 0 | [`GIT_LOG.md`](./04-L4-execution-trace/GIT_LOG.md) (37커밋) |
 
 ## 🧭 핵심 결정 · 메모리 · 규칙 · 플랜 · 마찰
 
@@ -113,4 +113,5 @@
 | `L3-intent-prompts` | `backlog-draft` | [`coralstay-software-factory/components/coding-agent-git-commit-tool/backlog/drafts/draft-19 - 트레일러-정합성을-CI에서-검사한다-—-required-status-check.md`](file:///Users/coralstay/githubs/coralstay-software-factory/components/coding-agent-git-commit-tool/backlog/drafts/draft-19%20-%20트레일러-정합성을-CI에서-검사한다-—-required-status-check.md) | [`decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__drafts__draft-19_-_트레일러-정합성을-CI에서-검사한다-—-required-status-check.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/coding-agent-git-commit-tool/03-L3-intent-prompts/plans/decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__drafts__draft-19_-_트레일러-정합성을-CI에서-검사한다-—-required-status-check.md) | 2026-11-01 21:56 |
 | `L3-intent-prompts` | `backlog-draft` | [`coralstay-software-factory/components/coding-agent-git-commit-tool/backlog/drafts/draft-20 - 원격-보호-범위-확대-검토-—-task-브랜치-PR-필수-서명-태그.md`](file:///Users/coralstay/githubs/coralstay-software-factory/components/coding-agent-git-commit-tool/backlog/drafts/draft-20%20-%20원격-보호-범위-확대-검토-—-task-브랜치-PR-필수-서명-태그.md) | [`decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__drafts__draft-20_-_원격-보호-범위-확대-검토-—-task-브랜치-PR-필수-서명-태그.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/coding-agent-git-commit-tool/03-L3-intent-prompts/plans/decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__drafts__draft-20_-_원격-보호-범위-확대-검토-—-task-브랜치-PR-필수-서명-태그.md) | 2026-10-03 16:36 |
 | `L3-intent-prompts` | `backlog-draft` | [`coralstay-software-factory/components/coding-agent-git-commit-tool/backlog/drafts/draft-21 - 다이어그램-소스를-저장소에-들이고-빌드-파이프라인을-세운다.md`](file:///Users/coralstay/githubs/coralstay-software-factory/components/coding-agent-git-commit-tool/backlog/drafts/draft-21%20-%20다이어그램-소스를-저장소에-들이고-빌드-파이프라인을-세운다.md) | [`decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__drafts__draft-21_-_다이어그램-소스를-저장소에-들이고-빌드-파이프라인을-세운다.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/coding-agent-git-commit-tool/03-L3-intent-prompts/plans/decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__drafts__draft-21_-_다이어그램-소스를-저장소에-들이고-빌드-파이프라인을-세운다.md) | 2026-10-03 16:36 |
+| `L3-intent-prompts` | `backlog-draft` | [`coralstay-software-factory/components/coding-agent-git-commit-tool/backlog/drafts/draft-22 - .tool-versions-Python-버전을-dev-toolchain-전역-SSOT3.14.11로-상향-고정.md`](file:///Users/coralstay/githubs/coralstay-software-factory/components/coding-agent-git-commit-tool/backlog/drafts/draft-22%20-%20.tool-versions-Python-버전을-dev-toolchain-전역-SSOT3.14.11로-상향-고정.md) | [`decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__drafts__draft-22_-_.tool-versions-Python-버전을-dev-toolchain-전역-SSOT3.14.11로-상향-고정.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/coding-agent-git-commit-tool/03-L3-intent-prompts/plans/decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__drafts__draft-22_-_.tool-versions-Python-버전을-dev-toolchain-전역-SSOT3.14.11로-상향-고정.md) | 2026-12-11 15:29 |
 | `L3-intent-prompts` | `backlog-draft` | [`coralstay-software-factory/components/coding-agent-git-commit-tool/backlog/drafts/readme.md`](file:///Users/coralstay/githubs/coralstay-software-factory/components/coding-agent-git-commit-tool/backlog/drafts/readme.md) | [`decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__drafts__readme.md`](file:///Users/coralstay/central-docs/by-repo/coralstay-software-factory/coding-agent-git-commit-tool/03-L3-intent-prompts/plans/decision__coralstay-software-factory__components__coding-agent-git-commit-tool__backlog__drafts__readme.md) | 2026-09-19 23:59 |

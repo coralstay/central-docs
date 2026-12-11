@@ -1,6 +1,6 @@
 ---
 trigger: always_on
-description: ~/githubs 저장소별 담당 규칙(남의 담당 저장소는 draft 만 · 읽기만), sh/py 경계, 주석 4절 형식
+description: ~/githubs 저장소별 담당 규칙(남의 담당 저장소는 draft 만 · 읽기만), ~/githubs/bin 통합 CLI 우선 사용, sh/py 경계, 주석 4절 형식
 ---
 # coralstay 작업 규칙 (~/githubs)
 
@@ -15,6 +15,11 @@ description: ~/githubs 저장소별 담당 규칙(남의 담당 저장소는 dra
 - 결과가 `unknown`이면(목록에 없는 저장소) 손대기 전에 유저에게 묻는다.
 - 커밋은 자기 키(ai-antigravity)로 서명한다. 다른 에이전트의 키나 사람 키(human)로 서명하지 않는다.
 - 근거: dev-toolchain decision-25(2026-12-08 유저 확정 절)
+
+## ~/githubs/bin 통합 CLI 우선 사용
+
+- 작업을 수행할 때 `~/githubs/bin/`에 등록된 통합 CLI 명령어(자체 제작 도구 · 핀 고정 `@oss` 도구)로 실행할 수 있는 일이면, 임시 셸 조합·수동 스크립트·시스템 전역 바이너리 대신 **`~/githubs/bin/` 명령어를 최우선으로 사용**한다.
+- 사용 가능한 CLI 목록의 원본(SSOT)은 `~/githubs/bin/README.md`와 dev-toolchain `workspace/tools.tsv`이며, 필요 시 `ls ~/githubs/bin`으로 확인한다(이 규칙에 전체 목록을 옮겨 적지 않는다).
 
 ## sh / py 경계
 

@@ -1332,6 +1332,10 @@ The table of code implementations across the repository:
 * **Implementation**: [`tracer_kernel.c`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_kernel.c) and [`progs/tracer_l2_xdp.bpf.c`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/progs/tracer_l2_xdp.bpf.c#L246-L265).
 * **Behavior**: Detects `FLAG_TCP_RST (0x04)`, immediately deletes key from `ingress_flow_map`, and emits a teardown event.
 
+#### 7. High-Concurrency `kretprobe` `maxactive` Pool Guard & Linux Standard SLA Scorecard (`DRAFT-2`)
+* **Implementation**: [`kray_attach_kernel_program`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/daemon/daemon_sweeper.h#L159-L171), [`tracer_daemon.c`](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/tracer_daemon.c#L470-L496), and reproducible benchmark harness [kray_sla_benchmark.py](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/kray_sla_benchmark.py).
+* **Behavior**: Prevents Rocky Linux 9.8 (`5.14`) default `max(10, 2 * NR_CPUS)` kretprobe pool exhaustion (`54` silent return misses at 64 concurrent blocking `tcp_recvmsg` sockets) by attaching `kretprobe/*` via tracefs `r2048:` (`r256:` under `s_cgroup_low_headroom`) + `perf_event_open`, verified empirically to achieve `nmissed == 0` at 128 concurrent blocking sockets, `2.209%` 4-core BPF CPU at `1,000 RPS`, `21.21 MiB` total locked kernel BPF memory, and `8,000 RPS` Zero-Drop Open-Loop throughput in [03_bpf_profiling_and_zero_drop_sla_benchmark.md](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/audit_and_verification/03_bpf_profiling_and_zero_drop_sla_benchmark.md) ([bpf_sla_benchmark_report.json](file:///Users/coralstay/githubs/dev-tools/ebpf-wire-to-code-tracer/references/audit_and_verification/bpf_sla_benchmark_report.json)).
+
 ---
 
 ### Part 7: Systematic Taxonomy of 8 Failure Modes & Boundary Analysis

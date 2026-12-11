@@ -1,7 +1,7 @@
 # 💬 `github-gardenning` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
-- **총 프롬프트 수**: **229건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-11 16:00:23`
+- **총 프롬프트 수**: **236건** (Append-only 영구 보존)
 
 ---
 
@@ -2380,4 +2380,53 @@ B안으로해.
 
 ```text
 네.
+```
+
+### [230] `2026-12-11 15:28:59` · **Antigravity CLI** (`brain-transcript` · 세션: `43a08e20-ecb`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/43a08e20-ecb6-4972-88c8-ee9498e78cc2/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이 레포는 어떤곳이야?
+```
+
+### [231] `2026-12-11 15:29:54` · **Antigravity CLI** (`brain-transcript` · 세션: `43a08e20-ecb`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/43a08e20-ecb6-4972-88c8-ee9498e78cc2/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+업데이트 할필요가 있어 어떻게해야할까?
+```
+
+### [232] `2026-12-11 15:31:14` · **Antigravity CLI** (`brain-transcript` · 세션: `43a08e20-ecb`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/43a08e20-ecb6-4972-88c8-ee9498e78cc2/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+디터미니스틱하게 하려면? 프로그래머블해야해.
+```
+
+### [233] `2026-12-11 15:34:19` · **Antigravity CLI** (`brain-transcript` · 세션: `43a08e20-ecb`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/43a08e20-ecb6-4972-88c8-ee9498e78cc2/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+어떤방법이지? 리포트는 어떤형식으로나오지? 어떤 데이터를 수집하니?
+```
+
+### [234] `2026-12-11 15:36:00` · **Antigravity CLI** (`brain-transcript` · 세션: `43a08e20-ecb`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/43a08e20-ecb6-4972-88c8-ee9498e78cc2/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+github 아래의 record 들은 .md 파일로 항상만든다는 규칙이있어. 이를 이용하여 github 아래의 모든 .md와 또 다른 리포트들은 어떤게있을까? 프롬프트도 포함되어있을거야. 또 어떤걸 수집하고있니?
+```
+
+### [235] `2026-12-11 15:40:06` · **Antigravity CLI** (`brain-transcript` · 세션: `43a08e20-ecb`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/43a08e20-ecb6-4972-88c8-ee9498e78cc2/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+입력으로 묶어야지.
+```
+
+### [236] `2026-12-11 15:53:27` · **Antigravity CLI** (`brain-transcript` · 세션: `43a08e20-ecb`)
+- **원본**: [`transcript_full.jsonl`](file:///Users/coralstay/.gemini/antigravity-cli/brain/43a08e20-ecb6-4972-88c8-ee9498e78cc2/.system_generated/logs/transcript_full.jsonl) (`~/github-gardenning`)
+
+```text
+이상태로 커밋하고, F, I FLY 이거 용어 풀어서 써. 그리고 다음문제풀자.
 ```

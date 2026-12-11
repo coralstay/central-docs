@@ -1,11 +1,14 @@
 # 🔎 `dev-tools/ebpf-wire-to-code-tracer` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/dev-tools/ebpf-wire-to-code-tracer`
-- **총 커밋 수**: **13건**
+- **총 커밋 수**: **16건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `a9e4358` | `2026-12-11 15:30` | `ai-antigravity` (G) | coralstay | chore(runtime): Python 버전을 3.14.11로 고정 |  |
+| `4dafd5d` | `2026-12-11 00:51` | `ai-antigravity` (G) | coralstay | docs(backlog): DRAFT-4 '원장' 용어를 'Record'로 교체 |  |
+| `47620e9` | `2026-12-11 00:41` | `ai-antigravity` (G) | coralstay | chore(backlog): add DRAFT-4 for real target service integration and runtime fault frequency metrics |  |
 | `40649d3` | `2026-12-10 14:55` | `ai-antigravity` (G) | coralstay | chore(backlog): add DRAFT-3 for in-kernel log2 latency histograms and tail exemplar engine |  |
 | `759a5b2` | `2026-12-10 14:55` | `ai-antigravity` (G) | coralstay | chore(backlog): add DRAFT-2 for Linux BPF runtime profiling and Zero-Drop SLA benchmark |  |
 | `72e57bb` | `2026-12-10 14:55` | `ai-antigravity` (G) | coralstay | chore(backlog): add DRAFT-1 for cgroup dynamic RingBuf scaling and --ringbuf-mb |  |

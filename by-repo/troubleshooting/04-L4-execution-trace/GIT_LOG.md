@@ -1,11 +1,12 @@
 # 🔎 `troubleshooting` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/troubleshooting`
-- **총 커밋 수**: **32건**
+- **총 커밋 수**: **33건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `f4709bd` | `2026-12-11 15:39` | `ai-antigravity` (G) | coralstay | chore(backlog): .tool-versions Python 3.14.11 고정 초안 추가(DRAFT-2) |  |
 | `40bfe01` | `2026-12-08 18:22` | `-` (E) | coralstay | Merge pull request #3 from coralstay/task/TASK-2 | TASK-2: troubleshooting-1 재현 코드 2개에 주석 4절 |
 | `3d5a9f7` | `2026-12-08 18:18` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-2 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `6653040` | `2026-12-08 18:18` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-2 AC · DoD 체크, 검증 기록 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

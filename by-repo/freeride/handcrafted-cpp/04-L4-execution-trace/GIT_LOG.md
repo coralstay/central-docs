@@ -1,11 +1,13 @@
 # 🔎 `freeride/handcrafted-cpp` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/freeride/handcrafted-cpp`
-- **총 커밋 수**: **11건**
+- **총 커밋 수**: **13건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `a67d6dc` | `2026-12-11 15:36` | `ai-antigravity` (G) | coralstay | fix(runtime): asdf set으로 제거된 .tool-versions @oss 주석 복구 |  |
+| `e171e16` | `2026-12-11 15:33` | `ai-antigravity` (G) | coralstay | chore(runtime): Python 버전을 3.14.11로 고정 |  |
 | `3b3ad74` | `2026-11-26 16:29` | `ai-antigravity` (G) | coralstay | feat(doctree): unify IR loader with doctree.pipeline.section_ir, add track manifest, drop duplicate ocr_pdf.swift |  |
 | `e09e2ac` | `2026-11-17 23:34` | `ai-antigravity` (G) | coralstay | chore(ocr): output page_%04d.ocr.txt from Apple Vision OCR |  |
 | `56bdb38` | `2026-11-12 21:02` | `-` (E) | coralstay | Merge pull request #2 from coralstay/task/SH-30-comment | docs: sync_all.sh 낡은 @file/@path 배너 주석 정정 |

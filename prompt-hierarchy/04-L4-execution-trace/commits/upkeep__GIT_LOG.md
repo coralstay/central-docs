@@ -1,11 +1,12 @@
 # 🔎 `upkeep` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/upkeep`
-- **총 커밋 수**: **133건**
+- **총 커밋 수**: **134건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `00b700d` | `2026-12-11 15:30` | `ai-antigravity` (G) | coralstay | feat(agents): Antigravity 규칙에 ~/githubs/bin 통합 CLI 우선 사용 추가 및 Python 3.14.11 고정 |  |
 | `6d9151a` | `2026-12-09 10:03` | `-` (E) | coralstay | Merge pull request #7 from coralstay/task/TASK-11 | TASK-11: Antigravity 전역 규칙 — draft 만 · 읽기만, sh/py 경계, 주석 4절 |
 | `4e8cdd0` | `2026-12-09 09:59` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-11 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `f086d75` | `2026-12-09 09:54` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-11 수동 검증 증거 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

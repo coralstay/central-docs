@@ -1,7 +1,7 @@
 # 💬 `upkeep` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
-- **총 프롬프트 수**: **42건** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-11 16:00:23`
+- **총 프롬프트 수**: **43건** (Append-only 영구 보존)
 
 ---
 
@@ -812,6 +812,13 @@ Your claude.ai usage limit has reset. Continue the task you were working on when
 ```
 
 ### [42] `2026-12-10 16:10:58` · **Claude Code** (`hook-session` · 세션: `69deb7c6-da2`)
+- **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/upkeep`)
+
+```text
+Your claude.ai usage limit has reset. Continue the task you were working on when the limit was reached; do not repeat work that is already complete.
+```
+
+### [43] `2026-12-11 02:10:54` · **Claude Code** (`hook-session` · 세션: `69deb7c6-da2`)
 - **원본**: [`69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl`](file:///Users/coralstay/.claude/hooks-logs/sessions/69deb7c6-da2d-47a4-869b-e47cca0c76b5.jsonl) (`~/githubs/upkeep`)
 
 ```text

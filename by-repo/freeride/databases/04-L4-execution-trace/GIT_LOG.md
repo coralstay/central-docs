@@ -1,11 +1,13 @@
 # 🔎 `freeride/databases` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/freeride/databases`
-- **총 커밋 수**: **10건**
+- **총 커밋 수**: **12건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `787a17c` | `2026-12-11 15:35` | `ai-antigravity` (G) | coralstay | fix(runtime): asdf set으로 제거된 .tool-versions @oss 주석 복구 |  |
+| `536b2af` | `2026-12-11 15:33` | `ai-antigravity` (G) | coralstay | chore(runtime): Python 버전을 3.14.11로 고정 |  |
 | `591afea` | `2026-11-29 18:56` | `ai-antigravity` (G) | coralstay | refactor(locate): display relocated contents/<book>/<book>.pdf path |  |
 | `6bfaa6c` | `2026-11-26 16:29` | `ai-antigravity` (G) | coralstay | feat(doctree): unify DB content loaders with doctree.pipeline.section_ir, add track manifest, drop duplicate ocr_pdf.swift |  |
 | `24fe74e` | `2026-11-17 23:34` | `ai-antigravity` (G) | coralstay | chore(ocr): output page_%04d.ocr.txt from Apple Vision OCR |  |

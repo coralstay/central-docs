@@ -1,11 +1,12 @@
 # 🔎 `freeride/handcrafted-python` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/freeride/handcrafted-python`
-- **총 커밋 수**: **12건**
+- **총 커밋 수**: **13건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `692c6d7` | `2026-12-11 15:30` | `ai-antigravity` (G) | coralstay | chore(runtime): Python 버전을 3.14.11로 고정 |  |
 | `cd0539f` | `2026-12-04 14:21` | `ai-antigravity` (G) | coralstay | docs: replace local file:// host paths with GitHub-native relative links |  |
 | `34e8b5c` | `2026-11-30 01:57` | `ai-antigravity` (G) | coralstay | docs(prompts): 실습 코드 생성 파이프라인 교체 프롬프트 명세 추가 |  |
 | `73bac3d` | `2026-11-26 16:29` | `ai-antigravity` (G) | coralstay | refactor(pipeline): delegate Stage 1-3 core modules to doctree.pipeline and add .doctree-track.yaml |  |

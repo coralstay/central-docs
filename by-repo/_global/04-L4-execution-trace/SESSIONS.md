@@ -1,12 +1,13 @@
 # 🔎 `_global` AI 세션 실행 궤적 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
-- **총 세션 수**: **28개** (Append-only 영구 보존)
+- **추출 일시**: `2026-12-11 16:00:23`
+- **총 세션 수**: **29개** (Append-only 영구 보존)
 - **전체 세션 목차**: [`trajectories/README.md`](../../../trajectories/README.md)
 
 | 최근 시각 | 도구 | 세션 ID | 사용자 | 응답·프롬프트 | 도구 호출 | 대본 | JSONL |
 | :--- | :--- | :--- | ---: | ---: | ---: | :--- | :--- |
-| `2026-12-10 16:22` | `Antigravity CLI` | `4e70170e` | 21 | **46** | 645 | [열기 (Part 1/3)](../../../trajectories/sessions/antigravity/2026-12-09_4e70170e-part1.md) | [JSONL](../../../trajectories/data/4e70170e-cd6d-4907-a37c-7ee75f957c24.jsonl) (1.2 MB) |
+| `2026-12-11 15:59` | `Antigravity CLI` | `3e8b2b09` | 56 | **112** | 843 | [열기 (Part 1/3)](../../../trajectories/sessions/antigravity/2026-12-10_3e8b2b09-part1.md) | [JSONL](../../../trajectories/data/3e8b2b09-36cc-443c-93b1-4c9e5a82ffa8.jsonl) (1.5 MB) |
+| `2026-12-10 21:34` | `Antigravity CLI` | `4e70170e` | 28 | **89** | 857 | [열기 (Part 1/4)](../../../trajectories/sessions/antigravity/2026-12-09_4e70170e-part1.md) | [JSONL](../../../trajectories/data/4e70170e-cd6d-4907-a37c-7ee75f957c24.jsonl) (1.6 MB) |
 | `2026-12-10 13:32` | `Antigravity CLI` | `4568bb90` | 7 | **11** | 128 | [열기 (단일)](../../../trajectories/sessions/antigravity/2026-12-10_4568bb90.md) | [JSONL](../../../trajectories/data/4568bb90-6018-46ac-93a8-e6acbc1e0dd3.jsonl) (176.3 KB) |
 | `2026-11-22 19:45` | `Claude Code` | `68e4a4a2` | 1 | **1** | 0 | [열기 (단일)](../../../trajectories/sessions/claude/2026-11-22_68e4a4a2.md) | [JSONL](../../../trajectories/data/68e4a4a2-ff1d-4719-96c5-339e8dff443f.jsonl) (1.0 KB) |
 | `2026-11-22 19:37` | `Claude Code` | `24caeca1` | 1 | **1** | 0 | [열기 (단일)](../../../trajectories/sessions/claude/2026-11-22_24caeca1.md) | [JSONL](../../../trajectories/data/24caeca1-25b2-4ae0-a41d-a58d81572d9f.jsonl) (1.4 KB) |

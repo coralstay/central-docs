@@ -1,11 +1,28 @@
 # 🔎 `coralstay-software-factory/claude-code-agile-hooks` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/coralstay-software-factory/components/claude-code-agile-hooks`
-- **총 커밋 수**: **168건**
+- **총 커밋 수**: **185건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `7a8b4b0` | `2026-12-10 23:22` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-83 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `d14d452` | `2026-12-10 23:20` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신(TASK-83) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `f8cd0ec` | `2026-12-10 23:17` | `human` (G) | coralstay | Plan-Approved: TASK-83 |  |
+| `a75fd01` | `2026-12-10 23:16` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-83 에 계획 연결 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `e3b7184` | `2026-12-10 23:16` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-15 → TASK-83 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `263a512` | `2026-12-10 23:15` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `7d299c0` | `2026-12-10 23:08` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-15 계획 · AC · DoD 채움 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `6ddb1af` | `2026-12-10 23:06` | `ai-claude-code` (G) | coralstay | chore(backlog): 처음 쓰는 사용자 C 초안 — 서명 설정 도우미 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `0e5f274` | `2026-12-10 23:04` | `-` (E) | coralstay | Merge pull request #12 from coralstay/task/TASK-82 | TASK-82: 설치 프로필(safety · backlog · personal) + 개인 훅 분리 |
+| `e64fd14` | `2026-12-10 22:58` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-82 Done | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `2b94083` | `2026-12-10 22:55` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-82 수동 검증 증거 · 최종 요약 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `42a7524` | `2026-12-10 22:52` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-82 AC · DoD#1 체크 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `75331ab` | `2026-12-10 22:51` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-82 검증 기록 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `e203abc` | `2026-12-10 22:51` | `ai-claude-code` (G) | coralstay | feat(TASK-82): 설치 프로필(safety · backlog · personal) + 개인 훅 분리 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `f3535b4` | `2026-12-10 22:38` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-82 In Progress | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `ba662e6` | `2026-12-10 22:36` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신(TASK-82) | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
+| `6728f6e` | `2026-12-10 22:28` | `human` (G) | coralstay | Plan-Approved: TASK-82 |  |
 | `768250f` | `2026-12-10 16:15` | `ai-claude-code` (G) | coralstay | chore(backlog): TASK-82 에 계획 연결 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `f425a30` | `2026-12-10 16:15` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-15 → TASK-82 승격 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |
 | `7fb1ad3` | `2026-12-10 16:12` | `ai-claude-code` (G) | coralstay | chore(backlog): 작업 순서 갱신 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

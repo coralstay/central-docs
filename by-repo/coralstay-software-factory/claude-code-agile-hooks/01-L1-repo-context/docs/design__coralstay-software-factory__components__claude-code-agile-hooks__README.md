@@ -184,6 +184,23 @@ cd claude-code-agile-hooks && ./install.sh
 ./install.sh --doctor   # 설치 확인: 도구 · 설치본 · settings.json 등록 · 사람 서명 설정 · 프로젝트 설정
 ```
 
+어떤 훅을 걸지는 **설치 프로필**로 고릅니다. 프로필은 누적이고, 훅마다 어느 프로필인지는
+[`profiles.tsv`](profiles.tsv)가 정합니다.
+
+| 프로필 | 거는 훅 | 이런 분께 |
+| --- | --- | --- |
+| `safety` | 위험 명령 · 비밀값 · 자기 설정 보호, git 안전, 가짜 그린 방지, 지시문 감사 등 범용 안전 훅 | 카드 워크플로 없이 안전 장치만 원할 때 |
+| `backlog`(기본) | `safety` + Backlog.md 카드 워크플로 게이트와 세션 시작 안내문 | 이 저장소의 워크플로를 그대로 쓸 때 |
+| `personal` | `backlog` + 관측 · 기록 · 편의 훅(standup, bounty board, 세션 로그, 자동 stage 등)과 작성자 환경 전용 훅 | 작성자처럼 기록까지 남기고 싶을 때 |
+
+```bash
+./install.sh --profile safety     # 다른 프로필로 다시 실행하면 이 저장소 훅 중 프로필 밖 등록은 빠집니다
+```
+
+다른 프로필로 다시 설치하면 이 저장소가 건 항목 중 프로필 밖 것만 `settings.json`에서 빼고, 다른 도구의 훅은
+그대로 둡니다. 고른 프로필은 설치 디렉터리의 `profile` 파일에 남고, `--doctor`가 그 프로필 기준으로 빠진 훅과
+프로필 밖 훅을 점검합니다.
+
 `--doctor`는 읽기만 합니다. 항목마다 `OK` · `WARN` · `FAIL`과 고치는 명령(`→`)을 보이고, `FAIL`이 하나라도
 있으면 종료 코드 1입니다([`scripts/doctor.py`](scripts/doctor.py)). 사람 서명 설정(`human-signers` ·
 `allowed_signers`)이 비어 있으면 `WARN`이 나오니 아래 계획 승인 절을 따라 채워 주세요.
@@ -401,6 +418,20 @@ git commit --allow-empty -S -m "Plan-Approved: <ID>"   # 예: git commit --allow
 서명이 유효하지 않을 때(`%G?` ≠ `G`), 지문 목록에 없는 키가 서명했을 때(그 `%GK`를 보여 줌)를 구분해
 안내합니다. 훅은 계획 승인 커밋을 만들지 않고, Claude도 만들지 않습니다 — 유저에게 리뷰와 계획 승인을
 요청합니다.
+
+**처음 설정**: 아래 네 가지(사람 키 지문 목록 · allowed_signers · git ssh 서명 설정 · AI 키 분리)는
+`scripts/setup_signing.py`가 한 번에 보여 주고 채웁니다. 키 없이 실행하면 `~/.ssh`와 ssh-agent의 키를
+지문과 함께 보여 주고, 키를 고르면 무엇을 쓸지 미리 보여 주며, `--apply`일 때만 없는 것을 더합니다. 이미 다른
+git 설정 값은 '다름'으로 보여 주기만 하고 덮지 않습니다. 사람 키와 AI 키가 같으면 멈춥니다.
+
+```bash
+python3 scripts/setup_signing.py                                        # 키 목록과 지문
+python3 scripts/setup_signing.py --human ~/.ssh/<사람 키>.pub --ai ~/.ssh/<AI 키>.pub   # 미리보기
+python3 scripts/setup_signing.py --human ~/.ssh/<사람 키>.pub --ai ~/.ssh/<AI 키>.pub --apply
+```
+
+키를 만들거나, ssh-agent에서 사람 키를 내리거나, `~/.claude/settings.json`의 AI 키 `env` 줄을 쓰는 일은 하지
+않습니다(넣을 줄만 출력합니다). 아래는 이 도우미가 하는 일을 손으로 하는 방법입니다.
 
 **사람 키 지문 목록** `~/.claude/hooks/claude-code-agile-hooks/human-signers`: 설치된 훅 파일과 같은
 디렉터리에서만 읽고(환경 변수 · 프로젝트 설정으로 경로를 바꿀 수 없음), `config_guard.py`가 이

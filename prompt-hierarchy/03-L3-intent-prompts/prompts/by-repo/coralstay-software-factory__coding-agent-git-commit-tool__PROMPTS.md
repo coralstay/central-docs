@@ -1,6 +1,6 @@
 # 💬 `coralstay-software-factory/coding-agent-git-commit-tool` 프롬프트 아카이브 (`L3 · User Intent`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **총 프롬프트 수**: **382건** (Append-only 영구 보존)
 
 ---

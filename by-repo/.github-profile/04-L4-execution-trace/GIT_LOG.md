@@ -1,11 +1,29 @@
 # 🔎 `.github-profile` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/.github-profile`
-- **총 커밋 수**: **29건**
+- **총 커밋 수**: **47건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `203cd9d` | `2026-12-11 01:04` | `ai-antigravity` (G) | coralstay | docs: 서문에 github-gardenning 관리 지표 안내 문단 분리 및 명확화 |  |
+| `0e6b25e` | `2026-12-11 01:01` | `ai-antigravity` (G) | coralstay | docs: 서문에 github-gardenning 3×3 매트릭스·질 지표 관리 링크 및 metrics CLI 반영 |  |
+| `befea47` | `2026-12-11 00:50` | `ai-antigravity` (G) | coralstay | docs: 전 문서 '원장' 용어를 단일 표준어 'Record'로 교체 |  |
+| `f3d32e8` | `2026-12-11 00:34` | `ai-antigravity` (G) | coralstay | docs: ebpf-타겟 미연결(연동 예정) 명시 및 3대 지표·ref 링크 동기화 |  |
+| `284701b` | `2026-12-11 00:19` | `ai-antigravity` (G) | coralstay | docs: 3×3 횡단·종단 통합 원장 앵커 및 설명 동기화 |  |
+| `d7738bd` | `2026-12-11 00:06` | `ai-antigravity` (G) | coralstay | docs: 3대 표준 로드맵 링크를 PROJECT_LIMITS_AND_IDEAS.md 단일 정본으로 통합 |  |
+| `c97b996` | `2026-12-10 23:43` | `ai-antigravity` (G) | coralstay | docs: 1~4계층 접이식 아코디언(<details>) 적용 및 기계적 검증 오류 수정 |  |
+| `cc11a94` | `2026-12-10 23:31` | `ai-antigravity` (G) | coralstay | docs: unify 1-based layer numbering, add top To-do, and link P0/P1/P2 across all 30 repos |  |
+| `13007fb` | `2026-12-10 23:19` | `ai-antigravity` (G) | coralstay | docs: apply P0/P1/P2 audit fixes, link P0-P2 triage & externalized section 2 ledgers, update archive badge |  |
+| `21f895e` | `2026-12-10 22:53` | `ai-antigravity` (G) | coralstay | docs: update profile catalog and badge to 30 repos (split devOps-LifeCycle into cloud-devops, software-architecture, networking) |  |
+| `e6a264b` | `2026-12-10 22:19` | `ai-antigravity` (G) | coralstay | docs: reframe databases track around conceptual, logical, and physical 3-layer DB analysis |  |
+| `be9c4ea` | `2026-12-10 22:05` | `ai-antigravity` (G) | coralstay | docs: explain CLI and prompt-control experiment intent in profile intro |  |
+| `32d934a` | `2026-12-10 22:01` | `ai-antigravity` (G) | coralstay | docs: add hierarchy tree and dependency metadata across 28-repo catalog |  |
+| `a17ead2` | `2026-12-10 21:52` | `ai-antigravity` (G) | coralstay | docs: simplify profile intro (walking skeleton, agile, evolutionary architecture) and remove workbench wording |  |
+| `560a7c0` | `2026-12-10 21:34` | `ai-antigravity` (G) | coralstay | docs: state standards docs are reference-only and follow Neal Ford & Martin Fowler architecture definitions |  |
+| `b56b0d3` | `2026-12-10 21:32` | `ai-antigravity` (G) | coralstay | docs: add engineering-standards (28 public repos) and 3-standard roadmap to profile README |  |
+| `5112e66` | `2026-12-10 17:15` | `ai-antigravity` (G) | coralstay | docs: add engineering-baselines and cli-audit to profile catalog (27 public repos) |  |
+| `e2d9e98` | `2026-12-10 16:59` | `ai-antigravity` (G) | coralstay | docs(profile): 프롬프트 스냅샷 고정 건수 하드코딩을 드리프트 방지 표기(prompts/README.md 참조)로 교정 |  |
 | `71ede63` | `2026-12-10 16:21` | `ai-antigravity` (G) | coralstay | docs(profile): 234권 고정 표기를 doctree 라이브 SSOT 포인터(81개 정준 ID·Drive+로컬 코퍼스 동적 연동)로 정정 |  |
 | `876dada` | `2026-12-10 16:11` | `ai-antigravity` (G) | coralstay | docs(profile): 대문 상단에 234권 공식문서·표준·최신 소스 허브(freeride/references) 및 doctree oss 반영 |  |
 | `46f86bc` | `2026-12-10 14:56` | `ai-antigravity` (G) | coralstay | docs(profile): 대문 상단에 Claude·Antigravity 5,062건 prompts/ 쇼케이스 및 Raw JSONL 바로가기 반영 |  |

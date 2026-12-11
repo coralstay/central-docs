@@ -1,11 +1,12 @@
 # 🔎 `coralstay-software-factory` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/coralstay-software-factory`
-- **총 커밋 수**: **48건**
+- **총 커밋 수**: **49건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `d6b7964` | `2026-12-11 15:39` | `ai-antigravity` (G) | coralstay | chore(backlog): .tool-versions Python 3.14.11 고정 초안 추가(DRAFT-2) |  |
 | `46ac5da` | `2026-12-10 11:52` | `ai-antigravity` (G) | coralstay | chore(backlog): DRAFT-1 생성 — CLI·웹 프로토콜 선택 기준 및 파이프라인 LLM 에이전트 배치 경계 정립 |  |
 | `d53d0d7` | `2026-12-08 18:22` | `-` (E) | coralstay | Merge pull request #4 from coralstay/task/TASK-25 | TASK-25: design/build-diagrams.py 주석 4절 + 실행 권한 755 |
 | `7412bfc` | `2026-12-08 18:18` | `ai-claude-code` (G) | coralstay | chore(backlog): DRAFT-1 보관 — 실행 권한은 TASK-25 가 반영 | Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> |

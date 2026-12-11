@@ -1,11 +1,12 @@
 # 🔎 `freeride/coding-style-refactoring-principles` Git 커밋 이력 (`L4 · Execution Trace`)
 
-- **추출 일시**: `2026-12-10 16:30:07`
+- **추출 일시**: `2026-12-11 16:00:23`
 - **저장소 경로**: `~/githubs/freeride/coding-style-refactoring-principles`
-- **총 커밋 수**: **12건**
+- **총 커밋 수**: **13건**
 
 | 해시 | 일시 | 서명자 (`%G?`) | 작성자 | 커밋 제목 | 트레일러 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `6183357` | `2026-12-11 15:33` | `ai-antigravity` (G) | coralstay | chore(runtime): Python 버전을 3.14.11로 고정 |  |
 | `08adf9a` | `2026-11-29 18:56` | `ai-antigravity` (G) | coralstay | refactor(metadata): align pdf_file paths with contents/<book>/<book>.pdf layout |  |
 | `1548980` | `2026-11-26 16:29` | `ai-antigravity` (G) | coralstay | feat(doctree): support doctree section IR in generator, add track manifest, clean ocr_pdf.swift gitignore |  |
 | `0e124f0` | `2026-11-12 21:02` | `-` (E) | coralstay | Merge pull request #2 from coralstay/task/SH-34-comment | docs: sync_all.sh 낡은 @file/@path 배너 주석 정정 |
